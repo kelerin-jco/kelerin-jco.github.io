@@ -29,7 +29,7 @@ Use the form on the site's "Add an event" page and paste what it gives you, or c
   summary: "What happened.",
   why: "Why it happened.",
   result: "What came of it.",
-  more: ["Optional extra paragraph.", "Another one."],
+  more: [{ h: "Optional heading" }, "Optional extra paragraph."],
   sources: ["iwm-somme", { title: "A book", publisher: "Its author", url: "https://..." }],
   check: "open",                 // checked, partly or open
   uncertain: "Optional note on what is disputed.",

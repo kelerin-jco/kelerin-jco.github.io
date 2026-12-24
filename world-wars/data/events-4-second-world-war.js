@@ -305,13 +305,35 @@ WWH.events([
   sources: ["ushmm-dates", "ushmm-1944"], check: "checked", related: ["wannsee", "auschwitz-liberated"]
 },
 {
+  id: "overlord", date: "1944-06-06", end: "1944-08",
+  title: "Operation Overlord: the campaign to free Normandy",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Naval", "Air war", "Intelligence", "Turning point"],
+  summary: "Overlord was the Allied plan to invade German-occupied France and win a foothold big enough to free Western Europe. It opened with the D-Day landings on 6 June 1944 and became a hard battle for Normandy that lasted into late August.",
+  why: "Stalin had pressed for a second front since 1941, and the Allies could not defeat Germany without returning to France. Calais was closer to England but was the most heavily defended stretch of coast. Normandy had good beaches, weaker defences and the port of Cherbourg nearby.",
+  result: "The German army in the west was shattered. France was soon free, and Germany lost its U-boat bases and the launch sites for its V-weapons there. The advance slowed that autumn, and the war in Europe went on until May 1945.",
+  more: [
+    { h: "Planning and deception" },
+    "British general Frederick Morgan was put in charge of planning in April 1943 and delivered an outline that July. Dwight D. Eisenhower became supreme commander at the end of the year, with Bernard Montgomery leading the land forces. They enlarged the first assault, which meant waiting a month for more landing craft.",
+    "Deception was part of the plan from the start. As late as July 1944 the Germans still believed that the main invasion would land somewhere else.",
+    { h: "Supplying an army over beaches" },
+    "The Allies towed two artificial harbours, called Mulberries, across the Channel. A storm on 19 June wrecked the American one at Omaha Beach. The British one at Arromanches worked for ten months and brought in about 2.5 million men and 4 million tons of supplies.",
+    { h: "Slow progress, then a breakout" },
+    "After three weeks the Allies had advanced only about 20 miles. Cherbourg fell in the last days of June. Caen, a target for the first day, was not fully taken until mid-July. In late July the Americans broke out in Operation Cobra. A German counter-attack at Mortain on 7 August failed and left the German army half surrounded near Falaise, where about 60,000 men were killed or captured. Paris was freed on 25 August.",
+    { h: "The cost" },
+    "Just over 200,000 Allied soldiers were killed, wounded or captured in Normandy, about 37,000 of them killed. German losses are put at between 300,000 and 450,000. About 20,000 civilians in Normandy died, most of them in bombardments."
+  ],
+  sources: ["wwii-overlord", "iwm-falaise", "nam-normandy", "cdm-normandy", "cdm-civilians", "iwm-dday", "iwm-ddaywhy"], check: "checked",
+  uncertain: "Sources do not agree on when the battle ended. French government pages give 19 or 23 August, others use the liberation of Paris on 25 August or the end of the month. They also differ by a day or so on Cherbourg and Caen. German losses are estimates.",
+  related: ["d-day", "tehran", "bagration", "paris-liberated", "bulge"]
+},
+{
   id: "d-day", date: "1944-06-06",
   title: "D-Day: the Allies land in Normandy",
   era: "ww2", place: "Western Europe", topics: ["Battle", "Naval", "Air war", "Turning point"],
   summary: "More than 150,000 Allied troops landed on five beaches and by parachute in the largest seaborne invasion ever.",
   why: "Defeating Germany meant liberating Western Europe. Elaborate deception made the Germans expect the main attack at Calais.",
   result: "Germany now had to fight major campaigns in France, Italy and the east at once. Paris was free by late August.",
-  sources: ["iwm-dday", "ushmm-dates"], check: "checked", related: ["tehran", "paris-liberated", "bagration"]
+  sources: ["iwm-dday", "ushmm-dates"], check: "checked", related: ["overlord", "tehran", "paris-liberated", "bagration"]
 },
 {
   id: "bagration", date: "1944-06-22", end: "1944-08",
@@ -347,7 +369,7 @@ WWH.events([
   summary: "French and American troops entered Paris after its people had risen against the occupiers.",
   why: "The Allies had broken out of Normandy in late July, and the German front in France was collapsing.",
   result: "Charles de Gaulle took charge of a new French government.",
-  sources: ["ushmm-dates"], check: "checked", related: ["d-day", "bulge"]
+  sources: ["ushmm-dates"], check: "checked", related: ["overlord", "d-day", "bulge"]
 },
 {
   id: "leyte", date: "1944-10-20", end: "1944-10-26",

@@ -51,7 +51,7 @@ if (page === "timeline") {
   F.check.innerHTML += Object.entries(WWH.checks).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
   for (const k in F) if (q.get(k)) F[k].value = q.get(k);
   const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-  const text = new Map(WWH.ev.map(e => [e, norm([e.title, e.summary, e.why, e.result, e.uncertain, e.place, range(e), ...(e.topics || [])].join(" "))]));
+  const text = new Map(WWH.ev.map(e => [e, norm([e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).map(p => p.h || p), e.place, range(e), ...(e.topics || [])].join(" "))]));
   const draw = () => {
     const words = norm(F.q.value).split(/\s+/).filter(Boolean);
     const l = WWH.ev.filter(e => (!F.era.value || e.era === F.era.value) && (!F.topic.value || (e.topics || []).includes(F.topic.value)) && (!F.check.value || check(e) === F.check.value) && words.every(w => text.get(e).includes(w)));
@@ -89,7 +89,7 @@ if (page === "event") {
     const inSt = WWH.st.filter(s => s.body.some(x => x.events?.includes(e.id)));
     main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="timeline.html?era=${esc(e.era)}">${esc(era(e.era).name)}</a></p><h1>${esc(e.title)}</h1><p class="ui lead"><b>${range(e)}</b>${e.place ? ", " + esc(e.place) : ""}</p></div></div>
     <div class="band"><div class="wrap"><div class="art"><div>
-      <p class="lead">${esc(e.summary)}</p>${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(p => `<p>${esc(p)}</p>`).join("")}
+      <p class="lead">${esc(e.summary)}</p>${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(p => p.h ? `<h2 style="margin-top:28px">${esc(p.h)}</h2>` : `<p>${esc(p)}</p>`).join("")}
       ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${esc(e.uncertain)}</p></section>` : ""}
       ${(e.related || []).length ? `<section><h2>Connected events</h2>${evList(e.related)}</section>` : ""}</div>
       <aside><section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
