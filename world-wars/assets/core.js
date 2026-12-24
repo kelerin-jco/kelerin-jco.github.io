@@ -1,0 +1,16 @@
+/* Loads first. Data files call WWH.sources, WWH.events and WWH.stories. */
+const WWH = {
+  src: {}, ev: [], st: [],
+  sources(o) { Object.assign(this.src, o); },
+  events(a) { this.ev.push(...a); },
+  stories(a) { this.st.push(...a); },
+  eras: [
+    { id: "road", name: "The road to war", years: "1870 to 1914", text: "Rival alliances, a naval race and trouble in the Balkans." },
+    { id: "ww1", name: "The First World War", years: "1914 to 1918", text: "From Sarajevo to the Armistice, and the empires it destroyed." },
+    { id: "peace", name: "The broken peace", years: "1919 to 1939", text: "Versailles, the Depression, dictators and appeasement." },
+    { id: "ww2", name: "The Second World War", years: "1939 to 1945", text: "Poland to Hiroshima, and the Holocaust." },
+    { id: "trials", name: "The reckoning", years: "1945 to 1949", text: "Nuremberg, Tokyo and a new kind of law." }
+  ],
+  topics: ["Turning point", "Battle", "Diplomacy", "Treaty", "Naval", "Air war", "Civilian bombing", "Empire", "Revolution and politics", "Economy", "Technology", "Intelligence", "Resistance", "Home front and society", "Holocaust", "Genocide and war crimes", "War crimes trials"],
+  checks: { checked: "Checked against sources", partly: "Partly checked", open: "Not yet checked" }
+};

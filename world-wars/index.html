@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World War History Index</title>
+<meta name="description" content="A sourced, searchable history of the World Wars, from the causes of the First World War to the Nuremberg trials.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"></header>
+<main id="main">
+<div class="band field"><div class="wrap">
+<h1>From the causes of the First World War to the Nuremberg trials</h1>
+<p class="lead">What happened, why it happened and what came of it, with sources for each event.</p>
+<div class="chart" role="group" aria-label="Number of events in this index for each year"><div class="bars" id="bars"></div><div class="axis ui" id="axis" aria-hidden="true"></div>
+<p class="read ui" id="read" aria-live="polite">Events in this index by year, with the war years in red. Choose a year to go to it.</p></div>
+<div class="links"><a class="big" href="timeline.html">Open the timeline</a><a class="ui" href="events.html">Index of events</a></div>
+</div></div>
+<div class="band"><div class="wrap"><h2>Five periods</h2><div class="eras" id="eras" style="margin-top:24px"></div></div></div>
+<div class="band panel"><div class="wrap"><h2>Backstories</h2><p>Longer pieces that connect the events.</p><ul class="rows two" id="stories"></ul></div></div>
+</main>
+<footer></footer>
+<noscript><p style="padding:20px">This site needs JavaScript turned on to show its events.</p></noscript>
+<script src="assets/core.js"></script>
+<script src="data/sources.js"></script>
+<script src="data/events-1-road-to-war.js"></script>
+<script src="data/events-2-first-world-war.js"></script>
+<script src="data/events-3-broken-peace.js"></script>
+<script src="data/events-4-second-world-war.js"></script>
+<script src="data/events-5-nuremberg.js"></script>
+<script src="data/backstories.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

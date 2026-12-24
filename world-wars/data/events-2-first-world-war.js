@@ -1,0 +1,304 @@
+/* FIRST WORLD WAR, June 1914 to November 1918. How to add an event: see README.md, or use add.html. */
+WWH.events([
+{
+  id: "sarajevo", date: "1914-06-28",
+  title: "Assassination of Archduke Franz Ferdinand",
+  era: "ww1", place: "Balkans", topics: ["Turning point", "Diplomacy"],
+  summary: "Gavrilo Princip, a Bosnian Serb, shot the heir to the Austro-Hungarian throne and his wife Sophie in Sarajevo. An earlier attempt the same day had failed.",
+  why: "Princip and his fellow plotters wanted Bosnia freed from Austro-Hungarian rule. They had been armed with help from Serbian officers.",
+  result: "Vienna decided to settle its score with Serbia. Within six weeks most of Europe was at war.",
+  sources: ["nz-origins", "ou-july"], check: "checked",
+  uncertain: "How much the Serbian government knew is still debated. NZHistory says it learned of a plot in May 1914.",
+  related: ["bosnian-crisis", "blank-cheque", "ultimatum"]
+},
+{
+  id: "blank-cheque", date: "1914-07-05", end: "1914-07-06",
+  title: "Germany gives Austria-Hungary the \"blank cheque\"",
+  era: "ww1", place: "Berlin", topics: ["Diplomacy", "Turning point"],
+  summary: "An Austro-Hungarian envoy, Count Hoyos, visited Berlin. The Kaiser and Chancellor Bethmann Hollweg promised unconditional support for action against Serbia.",
+  why: "Austria-Hungary was Germany's only dependable great-power ally. Some German leaders also thought war was better now than later, when Russia would be stronger.",
+  result: "Two days later ministers in Vienna agreed to send Serbia an ultimatum written to be refused.",
+  sources: ["ou-july"], check: "checked", related: ["dual-alliance", "ultimatum"]
+},
+{
+  id: "ultimatum", date: "1914-07-23", end: "1914-07-25",
+  title: "Austria-Hungary's ultimatum to Serbia",
+  era: "ww1", place: "Balkans", topics: ["Diplomacy"],
+  summary: "Austria-Hungary gave Serbia 48 hours to accept a list of harsh demands. Serbia accepted almost all of them, but Vienna broke off relations anyway.",
+  why: "Vienna wanted a short local war. It timed delivery for after the French president left St. Petersburg, so that France and Russia could not easily coordinate.",
+  result: "Britain proposed a mediation conference on 26 July. Berlin and Vienna ignored it.",
+  sources: ["ou-july"], check: "checked", related: ["blank-cheque", "war-on-serbia"]
+},
+{
+  id: "war-on-serbia", date: "1914-07-28",
+  title: "Austria-Hungary declares war on Serbia",
+  era: "ww1", place: "Balkans", topics: ["Turning point"],
+  summary: "One month after the Sarajevo murders, Austria-Hungary declared war. It was the first declaration of the First World War.",
+  why: "Leaders in Vienna believed that only war would end the Serbian threat to their empire, and that German support would keep Russia out.",
+  result: "Russia did not stay out. On 30 July the Tsar approved general mobilization, which set off Germany's own war plan.",
+  sources: ["ou-july", "nz-origins"], check: "checked", related: ["ultimatum", "declarations-of-war"]
+},
+{
+  id: "declarations-of-war", date: "1914-08-01", end: "1914-08-04",
+  title: "The great powers go to war",
+  era: "ww1", place: "Europe", topics: ["Turning point", "Diplomacy"],
+  summary: "Germany declared war on Russia on 1 August and on France on 3 August, and invaded Belgium. Britain declared war on Germany on 4 August.",
+  why: "German plans required beating France before Russia could mobilize, and the route ran through neutral Belgium. Britain had guaranteed Belgian neutrality since 1839.",
+  result: "A Balkan crisis had become a European war in a week, and empires drew in troops and resources from around the world.",
+  sources: ["ou-july", "nz-origins"], check: "checked", related: ["franco-russian-alliance", "marne", "tannenberg"]
+},
+{
+  id: "tannenberg", date: "1914-08-26", end: "1914-08-30",
+  title: "Battle of Tannenberg",
+  era: "ww1", place: "Eastern Front", topics: ["Battle"],
+  summary: "The German 8th Army encircled and destroyed Russia's 2nd Army in East Prussia. Russia lost about 120,000 men, some 95,000 of them captured. Its commander, Samsonov, killed himself.",
+  why: "Russia attacked early, before it was fully ready, partly to take pressure off France. Its two armies failed to work together.",
+  result: "Paul von Hindenburg became a national hero. As president of Germany in 1933 he would appoint Hitler chancellor.",
+  sources: ["online-tannenberg"], check: "checked", related: ["hitler-chancellor", "marne"]
+},
+{
+  id: "marne", date: "1914-09-06", end: "1914-09-10",
+  title: "First Battle of the Marne",
+  era: "ww1", place: "Western Front", topics: ["Battle", "Turning point"],
+  summary: "French and British armies counter-attacked near Paris and forced the Germans to retreat.",
+  why: "The German advance had outrun its supplies, and a gap had opened between two of its armies.",
+  result: "Germany's plan for a quick win in the west had failed. Both sides dug in, and trench warfare began.",
+  sources: ["iwm-battles"], check: "checked", related: ["declarations-of-war", "christmas-truce", "second-ypres"]
+},
+{
+  id: "ottoman-entry", date: "1914-10-29",
+  title: "The Ottoman Empire enters the war",
+  era: "ww1", place: "Middle East", topics: ["Diplomacy", "Naval", "Empire"],
+  summary: "Ottoman warships, including two handed over by Germany, attacked Russian ports on the Black Sea. Russia, Britain and France declared war in the days that followed.",
+  why: "Ottoman leaders feared Russia most of all, and saw Germany as the partner most likely to protect the empire.",
+  result: "The war spread to the Dardanelles, Mesopotamia, the Caucasus and Palestine. Russia's best supply route from its allies was cut.",
+  sources: ["nz-ottoman"], check: "open", related: ["gallipoli", "armenian-genocide", "megiddo"]
+},
+{
+  id: "christmas-truce", date: "1914-12-24", end: "1914-12-25",
+  title: "The Christmas Truce",
+  era: "ww1", place: "Western Front", topics: ["Home front and society"],
+  summary: "Along parts of the Western Front, British and German soldiers stopped firing, sang carols, buried their dead and met in no man's land.",
+  why: "The trenches were close together, the men were worn out, and Christmas was shared by both sides. No commander ordered it.",
+  result: "It was unofficial and patchy, and fighting went on elsewhere. Commanders acted to stop it happening on the same scale again.",
+  sources: ["iwm-truce"], check: "open", related: ["marne"]
+},
+{
+  id: "second-ypres", date: "1915-04-22", end: "1915-05-25",
+  title: "Poison gas at the Second Battle of Ypres",
+  era: "ww1", place: "Western Front", topics: ["Battle", "Technology"],
+  summary: "German troops released chlorine along four miles of front held by French and Algerian soldiers. It was the first large-scale use of chlorine gas.",
+  why: "Germany was looking for a way to break the trench deadlock.",
+  result: "The line was breached but held. British Empire casualties in the battle passed 55,000, and gas became a normal weapon on both sides.",
+  sources: ["iwm-ypres"], check: "checked", related: ["marne", "somme"]
+},
+{
+  id: "armenian-genocide", date: "1915-04", end: "1916",
+  title: "The Armenian Genocide",
+  era: "ww1", place: "Middle East", topics: ["Genocide and war crimes", "Empire"],
+  summary: "The Ottoman government deported and killed its Armenian population through massacres, forced marches, starvation and disease. At least 664,000 people died, and possibly as many as 1.2 million.",
+  why: "The ruling Committee of Union and Progress wanted Muslim Turkish dominance in Anatolia, and treated Armenians as a wartime enemy within.",
+  result: "Armenian life in Anatolia was all but destroyed. The lack of punishment afterwards influenced later thinking on international law and the word genocide.",
+  sources: ["ushmm-armenian"], check: "checked",
+  uncertain: "Death toll estimates vary widely. The range here is from the U.S. Holocaust Memorial Museum. Turkey disputes the description of these events as genocide.",
+  related: ["ottoman-entry", "london-charter"]
+},
+{
+  id: "gallipoli", date: "1915-04-25", end: "1916-01-09",
+  title: "The Gallipoli campaign",
+  era: "ww1", place: "Middle East", topics: ["Battle", "Naval"],
+  summary: "British, French, Australian, New Zealand and Indian troops landed on the Gallipoli peninsula, but Ottoman defenders held the high ground. The Allies withdrew after more than eight months.",
+  why: "The Allies hoped to open the Dardanelles, knock the Ottoman Empire out of the war and reach Russia by sea.",
+  result: "About 142,000 Allied and an estimated 250,000 Ottoman soldiers were killed or wounded. The campaign shaped national identity in Australia, New Zealand and Turkey.",
+  sources: ["iwm-battles", "nz-gallipoli"], check: "checked",
+  uncertain: "Casualty figures vary by source.", related: ["ottoman-entry"]
+},
+{
+  id: "lusitania", date: "1915-05-07",
+  title: "Sinking of the Lusitania",
+  era: "ww1", place: "Atlantic", topics: ["Naval", "Diplomacy"],
+  summary: "A German submarine sank the British liner Lusitania off southern Ireland. About 1,200 people died, including 128 Americans.",
+  why: "Germany had declared the waters around Britain a war zone, in answer to the British naval blockade.",
+  result: "American opinion turned against Germany. After further sinkings Germany limited its submarine attacks, until 1917.",
+  sources: ["na-america", "iwm-naval"], check: "checked", related: ["zimmermann", "us-enters-ww1"]
+},
+{
+  id: "italy-enters-ww1", date: "1915-05-23",
+  title: "Italy joins the Allies",
+  era: "ww1", place: "Italian Front", topics: ["Diplomacy"],
+  summary: "Italy, once an ally of Germany and Austria-Hungary, declared war on Austria-Hungary.",
+  why: "In the secret Treaty of London, the Allies had promised Italy territory at Austria-Hungary's expense.",
+  result: "A costly mountain front opened along the Isonzo. Italy's disappointment with its gains in 1919 helped Mussolini later.",
+  sources: ["history-italy"], check: "partly",
+  uncertain: "The date matches the linked page. The rest still needs checking against it.",
+  related: ["dual-alliance", "caporetto", "march-on-rome"]
+},
+{
+  id: "verdun", date: "1916-02-21", end: "1916-12-18",
+  title: "Battle of Verdun",
+  era: "ww1", place: "Western Front", topics: ["Battle"],
+  summary: "Germany attacked the French fortress town of Verdun in the longest battle of the war. France held on.",
+  why: "German commander Erich von Falkenhayn chose a place that France would feel bound to defend.",
+  result: "About 550,000 French and more than 430,000 German soldiers were killed or wounded. Britain had to take the lead on the Somme.",
+  sources: ["iwm-battles", "iwm-verdun"], check: "checked",
+  uncertain: "Falkenhayn later claimed that he meant to \"bleed France white\". Historians dispute whether that was the original plan. Casualty estimates also vary.",
+  related: ["somme"]
+},
+{
+  id: "jutland", date: "1916-05-31", end: "1916-06-01",
+  title: "Battle of Jutland",
+  era: "ww1", place: "North Sea", topics: ["Battle", "Naval"],
+  summary: "The only full clash between the British and German battle fleets. Britain lost 14 ships and more than 6,000 men. Germany lost 11 ships and more than 2,500.",
+  why: "The German fleet hoped to trap and destroy part of the larger British one.",
+  result: "Germany sank more, but Britain kept control of the North Sea and its blockade. Germany turned back to submarines.",
+  sources: ["iwm-battles"], check: "checked", related: ["naval-race", "zimmermann"]
+},
+{
+  id: "brusilov", date: "1916-06-04", end: "1916-09-20",
+  title: "The Brusilov Offensive",
+  era: "ww1", place: "Eastern Front", topics: ["Battle"],
+  summary: "Russian general Aleksei Brusilov broke through the Austro-Hungarian lines in Russia's most successful offensive of the war.",
+  why: "Russia attacked to help its allies, who were under pressure at Verdun and in Italy.",
+  result: "Austria-Hungary was badly weakened, but Russia could not repeat the effort. The strain fed the unrest that led to revolution.",
+  sources: ["iwm-battles"], check: "checked", related: ["verdun", "february-revolution"]
+},
+{
+  id: "somme", date: "1916-07-01", end: "1916-11-18",
+  title: "Battle of the Somme",
+  era: "ww1", place: "Western Front", topics: ["Battle", "Technology"],
+  summary: "On the first day the British Army lost more than 57,000 men, 19,240 of them killed. The battle went on for four and a half months, and tanks were used for the first time in September.",
+  why: "It was planned as a joint attack, then became urgent as a way to relieve the French at Verdun.",
+  result: "More than a million men on all sides were killed, wounded or captured for an advance of a few miles.",
+  sources: ["iwm-battles", "iwm-somme"], check: "checked", related: ["verdun", "passchendaele"]
+},
+{
+  id: "zimmermann", date: "1917-01", end: "1917-03",
+  title: "Unlimited submarine war and the Zimmermann Telegram",
+  era: "ww1", place: "Atlantic", topics: ["Diplomacy", "Naval", "Intelligence"],
+  summary: "On 31 January Germany told the United States that unrestricted U-boat attacks would resume. Britain had also intercepted a German offer to help Mexico regain Texas, New Mexico and Arizona if it joined a war against the United States.",
+  why: "Germany gambled that it could starve Britain out before American troops could make a difference.",
+  result: "The telegram caused outrage when the American press published it, and President Wilson moved toward war.",
+  sources: ["na-america", "na-zimmermann"], check: "checked",
+  uncertain: "The National Archives article gives 24 February as the date the telegram became public. Many histories give 1 March, when newspapers printed it.",
+  related: ["lusitania", "us-enters-ww1"]
+},
+{
+  id: "february-revolution", date: "1917-03-08", end: "1917-03-16",
+  title: "Russia's February Revolution",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics", "Turning point"],
+  summary: "Strikes and bread protests in Petrograd grew until about 200,000 people filled the streets. Tsar Nicholas II abdicated, ending three centuries of Romanov rule.",
+  why: "Food shortages, terrible losses and distrust of the Tsar, who had taken personal command of the army in 1915, had drained support for the regime.",
+  result: "A Provisional Government shared power uneasily with the Petrograd Soviet, and chose to stay in the war.",
+  sources: ["iwm-february"], check: "checked",
+  uncertain: "Russia still used the Julian calendar, 13 days behind the rest of Europe. That is why a revolution in March is called the February Revolution.",
+  related: ["october-revolution", "brusilov"]
+},
+{
+  id: "us-enters-ww1", date: "1917-04-06",
+  title: "The United States enters the war",
+  era: "ww1", place: "United States", topics: ["Turning point", "Diplomacy"],
+  summary: "Congress declared war on Germany after votes of 82 to 6 in the Senate and 373 to 50 in the House. Jeannette Rankin, the first woman in Congress, voted no.",
+  why: "Submarine attacks on American ships and the Zimmermann Telegram ended public support for neutrality.",
+  result: "American money, supplies and eventually more than a million troops tipped the balance in 1918.",
+  sources: ["na-america", "iwm-hundred"], check: "partly",
+  uncertain: "The date and the Senate vote match the National Archives article. Check the House count of 50 votes against, which is the usual figure.",
+  related: ["zimmermann", "fourteen-points", "hundred-days"]
+},
+{
+  id: "passchendaele", date: "1917-07-31", end: "1917-11-10",
+  title: "Third Battle of Ypres (Passchendaele)",
+  era: "ww1", place: "Western Front", topics: ["Battle"],
+  summary: "A British-led offensive in Flanders sank into mud after heavy rain and shelling destroyed the drainage. The battle ended with the capture of Passchendaele ridge.",
+  why: "Commander Douglas Haig hoped to break out of Ypres and reach a vital rail junction and the Belgian coast.",
+  result: "About 250,000 British Empire and 220,000 German casualties, and no breakthrough.",
+  sources: ["iwm-passchendaele", "iwm-battles"], check: "checked",
+  uncertain: "Casualty totals, German ones above all, are still argued over.", related: ["somme"]
+},
+{
+  id: "caporetto", date: "1917-10-24", end: "1917-11",
+  title: "Battle of Caporetto",
+  era: "ww1", place: "Italian Front", topics: ["Battle"],
+  summary: "German and Austro-Hungarian troops broke the Italian line and drove it back about 60 miles to the Piave River. Some 280,000 Italians were captured.",
+  why: "Germany sent troops to help its struggling ally, using surprise, gas and fast-moving assault units.",
+  result: "Italy's commander, Luigi Cadorna, was forced out. The new line on the Piave held.",
+  sources: ["history-caporetto"], check: "checked", related: ["italy-enters-ww1"]
+},
+{
+  id: "october-revolution", date: "1917-11-07",
+  title: "Russia's October Revolution",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics", "Turning point"],
+  summary: "Lenin's Bolsheviks overthrew the Provisional Government in Petrograd, promising peace, land and bread.",
+  why: "The Provisional Government had kept Russia in an unpopular war and had put off land reform.",
+  result: "Russia began to leave the war and slid into civil war. Fear of communism shaped European politics for decades, and helped the Nazis win support.",
+  sources: ["wwi-russia"], check: "partly",
+  uncertain: "The date is 25 October in the old Russian calendar. The linked page confirms the year, and the exact day still needs a source.",
+  related: ["february-revolution", "brest-litovsk"]
+},
+{
+  id: "fourteen-points", date: "1918-01-08",
+  title: "Wilson's Fourteen Points",
+  era: "ww1", place: "United States", topics: ["Diplomacy"],
+  summary: "President Woodrow Wilson set out his terms for peace: open diplomacy, free seas, fewer arms, self-government for many peoples, an independent Poland and a league of nations.",
+  why: "Wilson wanted to give the war a moral purpose and remove what he saw as its causes.",
+  result: "Germany asked for an armistice on this basis. Many Germans later felt that the actual treaty had betrayed it.",
+  sources: ["wilson14"], check: "checked", related: ["armistice", "versailles", "league-of-nations"]
+},
+{
+  id: "brest-litovsk", date: "1918-03-03",
+  title: "Treaty of Brest-Litovsk",
+  era: "ww1", place: "Eastern Front", topics: ["Diplomacy", "Treaty"],
+  summary: "Soviet Russia made peace with the Central Powers and gave up huge territories, including Ukraine, Poland, Finland and the Baltic lands.",
+  why: "The Bolsheviks needed peace to survive at home, and had no army able to resist.",
+  result: "Germany could move troops west for one last offensive. The treaty was cancelled after Germany's defeat.",
+  sources: ["brest"], check: "checked", related: ["october-revolution", "spring-offensive"]
+},
+{
+  id: "spring-offensive", date: "1918-03-21", end: "1918-07-18",
+  title: "Germany's Spring Offensives",
+  era: "ww1", place: "Western Front", topics: ["Battle"],
+  summary: "Germany made its biggest advances in the west since 1914 in a series of attacks.",
+  why: "It had to win before American troops arrived in strength, and peace with Russia had freed extra divisions.",
+  result: "The attacks cost Germany men that it could not replace. The Allies placed their armies under one commander, Ferdinand Foch, and prepared to strike back.",
+  sources: ["iwm-battles"], check: "checked", related: ["brest-litovsk", "hundred-days"]
+},
+{
+  id: "influenza", date: "1918", end: "1919",
+  title: "The influenza pandemic",
+  era: "ww1", place: "Worldwide", topics: ["Home front and society"],
+  summary: "A new and deadly strain of influenza spread around the world in three waves. It is estimated to have killed at least 50 million people, far more than the fighting.",
+  why: "Crowded camps, troopships and rail journeys helped the virus spread. Wartime censorship hid its scale.",
+  result: "It weakened armies and civilians in the last months of the war and into the peace.",
+  sources: ["cdc-flu"], check: "open",
+  uncertain: "Global death estimates range widely. The nickname \"Spanish flu\" came from uncensored Spanish newspapers, not from where it began, which is unknown.",
+  related: ["armistice"]
+},
+{
+  id: "hundred-days", date: "1918-08-08", end: "1918-11-11",
+  title: "The Hundred Days Offensive",
+  era: "ww1", place: "Western Front", topics: ["Battle", "Turning point"],
+  summary: "Starting at Amiens, Allied armies used infantry, artillery, tanks and aircraft together and pushed the Germans back until the war ended.",
+  why: "Germany's spring attacks had left it overstretched, while the Allies were growing stronger with American help.",
+  result: "German commander Erich Ludendorff called the first day the \"black day\" of the German army. The Hindenburg Line was broken on 29 September. Casualties were about 700,000 Allied and 760,000 German.",
+  sources: ["iwm-hundred", "iwm-battles"], check: "checked", related: ["spring-offensive", "armistice"]
+},
+{
+  id: "megiddo", date: "1918-09-19", end: "1918-09-25",
+  title: "Battle of Megiddo",
+  era: "ww1", place: "Middle East", topics: ["Battle", "Empire"],
+  summary: "A British-led force broke the Ottoman army in Palestine, using cavalry, infantry, armour and aircraft together.",
+  why: "Britain wanted to finish the Ottoman Empire and secure the Middle East.",
+  result: "Damascus fell and the Ottomans signed an armistice on 30 October. The empire's Arab lands were later divided between Britain and France.",
+  sources: ["iwm-battles"], check: "checked", related: ["ottoman-entry"]
+},
+{
+  id: "armistice", date: "1918-11-11",
+  title: "The Armistice",
+  era: "ww1", place: "Western Front", topics: ["Turning point", "Diplomacy"],
+  summary: "Germany signed an armistice in a railway carriage in the forest of Compiègne. The guns stopped at 11 a.m.",
+  why: "Its army was in retreat, its allies had given up, and revolution at home had forced the Kaiser to abdicate two days before.",
+  result: "The fighting ended with German troops still on foreign soil. That made it easier to spread the lie that the army had been \"stabbed in the back\" at home. About 9 to 10 million soldiers had died.",
+  sources: ["iwm-armistice", "online-losses"], check: "checked",
+  uncertain: "Historians' totals for military deaths run from about 9.2 to 10.1 million. Civilian deaths cannot be counted reliably.",
+  related: ["hundred-days", "versailles", "fall-of-france"]
+}
+]);
