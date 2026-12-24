@@ -76,6 +76,11 @@ pre{background:var(--panel);padding:16px;border-radius:4px;overflow-x:auto;font-
 ol.steps li{margin-bottom:8px;max-width:66ch}
 footer{background:var(--field);color:var(--field-ink);padding:28px max(5vw,16px);font-size:15px}footer p{margin:0;max-width:75ch}
 @media(max-width:860px){.art,.two{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:1fr 1fr}.filters>:first-child{grid-column:1/-1}}
-@media(max-width:620px){.yr,.ev,.letter,.letter li,.evl li,@media print{header.top nav,.filters,.bar,footer{display:none}}
+@media(max-width:620px){.yr,.ev,.letter,.letter li,.evl li{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:minmax(0,1fr)}.bars a{padding:0 .5px}th,td{padding-right:8px}table{font-size:14.5px}}
+@media print{header.top nav,.filters,.bar,footer{display:none}}
 .art .lead{margin-bottom:28px}
 @media(max-width:620px){.axis span:nth-child(4),.axis span:last-child{display:none}}
+.toc{display:block;background:var(--panel);border-radius:4px;padding:18px 20px;margin-bottom:28px;font-weight:500}.toc h2{font-size:18px}.toc ol{columns:2;column-gap:32px;margin:0;padding-left:24px}.toc li{padding:4px 0;break-inside:avoid}.toc a{padding:0;border:0;text-decoration:underline}
+.pts{margin:0 0 16px;padding-left:22px;max-width:66ch}.pts li{margin-bottom:6px}
+td:first-child{font-weight:600}
+@media(max-width:620px){.toc ol{columns:1}.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0;font-size:16px}.stack td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;font-family:"Libre Franklin",Arial,sans-serif;font-size:14px}}

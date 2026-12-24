@@ -37,8 +37,8 @@ WWH.events([
   summary: "The Soviet secret police, the NKVD, murdered thousands of Polish officers and other prisoners and buried them in mass graves. German troops found the graves in the Katyn Forest in 1943.",
   why: "Stalin wanted to remove the people most likely to lead a free Poland.",
   result: "Moscow blamed Germany for decades. Soviet prosecutors even raised Katyn at Nuremberg, but the judgment did not mention it. The Soviet Union admitted responsibility in 1990.",
-  sources: ["na-katyn"], check: "partly",
-  uncertain: "The usual total is about 22,000 victims at several sites. That figure, the 1990 admission and the Nuremberg detail still need sources.",
+  sources: ["na-katyn", "msu-katyn", "imt-warcrimes"], check: "partly",
+  uncertain: "The usual total is about 22,000 victims at several sites. That figure and the 1990 admission still need sources.",
   related: ["soviet-invasion-poland", "nuremberg-opens"]
 },
 {

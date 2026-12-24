@@ -105,9 +105,11 @@ if (page === "story") {
   const s = WWH.st.find(x => x.id === q.get("id"));
   if (!s) missing("backstory"); else {
     document.title = s.title + " | World War History Index";
+    const hs = s.body.filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="backstories.html">Backstories</a></p><h1>${esc(s.title)}</h1><p class="lead">${esc(s.intro)}</p></div></div>
-    <div class="band"><div class="wrap art"><div>${s.body.map(x => typeof x === "string" ? `<p>${esc(x)}</p>` : x.h ? `<h2 style="margin-top:28px">${esc(x.h)}</h2>` : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "").join("")}
-    ${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${esc(s.note)}</p></section>` : ""}</div><aside><h2>Sources</h2>${srcList(s.sources)}</aside></div></div>`;
+    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${s.body.map(x => typeof x === "string" ? `<p>${esc(x)}</p>` : x.h ? `<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "").join("")}
+    ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${esc(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${esc(s.note)}</p></section>` : ""}</div><aside><h2>Sources</h2>${srcList(s.sources)}</aside></div></div>`;
+    if (/^#s\d+$/.test(location.hash)) $(location.hash)?.scrollIntoView();
   }
 }
 

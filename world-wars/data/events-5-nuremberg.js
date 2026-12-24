@@ -23,9 +23,9 @@ WWH.events([
   title: "The Nuremberg trial",
   era: "trials", place: "Nuremberg", topics: ["War crimes trials", "Holocaust", "Turning point"],
   summary: "Judges from four countries heard the case over 216 trial days in four languages. The prosecution relied mostly on the Nazis' own records: about 100,000 captured documents were screened and some 4,000 were used.",
-  why: "Nuremberg had a large, undamaged courthouse with a prison beside it. It was also the city of the Nazi rallies and race laws.",
+  why: "Nuremberg had a large, only lightly damaged courthouse with a prison beside it. It was also the city of the Nazi rallies and race laws.",
   result: "Film from the camps and testimony from killers and survivors put the crimes, including the murder of six million Jews, on the public record.",
-  sources: ["jackson-report", "ushmm-imt", "imt-judgment"], check: "partly", uncertain: "The dates and trial figures match the linked sources. The reasons for choosing Nuremberg still need a source.", related: ["indictment", "nuremberg-laws", "nuremberg-verdicts", "wannsee"]
+  sources: ["jackson-report", "ushmm-imt", "nmb-choice", "ushmm-evidence", "imt-judgment"], check: "checked", uncertain: "Sources put the end of the hearings at 31 August or 1 September 1946.", related: ["indictment", "nuremberg-laws", "nuremberg-verdicts", "wannsee"]
 },
 {
   id: "tokyo-trial", date: "1946-05-03", end: "1948-11",
@@ -52,7 +52,7 @@ WWH.events([
   summary: "Ten men were hanged in the early hours. Hermann Göring had killed himself with poison the night before. The ashes were scattered in the Isar River.",
   why: "The Allied Control Council had rejected appeals for mercy.",
   result: "The seven men with prison terms were later held at Spandau in Berlin. The last, Rudolf Hess, died there in 1987.",
-  sources: ["ushmm-imt"], check: "partly", uncertain: "How Göring got the poison has never been settled. The appeals and the Spandau details still need a source.", related: ["nuremberg-verdicts"]
+  sources: ["ushmm-imt", "nmb-verdicts", "wiki-spandau"], check: "partly", uncertain: "How Göring got the poison has never been settled. The rejection of the appeals still needs a source. Museums disagree on whether the bodies were cremated at Dachau or in Munich.", related: ["nuremberg-verdicts"]
 },
 {
   id: "subsequent-trials", date: "1946-12", end: "1949-04",
@@ -61,6 +61,6 @@ WWH.events([
   summary: "American military judges tried 177 doctors, judges, generals, industrialists, officials and leaders of the Einsatzgruppen. They convicted 142.",
   why: "The first trial had covered only the top leaders. These trials showed how many professions had taken part.",
   result: "The Doctors' Trial led to the Nuremberg Code on medical experiments. The trials as a whole became a foundation for modern international criminal law.",
-  sources: ["ushmm-trials"], check: "partly", uncertain: "The dates and numbers match the linked page. The Nuremberg Code detail still needs a source.", related: ["nuremberg-verdicts", "babyn-yar"]
+  sources: ["ushmm-trials", "ushmm-code", "wwii-nuremberg"], check: "checked", related: ["nuremberg-verdicts", "babyn-yar"]
 }
 ]);
