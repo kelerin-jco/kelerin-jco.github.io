@@ -1,4 +1,4 @@
-/* ROAD TO WAR, 1870 to July 1914. How to add an event: see README.md, or use add.html. */
+/* ROAD TO WAR, 1870 to July 1914. How to add an event: see README.md. */
 WWH.events([
 {
   id: "franco-prussian-war", date: "1870-07-19", end: "1871-05-10",

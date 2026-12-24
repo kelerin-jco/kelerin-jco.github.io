@@ -1,4 +1,4 @@
-/* THE RECKONING, August 1945 to 1949. How to add an event: see README.md, or use add.html. */
+/* THE RECKONING, August 1945 to 1949. How to add an event: see README.md. */
 WWH.events([
 {
   id: "london-charter", date: "1945-08-08",

@@ -1,4 +1,4 @@
-/* FIRST WORLD WAR, June 1914 to November 1918. How to add an event: see README.md, or use add.html. */
+/* FIRST WORLD WAR, June 1914 to November 1918. How to add an event: see README.md. */
 WWH.events([
 {
   id: "sarajevo", date: "1914-06-28",

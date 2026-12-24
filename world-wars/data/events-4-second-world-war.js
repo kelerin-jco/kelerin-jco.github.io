@@ -1,4 +1,4 @@
-/* SECOND WORLD WAR, September 1939 to September 1945. How to add an event: see README.md, or use add.html. */
+/* SECOND WORLD WAR, September 1939 to September 1945. How to add an event: see README.md. */
 WWH.events([
 {
   id: "invasion-of-poland", date: "1939-09-01",

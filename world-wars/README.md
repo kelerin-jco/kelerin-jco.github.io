@@ -15,7 +15,7 @@ The timeline, index, counts and links are all drawn from the data files, so you 
 
 ## Add an event
 
-Use the form on the site's "Add an event" page and paste what it gives you, or copy an existing entry and change it.
+Copy an existing entry in the file for its period and change it.
 
 ```js
 {

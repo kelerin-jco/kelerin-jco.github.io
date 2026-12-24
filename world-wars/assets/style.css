@@ -70,15 +70,12 @@ table{border-collapse:collapse;width:100%;font-size:16px;margin:4px 0 18px}th{te
 .az{display:flex;flex-wrap:wrap;gap:4px;margin-top:16px}.az a{min-width:44px;min-height:44px;display:grid;place-items:center;font-weight:700;text-decoration:none;background:var(--panel);border-radius:4px}
 .letter{display:grid;grid-template-columns:70px minmax(0,1fr);border-top:2px solid var(--ink);padding-top:12px;margin-bottom:22px}
 .letter li{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:2px 20px;padding:6px 0;font-size:17px}.letter ul{list-style:none;margin:0;padding:0}
-form.add{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px}.full{grid-column:1/-1}
-fieldset{border:0;padding:0;margin:0}legend{font:600 14px "Libre Franklin",Arial,sans-serif;padding:0}.checks{display:flex;flex-wrap:wrap;gap:4px 18px}.checks label{display:flex;gap:8px;align-items:center;min-height:40px;font-weight:500;font-size:15px}.checks input{width:18px;min-height:18px;height:18px;margin:0}
 .help{font-weight:400;color:var(--soft)}
 pre{background:var(--panel);padding:16px;border-radius:4px;overflow-x:auto;font-size:14px;line-height:1.5}code{font-size:.9em;overflow-wrap:anywhere}
 .err{color:var(--red);font-weight:600}
 ol.steps li{margin-bottom:8px;max-width:66ch}
 footer{background:var(--field);color:var(--field-ink);padding:28px max(5vw,16px);font-size:15px}footer p{margin:0;max-width:75ch}
 @media(max-width:860px){.art,.two{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:1fr 1fr}.filters>:first-child{grid-column:1/-1}}
-@media(max-width:620px){.yr,.ev,.letter,.letter li,.evl li,form.add{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:minmax(0,1fr)}.bars a{padding:0 .5px}th,td{padding-right:8px}table{font-size:14.5px}.full{grid-column:auto}}
-@media print{header.top nav,.filters,.bar,footer{display:none}}
+@media(max-width:620px){.yr,.ev,.letter,.letter li,.evl li,@media print{header.top nav,.filters,.bar,footer{display:none}}
 .art .lead{margin-bottom:28px}
 @media(max-width:620px){.axis span:nth-child(4),.axis span:last-child{display:none}}

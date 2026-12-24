@@ -26,7 +26,7 @@ const check = e => WWH.checks[e.check] ? e.check : "open";
 const tag = e => `<span class="ui tag ${check(e) === "checked" ? "" : "no"}">${WWH.checks[check(e)]}</span>`;
 const missing = what => { main.innerHTML = `<div class="band"><div class="wrap"><h1>That ${what} was not found</h1><p>It may have been renamed. Try the <a href="timeline.html">timeline</a> or the <a href="events.html">index of events</a>.</p></div></div>`; };
 
-const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["add.html", "Add an event", "add"], ["about.html", "About", "about"]];
+const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["about.html", "About", "about"]];
 $("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav></div>`;
 $("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events and ${WWH.st.length} backstories so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p></div>`;
 
@@ -115,34 +115,5 @@ if (page === "about") {
   const c = k => WWH.ev.filter(e => check(e) === k).length;
   $("#counts").innerHTML = Object.entries(WWH.checks).map(([k, v]) => `<li><a href="timeline.html?check=${k}">${v}</a>: ${c(k)} events</li>`).join("");
   $("#allsrc").innerHTML = srcList(Object.keys(WWH.src).sort((a, b) => WWH.src[a].title.localeCompare(WWH.src[b].title))).replace('class="src"', 'class="src two"');
-}
-
-if (page === "add") {
-  const files = { road: "events-1-road-to-war.js", ww1: "events-2-first-world-war.js", peace: "events-3-broken-peace.js", ww2: "events-4-second-world-war.js", trials: "events-5-nuremberg.js" };
-  $("#f-era").innerHTML = WWH.eras.map(r => `<option value="${r.id}">${r.name} (${r.years})</option>`).join("");
-  $("#f-topics").innerHTML = WWH.topics.map((t, i) => `<label><input type="checkbox" id="t${i}" value="${t}">${t}</label>`).join("");
-  $("#f-check").innerHTML = Object.entries(WWH.checks).reverse().map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
-  const v = id => $("#f-" + id).value.trim();
-  $("form").addEventListener("submit", ev => {
-    ev.preventDefault();
-    const err = [], valid = d => { const m = /^(\d{4})(?:-(\d\d)(?:-(\d\d))?)?$/.exec(d); if (!m) return false; const [y, mo = 1, da = 1] = m.slice(1).map(x => x && +x); const t = new Date(Date.UTC(y, mo - 1, da)); return t.getUTCMonth() === mo - 1 && t.getUTCDate() === da; };
-    if (!v("title")) err.push("Add a title.");
-    if (!valid(v("date"))) err.push("Write the start date as 1916, 1916-07 or 1916-07-01.");
-    if (v("end") && !valid(v("end"))) err.push("Write the end date the same way, or leave it empty.");
-    if (valid(v("end")) && valid(v("date")) && v("end") < v("date").slice(0, v("end").length)) err.push("The end date is before the start date.");
-    if (!v("summary")) err.push("Add a short summary.");
-    if (v("surl") && !/^https?:\/\//.test(v("surl"))) err.push("The source address should start with https://");
-    $("#err").textContent = err.join(" "); if (err.length) { $("#out").hidden = true; $("#err").focus(); return; }
-    let id = v("title").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/^the /, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50) || "event", base = id, n = 2;
-    while (byId[id]) id = base + "-" + n++;
-    const o = { id, date: v("date"), end: v("end"), title: v("title"), era: v("era"), place: v("place"), topics: [...document.querySelectorAll("#f-topics :checked")].map(x => x.value), summary: v("summary"), why: v("why"), result: v("result"), sources: v("stitle") || v("surl") ? [{ title: v("stitle") || v("surl"), publisher: v("spub"), url: v("surl") }] : [], check: v("check"), uncertain: v("uncertain"), related: [] };
-    const js = Object.entries(o).filter(([, x]) => x !== "").map(([k, x]) => `  ${k}: ${JSON.stringify(x)}`).join(",\n");
-    $("#code").textContent = `,\n{\n${js}\n}`;
-    $("#file").textContent = "world-wars/data/" + files[o.era]; $("#out").hidden = false; $("#out").scrollIntoView();
-  });
-  $("#copy").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText($("#code").textContent); $("#copied").textContent = "Copied"; }
-    catch { getSelection().selectAllChildren($("#code")); $("#copied").textContent = "Selected. Press Ctrl+C or Cmd+C to copy."; }
-  });
 }
 }

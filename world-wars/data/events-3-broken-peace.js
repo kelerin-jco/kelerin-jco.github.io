@@ -1,4 +1,4 @@
-/* THE BROKEN PEACE, 1919 to August 1939. How to add an event: see README.md, or use add.html. */
+/* THE BROKEN PEACE, 1919 to August 1939. How to add an event: see README.md. */
 WWH.events([
 {
   id: "versailles", date: "1919-06-28",
