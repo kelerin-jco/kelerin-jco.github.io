@@ -192,5 +192,12 @@ WWH.log([
     events: ["february-revolution", "october-revolution"],
     people: ["nicholas-ii"]
   }
+},
+{
+  at: "2026-12-26T17:38-06:00", title: "Photos beside the backstory titles",
+  note: "Black and white public domain photos on the first four; the rest follow.",
+  changed: {
+    stories: ["why-1914", "versailles-to-hitler", "road-to-pearl-harbor", "siege-of-leningrad-account"]
+  }
 }
 ]);

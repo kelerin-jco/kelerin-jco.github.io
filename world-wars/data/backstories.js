@@ -1,12 +1,15 @@
 /* BACKSTORIES: longer pieces that connect several events.
    "body" is a list. Plain text is a paragraph. { h: "..." } is a heading.
    { events: ["id", "id"] } shows links to events. { table: [[...],[...]] } shows a table, first row = headings. { list: ["...", "..."] } shows bullet points. 
-   Every backstory has a "photo": a public domain black and white picture shown beside the title.
-   src is a file in assets/photos/. alt describes the picture, and url is the page that shows its rights. */
+   "photo" is required: a black and white, public domain photo from the time, in assets/photos/ (at most 960 pixels a side).
+   { src: "file.jpg", alt: "what it shows", caption: "Who, where and when.", credit: "photographer, archive", url: "page that states the rights" } */
 WWH.stories([
 {
   id: "why-1914", title: "Why did the First World War start?", era: "road",
   intro: "An assassination lit the fuse. The explosives had been piling up for forty years.",
+  photo: { src: "sarajevo-1914.jpg", alt: "Archduke Franz Ferdinand and Sophie sit in an open car outside the city hall in Sarajevo as officials salute from the steps",
+    caption: "Franz Ferdinand and Sophie leave the city hall in Sarajevo on 28 June 1914, shortly before they were shot.",
+    credit: "unknown photographer, Imperial War Museums Q 91848", url: "https://commons.wikimedia.org/wiki/File:Archduke_Franz_Ferdinand_in_Sarajevo,_June_1914_Q91848.jpg" },
   body: [
     "On 28 June 1914 a Bosnian Serb teenager shot the heir to the Austro-Hungarian throne. By 4 August five of Europe's great powers were at war. To explain it you need two stories: the long build-up, and the five weeks in which leaders failed to stop.",
     { h: "The long build-up" },
@@ -91,7 +94,7 @@ WWH.stories([
   sources: ["iwm-february", "wwi-russia", "brest", "wiki-february", "wiki-october", "wiki-july-days", "wiki-kornilov-affair", "wiki-constituent", "wiki-civil-war", "wiki-bloody-sunday", "wiki-nicholas", "wiki-rasputin"],
   photo: { src: "russian-revolution.jpg", alt: "People running and lying flat on a wide city street as shots are fired",
     caption: "Nevsky Prospect, Petrograd, 17 July 1917, just after troops opened fire on demonstrators.",
-    credit: "Viktor Bulla. Public domain, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg" }
+    credit: "Viktor Bulla", url: "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg" }
 
 },
 {
@@ -198,12 +201,15 @@ WWH.stories([
   sources: ["wiki-romanov-murder", "yurovsky-note", "prlib-execution", "na-uk-asylum", "rbth-george", "gilliard-xix", "telberg", "wiki-nicholas", "wiki-yakovlev", "wiki-ipatiev", "sokolov-alapayevsk", "ur-romanovs", "tsarn-sokolov", "smith-czar", "history-coverup", "wiki-anderson", "coble-2009", "smith-dna", "mt-2020", "rferl-burial", "it-burial", "it-yeltsin", "wiki-canonization", "ortho-2022", "meduza-romanovs", "tsarn-2026"],
   photo: { src: "romanov-family.jpg", alt: "Formal portrait of the tsar, the empress, four daughters in white dresses and a young son in a sailor suit",
     caption: "The family in 1913. From left: Olga, Maria, Nicholas II, Alexandra, Anastasia, Alexei and Tatiana.",
-    credit: "Boasson and Eggler. Public domain, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Russian_Imperial_Family_1913.jpg" }
+    credit: "Boasson and Eggler", url: "https://commons.wikimedia.org/wiki/File:Russian_Imperial_Family_1913.jpg" }
 
 },
 {
   id: "versailles-to-hitler", title: "Did Versailles cause the Second World War?", era: "peace",
   intro: "The treaty left a grievance. It took the Depression, and a series of choices, to turn that into a dictatorship.",
+  photo: { src: "council-of-four-1919.jpg", alt: "Four men in dark suits stand talking on the steps of a building",
+    caption: "David Lloyd George, Vittorio Orlando, Georges Clemenceau and Woodrow Wilson at the Paris peace conference, 27 May 1919.",
+    credit: "Edward N. Jackson, US Army Signal Corps", url: "https://commons.wikimedia.org/wiki/File:Big_four.jpg" },
   body: [
     "It is tempting to draw a straight line from the Hall of Mirrors in 1919 to Poland in 1939. The Imperial War Museums takes a more careful view: the treaties had limited long-term success, but did not make a second war inevitable.",
     { h: "What Germans resented" },
@@ -224,6 +230,9 @@ WWH.stories([
 {
   id: "road-to-pearl-harbor", title: "Japan's road to Pearl Harbor", era: "ww2",
   intro: "The war in the Pacific began in China, ten years before the bombs fell on Hawaii.",
+  photo: { src: "uss-arizona-1941.jpg", alt: "The wrecked battleship USS Arizona leans over in thick black smoke",
+    caption: "The USS Arizona burns after the Japanese attack on Pearl Harbor, 7 December 1941.",
+    credit: "US National Archives, 195617", url: "https://commons.wikimedia.org/wiki/File:The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg" },
   body: [
     "In September 1931 Japanese officers used an explosion on a railway near Mukden as the excuse to seize Manchuria. The League of Nations objected, Japan left the League, and the army learned that it could act first and explain later.",
     { events: ["mukden", "marco-polo-bridge", "nanjing"] },
@@ -354,6 +363,9 @@ WWH.stories([
 {
   id: "siege-of-leningrad-account", title: "The siege of Leningrad: a detailed account", era: "ww2",
   intro: "For 872 days a city of more than two million people was cut off, shelled and starved on purpose. It did not surrender.",
+  photo: { src: "leningrad-1941.jpg", alt: "Anti-aircraft guns fire at night, with the dome of a cathedral behind them",
+    caption: "Anti-aircraft guns fire near St. Isaac's Cathedral in Leningrad, 24 November 1941.",
+    credit: "Boris Kudoyarov", url: "https://commons.wikimedia.org/wiki/File:Anti_aircraft_Leningrad_1941.JPG" },
   body: [
     "Leningrad is the city now called St. Petersburg. It was the capital of the tsars, and it was renamed after Lenin in 1924. In 1991 it took back its old name. From 8 September 1941 to 27 January 1944 it was under siege. People often call this the 900 days. The exact count is 872.",
     "It was one of the deadliest sieges in history. Most of the civilians who died were not killed by bombs or shells. They starved.",
