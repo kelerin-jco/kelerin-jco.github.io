@@ -528,5 +528,9 @@ WWH.people([
 { id: "haakon", name: "King Haakon VII", sort: "Haakon VII, King", born: "1872-08-03", bornAt: "Charlottenlund, Denmark", died: "1957-09-21", diedAt: "Oslo",
   flags: ["norway"],
   role: "King of Norway who refused to give in to Germany", names: ["King Haakon VII", "King Haakon", "Haakon"], wiki: "Haakon_VII", sources: ["gilbert-p85"],
-  bio: ["Haakon was a Danish prince who was elected king of Norway in 1905. When Germany invaded in April 1940 he refused its demand to make Vidkun Quisling prime minister, and said he would rather give up the throne.", "He left Tromsø on 7 June 1940 and spent the war in exile in Britain. He came home on 7 June 1945, five years later to the day."] }
+  bio: ["Haakon was a Danish prince who was elected king of Norway in 1905. When Germany invaded in April 1940 he refused its demand to make Vidkun Quisling prime minister, and said he would rather give up the throne.", "He left Tromsø on 7 June 1940 and spent the war in exile in Britain. He came home on 7 June 1945, five years later to the day."] },
+{ id: "halder", name: "Franz Halder", sort: "Halder, Franz", born: "1884-06-30", bornAt: "Würzburg, Germany", died: "1972-04-02", diedAt: "Aschau im Chiemgau, West Germany",
+  flags: ["nazi", "wehrmacht"],
+  role: "Chief of the German army's General Staff, whose diary became a key source", names: ["General Franz Halder", "Franz Halder", "Halder"], wiki: "Franz_Halder", sources: ["shirer-foreword"],
+  bio: ["Halder led the army's General Staff from 1 September 1938 until Hitler dismissed him on 24 September 1942. His staff drafted the orders that let German soldiers kill Soviet political officers and freed them from prosecution for crimes in the east. He was arrested after the July 1944 plot, although he had no part in it.", "After the war he led a group of German officers who wrote history for the US Army. Historians say that he used it to spread the myth that the German army had fought a clean war. His own daily diary, which William L. Shirer relied on, is one of the main records of how the war was planned."] }
 ]);

@@ -159,5 +159,15 @@ WWH.log([
 {
   at: "2026-12-26T17:20-06:00", title: "This log",
   note: "Every event, backstory and biography now shows when it was added."
+},
+{
+  at: "2026-12-26T17:32-06:00", title: "Shirer's foreword",
+  note: "What William Shirer said about his sources and aims, with a biography of Franz Halder.",
+  added: {
+    people: ["halder"]
+  },
+  changed: {
+    stories: ["shirer-third-reich"]
+  }
 }
 ]);

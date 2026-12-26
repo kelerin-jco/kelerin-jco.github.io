@@ -420,7 +420,19 @@ WWH.stories([
     { h: "The reporter who was there" },
     "Shirer covered the Nazi Party rally at Nuremberg in 1934. In 1937 Edward R. Murrow recruited him for CBS. He was in Vienna when Germany annexed Austria in March 1938, and flew to London to broadcast the first uncensored account. He reported from wartime Berlin until December 1940, when he left after learning that the Gestapo was building a spying case against him. In 1945 he went back to cover the Nuremberg trials.",
     "His job at CBS ended in 1947, and during the McCarthy years he was blacklisted. The Associated Press recalled that he later called his time out of work \"the best thing that happened to me\", because it let him finish the book. He drew on his own diaries, smuggled out of Germany, and on German records captured by the Allies.",
-    { events: ["anschluss", "invasion-of-poland", "fall-of-france", "nuremberg-opens"] },
+    { events: ["anschluss", "invasion-of-poland", "fall-of-france"] },
+    { h: "What Shirer said he was doing" },
+    "In his foreword Shirer says that having lived in Nazi Germany was not reason enough to write its history. What changed his mind was the capture of the German government's secret files in 1945. \"Never before, I believe, has such a vast treasure fallen into the hands of contemporary historians.\" These are some of the records he describes:",
+    { list: [
+      "485 tons of Foreign Office papers, found in castles and mines in the Harz Mountains just before they were to be burned.",
+      "Sixty thousand files of the German navy, going back to 1868.",
+      "The diary of General Franz Halder, chief of the army's General Staff, kept from August 1939 to September 1942. Shirer calls it the most revealing of the German diaries. He also names those of Joseph Goebbels and Alfred Jodl.",
+      "Part of the shorthand record of 51 of Hitler's daily war conferences, rescued from charred papers at Berchtesgaden.",
+      "The Nuremberg evidence. He collected copies while covering the trial, and later used the 42 published volumes."
+    ] },
+    "He admits that he had not read it all, and that reporters and diplomats in Berlin had known little of what went on in secret. He also answers those who thought 1960 too early for such a history. The documents were already open, he argues, and a writer who waits loses any personal memory of the time.",
+    "He is open about his own feelings. He \"came to loathe\" the dictatorship, but tried \"to be severely objective\" and to give a source for each fact. He also saw the arguments coming: \"My interpretations, I have no doubt, will be disputed by many.\"",
+    { events: ["nuremberg-opens"] },
     { h: "What American and British reviewers said" },
     { table: [
       ["Where and when", "Reviewer", "Verdict"],
@@ -456,9 +468,9 @@ WWH.stories([
     "Professional historians have stayed cooler. Richard J. Evans called it a \"readable general history of Nazi Germany\" and said that there were good reasons for its success, but that Shirer worked outside the academic mainstream.",
     "So how should you read it today? It is strongest as the work of an eyewitness who then read the captured files. Its claim that German history led straight to Hitler is the part that historians have most often rejected, and sixty years of research have been added since."
   ],
-  sources: ["rosenfeld-1994", "rosenfeld-1999", "time-shirer-1960", "djn-shirer", "kirkus-shirer", "fa-shirer", "epstein-shirer", "epstein-apuz", "epstein-apuz-1963", "ifz-shirer", "ap-shirer", "ushmm-shirer", "time-shirer-1968", "time-shirer-2011", "smithsonian-shirer", "srg-shirer", "wiki-shirer-book", "wiki-nyt-1961"],
+  sources: ["shirer-foreword", "rosenfeld-1994", "rosenfeld-1999", "time-shirer-1960", "djn-shirer", "kirkus-shirer", "fa-shirer", "epstein-shirer", "epstein-apuz", "epstein-apuz-1963", "ifz-shirer", "ap-shirer", "ushmm-shirer", "time-shirer-1968", "time-shirer-2011", "smithsonian-shirer", "srg-shirer", "wiki-shirer-book", "wiki-nyt-1961"],
   uncertain: "Richard J. Evans wrote that professional historians \"universally panned\" the book. The praise from Trevor-Roper, and from Gordon Craig and Geoffrey Barraclough, shows that this goes too far. Accounts also differ on whether Shirer resigned from CBS in 1947 or was forced out.",
-  note: "The original New York Times, Sunday Times, Guardian, International Affairs and West German articles were not read for this page. Their words, dates and headlines come from Rosenfeld's studies, the Munich institute's note and Wikipedia. Adenauer's words are Rosenfeld's English version. The first printing, the Reader's Digest instalments and the 35 weeks at number one rest on Wikipedia only."
+  note: "The foreword was read in a typed copy, not checked against a printed book. The original New York Times, Sunday Times, Guardian, International Affairs and West German articles were not read for this page. Their words, dates and headlines come from Rosenfeld's studies, the Munich institute's note and Wikipedia. Adenauer's words are Rosenfeld's English version. The first printing, the Reader's Digest instalments and the 35 weeks at number one rest on Wikipedia only."
 },
 {
   id: "gilbert-second-world-war", title: "Martin Gilbert's The Second World War: what the press said", era: "ww2",

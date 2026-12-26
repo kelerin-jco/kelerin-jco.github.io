@@ -220,5 +220,6 @@ WWH.sources({
   "irish-gilbert": { title: "Historian of the Holocaust and official biographer of Churchill (14 February 2015)", publisher: "The Irish Times", url: "https://www.irishtimes.com/life-and-style/people/historian-of-the-holocaust-and-official-biographer-of-churchill-1.2104383" },
   "evans-gilbert": { title: "Tribute to Sir Martin Gilbert (24 November 2015)", publisher: "Richard J. Evans, Sir Martin Gilbert's website", url: "https://www.martingilbert.com/professor-sir-richard-evans/" },
   "gilbert-preview": { title: "The Second World War, chapters 1 and 2 (free preview)", publisher: "Martin Gilbert, on Everand", url: "https://www.everand.com/book/399435838/The-Second-World-War-A-Complete-History" },
-  "gilbert-p85": { title: "The Second World War: A Complete History, revised edition, chapter 7, page 85 (printed copy, year not confirmed)", publisher: "Martin Gilbert" }
+  "gilbert-p85": { title: "The Second World War: A Complete History, revised edition, chapter 7, page 85 (printed copy, year not confirmed)", publisher: "Martin Gilbert" },
+  "shirer-foreword": { title: "Foreword to The Rise and Fall of the Third Reich (from a typed copy)", publisher: "William L. Shirer, 1960" }
 });
