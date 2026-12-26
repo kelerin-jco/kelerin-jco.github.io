@@ -50,7 +50,8 @@ WWH.events([
   summary: "Denmark fell within hours. Norway held out for two months with British and French help.",
   why: "Germany wanted naval bases and safe passage for Swedish iron ore.",
   result: "The failed Allied campaign brought down British prime minister Neville Chamberlain. Winston Churchill replaced him on 10 May.",
-  sources: ["ushmm-dates", "ushmm-ww2"], check: "partly", uncertain: "The dates match the linked pages. The background still needs a source.", related: ["fall-of-france"]
+  more: ["King Haakon VII refused German demands and left for exile in Britain on 7 June. The historian Martin Gilbert writes that on 3 June, as he prepared to go, the British War Cabinet was told that he still \"believed that the Allies would win in the end\"."],
+  sources: ["ushmm-dates", "ushmm-ww2", "gilbert-p85", { title: "Haakon VII", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Haakon_VII" }], check: "partly", uncertain: "The dates match the linked pages. The background still needs a source.", related: ["fall-of-france"]
 },
 {
   id: "fall-of-france", date: "1940-05-10", end: "1940-06-22",
@@ -59,7 +60,8 @@ WWH.events([
   summary: "Germany overran the Netherlands, Belgium, Luxembourg and France in six weeks. German troops entered Paris on 14 June.",
   why: "German tanks came through the Ardennes and crossed the Meuse at Sedan, behind the strongest Allied armies.",
   result: "France signed an armistice in the same railway carriage used in 1918. Germany occupied the north, and a collaborating government was set up at Vichy. Italy joined the war.",
-  sources: ["iwm-france", "ushmm-ww2"], check: "checked", related: ["armistice", "dunkirk", "battle-of-britain"]
+  more: ["On 3 June the German air force bombed Paris. The historian Martin Gilbert writes that 254 people were killed, 195 of them civilians. Many were schoolchildren whose shelter, a truck, took a direct hit."],
+  sources: ["iwm-france", "ushmm-ww2", "gilbert-p85"], check: "checked", related: ["armistice", "dunkirk", "battle-of-britain"]
 },
 {
   id: "dunkirk", date: "1940-05-26", end: "1940-06-04",
@@ -77,7 +79,8 @@ WWH.events([
   summary: "The German air force tried to destroy the Royal Air Force and failed. Nearly 3,000 airmen flew for the RAF, including many Poles, Czechs and others from abroad.",
   why: "Germany needed control of the air before it could invade.",
   result: "Hitler postponed the invasion. In September the Germans switched to bombing London, which began the Blitz.",
-  sources: ["iwm-britain", "ushmm-dates"], check: "checked", related: ["dunkirk", "barbarossa"]
+  more: ["Britain had little to spare when France was falling. The historian Martin Gilbert records that 453 aircraft were built between 19 May and 1 June 1940 and 436 were lost. Only 39 of the new ones were Spitfires, while 75 Spitfires were lost. On 2 June Hugh Dowding, the head of Fighter Command, told the War Cabinet that if Germany attacked he \"could not guarantee air superiority for more than forty-eight hours\"."],
+  sources: ["iwm-britain", "ushmm-dates", "gilbert-p85"], check: "checked", related: ["dunkirk", "barbarossa"]
 },
 {
   id: "tripartite-pact", date: "1940-09-27",

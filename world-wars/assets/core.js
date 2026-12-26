@@ -33,6 +33,7 @@ const WWH = {
     "japan-army": { name: "Imperial Japanese Army, war flag", file: "japan-army" },
     "poland": { name: "Poland", file: "poland" },
     "hungary": { name: "Kingdom of Hungary, plain version", file: "hungary" },
+    "norway": { name: "Norway", file: "norway" },
     "finland": { name: "Finland", file: "finland" },
     "netherlands": { name: "Netherlands", file: "netherlands" },
     "sweden": { name: "Sweden", file: "sweden" },

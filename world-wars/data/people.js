@@ -520,5 +520,13 @@ WWH.people([
 { id: "martin-gilbert", name: "Martin Gilbert", sort: "Gilbert, Martin", born: "1936-10-25", bornAt: "London", died: "2015-02-03", diedAt: "London",
   flags: ["uk"],
   role: "British historian of the war and the Holocaust, and Churchill's official biographer", names: ["Martin Gilbert", "Gilbert"], wiki: "Martin_Gilbert", sources: ["yv-gilbert", "irish-gilbert"],
-  bio: ["Gilbert was born into a Jewish family in London and spent much of the war as a child evacuee in Canada. He studied at Magdalen College, Oxford. In 1962 he began to help Churchill's son Randolph with the official life of Winston Churchill, and he took it over when Randolph died in 1968.", "He wrote more than 80 books, among them Auschwitz and the Allies, The Holocaust and, in 1989, a one-volume history of the Second World War. He was knighted in 1995 and sat on the British inquiry into the Iraq war from 2009."] }
+  bio: ["Gilbert was born into a Jewish family in London and spent much of the war as a child evacuee in Canada. He studied at Magdalen College, Oxford. In 1962 he began to help Churchill's son Randolph with the official life of Winston Churchill, and he took it over when Randolph died in 1968.", "He wrote more than 80 books, among them Auschwitz and the Allies, The Holocaust and, in 1989, a one-volume history of the Second World War. He was knighted in 1995 and sat on the British inquiry into the Iraq war from 2009."] },
+{ id: "dowding", name: "Hugh Dowding", sort: "Dowding, Hugh", born: "1882-04-24", bornAt: "Moffat, Scotland", died: "1970-02-15", diedAt: "Royal Tunbridge Wells, England",
+  flags: ["uk"],
+  role: "Head of RAF Fighter Command in the Battle of Britain", names: ["Sir Hugh Dowding", "Hugh Dowding", "Dowding"], wiki: "Hugh_Dowding", sources: ["gilbert-p85"],
+  bio: ["Dowding took charge of the new Fighter Command in July 1936. He built the defence network that joined radar, observers and control rooms to the fighter squadrons.", "In May 1940 he resisted sending more of his fighters to the losing battle in France. He led Fighter Command through the Battle of Britain and was replaced on 24 November 1940."] },
+{ id: "haakon", name: "King Haakon VII", sort: "Haakon VII, King", born: "1872-08-03", bornAt: "Charlottenlund, Denmark", died: "1957-09-21", diedAt: "Oslo",
+  flags: ["norway"],
+  role: "King of Norway who refused to give in to Germany", names: ["King Haakon VII", "King Haakon", "Haakon"], wiki: "Haakon_VII", sources: ["gilbert-p85"],
+  bio: ["Haakon was a Danish prince who was elected king of Norway in 1905. When Germany invaded in April 1940 he refused its demand to make Vidkun Quisling prime minister, and said he would rather give up the throne.", "He left Tromsø on 7 June 1940 and spent the war in exile in Britain. He came home on 7 June 1945, five years later to the day."] }
 ]);
