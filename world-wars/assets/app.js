@@ -42,15 +42,15 @@ const mentions = (p, texts) => texts.some(t => [...String(t ?? "").matchAll(name
 const evTexts = e => [e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).map(x => x.h || x)];
 const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x => typeof x === "string" ? x : x.h || x.list || (x.table || []).flat())];
 
-const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["about.html", "About", "about"]];
+const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T17:00-06:00";
-const revised = (() => {
-  const d = new Date(REVISED), part = o => d.toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
-  return `${part({ day: "numeric" })} ${part({ month: "long" })} ${part({ year: "numeric" })}, ${part({ hour: "numeric", minute: "2-digit", timeZoneName: "short" })}`;
-})();
-$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><p class="revised ui">Revised Date: <time datetime="${REVISED}">${revised}</time></p></div>`;
+const REVISED = "2026-12-26T17:20-06:00";
+const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
+const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
+const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+const stamp = at => `<time datetime="${esc(at)}">${dayOf(at)}, ${timeOf(at)}</time>`;
+$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><p class="revised ui">Revised Date: ${stamp(REVISED)}</p></div>`;
 $("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories and ${WWH.pe.length} biographies so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p></div>`;
 
 if (page === "home") {
@@ -176,5 +176,34 @@ if (page === "about") {
   const c = k => WWH.ev.filter(e => check(e) === k).length;
   $("#counts").innerHTML = Object.entries(WWH.checks).map(([k, v]) => `<li><a href="timeline.html?check=${k}">${v}</a>: ${c(k)} events</li>`).join("");
   $("#allsrc").innerHTML = srcList(Object.keys(WWH.src).sort((a, b) => WWH.src[a].title.localeCompare(WWH.src[b].title))).replace('class="src"', 'class="src two"');
+}
+
+/* The log of additions, from data/log.js. */
+const kinds = [["events", "event", WWH.ev, evUrl, e => e.title], ["stories", "backstory", WWH.st, stUrl, s => s.title], ["people", "person", WWH.pe, peUrl, p => p.name]];
+const plural = { event: "events", backstory: "backstories", person: "biographies" }, single = { event: "event", backstory: "backstory", person: "biography" };
+const log = [...WWH.lg].sort((a, b) => new Date(b.at) - new Date(a.at));
+
+if (page === "log") {
+  const links = (ids, [, , all, url, name]) => ids.map(id => all.find(x => x.id === id)).filter(Boolean).map(x => `<li><a href="${url(x)}">${esc(name(x))}</a></li>`).join("");
+  const group = (word, set) => kinds.filter(k => set?.[k[0]]?.length).map(k => {
+    const ids = set[k[0]], n = ids.length, head = `${word} ${n} ${(n === 1 ? single : plural)[k[1]]}`, list = `<ul>${links(ids, k)}</ul>`;
+    return n > 8 ? `<details><summary class="ui">${head}</summary>${list}</details>` : `<p class="ui loghead">${head}</p>${list}`;
+  }).join("");
+  let h = "", day = "";
+  for (const x of log) {
+    if (dayOf(x.at) !== day) { if (day) h += "</section>"; day = dayOf(x.at); h += `<section class="logday"><h2>${day}</h2>`; }
+    h += `<article class="logrow"><time class="date" datetime="${esc(x.at)}">${timeOf(x.at)}</time><div><h3>${esc(x.title)}</h3>${x.note ? `<p>${esc(x.note)}</p>` : ""}${group("Added", x.added)}${group("Revised", x.changed)}</div></article>`;
+  }
+  /* A safety net: anything on the site that no log entry mentions is listed at the top. */
+  const left = Object.fromEntries(kinds.map(k => [k[0], k[2].map(x => x.id).filter(id => !log.some(l => l.added?.[k[0]]?.includes(id)))]));
+  const gaps = group("Missing a date:", left);
+  $("#list").innerHTML = (gaps ? `<section class="doubt"><h2>Not logged yet</h2>${gaps}</section>` : "") + h + "</section>";
+}
+
+/* "Added" and "Last revised" dates beside each event, backstory and biography. */
+const kind = kinds.find(k => k[1] === ({ event: "event", story: "backstory", person: "person" })[page]);
+if (kind) {
+  const id = q.get("id"), when = set => log.filter(x => x[set]?.[kind[0]]?.includes(id)), add = when("added").at(-1), rev = when("changed")[0];
+  if (add) $("main aside")?.insertAdjacentHTML("beforeend", `<section><h2>In this index</h2><p class="meta">Added ${stamp(add.at)}${rev ? `<br>Last revised ${stamp(rev.at)}` : ""}<br><a href="log.html">See the log</a></p></section>`);
 }
 }

@@ -10,6 +10,7 @@ A static website: plain HTML, CSS and JavaScript, with nothing to build. Open `i
 | `data/backstories.js` | The longer articles |
 | `data/people.js` | The biographies. The first mention of a person on a page links to theirs |
 | `data/gilbert.js` | Which chapters of Martin Gilbert's The Second World War cover each event |
+| `data/log.js` | What was added to the site and when |
 | `data/sources.js` | Sources that several events share |
 | `assets/` | The design and the code that draws the pages |
 
@@ -48,6 +49,10 @@ Copy an entry in `data/backstories.js`. The comment at the top explains the part
 ## Revised date
 
 Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app.js`. It holds the date, the time and the offset from UTC, and is shown in US Central time. Change it each time you update the site, and raise the `app.js?v=` number in every HTML page.
+
+## Log every update
+
+`log.html` shows what was added and when, and each event, backstory and biography shows the date it was added. Both come from `data/log.js`. For every update, add an entry at the end of that file in the same commit, and raise its `log.js?v=` number in every HTML page. The comment at the top explains the fields. Anything without an entry is listed on the log page under "Not logged yet".
 
 ## Add a biography
 

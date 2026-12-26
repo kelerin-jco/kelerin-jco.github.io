@@ -91,3 +91,6 @@ td:first-child{font-weight:600}
 .letter.people li{grid-template-columns:104px minmax(0,1fr) 150px}.flags{display:flex;gap:6px;padding-top:3px}.flags img{height:24px;width:auto;max-width:48px;border:1px solid var(--soft);align-self:flex-start}
 .flagrow{list-style:none;display:flex;flex-wrap:wrap;gap:16px 24px;margin:0 0 22px;padding:0;font-size:14px;font-weight:600}.flagrow img{display:block;height:84px;width:auto;border:1px solid var(--soft);margin-bottom:6px}
 @media(max-width:620px){.letter.people li{grid-template-columns:86px minmax(0,1fr)}.letter.people li>:last-child{grid-column:2}.flags img{height:20px;max-width:40px}.flagrow img{height:72px}}
+.logday{margin-bottom:40px}.logrow{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}.logrow p{margin:0 0 8px}.logrow ul{margin:0 0 10px;padding-left:20px}.logrow li{padding:2px 0}
+.logrow .loghead,.logrow summary{font-size:14px;font-weight:600;color:var(--soft);margin:8px 0 4px}.logrow summary{cursor:pointer;padding:4px 0}.logrow details ul{columns:2;column-gap:32px}.logrow details li{break-inside:avoid}
+@media(max-width:620px){.logrow{grid-template-columns:minmax(0,1fr)}.logrow details ul{columns:1}}

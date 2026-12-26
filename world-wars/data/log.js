@@ -1,0 +1,163 @@
+/* LOG: what was added to the site and when. Newest at the bottom; the page shows it newest first.
+   Add one entry for every update, in the same commit as the update.
+   "at" is the date, the time and the offset from UTC: -06:00 is US Central time in winter, -05:00 in summer.
+   "added" lists the ids of new events, stories and people. "changed" lists ids whose text was revised.
+   "note" is optional. The times of the entries up to 26 December 2026, 5:00 PM come from the Git history. */
+WWH.log([
+{
+  at: "2026-12-24T15:53-06:00", title: "First version of the site",
+  note: "125 events from 1870 to 1949, with five backstories.",
+  added: {
+    events: [
+      "franco-prussian-war", "dual-alliance", "franco-russian-alliance", "naval-race", "triple-entente",
+      "first-moroccan-crisis", "bosnian-crisis", "agadir-crisis", "balkan-wars", "sarajevo", "blank-cheque",
+      "ultimatum", "war-on-serbia", "declarations-of-war", "tannenberg", "marne", "ottoman-entry",
+      "christmas-truce", "second-ypres", "armenian-genocide", "gallipoli", "lusitania", "italy-enters-ww1",
+      "verdun", "jutland", "brusilov", "somme", "zimmermann", "february-revolution", "us-enters-ww1",
+      "passchendaele", "caporetto", "october-revolution", "fourteen-points", "brest-litovsk",
+      "spring-offensive", "influenza", "hundred-days", "megiddo", "armistice", "versailles",
+      "weimar-constitution", "league-of-nations", "reparations", "march-on-rome", "ruhr-hyperinflation",
+      "beer-hall-putsch", "dawes-plan", "kellogg-briand", "great-depression", "mukden", "hitler-chancellor",
+      "reichstag-fire", "dachau", "enabling-act", "rearmament", "nuremberg-laws", "ethiopia", "rhineland",
+      "spanish-civil-war", "guernica", "marco-polo-bridge", "nanjing", "anschluss", "munich", "kristallnacht",
+      "prague", "nazi-soviet-pact", "invasion-of-poland", "soviet-invasion-poland", "winter-war", "katyn",
+      "denmark-norway", "fall-of-france", "dunkirk", "battle-of-britain", "tripartite-pact", "warsaw-ghetto",
+      "balkans-1941", "barbarossa", "atlantic-charter", "leningrad", "babyn-yar", "moscow-1941",
+      "pearl-harbor", "germany-declares-war-us", "wannsee", "singapore", "bataan", "midway",
+      "treblinka-deportations", "guadalcanal", "el-alamein", "stalingrad", "casablanca", "ghetto-uprising",
+      "kursk", "italy-surrenders", "moscow-declaration", "tehran", "hungary-deportations", "d-day",
+      "bagration", "july-20-plot", "warsaw-uprising", "paris-liberated", "leyte", "bulge",
+      "auschwitz-liberated", "yalta", "iwo-jima", "okinawa", "berlin", "ve-day", "potsdam", "hiroshima",
+      "nagasaki", "japan-surrenders", "london-charter", "indictment", "nuremberg-opens", "tokyo-trial",
+      "nuremberg-verdicts", "nuremberg-executions", "subsequent-trials"
+    ],
+    stories: ["why-1914", "versailles-to-hitler", "road-to-pearl-harbor", "the-holocaust", "making-of-nuremberg"]
+  }
+},
+{
+  at: "2026-12-24T16:15-06:00", title: "Operation Overlord",
+  added: {
+    events: ["overlord"]
+  },
+  changed: {
+    events: ["d-day", "paris-liberated"]
+  }
+},
+{
+  at: "2026-12-24T16:19-06:00", title: "Add an event page removed",
+  note: "New subjects are now requested in chat."
+},
+{
+  at: "2026-12-24T16:34-06:00", title: "Detailed account of the Nuremberg trials",
+  note: "It replaced the shorter backstory from the first version.",
+  changed: {
+    events: ["katyn", "nuremberg-opens", "nuremberg-executions", "subsequent-trials"],
+    stories: ["making-of-nuremberg"]
+  }
+},
+{
+  at: "2026-12-26T15:43-06:00", title: "Invasion of Poland",
+  note: "A detailed account, with sources for the 1939 and Katyn events.",
+  added: {
+    stories: ["invasion-of-poland-account"]
+  },
+  changed: {
+    events: ["invasion-of-poland", "soviet-invasion-poland", "katyn"]
+  }
+},
+{
+  at: "2026-12-26T15:46-06:00", title: "Revised Date on every page"
+},
+{
+  at: "2026-12-26T15:52-06:00", title: "Three German commanders in the invasion of Poland",
+  changed: {
+    events: ["invasion-of-poland"],
+    stories: ["invasion-of-poland-account"]
+  }
+},
+{
+  at: "2026-12-26T16:05-06:00", title: "Biographies section",
+  note: "The first 107 people. Names in the events and backstories now link to them.",
+  added: {
+    people: [
+      "bismarck", "wilhelm-ii", "franz-ferdinand", "sophie", "princip", "hoyos", "bethmann-hollweg",
+      "nicholas-ii", "samsonov", "haig", "foch", "falkenhayn", "ludendorff", "cadorna", "brusilov", "lenin",
+      "wilson", "rankin", "hindenburg", "hitler", "mussolini", "victor-emmanuel", "dawes", "van-der-lubbe",
+      "franco", "picasso", "chamberlain", "fritsch", "stalin", "fischer", "clark", "churchill", "roosevelt",
+      "attlee", "truman", "de-gaulle", "eisenhower", "montgomery", "morgan", "macarthur", "zhukov",
+      "heydrich", "himmler", "goebbels", "eichmann", "horthy", "wallenberg", "stauffenberg", "homma", "tojo",
+      "hirohito", "nimitz", "brauchitsch", "bock", "rundstedt", "manstein", "blaskowitz", "rydz-smigly",
+      "kutrzeba", "kleeberg", "sikorski", "sucharski", "starzynski", "naujocks", "hottl", "goring", "hess",
+      "ribbentrop", "keitel", "kaltenbrunner", "rosenberg", "frank", "frick", "streicher", "funk", "schacht",
+      "donitz", "raeder", "schirach", "sauckel", "jodl", "bormann", "papen", "seyss-inquart", "neurath",
+      "ley", "krupp", "lawrence", "birkett", "shawcross", "biddle", "parker", "jackson", "donnedieu", "falco",
+      "menthon", "champetier", "nikitchenko", "volchkov", "rudenko", "vaillant-couturier", "ohlendorf",
+      "speer", "hoss", "milch", "flick", "fritzsche"
+    ]
+  },
+  changed: {
+    events: ["bataan", "tokyo-trial"]
+  }
+},
+{
+  at: "2026-12-26T16:16-06:00", title: "Siege of Leningrad",
+  note: "A detailed account, a fuller event entry and 14 biographies.",
+  added: {
+    stories: ["siege-of-leningrad-account"],
+    people: ["leeb", "kuchler", "mannerheim", "voroshilov", "zhdanov", "govorov", "meretskov", "vlasov", "shostakovich", "eliasberg", "savicheva", "vavilov", "berggolts", "orbeli"]
+  },
+  changed: {
+    events: ["leningrad"],
+    people: ["zhukov"]
+  }
+},
+{
+  at: "2026-12-26T16:19-06:00", title: "Period flags in the biographies",
+  note: "A flag from their time for all 121 people then in the section."
+},
+{
+  at: "2026-12-26T16:28-06:00", title: "Press coverage of The Rise and Fall of the Third Reich",
+  note: "William Shirer's book, with six biographies.",
+  added: {
+    stories: ["shirer-third-reich"],
+    people: ["shirer", "murrow", "trevor-roper", "bullock", "golo-mann", "adenauer"]
+  }
+},
+{
+  at: "2026-12-26T16:39-06:00", title: "Press coverage of Martin Gilbert's The Second World War",
+  added: {
+    stories: ["gilbert-second-world-war"],
+    people: ["martin-gilbert"]
+  }
+},
+{
+  at: "2026-12-26T16:43-06:00", title: "Martin Gilbert's chapters on event pages",
+  note: "A reading guide on the events from September 1939 on, and citations from his opening chapters.",
+  changed: {
+    events: ["invasion-of-poland", "soviet-invasion-poland"],
+    stories: ["gilbert-second-world-war"]
+  }
+},
+{
+  at: "2026-12-26T16:59-06:00", title: "Page 85 of Martin Gilbert's book",
+  note: "Cited in three events, with biographies of Hugh Dowding and Haakon VII.",
+  added: {
+    people: ["dowding", "haakon"]
+  },
+  changed: {
+    events: ["denmark-norway", "fall-of-france", "battle-of-britain"],
+    stories: ["gilbert-second-world-war"]
+  }
+},
+{
+  at: "2026-12-26T17:00-06:00", title: "Editions and reviews of Martin Gilbert's book",
+  note: "A note on the revised edition, and where John Keegan's review ran.",
+  changed: {
+    stories: ["gilbert-second-world-war"]
+  }
+},
+{
+  at: "2026-12-26T17:20-06:00", title: "This log",
+  note: "Every event, backstory and biography now shows when it was added."
+}
+]);
