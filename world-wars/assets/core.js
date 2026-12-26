@@ -24,6 +24,7 @@ const WWH = {
     "habsburg": { name: "Austria-Hungary, imperial colours", file: "habsburg" },
     "serb": { name: "Serb tricolour", file: "serb" },
     "russia": { name: "Russian Empire", file: "russia" },
+    "soviet-russia": { name: "Soviet Russia, from 1918", file: "soviet-russia" },
     "ussr": { name: "Soviet Union", file: "ussr" },
     "uk": { name: "United Kingdom", file: "uk" },
     "us": { name: "United States, 48 stars", file: "us-48" },
@@ -40,6 +41,8 @@ const WWH = {
     "sweden": { name: "Sweden", file: "sweden" },
     "spain-republic": { name: "Spanish Republic", file: "spain-republic" },
     "spain-nationalist": { name: "Nationalist Spain, plain version", file: "spain-nationalist" },
+    "switzerland": { name: "Switzerland", file: "switzerland" },
+    "russian-federation": { name: "Russian Federation", file: "russia" },
     "australia": { name: "Australia", file: "australia" }
   },
   checks: { checked: "Checked against sources", partly: "Partly checked", open: "Not yet checked" }

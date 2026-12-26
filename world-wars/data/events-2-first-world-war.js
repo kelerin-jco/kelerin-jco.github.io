@@ -172,6 +172,17 @@ WWH.events([
   sources: ["iwm-battles", "iwm-somme"], check: "checked", related: ["verdun", "passchendaele"]
 },
 {
+  id: "rasputin-murder", date: "1916-12-30",
+  title: "Murder of Rasputin",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics"],
+  summary: "Prince Felix Yusupov, the politician Vladimir Purishkevich and a cousin of the tsar killed Grigori Rasputin at the Yusupov palace in Petrograd. They pushed his body through the ice of a river.",
+  why: "Rasputin had won the trust of Empress Alexandra because he seemed able to help her sick son. His influence over the government had become a scandal, and the plotters hoped to save the monarchy.",
+  result: "It changed nothing. The tsar lost his throne less than three months later.",
+  sources: ["wiki-rasputin", "wiki-yusupov"], check: "partly",
+  uncertain: "Yusupov told of poison that did not work and a victim who would not die. The autopsy found no poison and no water in the lungs. Rasputin died of gunshot wounds. The facts here were compared with Wikipedia only.",
+  related: ["february-revolution"]
+},
+{
   id: "zimmermann", date: "1917-01", end: "1917-03",
   title: "Unlimited submarine war and the Zimmermann Telegram",
   era: "ww1", place: "Atlantic", topics: ["Diplomacy", "Naval", "Intelligence"],
@@ -191,7 +202,7 @@ WWH.events([
   result: "A Provisional Government shared power uneasily with the Petrograd Soviet, and chose to stay in the war.",
   sources: ["iwm-february"], check: "checked",
   uncertain: "Russia still used the Julian calendar, 13 days behind the rest of Europe. That is why a revolution in March is called the February Revolution.",
-  related: ["october-revolution", "brusilov"]
+  related: ["october-revolution", "brusilov", "bloody-sunday", "rasputin-murder", "romanovs-to-siberia"]
 },
 {
   id: "us-enters-ww1", date: "1917-04-06",
@@ -215,6 +226,38 @@ WWH.events([
   uncertain: "Casualty totals, German ones above all, are still argued over.", related: ["somme"]
 },
 {
+  id: "july-days", date: "1917-07-16", end: "1917-07-20",
+  title: "The July Days in Petrograd",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics"],
+  summary: "Armed soldiers, sailors and workers marched in Petrograd to demand that power pass to the soviets. Troops loyal to the Provisional Government fired on them.",
+  why: "People were tired of the war, and the government had put off peace and land reform.",
+  result: "Bolshevik leaders were arrested, and Vladimir Lenin fled to Finland. Alexander Kerensky became prime minister.",
+  sources: ["wiki-july-days", "wiki-october"], check: "partly",
+  uncertain: "Possibly several hundred people were killed, but there is no exact count. The facts here were compared with Wikipedia only.",
+  related: ["february-revolution", "kornilov-affair", "october-revolution"]
+},
+{
+  id: "romanovs-to-siberia", date: "1917-08-14", end: "1917-08-26",
+  title: "The tsar's family is sent to Siberia",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics"],
+  summary: "After five months under arrest near Petrograd, Nicholas II and his family were taken by train and river steamer to Tobolsk in Siberia. They were held in the former governor's house.",
+  why: "Alexander Kerensky wanted them far from the capital after the July riots. Britain had offered them a home in March and then dropped the idea when King George V objected.",
+  result: "Life was quiet at first. It grew harsher after the Bolsheviks took power in November.",
+  sources: ["gilliard-xix", "na-uk-asylum", "wiki-nicholas"], check: "checked",
+  related: ["february-revolution", "july-days", "romanovs-yekaterinburg"]
+},
+{
+  id: "kornilov-affair", date: "1917-09-09", end: "1917-09-13",
+  title: "The Kornilov affair",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics"],
+  summary: "General Lavr Kornilov, the army's commander, sent troops towards Petrograd. Prime minister Alexander Kerensky dismissed him and called on the Petrograd Soviet for help.",
+  why: "Kornilov wanted to crush the Soviet, which he blamed for the collapse of the army.",
+  result: "Railway workers stopped the troops and Kornilov was arrested. The Bolsheviks came out of prison with new support, and with rifles that they used two months later.",
+  sources: ["wiki-kornilov-affair", "wiki-kornilov"], check: "partly",
+  uncertain: "Historians disagree about whether this was a planned coup or a misunderstanding between the two men. The facts here were compared with Wikipedia only, and its pages differ by a day on when Kornilov was dismissed.",
+  related: ["july-days", "october-revolution"]
+},
+{
   id: "caporetto", date: "1917-10-24", end: "1917-11",
   title: "Battle of Caporetto",
   era: "ww1", place: "Italian Front", topics: ["Battle"],
@@ -230,9 +273,20 @@ WWH.events([
   summary: "Lenin's Bolsheviks overthrew the Provisional Government in Petrograd, promising peace, land and bread.",
   why: "The Provisional Government had kept Russia in an unpopular war and had put off land reform.",
   result: "Russia began to leave the war and slid into civil war. Fear of communism shaped European politics for decades, and helped the Nazis win support.",
-  sources: ["wwi-russia"], check: "partly",
-  uncertain: "The date is 25 October in the old Russian calendar. The linked page confirms the year, and the exact day still needs a source.",
-  related: ["february-revolution", "brest-litovsk"]
+  sources: ["wwi-russia", "wiki-october"], check: "checked",
+  uncertain: "The date is 25 October in the old Russian calendar. The takeover began the day before, and the Winter Palace fell in the early hours of 8 November.",
+  related: ["february-revolution", "kornilov-affair", "constituent-assembly", "russian-civil-war", "brest-litovsk"]
+},
+{
+  id: "russian-civil-war", date: "1917-11-07", end: "1922-10-25",
+  title: "The Russian Civil War",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics", "Battle"],
+  summary: "The Bolshevik Red Army fought the White armies, national movements and foreign troops across the old Russian Empire. Between 7 and 12 million people became casualties, most of them civilians.",
+  why: "Many Russians rejected Bolshevik rule. The revolt of the Czechoslovak Legion in May 1918 gave their enemies control of much of Siberia, and the Allies sent troops.",
+  result: "The Whites were divided and lost. Admiral Alexander Kolchak was shot in February 1920. The Bolsheviks ruled alone, and the war led to the creation of the Soviet Union.",
+  sources: ["wiki-civil-war", "wiki-kolchak"], check: "partly",
+  uncertain: "Historians use different end dates. The last main White stronghold, Vladivostok, fell in October 1922, and small groups held out until 1923. The casualty figures are estimates. They were compared with Wikipedia only.",
+  related: ["october-revolution", "romanov-murder", "brest-litovsk"]
 },
 {
   id: "fourteen-points", date: "1918-01-08",
@@ -242,6 +296,17 @@ WWH.events([
   why: "Wilson wanted to give the war a moral purpose and remove what he saw as its causes.",
   result: "Germany asked for an armistice on this basis. Many Germans later felt that the actual treaty had betrayed it.",
   sources: ["wilson14"], check: "checked", related: ["armistice", "versailles", "league-of-nations"]
+},
+{
+  id: "constituent-assembly", date: "1918-01-18", end: "1918-01-19",
+  title: "Lenin closes Russia's elected assembly",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics", "Turning point"],
+  summary: "The Constituent Assembly, chosen in a national election in November 1917, met in Petrograd for a single session. The next day the deputies found the doors locked.",
+  why: "The Socialist Revolutionaries had won 370 seats to the Bolsheviks' 175. The assembly would not accept Bolshevik rule.",
+  result: "Soldiers fired on people who marched to support the assembly. Russia became a one-party state, and the path to civil war was open.",
+  sources: ["wiki-constituent", "wiki-october"], check: "partly",
+  uncertain: "Sources give different totals for the number of seats. The facts here were compared with Wikipedia only.",
+  related: ["october-revolution", "russian-civil-war"]
 },
 {
   id: "brest-litovsk", date: "1918-03-03",
@@ -262,6 +327,17 @@ WWH.events([
   sources: ["iwm-battles"], check: "checked", related: ["brest-litovsk", "hundred-days"]
 },
 {
+  id: "romanovs-yekaterinburg", date: "1918-04-30",
+  title: "The tsar is brought to Yekaterinburg",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics"],
+  summary: "Nicholas II, Empress Alexandra and Grand Duchess Maria were handed to the Bolsheviks of the Urals and locked in the Ipatiev House. The other children followed on 23 May.",
+  why: "A commissar, Vasily Yakovlev, had been sent to fetch Nicholas from Tobolsk, perhaps for a trial in Moscow. The Ural Bolsheviks stopped his train near Omsk.",
+  result: "The family spent their last weeks behind whitewashed windows and a double fence.",
+  sources: ["prlib-execution", "wiki-yakovlev", "wiki-romanov-murder"], check: "checked",
+  uncertain: "Historians disagree about where Yakovlev was really trying to take them.",
+  related: ["romanovs-to-siberia", "romanov-murder"]
+},
+{
   id: "influenza", date: "1918", end: "1919",
   title: "The influenza pandemic",
   era: "ww1", place: "Worldwide", topics: ["Home front and society"],
@@ -271,6 +347,28 @@ WWH.events([
   sources: ["cdc-flu"], check: "open",
   uncertain: "Global death estimates range widely. The nickname \"Spanish flu\" came from uncensored Spanish newspapers, not from where it began, which is unknown.",
   related: ["armistice"]
+},
+{
+  id: "romanov-murder", date: "1918-07-17",
+  title: "Murder of the Romanov family",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics", "Turning point"],
+  summary: "Tsar Nicholas II, Empress Alexandra, their five children, their doctor and three servants were shot in a cellar in Yekaterinburg by a squad under Yakov Yurovsky.",
+  why: "White and Czechoslovak troops were close, and the Ural Bolsheviks did not want the tsar freed. Nobody has found a written order from Moscow, but the leaders there approved afterwards.",
+  result: "The Bolsheviks announced only the death of Nicholas and hid the bodies in a forest. The main grave was found in 1979 and the last two children in 2007. Nine of the eleven were buried in St. Petersburg in 1998.",
+  sources: ["wiki-romanov-murder", "yurovsky-note", "prlib-execution", "coble-2009"], check: "checked",
+  uncertain: "How far Lenin and Yakov Sverdlov ordered the killing is still disputed. So is the number of men who fired.",
+  related: ["romanovs-yekaterinburg", "alapayevsk", "russian-civil-war"]
+},
+{
+  id: "alapayevsk", date: "1918-07-18",
+  title: "The Alapayevsk murders",
+  era: "ww1", place: "Russia", topics: ["Revolution and politics"],
+  summary: "A day after the tsar's family died, the Bolsheviks killed Grand Duchess Elizabeth, the empress's sister, five other Romanovs, a nun and a secretary at a mine near Alapayevsk in the Urals.",
+  why: "The Bolsheviks were removing every Romanov whom the Whites might rally around.",
+  result: "The killers faked a rescue to cover up the crime. White troops found the bodies in October 1918. In 1921 Elizabeth was buried in Jerusalem.",
+  sources: ["sokolov-alapayevsk", "ur-romanovs", "wiki-elizabeth"], check: "checked",
+  uncertain: "The autopsies showed that one man had been shot and that the others were thrown into the shaft alive.",
+  related: ["romanov-murder"]
 },
 {
   id: "hundred-days", date: "1918-08-08", end: "1918-11-11",

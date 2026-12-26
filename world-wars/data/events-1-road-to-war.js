@@ -52,6 +52,17 @@ WWH.events([
   sources: ["iwm-alliances"], check: "checked", related: ["naval-race", "first-moroccan-crisis"]
 },
 {
+  id: "bloody-sunday", date: "1905-01-22", end: "1905-10",
+  title: "Bloody Sunday and Russia's 1905 revolution",
+  era: "road", place: "Russia", topics: ["Revolution and politics"],
+  summary: "Troops in St. Petersburg fired on a peaceful march of workers led by the priest Georgy Gapon, who were bringing a petition to Tsar Nicholas II. The official count was about 96 dead. Other estimates are much higher.",
+  why: "Workers wanted an eight-hour day, fair wages and a vote. Russia was also losing a war with Japan.",
+  result: "About 414,000 workers went on strike that month. In October the tsar promised civil rights and a parliament, the Duma, but kept the power to block and dissolve it.",
+  sources: ["wiki-bloody-sunday", "wiki-nicholas"], check: "partly",
+  uncertain: "The number of marchers and the number of dead are both disputed. Police spoke of 3,000 marchers and the organizers of 50,000. So far these figures were compared with Wikipedia only. The old Russian date is 9 January.",
+  related: ["february-revolution", "franco-russian-alliance"]
+},
+{
   id: "first-moroccan-crisis", date: "1905-03", end: "1906-04",
   title: "First Moroccan Crisis",
   era: "road", place: "North Africa", topics: ["Diplomacy", "Empire"],

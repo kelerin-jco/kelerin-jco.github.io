@@ -169,5 +169,28 @@ WWH.log([
   changed: {
     stories: ["shirer-third-reich"]
   }
+},
+{
+  at: "2026-12-26T17:38-06:00", title: "The Russian Revolution and the last tsar",
+  note: "Two detailed accounts, with the events and people in them.",
+  added: {
+    events: [
+      "bloody-sunday", "rasputin-murder", "july-days", "romanovs-to-siberia", "kornilov-affair",
+      "russian-civil-war", "constituent-assembly", "romanovs-yekaterinburg", "romanov-murder",
+      "alapayevsk"
+    ],
+    stories: ["russian-revolution-account", "last-tsar-account"],
+    people: [
+      "alexandra", "olga", "tatiana", "maria", "anastasia", "alexei", "grand-duke-michael",
+      "elizabeth-feodorovna", "maria-feodorovna", "rasputin", "yusupov", "gapon", "lvov", "kerensky",
+      "kornilov", "trotsky", "sverdlov", "goloshchyokin", "yurovsky", "yakovlev", "botkin", "demidova",
+      "trupp", "kharitonov", "gilliard", "george-v", "sokolov", "kolchak", "anna-anderson",
+      "prince-philip", "avdonin", "ryabov", "yeltsin"
+    ]
+  },
+  changed: {
+    events: ["february-revolution", "october-revolution"],
+    people: ["nicholas-ii"]
+  }
 }
 ]);
