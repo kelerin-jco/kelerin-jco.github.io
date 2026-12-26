@@ -206,5 +206,17 @@ WWH.sources({
   "ushmm-shirer": { title: "William L. Shirer", publisher: "Holocaust Encyclopedia, USHMM", url: "https://encyclopedia.ushmm.org/content/en/article/william-l-shirer" },
   "srg-shirer": { title: "A Historian's Take on a Journalist's History (January 2025)", publisher: "CJ Schaefer, Shirer Reading Group", url: "https://shirerreadinggroup.substack.com/p/a-historians-take-on-a-journalists" },
   "wiki-shirer-book": { title: "The Rise and Fall of the Third Reich", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_the_Third_Reich" },
-  "wiki-nyt-1961": { title: "List of The New York Times number-one books of 1961", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/List_of_The_New_York_Times_number-one_books_of_1961" }
+  "wiki-nyt-1961": { title: "List of The New York Times number-one books of 1961", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/List_of_The_New_York_Times_number-one_books_of_1961" },
+  "lrb-gilbert": { title: "Poor Man's War (12 October 1989)", publisher: "Richard Overy, London Review of Books", url: "https://www.lrb.co.uk/v11/n19/richard-overy/poor-mans-war" },
+  "kirkus-gilbert": { title: "The Second World War: A Complete History (review, 15 October 1989)", publisher: "Kirkus Reviews", url: "https://www.kirkusreviews.com/book-reviews/a/martin-gilbert-10/the-second-world-war-a-complete-history/" },
+  "pw-gilbert": { title: "The Second World War: A Complete History (review, November 1989)", publisher: "Publishers Weekly", url: "https://www.publishersweekly.com/9780805005349" },
+  "powells-gilbert": { title: "Second World War: A Complete History, with extracts from reviews", publisher: "Powell's Books", url: "https://www.powells.com/book/second-world-war-a-complete-history-9780805017885/1-0" },
+  "openroad-gilbert": { title: "The Second World War, with extracts from reviews", publisher: "Open Road Media", url: "https://openroadmedia.com/ebook/the-second-world-war/9780795337291" },
+  "gilbert-site": { title: "The Second World War: A Complete History", publisher: "Sir Martin Gilbert's website", url: "https://www.martingilbert.com/book/the-second-world-war-a-complete-history/" },
+  "gilbert-2004": { title: "The Second World War: A Complete History, revised edition, 2004", publisher: "Google Books", url: "https://books.google.com/books/about/The_Second_World_War.html?id=jkLAu1AewAkC" },
+  "gilbert-atlas": { title: "The Routledge Atlas of the Second World War", publisher: "Routledge", url: "https://www.taylorfrancis.com/books/mono/10.4324/9781315788241/routledge-atlas-second-world-war-martin-gilbert" },
+  "the-gilbert": { title: "Almanac enslaved by events (14 May 1999)", publisher: "Alex Danchev, Times Higher Education", url: "https://www.timeshighereducation.com/node/90158" },
+  "yv-gilbert": { title: "Obituary of Martin Gilbert", publisher: "Yad Vashem Studies", url: "https://www.yadvashem.org/research/about/studies/back-issues/43-1/wasserstein.html" },
+  "irish-gilbert": { title: "Historian of the Holocaust and official biographer of Churchill (14 February 2015)", publisher: "The Irish Times", url: "https://www.irishtimes.com/life-and-style/people/historian-of-the-holocaust-and-official-biographer-of-churchill-1.2104383" },
+  "evans-gilbert": { title: "Tribute to Sir Martin Gilbert (24 November 2015)", publisher: "Richard J. Evans, Sir Martin Gilbert's website", url: "https://www.martingilbert.com/professor-sir-richard-evans/" }
 });

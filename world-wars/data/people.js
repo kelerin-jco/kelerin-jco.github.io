@@ -516,5 +516,9 @@ WWH.people([
 { id: "adenauer", name: "Konrad Adenauer", sort: "Adenauer, Konrad", born: "1876-01-05", bornAt: "Cologne", died: "1967-04-19", diedAt: "Rhöndorf, West Germany",
   flags: ["west-germany"],
   role: "First chancellor of West Germany", names: ["Konrad Adenauer", "Adenauer"], wiki: "Konrad_Adenauer",
-  bio: ["Adenauer was mayor of Cologne from 1917 until the Nazis removed him in 1933. He was arrested in 1934, and again after the attempt to kill Hitler in July 1944.", "He was chancellor from September 1949 to October 1963 and tied West Germany to the Western allies. In 1961 he attacked The Rise and Fall of the Third Reich as harmful to relations with the United States."] }
+  bio: ["Adenauer was mayor of Cologne from 1917 until the Nazis removed him in 1933. He was arrested in 1934, and again after the attempt to kill Hitler in July 1944.", "He was chancellor from September 1949 to October 1963 and tied West Germany to the Western allies. In 1961 he attacked The Rise and Fall of the Third Reich as harmful to relations with the United States."] },
+{ id: "martin-gilbert", name: "Martin Gilbert", sort: "Gilbert, Martin", born: "1936-10-25", bornAt: "London", died: "2015-02-03", diedAt: "London",
+  flags: ["uk"],
+  role: "British historian of the war and the Holocaust, and Churchill's official biographer", names: ["Martin Gilbert", "Gilbert"], wiki: "Martin_Gilbert", sources: ["yv-gilbert", "irish-gilbert"],
+  bio: ["Gilbert was born into a Jewish family in London and spent much of the war as a child evacuee in Canada. He studied at Magdalen College, Oxford. In 1962 he began to help Churchill's son Randolph with the official life of Winston Churchill, and he took it over when Randolph died in 1968.", "He wrote more than 80 books, among them Auschwitz and the Allies, The Holocaust and, in 1989, a one-volume history of the Second World War. He was knighted in 1995 and sat on the British inquiry into the Iraq war from 2009."] }
 ]);

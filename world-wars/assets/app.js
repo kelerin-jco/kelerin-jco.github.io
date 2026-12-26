@@ -45,7 +45,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T16:28-06:00";
+const REVISED = "2026-12-26T16:39-06:00";
 const revised = (() => {
   const d = new Date(REVISED), part = o => d.toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
   return `${part({ day: "numeric" })} ${part({ month: "long" })} ${part({ year: "numeric" })}, ${part({ hour: "numeric", minute: "2-digit", timeZoneName: "short" })}`;

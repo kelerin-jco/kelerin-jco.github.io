@@ -459,5 +459,41 @@ WWH.stories([
   sources: ["rosenfeld-1994", "rosenfeld-1999", "time-shirer-1960", "djn-shirer", "kirkus-shirer", "fa-shirer", "epstein-shirer", "epstein-apuz", "epstein-apuz-1963", "ifz-shirer", "ap-shirer", "ushmm-shirer", "time-shirer-1968", "time-shirer-2011", "smithsonian-shirer", "srg-shirer", "wiki-shirer-book", "wiki-nyt-1961"],
   uncertain: "Richard J. Evans wrote that professional historians \"universally panned\" the book. The praise from Trevor-Roper, and from Gordon Craig and Geoffrey Barraclough, shows that this goes too far. Accounts also differ on whether Shirer resigned from CBS in 1947 or was forced out.",
   note: "The original New York Times, Sunday Times, Guardian, International Affairs and West German articles were not read for this page. Their words, dates and headlines come from Rosenfeld's studies, the Munich institute's note and Wikipedia. Adenauer's words are Rosenfeld's English version. The first printing, the Reader's Digest instalments and the 35 weeks at number one rest on Wikipedia only."
+},
+{
+  id: "gilbert-second-world-war", title: "Martin Gilbert's The Second World War: what the press said", era: "ww2",
+  intro: "In 1989 Winston Churchill's biographer told the story of the war in date order, with its victims at the centre. Reviewers were moved by it. They disagreed about whether dates alone can explain a war.",
+  body: [
+    "Martin Gilbert's one-volume history of the war came out in Britain in August 1989, fifty years after the war began. The British edition was called simply Second World War. The American edition, published that November, was The Second World War: A Complete History. Both ran to 846 pages.",
+    { h: "A chronicler's book" },
+    "Gilbert is best known as the official biographer of Winston Churchill. He also wrote a major history of the Holocaust and many historical atlases. He once said that he was content to be \"a narrative chronicler, a slave of the facts\".",
+    "This book shows what he meant. It moves through the war by date, and passes from one front to another as events unfold. It opens with the staged attack at Gleiwitz in 1939, whose victim Gilbert treats as the first of the war. The murder of the Jews and the deaths of other civilians are part of the main story, not a separate chapter.",
+    { events: ["invasion-of-poland", "auschwitz-liberated", "ve-day", "japan-surrenders"] },
+    { h: "What reviewers said" },
+    { table: [
+      ["Where and when", "Reviewer", "Verdict"],
+      ["London Review of Books, 12 October 1989", "Richard Overy", "\"A bleak, desolate evocation of the horrors of war\", but \"not a history of the Second World War in any conventional sense\"."],
+      ["Kirkus Reviews, 15 October 1989", "Not named", "An \"engaging narrative style bristling with an astonishing wealth of detail\"."],
+      ["Publishers Weekly, November 1989", "Not named", "\"A masterful account of history's most destructive conflict.\""],
+      ["New York Times", "Herbert Mitgang", "\"A magisterial work.\""],
+      ["New York Times Book Review", "Gordon A. Craig", "It \"brings the losses and the horrors of the war home to us more urgently than a more accented account might do\"."],
+      ["Newsweek", "Not named", "A \"flowing narrative\", \"spiced with anecdotal details\" from diaries, memoirs and official documents."],
+      ["British Sunday press", "John Keegan", "\"There is indeed a relentless force about chronology when it is used as a tool.\""],
+      ["British Sunday press", "Max Hastings", "It leaves \"an overpowering sense of the absolute evil of Nazism\"."]
+    ] },
+    "Keegan had a rival book out. His own The Second World War was published in September 1989, a month after Gilbert's, and the London Review of Books covered the two together.",
+    { h: "The argument about chronology" },
+    "Everyone saw the same thing in the book and judged it differently. For Keegan and Craig, the steady march of dates gave it its power. The reader meets the dead day after day, with no theory to soften it.",
+    "Overy thought that the method came at too high a price. In his view \"one thing happens after another\", and \"any sense of causality\" is \"simply abandoned\". He also found the prose \"clumsy and cramped\".",
+    "The complaint came back ten years later. In 1999 Alex Danchev reviewed a different Gilbert book, the second volume of A History of the Twentieth Century, for Times Higher Education. He called it \"not so much a history as an almanac\" and its author \"enslaved by events\".",
+    { h: "How it is seen now" },
+    "Gilbert died in February 2015. The Irish Times remembered him as a chronicler who built his story from documents and left readers to judge for themselves. That November the historian Richard J. Evans praised his \"huge appetite for facts\" and called The Holocaust his masterpiece.",
+    "The war history is still in print and has been translated into at least eight languages. A revised American edition came out in 2004.",
+    { h: "Reading it beside Shirer" },
+    "Gilbert and William L. Shirer make a useful pair. Shirer has a thesis about why Germany followed Hitler, and critics attacked the thesis. Gilbert mostly leaves the thesis out, and critics attacked the gap. Shirer stays with Germany and its leaders. Gilbert covers every front, and gives much of his space to ordinary people."
+  ],
+  sources: ["lrb-gilbert", "kirkus-gilbert", "pw-gilbert", "powells-gilbert", "openroad-gilbert", "gilbert-site", "gilbert-2004", "the-gilbert", "yv-gilbert", "irish-gilbert", "evans-gilbert"],
+  uncertain: "Sources disagree about where two reviews appeared. Gilbert's website gives Keegan's to the Sunday Times and Max Hastings's to the Sunday Telegraph. American booksellers give Keegan's to the Sunday Telegraph.",
+  note: "The New York Times, Newsweek, Keegan and Hastings reviews were not read in full. Their words are extracts chosen by publishers, booksellers and Gilbert's own website, so they show only praise, and their dates are not given. The comparison with Shirer is this site's own."
 }
 ]);
