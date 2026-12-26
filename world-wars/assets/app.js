@@ -45,13 +45,13 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T17:51-06:00";
+const REVISED = "2026-12-26T17:53-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
 const stamp = at => `<time datetime="${esc(at)}">${dayOf(at)}, ${timeOf(at)}</time>`;
 $("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><p class="revised ui">Revised Date: ${stamp(REVISED)}</p></div>`;
-$("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories and ${WWH.pe.length} biographies so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p></div>`;
+$("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories and ${WWH.pe.length} biographies so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p><p class="credit ui">Conceived and produced by Joseph O'Malley</p></div>`;
 
 if (page === "home") {
   const lo = 1870, hi = Math.max(1949, ...WWH.ev.map(e => parts(e.date)[0])), n = {};

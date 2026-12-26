@@ -75,7 +75,7 @@ table{border-collapse:collapse;width:100%;font-size:16px;margin:4px 0 18px}th{te
 pre{background:var(--panel);padding:16px;border-radius:4px;overflow-x:auto;font-size:14px;line-height:1.5}code{font-size:.9em;overflow-wrap:anywhere}
 .err{color:var(--red);font-weight:600}
 ol.steps li{margin-bottom:8px;max-width:66ch}
-footer{background:var(--field);color:var(--field-ink);padding:28px max(5vw,16px);font-size:15px}footer p{margin:0;max-width:75ch}
+footer{background:var(--field);color:var(--field-ink);padding:28px max(5vw,16px);font-size:15px}footer p{margin:0;max-width:75ch}.credit{font-size:16px;font-weight:600}footer .credit{margin-top:12px;font-size:13px}
 @media(max-width:860px){.art,.two{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:1fr 1fr}.filters>:first-child{grid-column:1/-1}}
 @media(max-width:620px){.yr,.ev,.letter,.letter li,.evl li{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:minmax(0,1fr)}.bars a{padding:0 .5px}th,td{padding-right:8px}table{font-size:14.5px}}
 @media print{header.top nav,.filters,.bar,footer{display:none}}

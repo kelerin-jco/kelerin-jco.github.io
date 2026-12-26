@@ -227,5 +227,9 @@ WWH.log([
   changed: {
     events: ["battle-of-britain"]
   }
+},
+{
+  at: "2026-12-26T17:53-06:00", title: "Producer credit",
+  note: "Conceived and produced by Joseph O'Malley: added to the home page, the About page and the foot of every page."
 }
 ]);
