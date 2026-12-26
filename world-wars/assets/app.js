@@ -27,7 +27,9 @@ const tag = e => `<span class="ui tag ${check(e) === "checked" ? "" : "no"}">${W
 const missing = what => { main.innerHTML = `<div class="band"><div class="wrap"><h1>That ${what} was not found</h1><p>It may have been renamed. Try the <a href="timeline.html">timeline</a> or the <a href="events.html">index of events</a>.</p></div></div>`; };
 
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["about.html", "About", "about"]];
-$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav></div>`;
+// The date shown under the menu on every page. Change it whenever the site is updated.
+const REVISED = "2026-12-26";
+$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><p class="revised ui">Revised Date: <time datetime="${REVISED}">${new Date(REVISED + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time></p></div>`;
 $("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events and ${WWH.st.length} backstories so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p></div>`;
 
 if (page === "home") {

@@ -42,3 +42,7 @@ Put a comma between entries. If a page loses all the events of one period after 
 ## Add a backstory
 
 Copy an entry in `data/backstories.js`. The comment at the top explains the parts.
+
+## Revised date
+
+Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app.js`. Change it each time you update the site, and raise the `app.js?v=` number in every HTML page.
