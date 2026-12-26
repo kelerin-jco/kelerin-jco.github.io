@@ -280,5 +280,16 @@ WWH.sources({
   "it-yeltsin": { title: "Yeltsin remembers 'innocent victims'", publisher: "The Irish Times, 1998", url: "https://www.irishtimes.com/news/yeltsin-remembers-innocent-victims-1.174507" },
   "ortho-2022": { title: "Romanov remains are genuine, says Church commission", publisher: "OrthoChristian.com, 2022", url: "https://orthochristian.com/144260.html" },
   "meduza-romanovs": { title: "Putting the Romanovs to rest", publisher: "Meduza, 2025", url: "https://meduza.io/en/feature/2025/10/01/putting-the-romanovs-to-rest" },
-  "ryabov-obit": { title: "Champion of the Romanov family: RIP Geli Ryabov", publisher: "theromanovfamily.com, 2015", url: "https://www.theromanovfamily.com/champion-of-romanov-family-rip-geli-ryabov/" }
+  "ryabov-obit": { title: "Champion of the Romanov family: RIP Geli Ryabov", publisher: "theromanovfamily.com, 2015", url: "https://www.theromanovfamily.com/champion-of-romanov-family-rip-geli-ryabov/" },
+  "hansard-sealion": { title: "German preparations for invasion in 1940 (18 November 1946)", publisher: "UK Parliament, Hansard", url: "https://api.parliament.uk/historic-hansard/written_answers/1946/nov/18/german-preparations-for-invasion-in-1940" },
+  "assmann-sealion": { title: "Operation Sea Lion (January 1950)", publisher: "Vice Admiral Kurt Assmann, Proceedings, US Naval Institute", url: "https://www.usni.org/magazines/proceedings/1950/january/operation-sea-lion" },
+  "directive-16": { title: "Führer Directive 16 (16 July 1940), in translation", publisher: "World War II Database", url: "https://ww2db.com/doc.php?q=316" },
+  "rusi-naval": { title: "The Battle of Britain: The Naval Perspective (October 2006)", publisher: "Andrew Gordon, RUSI", url: "https://www.rusi.org/explore-our-research/publications/commentary/battle-britain-naval-perspective" },
+  "rusi-air": { title: "The Battle of Britain: The Air Perspective (October 2006)", publisher: "Christina Goulter, RUSI", url: "https://www.rusi.org/explore-our-research/publications/commentary/battle-britain-air-perspective" },
+  "ncap-sealion": { title: "Observing Operation Sealion (October 2014)", publisher: "National Collection of Aerial Photography", url: "https://ncap.org.uk/news/observing-operation-sealion" },
+  "whn-sealion": { title: "Operation Sea Lion: Hitler's Cancelled Invasion of Britain", publisher: "Mark Simmons, Warfare History Network", url: "https://warfarehistorynetwork.com/article/operation-sea-lion-hitlers-cancelled-invasion-of-britain/" },
+  "wiki-sealion": { title: "Operation Sea Lion", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Operation_Sea_Lion" },
+  "wiki-sealion-game": { title: "Operation Sea Lion (wargame)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Operation_Sea_Lion_(wargame)" },
+  "wiki-antiinvasion": { title: "British anti-invasion preparations of the Second World War", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/British_anti-invasion_preparations_of_the_Second_World_War" },
+  "wiki-six": { title: "Franz Six", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Franz_Six" }
 });

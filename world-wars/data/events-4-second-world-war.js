@@ -80,7 +80,19 @@ WWH.events([
   why: "Germany needed control of the air before it could invade.",
   result: "Hitler postponed the invasion. In September the Germans switched to bombing London, which began the Blitz.",
   more: ["Britain had little to spare when France was falling. The historian Martin Gilbert records that 453 aircraft were built between 19 May and 1 June 1940 and 436 were lost. Only 39 of the new ones were Spitfires, while 75 Spitfires were lost. On 2 June Hugh Dowding, the head of Fighter Command, told the War Cabinet that if Germany attacked he \"could not guarantee air superiority for more than forty-eight hours\"."],
-  sources: ["iwm-britain", "ushmm-dates", "gilbert-p85"], check: "checked", related: ["dunkirk", "barbarossa"]
+  sources: ["iwm-britain", "ushmm-dates", "gilbert-p85"], check: "checked", related: ["dunkirk", "sea-lion", "barbarossa"]
+},
+{
+  id: "sea-lion", date: "1940-07-16", end: "1940-10-12",
+  title: "Operation Sea Lion, the plan to invade Britain",
+  era: "ww2", place: "The English Channel", topics: ["Naval", "Battle"],
+  summary: "Hitler ordered his forces to prepare a landing in southern England. About 2,400 barges were gathered for the crossing, but the invasion was postponed on 17 September and called off until spring on 12 October. It never took place.",
+  why: "France had fallen, and Britain refused to make peace. Hitler hoped that the threat of invasion, or the invasion itself, would force it out of the war.",
+  result: "The German air force could not defeat the RAF, and the German navy was far too weak to face the Royal Navy. Hitler turned to planning the attack on the Soviet Union.",
+  more: ["The German navy never liked the plan. Its commander, Erich Raeder, told Hitler on 11 July that invasion should be a last resort. The army wanted to land on a wide front, and the navy said that it could protect only a narrow one."],
+  sources: ["hansard-sealion", "assmann-sealion", "directive-16", "rusi-naval", "wiki-sealion"], check: "checked",
+  uncertain: "It is disputed how serious Hitler was, and whether the RAF or the Royal Navy did more to prevent the landing. The number of barges rests on Wikipedia.",
+  related: ["fall-of-france", "dunkirk", "battle-of-britain", "barbarossa"]
 },
 {
   id: "tripartite-pact", date: "1940-09-27",

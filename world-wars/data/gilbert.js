@@ -16,7 +16,7 @@ WWH.gilbert = {
     "The defeat of Japan, August 1945", "Retribution and Remembrance, 1945–1952", "\"Unfinished business\", 1953–1989"
   ],
   events: {
-    "invasion-of-poland": [1, 2], "soviet-invasion-poland": [1, 1], "winter-war": [3, 4], "denmark-norway": [4, 5], "fall-of-france": [5, 8], "dunkirk": [6, 6], "battle-of-britain": [8, 10], "tripartite-pact": [9, 9], "warsaw-ghetto": [11, 11],
+    "invasion-of-poland": [1, 2], "soviet-invasion-poland": [1, 1], "winter-war": [3, 4], "denmark-norway": [4, 5], "fall-of-france": [5, 8], "dunkirk": [6, 6], "battle-of-britain": [8, 10], "sea-lion": [8, 10], "tripartite-pact": [9, 9], "warsaw-ghetto": [11, 11],
     "balkans-1941": [13, 13], "barbarossa": [15, 15], "atlantic-charter": [16, 16], "leningrad": [17, 18], "babyn-yar": [17, 18], "moscow-1941": [20, 20], "pearl-harbor": [21, 21], "germany-declares-war-us": [20, 21],
     "wannsee": [22, 22], "singapore": [23, 23], "bataan": [23, 23], "midway": [24, 24], "treblinka-deportations": [25, 26], "guadalcanal": [26, 26], "el-alamein": [27, 28], "stalingrad": [26, 30], "casablanca": [29, 29],
     "ghetto-uprising": [31, 31], "kursk": [32, 32], "italy-surrenders": [32, 33], "moscow-declaration": [33, 33], "tehran": [33, 34], "hungary-deportations": [37, 39], "overlord": [38, 40], "d-day": [38, 38], "bagration": [38, 40],

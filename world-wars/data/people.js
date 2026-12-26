@@ -712,5 +712,17 @@ WWH.people([
   flags: ["nazi"],
   role: "First leader of the squad that became the SA", names: ["Emil Maurice", "Maurice"], wiki: "Emil_Maurice", sources: ["hlb-nsdap", "wiki-sa"],
   bio: ["Maurice joined the German Workers' Party in December 1919 and led the men who guarded its meetings. He was Hitler's driver and a founding member of the SS.", "Himmler wanted him out of the SS because he had a Jewish ancestor, but Hitler protected him. In 1948 a German court sentenced him to four years in a labour camp."],
-  uncertain: "Wikipedia gives both Munich and Starnberg as the place where he died." }
+  uncertain: "Wikipedia gives both Munich and Starnberg as the place where he died." },
+{ id: "alan-brooke", name: "Alan Brooke", sort: "Brooke, Alan", born: "1883-07-23", bornAt: "Bagnères-de-Bigorre, France", died: "1963-06-17", diedAt: "Hartley Wintney, England",
+  flags: ["uk"],
+  role: "British general who prepared the defence against invasion in 1940", names: ["General Alan Brooke", "Alan Brooke"], wiki: "Alan_Brooke,_1st_Viscount_Alanbrooke",
+  bio: ["Brooke led a British corps in France and Belgium and held the line during the retreat to Dunkirk. In July 1940 he took command of the Home Forces, which would have met a German landing.", "From December 1941 until 1946 he was Chief of the Imperial General Staff, the head of the British Army. He became a field marshal in January 1944, and was later made Viscount Alanbrooke."] },
+{ id: "franz-six", name: "Franz Six", sort: "Six, Franz", born: "1909-08-12", bornAt: "Mannheim, Germany", died: "1975-07-09", diedAt: "Bolzano, Italy",
+  flags: ["nazi"],
+  role: "SS officer chosen to run the security police in an occupied Britain", names: ["Franz Six"], wiki: "Franz_Six",
+  bio: ["Six joined the Nazi Party in 1930 and the SS in 1935, and was a professor at Königsberg. In September 1940 Reinhard Heydrich chose him to lead the security police in London after an invasion and to arrest the people on the SS wanted list. The invasion never came.", "In 1941 he led a unit of one of the mobile killing squads in the Soviet Union. In 1948 a court at Nuremberg sentenced him to 20 years. The term was cut to 10, and he was released in October 1952. He later worked in advertising."] },
+{ id: "galland", name: "Adolf Galland", sort: "Galland, Adolf", born: "1912-03-19", bornAt: "Westerholt, Germany", died: "1996-02-09", diedAt: "Oberwinter, Germany",
+  flags: ["nazi", "wehrmacht"],
+  role: "German fighter pilot and commander", names: ["Adolf Galland", "Galland"], wiki: "Adolf_Galland",
+  bio: ["Galland led a fighter group in the Battle of Britain, and from 22 August 1940 the whole of fighter wing JG 26. In November 1941 Göring put him in charge of the German fighter force. He lost the post in January 1945 after repeated quarrels with the air force's leaders, and ended the war flying jets.", "He is credited with 104 victories in the air. After the war he advised the Argentine air force, and became friends with former RAF opponents. In 1974 he was one of the umpires when the invasion of Britain was played as a war game at Sandhurst."] }
 ]);

@@ -215,5 +215,17 @@ WWH.log([
     stories: ["birth-of-the-nazi-party"],
     people: ["drexler", "harrer", "eckart", "feder", "mayr", "rohm", "epp", "sebottendorf", "eisner", "maurice"]
   }
+},
+{
+  at: "2026-12-26T17:51-06:00", title: "Operation Sea Lion",
+  note: "Germany's plan to invade Britain in 1940, with the people who planned it and prepared to meet it.",
+  added: {
+    events: ["sea-lion"],
+    stories: ["operation-sea-lion-account"],
+    people: ["alan-brooke", "franz-six", "galland"]
+  },
+  changed: {
+    events: ["battle-of-britain"]
+  }
 }
 ]);
