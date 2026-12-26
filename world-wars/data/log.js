@@ -199,5 +199,12 @@ WWH.log([
   changed: {
     stories: ["why-1914", "versailles-to-hitler", "road-to-pearl-harbor", "siege-of-leningrad-account"]
   }
+},
+{
+  at: "2026-12-26T17:46-06:00", title: "Photos on the remaining backstories",
+  note: "Every backstory now has a black and white public domain photo beside its title.",
+  changed: {
+    stories: ["invasion-of-poland-account", "the-holocaust", "making-of-nuremberg", "shirer-third-reich", "gilbert-second-world-war"]
+  }
 }
 ]);

@@ -250,6 +250,9 @@ WWH.stories([
 {
   id: "invasion-of-poland-account", title: "The invasion of Poland: a detailed account", era: "ww2",
   intro: "Two dictators destroyed Poland in five weeks. Its allies declared war for it but did not save it, and the terror that followed was planned as part of the conquest.",
+  photo: { src: "warsaw-1939.jpg", alt: "German soldiers march in ranks through a street in Warsaw",
+    caption: "German troops parade through Warsaw after the city surrendered, 1939.",
+    credit: "US National Archives, 559369", url: "https://commons.wikimedia.org/wiki/File:German_troops_parade_through_Warsaw,_Poland,_09-1939_-_NARA_-_559369.jpg" },
   body: [
     "Before dawn on 1 September 1939 German aircraft bombed the sleeping town of Wieluń, and a German battleship opened fire on a small Polish garrison at Danzig. Two days later Britain and France were at war with Germany. On 17 September the Soviet Union attacked Poland from the other side.",
     "By 6 October organized fighting was over. Poland never signed a surrender as a state. Its government went abroad, and its soldiers fought on beside the Allies.",
@@ -452,6 +455,9 @@ WWH.stories([
 {
   id: "the-holocaust", title: "How persecution became genocide", era: "ww2",
   intro: "The murder of six million Jews was reached by stages, and thousands of people had to take part in each one.",
+  photo: { src: "warsaw-ghetto-1943.jpg", alt: "A frightened boy with his hands raised stands among women and children as German soldiers point guns at them",
+    caption: "Jews forced out of hiding during the Warsaw ghetto uprising, spring 1943. The SS took this photograph for its own report.",
+    credit: "From the Stroop Report, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg" },
   body: [
     "The Holocaust was the state-sponsored murder of six million European Jews by Nazi Germany and its allies and collaborators. The Nazis also murdered millions of others, including Roma, people with disabilities, Polish civilians and Soviet prisoners of war.",
     { h: "Exclusion, 1933 to 1938" },
@@ -475,6 +481,9 @@ WWH.stories([
 {
   id: "making-of-nuremberg", title: "The Nuremberg trials: a detailed account", era: "trials",
   intro: "How the victors of 1945 chose a courtroom over a firing squad, what they proved there, and what happened to each of the accused.",
+  photo: { src: "nuremberg-dock.jpg", alt: "The accused sit in two rows in the dock, with military police standing behind them",
+    caption: "The accused in the dock at Nuremberg, 1945 or 1946.",
+    credit: "Ray D'Addario, US National Archives, 540127", url: "https://commons.wikimedia.org/wiki/File:Nuremberg_Trials._Looking_down_on_defendants_dock,_circa_1945-1946._-_NARA_-_540127.jpg" },
   body: [
     "On 20 November 1945, in a repaired courthouse in a ruined German city, 21 men sat down in the dock. They had run the foreign policy, armies, police, economy and propaganda of Nazi Germany. Over the next ten months they were tried for planning a war, for the way it was fought, and for the murder of civilians on a scale that had no legal name when it began.",
     "Hitler, Himmler and Goebbels were not there. All three had killed themselves in the last weeks of the war or just after it.",
@@ -604,6 +613,9 @@ WWH.stories([
 {
   id: "shirer-third-reich", title: "The Rise and Fall of the Third Reich: what the press said", era: "trials",
   intro: "In 1960 a former radio correspondent published a history of Nazi Germany that sold more than a million copies. Newspapers praised it, many historians did not, and West Germany's chancellor attacked it.",
+  photo: { src: "shirer-1940.jpg", alt: "William Shirer sits outdoors at a typewriter beside another reporter",
+    caption: "William Shirer, left, reports on the French surrender at Compiègne, 22 June 1940. William Kerker of NBC is beside him.",
+    credit: "Attributed to a German army photographer named Jäger", url: "https://commons.wikimedia.org/wiki/File:William_Shirer_at_Compi%C3%A8gne_France_1940_06_22.jpg" },
   body: [
     "William L. Shirer's The Rise and Fall of the Third Reich was published in New York on 17 October 1960. It ran to about 1,250 pages. For many readers it was, and still is, their way into the history of the war. This page follows what newspapers, magazines and historians said about it.",
     { h: "The reporter who was there" },
@@ -664,6 +676,9 @@ WWH.stories([
 {
   id: "gilbert-second-world-war", title: "Martin Gilbert's The Second World War: what the press said", era: "ww2",
   intro: "In 1989 Winston Churchill's biographer told the story of the war in date order, with its victims at the centre. Reviewers were moved by it. They disagreed about whether dates alone can explain a war.",
+  photo: { src: "coventry-1941.jpg", alt: "Winston Churchill walks with two men through the roofless ruins of Coventry Cathedral",
+    caption: "Winston Churchill in the ruins of Coventry Cathedral, 28 September 1941. Gilbert was his official biographer.",
+    credit: "William George Horton, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:Winston_Churchill_at_Coventry_Cathedral_cph.3a18421.jpg" },
   body: [
     "Martin Gilbert's one-volume history of the war came out in Britain in August 1989, fifty years after the war began. The British edition was called simply Second World War. The American edition, published that November, was The Second World War: A Complete History. Both ran to 846 pages.",
     { h: "A chronicler's book" },

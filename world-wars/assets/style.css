@@ -88,9 +88,9 @@ td:first-child{font-weight:600}
 .people small{display:block;color:var(--soft);font-size:15px;line-height:1.4}.people li{padding:8px 0}
 .life{margin:0 0 20px;font-family:"Libre Franklin",Arial,sans-serif;font-size:16px}.life div{display:flex;gap:12px;padding:3px 0}.life dt{font-weight:700;flex:0 0 48px}.life dd{margin:0}
 @media(max-width:620px){header.top nav{font-size:14px;gap:0 9px}}
-.letter.people li{grid-template-columns:104px minmax(0,1fr) 150px}.flags{display:flex;gap:6px;padding-top:3px}.flags img{height:24px;width:auto;max-width:48px;border:1px solid var(--soft);align-self:flex-start}
+.letter.people li{grid-template-columns:64px 104px minmax(0,1fr) 150px}.flags{display:flex;gap:6px;padding-top:3px}.flags img{height:24px;width:auto;max-width:48px;border:1px solid var(--soft);align-self:flex-start}
 .flagrow{list-style:none;display:flex;flex-wrap:wrap;gap:16px 24px;margin:0 0 22px;padding:0;font-size:14px;font-weight:600}.flagrow img{display:block;height:84px;width:auto;border:1px solid var(--soft);margin-bottom:6px}
-@media(max-width:620px){.letter.people li{grid-template-columns:86px minmax(0,1fr)}.letter.people li>:last-child{grid-column:2}.flags img{height:20px;max-width:40px}.flagrow img{height:72px}}
+@media(max-width:620px){.letter.people li{grid-template-columns:56px 48px minmax(0,1fr);gap:4px 12px}.letter.people li>:last-child{grid-column:3}.letter.people .flags{flex-wrap:wrap}.flags img{height:20px;max-width:40px}.flagrow img{height:72px}}
 .logday{margin-bottom:40px}.logrow{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}.logrow p{margin:0 0 8px}.logrow ul{margin:0 0 10px;padding-left:20px}.logrow li{padding:2px 0}
 .logrow .loghead,.logrow summary{font-size:14px;font-weight:600;color:var(--soft);margin:8px 0 4px}.logrow summary{cursor:pointer;padding:4px 0}.logrow details ul{columns:2;column-gap:32px}.logrow details li{break-inside:avoid}
 @media(max-width:620px){.logrow{grid-template-columns:minmax(0,1fr)}.logrow details ul{columns:1}}
@@ -99,3 +99,5 @@ figcaption{margin-top:10px;font-size:14px;line-height:1.45;font-weight:500}figca
 .withphoto{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 28px}.withphoto img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;filter:grayscale(1)}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero figure{max-width:560px}}
 @media(max-width:620px){.withphoto{grid-template-columns:104px minmax(0,1fr);gap:0 16px}}
+span.face img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:3px;filter:grayscale(1)}.hero.face{grid-template-columns:minmax(0,1fr) minmax(0,280px)}
+@media(max-width:860px){.hero.face{grid-template-columns:minmax(0,1fr)}.hero.face figure{max-width:260px}}
