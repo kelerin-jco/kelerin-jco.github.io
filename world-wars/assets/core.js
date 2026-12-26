@@ -31,6 +31,8 @@ const WWH = {
     "france": { name: "France", file: "france" },
     "free-france": { name: "Free France", file: "free-france" },
     "italy": { name: "Kingdom of Italy", file: "italy-kingdom" },
+    "rsi": { name: "Italian Social Republic, plain version", file: "italy-plain" },
+    "italian-republic": { name: "Italian Republic", file: "italy-plain" },
     "japan": { name: "Japan", file: "japan" },
     "japan-army": { name: "Imperial Japanese Army, war flag", file: "japan-army" },
     "poland": { name: "Poland", file: "poland" },

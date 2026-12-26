@@ -300,7 +300,29 @@ WWH.events([
   summary: "The Allies landed in Sicily on the night of 9 to 10 July. Mussolini was removed on 25 July, and Italy's surrender was announced on 8 September.",
   why: "Italy was the weakest Axis power, and its people were tired of war.",
   result: "Germany occupied most of Italy and rescued Mussolini to lead a puppet state. Italy declared war on Germany in October, and hard fighting went on until 1945.",
-  sources: ["wwii-italy"], check: "checked", related: ["el-alamein", "d-day"]
+  sources: ["wwii-italy"], check: "checked", related: ["el-alamein", "fall-of-mussolini", "gran-sasso-raid", "d-day"]
+},
+{
+  id: "fall-of-mussolini", date: "1943-07-24", end: "1943-07-25",
+  title: "The fall of Mussolini",
+  era: "ww2", place: "Rome", topics: ["Turning point", "Revolution and politics"],
+  summary: "The Grand Council of Fascism voted 19 to 8 for a motion against Mussolini. The next afternoon King Victor Emmanuel III dismissed him and had him arrested. Marshal Pietro Badoglio took over the government.",
+  why: "North Africa was lost, the Allies were in Sicily, and American bombers had struck Rome on 19 July. Dino Grandi and other Fascist leaders wanted the king to take back command. The king and the army command had plans of their own to remove Mussolini.",
+  result: "Almost twenty-one years of Fascist government ended in a day. Badoglio said that the war would continue while he sought terms with the Allies, and Germany moved troops into Italy.",
+  sources: ["wwii-italy", "ushmm-italy", "history-duce-falls", "wiki-25-luglio"], check: "checked",
+  uncertain: "How much the king knew of Grandi's plan, and how many council members understood what they were voting for, is still debated.",
+  related: ["march-on-rome", "italy-surrenders", "gran-sasso-raid", "verona-trial"]
+},
+{
+  id: "gran-sasso-raid", date: "1943-09-12",
+  title: "German paratroopers free Mussolini",
+  era: "ww2", place: "Gran Sasso, Italy", topics: ["Air war", "Revolution and politics"],
+  summary: "German gliders landed beside the mountain hotel where Mussolini was held and freed him within minutes. A small plane flew him out, and two days later he met Hitler.",
+  why: "Italy's armistice with the Allies had been announced four days earlier. Hitler wanted his ally back, and a Fascist government in the part of Italy that Germany held.",
+  result: "Mussolini became head of the Italian Social Republic, a German puppet state in the north and centre of Italy. Nazi propaganda made Otto Skorzeny famous for the raid.",
+  sources: ["wwii-italy", "arsof-eiche", "wfn-oak", "wiki-gran-sasso", "wiki-rsi"], check: "checked",
+  uncertain: "Who deserves the credit is disputed. A U.S. Army history gives the leading part to Skorzeny. Other accounts say that Major Harald Mors planned the raid and that paratroopers, not the SS, did most of the work.",
+  related: ["fall-of-mussolini", "italy-surrenders", "verona-trial", "mussolini-killed"]
 },
 {
   id: "moscow-declaration", date: "1943-10", end: "1943-11-01",
@@ -319,6 +341,17 @@ WWH.events([
   why: "Stalin had long demanded a second front to take pressure off the Red Army.",
   result: "Stalin promised to join the war against Japan later on.",
   sources: ["state-conferences"], check: "checked", uncertain: "It ran from late November into 1 December. The exact dates still need a source.", related: ["casablanca", "d-day", "yalta"]
+},
+{
+  id: "verona-trial", date: "1944-01-08", end: "1944-01-11",
+  title: "The Verona trial",
+  era: "ww2", place: "Verona, Italy", topics: ["Revolution and politics"],
+  summary: "Mussolini's new state tried the 19 Fascist leaders who had voted against him. Five were shot on 11 January, including his son-in-law Galeazzo Ciano and Marshal Emilio De Bono.",
+  why: "Mussolini's German backers and the hard-line Fascists around him wanted the men of July 1943 punished as traitors.",
+  result: "Of the six men in custody only Tullio Cianetti, who had withdrawn his vote, was spared. The other 13 were tried in their absence. Ciano's diaries reached Switzerland and were later published.",
+  sources: ["wiki-verona", "wiki-ciano", "wiki-rsi"], check: "partly",
+  uncertain: "The dates and sentences were compared with Wikipedia only. Its pages disagree on Cianetti's sentence: one says 30 years, another life.",
+  related: ["fall-of-mussolini", "gran-sasso-raid", "mussolini-killed"]
 },
 {
   id: "hungary-deportations", date: "1944-05-15", end: "1944-07-09",
@@ -457,7 +490,18 @@ WWH.events([
   summary: "The Red Army surrounded Berlin and fought its way in. Hitler killed himself in his bunker on 30 April, and the city surrendered on 2 May.",
   why: "Stalin wanted to reach Berlin before the Western Allies. American and Soviet troops had met at Torgau on 25 April.",
   result: "Goebbels and Himmler also killed themselves, so the most senior Nazi left to stand trial was Hermann Göring.",
-  sources: ["ushmm-eastern", "ushmm-dates", "ushmm-imt"], check: "checked", related: ["bulge", "ve-day", "nuremberg-opens"]
+  sources: ["ushmm-eastern", "ushmm-dates", "ushmm-imt"], check: "checked", related: ["bulge", "mussolini-killed", "ve-day", "nuremberg-opens"]
+},
+{
+  id: "mussolini-killed", date: "1945-04-27", end: "1945-04-29",
+  title: "The capture and death of Mussolini",
+  era: "ww2", place: "Lake Como and Milan", topics: ["Turning point", "Resistance"],
+  summary: "Italian partisans caught Mussolini near Dongo on 27 April as he fled in a German convoy. They shot him and Clara Petacci the next day. On 29 April the bodies were hung up in a square in Milan.",
+  why: "The Allies had broken through in northern Italy, and the partisans had called a general rising on 25 April. Resistance leaders chose to kill Mussolini rather than let the Allies take him.",
+  result: "The Italian Social Republic collapsed. German forces in Italy signed a surrender on 29 April, and it took effect on 2 May.",
+  sources: ["history-duce-final", "ushmm-italy", "ilpost-mussolini", "wiki-mussolini-death"], check: "checked",
+  uncertain: "Walter Audisio said that he fired the shots, and most accounts accept this. Other names have been put forward since. There was no trial, and why Petacci was killed is not settled.",
+  related: ["gran-sasso-raid", "verona-trial", "berlin", "ve-day"]
 },
 {
   id: "ve-day", date: "1945-05-07", end: "1945-05-08",

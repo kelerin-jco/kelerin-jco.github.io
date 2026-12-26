@@ -291,5 +291,19 @@ WWH.sources({
   "wiki-sealion": { title: "Operation Sea Lion", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Operation_Sea_Lion" },
   "wiki-sealion-game": { title: "Operation Sea Lion (wargame)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Operation_Sea_Lion_(wargame)" },
   "wiki-antiinvasion": { title: "British anti-invasion preparations of the Second World War", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/British_anti-invasion_preparations_of_the_Second_World_War" },
-  "wiki-six": { title: "Franz Six", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Franz_Six" }
+  "wiki-six": { title: "Franz Six", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Franz_Six" },
+  "ushmm-italy": { title: "Italy", publisher: "Holocaust Encyclopedia, USHMM", url: "https://encyclopedia.ushmm.org/content/en/article/italy" },
+  "arsof-eiche": { title: "Operation Eiche: The Rescue of Benito Mussolini", publisher: "Veritas, U.S. Army Special Operations Command, 2015", url: "https://arsof-history.org/articles/v11n1_eiche_page_1_v1.html" },
+  "wfn-oak": { title: "Operation Oak: Rescuing Il Duce", publisher: "Bernd Horn, Warfare History Network", url: "https://warfarehistorynetwork.com/article/operation-oak-rescuing-il-duce/" },
+  "history-duce-final": { title: "Mussolini's final hours", publisher: "Christopher Klein, History.com", url: "https://www.history.com/news/mussolinis-final-hours" },
+  "history-duce-falls": { title: "Mussolini falls from power", publisher: "History.com", url: "https://www.history.com/this-day-in-history/mussolini-falls-from-power" },
+  "ilpost-mussolini": { title: "La morte di Mussolini e Claretta Petacci (in Italian)", publisher: "Mario Macchioni, Il Post, 2020", url: "https://www.ilpost.it/2020/04/28/morte-di-mussolini-claretta-petacci/" },
+  "ilpost-rome": { title: "Il bombardamento di Roma (in Italian)", publisher: "Il Post, 2013", url: "https://www.ilpost.it/2013/07/19/bombardamento-roma-1943/" },
+  "wiki-25-luglio": { title: "Fall of the Fascist regime in Italy", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Fall_of_the_Fascist_regime_in_Italy" },
+  "wiki-gran-sasso": { title: "Gran Sasso raid", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Gran_Sasso_raid" },
+  "wiki-rsi": { title: "Italian Social Republic", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Italian_Social_Republic" },
+  "wiki-verona": { title: "Verona trial", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Verona_trial" },
+  "wiki-ciano": { title: "Galeazzo Ciano", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Galeazzo_Ciano" },
+  "wiki-holocaust-italy": { title: "The Holocaust in Italy", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Holocaust_in_Italy" },
+  "wiki-mussolini-death": { title: "Death of Benito Mussolini", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Death_of_Mussolini" }
 });

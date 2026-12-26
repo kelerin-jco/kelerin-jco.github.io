@@ -87,7 +87,7 @@ WWH.events([
   summary: "Thousands of Fascist Blackshirts converged on Rome. King Victor Emmanuel III declined to use the army against them and asked Benito Mussolini to form a government.",
   why: "Italy was troubled by strikes, unemployment, fear of communism and anger at its small gains from the war.",
   result: "Mussolini built the first Fascist dictatorship in Europe, which Hitler admired and tried to copy a year later.",
-  sources: ["ushmm-march"], check: "open", related: ["italy-enters-ww1", "beer-hall-putsch", "ethiopia"]
+  sources: ["ushmm-march"], check: "open", related: ["italy-enters-ww1", "beer-hall-putsch", "ethiopia", "fall-of-mussolini"]
 },
 {
   id: "ruhr-hyperinflation", date: "1923-01", end: "1923-11",

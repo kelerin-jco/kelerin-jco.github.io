@@ -231,5 +231,17 @@ WWH.log([
 {
   at: "2026-12-26T17:53-06:00", title: "Producer credit",
   note: "Conceived and produced by Joseph O'Malley: added to the home page, the About page and the foot of every page."
+},
+{
+  at: "2026-12-26T17:55-06:00", title: "The downfall of Mussolini",
+  note: "A detailed account from 1943 to 1945, with four events and 11 biographies.",
+  added: {
+    events: ["fall-of-mussolini", "gran-sasso-raid", "verona-trial", "mussolini-killed"],
+    stories: ["mussolini-downfall-account"],
+    people: ["grandi", "badoglio", "ciano", "de-bono", "student", "mors", "skorzeny", "petacci", "schuster", "audisio", "longo"]
+  },
+  changed: {
+    people: ["mussolini", "victor-emmanuel"]
+  }
 }
 ]);
