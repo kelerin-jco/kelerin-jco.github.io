@@ -45,7 +45,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T16:39-06:00";
+const REVISED = "2026-12-26T16:42-06:00";
 const revised = (() => {
   const d = new Date(REVISED), part = o => d.toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
   return `${part({ day: "numeric" })} ${part({ month: "long" })} ${part({ year: "numeric" })}, ${part({ hour: "numeric", minute: "2-digit", timeZoneName: "short" })}`;
@@ -104,6 +104,12 @@ if (page === "events") {
   $("#list").innerHTML = Object.entries(g).map(([k, a]) => `<section class="letter" id="l-${k}"><h2>${k}</h2><ul>${a.map(e => `<li>${evLink(e)}<span class="ui meta">${range(e)}</span></li>`).join("")}</ul></section>`).join("");
 }
 
+/* Reading guide to Martin Gilbert's book, from data/gilbert.js. */
+const gilbert = e => {
+  const g = WWH.gilbert, r = g?.events[e.id]; if (!r) return "";
+  return `<section><h2>In Martin Gilbert's history</h2><ul class="src">${g.chapters.slice(r[0] - 1, r[1]).map((t, i) => `<li>Chapter ${r[0] + i}<small>${esc(t)}</small></li>`).join("")}</ul><p class="meta" style="margin-top:12px">Chapters of <a href="backstory.html?id=gilbert-second-world-war">The Second World War</a> on these dates, matched from its <a href="${g.contents}" rel="noopener">contents list</a>. A reading guide, not a source check.</p></section>`;
+};
+
 if (page === "event") {
   const e = byId[q.get("id")];
   if (!e) missing("event"); else {
@@ -116,7 +122,7 @@ if (page === "event") {
       ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(e.uncertain)}</p></section>` : ""}
       ${(e.related || []).length ? `<section><h2>Connected events</h2>${evList(e.related)}</section>` : ""}</div>
       <aside><section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
-      ${inSt.length ? `<section><h2>In the backstories</h2><ul class="src">${inSt.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}
+      ${gilbert(e)}${inSt.length ? `<section><h2>In the backstories</h2><ul class="src">${inSt.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}
       <section><h2>Topics</h2><p>${(e.topics || []).map(t => `<a href="timeline.html?topic=${encodeURIComponent(t)}">${esc(t)}</a>`).join(", ")}</p></section></aside></div>
       <div class="pn ui">${a ? `<a href="${evUrl(a)}">Before: ${esc(a.title)}</a>` : "<span></span>"}${b ? `<a href="${evUrl(b)}">Next: ${esc(b.title)}</a>` : ""}</div></div></div>`;
   }

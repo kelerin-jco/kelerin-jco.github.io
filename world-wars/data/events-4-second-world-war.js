@@ -7,7 +7,8 @@ WWH.events([
   summary: "Nearly 1.5 million German soldiers attacked Poland from the north, west and south. General Walther von Brauchitsch commanded the army, with Fedor von Bock leading in the north and Gerd von Rundstedt in the south. Britain and France declared war on Germany on 3 September. The Soviet Union invaded from the east on 17 September, Warsaw surrendered on 28 September, and the last large Polish force gave up on 6 October.",
   why: "Hitler wanted land in the east for German settlement. He did not expect Britain and France to fight for Poland.",
   result: "The Second World War in Europe had begun. Poles and Jews faced murder and terror from the first weeks of occupation.",
-  sources: ["ushmm-poland", "imt-poland", "ushmm-dates", "ushmm-ww2"], check: "checked", related: ["nazi-soviet-pact", "soviet-invasion-poland", "warsaw-ghetto"]
+  more: ["The historian Martin Gilbert puts the cost of the campaign at more than 60,000 Polish soldiers killed and up to 25,000 civilians dead from three weeks of bombardment, mainly in Warsaw. He gives German losses as 14,000 men."],
+  sources: ["ushmm-poland", "imt-poland", "ushmm-dates", "ushmm-ww2", "gilbert-preview"], check: "checked", uncertain: "Sources date Warsaw's surrender to 27 or 28 September. Gilbert gives 2 p.m. on 27 September. Figures for the dead also differ between sources.", related: ["nazi-soviet-pact", "soviet-invasion-poland", "warsaw-ghetto"]
 },
 {
   id: "soviet-invasion-poland", date: "1939-09-17",
@@ -16,7 +17,8 @@ WWH.events([
   summary: "While Polish forces were fighting the Germans, the Red Army crossed the eastern border. Germany and the Soviet Union then divided the country.",
   why: "Stalin was collecting the territory promised in the secret protocol of the Nazi-Soviet Pact.",
   result: "Poland disappeared from the map. Hundreds of thousands of its people were deported east.",
-  sources: ["ushmm-pact", "ushmm-ww2", "ipn-soviet", "avalon-protocol2", "wiki-sovrep"], check: "checked",
+  more: ["The historian Martin Gilbert writes that 217,000 Polish soldiers were in Soviet hands by 1 October."],
+  sources: ["ushmm-pact", "ushmm-ww2", "ipn-soviet", "avalon-protocol2", "wiki-sovrep", "gilbert-preview"], check: "checked",
   uncertain: "Soviet police files point to roughly 350,000 people deported. Older estimates run from 800,000 to 1.5 million.",
   related: ["nazi-soviet-pact", "katyn"]
 },

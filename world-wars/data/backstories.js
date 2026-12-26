@@ -489,6 +489,8 @@ WWH.stories([
     { h: "How it is seen now" },
     "Gilbert died in February 2015. The Irish Times remembered him as a chronicler who built his story from documents and left readers to judge for themselves. That November the historian Richard J. Evans praised his \"huge appetite for facts\" and called The Holocaust his masterpiece.",
     "The war history is still in print and has been translated into at least eight languages. A revised American edition came out in 2004.",
+    { h: "How this site uses the book" },
+    "Event pages from September 1939 on carry a guide to the chapters of this book that cover the same dates. The guide is built from the book's contents list. Only the opening, on Poland in September and October 1939, could be read for this site, so only the two events on Poland cite the book as a source.",
     { h: "Reading it beside Shirer" },
     "Gilbert and William L. Shirer make a useful pair. Shirer has a thesis about why Germany followed Hitler, and critics attacked the thesis. Gilbert mostly leaves the thesis out, and critics attacked the gap. Shirer stays with Germany and its leaders. Gilbert covers every front, and gives much of his space to ordinary people."
   ],

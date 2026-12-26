@@ -9,6 +9,7 @@ A static website: plain HTML, CSS and JavaScript, with nothing to build. Open `i
 | `data/events-1-road-to-war.js` to `data/events-5-nuremberg.js` | The events, one file for each period |
 | `data/backstories.js` | The longer articles |
 | `data/people.js` | The biographies. The first mention of a person on a page links to theirs |
+| `data/gilbert.js` | Which chapters of Martin Gilbert's The Second World War cover each event |
 | `data/sources.js` | Sources that several events share |
 | `assets/` | The design and the code that draws the pages |
 
