@@ -161,5 +161,12 @@ WWH.sources({
   "wiki-bydgoszcz": { title: "Bloody Sunday (1939)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Bloody_Sunday_(1939)" },
   "wiki-plcas": { title: "World War II casualties of Poland", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/World_War_II_casualties_of_Poland" },
   "wiki-sovrep": { title: "Soviet repressions of Polish citizens", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Soviet_repressions_of_Polish_citizens" },
-  "wiki-exile": { title: "Polish government-in-exile", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Polish_government-in-exile" }
+  "wiki-exile": { title: "Polish government-in-exile", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Polish_government-in-exile" },
+  "army-plan": { title: "The German Campaign in Poland (1939), part two: plans and forces", publisher: "Department of the Army, on HyperWar", url: "https://ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-II.html" },
+  "army-ops": { title: "The German Campaign in Poland (1939), part three: operations", publisher: "Department of the Army, on HyperWar", url: "https://ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-III.html" },
+  "bjmh-tresckow": { title: "Henning von Tresckow in Poland in 1939", publisher: "Matthew Olex-Szczytowski, British Journal for Military History, 2022", url: "https://bjmh.gold.ac.uk/index.php/bjmh/article/download/1605/1719/1971" },
+  "jvl-blaskowitz": { title: "Johannes Blaskowitz", publisher: "Jewish Virtual Library", url: "https://www.jewishvirtuallibrary.org/johannes-blaskowitz" },
+  "wiki-brauchitsch": { title: "Walther von Brauchitsch", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Walther_von_Brauchitsch" },
+  "wiki-bock": { title: "Fedor von Bock", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Fedor_von_Bock" },
+  "wiki-rundstedt": { title: "Gerd von Rundstedt", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Gerd_von_Rundstedt" }
 });

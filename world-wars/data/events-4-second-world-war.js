@@ -4,7 +4,7 @@ WWH.events([
   id: "invasion-of-poland", date: "1939-09-01", end: "1939-10-06",
   title: "Germany invades Poland",
   era: "ww2", place: "Poland", topics: ["Battle", "Turning point"],
-  summary: "Nearly 1.5 million German soldiers attacked Poland from the north, west and south. Britain and France declared war on Germany on 3 September. The Soviet Union invaded from the east on 17 September, Warsaw surrendered on 28 September, and the last large Polish force gave up on 6 October.",
+  summary: "Nearly 1.5 million German soldiers attacked Poland from the north, west and south. General Walther von Brauchitsch commanded the army, with Fedor von Bock leading in the north and Gerd von Rundstedt in the south. Britain and France declared war on Germany on 3 September. The Soviet Union invaded from the east on 17 September, Warsaw surrendered on 28 September, and the last large Polish force gave up on 6 October.",
   why: "Hitler wanted land in the east for German settlement. He did not expect Britain and France to fight for Poland.",
   result: "The Second World War in Europe had begun. Poles and Jews faced murder and terror from the first weeks of occupation.",
   sources: ["ushmm-poland", "imt-poland", "ushmm-dates", "ushmm-ww2"], check: "checked", related: ["nazi-soviet-pact", "soviet-invasion-poland", "warsaw-ghetto"]
