@@ -18,6 +18,7 @@ const byId = Object.fromEntries(WWH.ev.map(e => [e.id, e]));
 const era = id => WWH.eras.find(x => x.id === id) || { name: id, years: "" };
 const q = new URLSearchParams(location.search);
 const evUrl = e => "event.html?id=" + encodeURIComponent(e.id), stUrl = s => "backstory.html?id=" + encodeURIComponent(s.id);
+const peUrl = p => "person.html?id=" + encodeURIComponent(p.id);
 const evLink = e => `<a href="${evUrl(e)}">${esc(e.title)}</a>`;
 const evList = ids => { const l = (ids || []).map(i => byId[i]).filter(Boolean); return l.length ? `<ul class="evl">${l.map(e => `<li><span class="date">${range(e)}</span><span>${evLink(e)}</span></li>`).join("")}</ul>` : ""; };
 const srcList = a => `<ul class="src">${(a || []).map(s => typeof s === "string" ? WWH.src[s] || { title: s } : s).map(s => {
@@ -26,11 +27,31 @@ const check = e => WWH.checks[e.check] ? e.check : "open";
 const tag = e => `<span class="ui tag ${check(e) === "checked" ? "" : "no"}">${WWH.checks[check(e)]}</span>`;
 const missing = what => { main.innerHTML = `<div class="band"><div class="wrap"><h1>That ${what} was not found</h1><p>It may have been renamed. Try the <a href="timeline.html">timeline</a> or the <a href="events.html">index of events</a>.</p></div></div>`; };
 
-const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["about.html", "About", "about"]];
-// The date shown under the menu on every page. Change it whenever the site is updated.
-const REVISED = "2026-12-26";
-$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><p class="revised ui">Revised Date: <time datetime="${REVISED}">${new Date(REVISED + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time></p></div>`;
-$("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events and ${WWH.st.length} backstories so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p></div>`;
+/* People. The first mention of a person on a page links to their biography. */
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const byName = Object.fromEntries(WWH.pe.flatMap(p => p.names.map(n => [n, p])));
+const nameRe = new RegExp("(?<![\\p{L}\\p{N}-])(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:Line|Offensive|Plan|Telegram)\\b)", "gu");
+const linked = new Set();
+/* Escapes text and links names. "again" links a name even if the page has linked it before, for tables. */
+const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
+  const p = i % 2 && byName[x];
+  if (!p || (linked.has(p.id) && !again)) return esc(x);
+  linked.add(p.id); return `<a href="${peUrl(p)}">${esc(x)}</a>`;
+}).join("");
+const mentions = (p, texts) => texts.some(t => [...String(t ?? "").matchAll(nameRe)].some(m => byName[m[0]] === p));
+const evTexts = e => [e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).map(x => x.h || x)];
+const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x => typeof x === "string" ? x : x.h || x.list || (x.table || []).flat())];
+
+const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["about.html", "About", "about"]];
+// The date and time shown under the menu on every page. Change it whenever the site is updated.
+// -06:00 is US Central time in winter; use -05:00 in summer.
+const REVISED = "2026-12-26T16:05-06:00";
+const revised = (() => {
+  const d = new Date(REVISED), part = o => d.toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
+  return `${part({ day: "numeric" })} ${part({ month: "long" })} ${part({ year: "numeric" })}, ${part({ hour: "numeric", minute: "2-digit", timeZoneName: "short" })}`;
+})();
+$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><p class="revised ui">Revised Date: <time datetime="${REVISED}">${revised}</time></p></div>`;
+$("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories and ${WWH.pe.length} biographies so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p></div>`;
 
 if (page === "home") {
   const lo = 1870, hi = Math.max(1949, ...WWH.ev.map(e => parts(e.date)[0])), n = {};
@@ -87,12 +108,12 @@ if (page === "event") {
   const e = byId[q.get("id")];
   if (!e) missing("event"); else {
     document.title = e.title + " | World War History Index";
-    const i = WWH.ev.indexOf(e), a = WWH.ev[i - 1], b = WWH.ev[i + 1], sec = (t, x) => x ? `<section><h2>${t}</h2><p>${esc(x)}</p></section>` : "";
+    const i = WWH.ev.indexOf(e), a = WWH.ev[i - 1], b = WWH.ev[i + 1], sec = (t, x) => x ? `<section><h2>${t}</h2><p>${rich(x)}</p></section>` : "";
     const inSt = WWH.st.filter(s => s.body.some(x => x.events?.includes(e.id)));
     main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="timeline.html?era=${esc(e.era)}">${esc(era(e.era).name)}</a></p><h1>${esc(e.title)}</h1><p class="ui lead"><b>${range(e)}</b>${e.place ? ", " + esc(e.place) : ""}</p></div></div>
     <div class="band"><div class="wrap"><div class="art"><div>
-      <p class="lead">${esc(e.summary)}</p>${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(p => p.h ? `<h2 style="margin-top:28px">${esc(p.h)}</h2>` : `<p>${esc(p)}</p>`).join("")}
-      ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${esc(e.uncertain)}</p></section>` : ""}
+      <p class="lead">${rich(e.summary)}</p>${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(p => p.h ? `<h2 style="margin-top:28px">${esc(p.h)}</h2>` : `<p>${rich(p)}</p>`).join("")}
+      ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(e.uncertain)}</p></section>` : ""}
       ${(e.related || []).length ? `<section><h2>Connected events</h2>${evList(e.related)}</section>` : ""}</div>
       <aside><section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
       ${inSt.length ? `<section><h2>In the backstories</h2><ul class="src">${inSt.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}
@@ -109,9 +130,35 @@ if (page === "story") {
     document.title = s.title + " | World War History Index";
     const hs = s.body.filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="backstories.html">Backstories</a></p><h1>${esc(s.title)}</h1><p class="lead">${esc(s.intro)}</p></div></div>
-    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${s.body.map(x => typeof x === "string" ? `<p>${esc(x)}</p>` : x.h ? `<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "").join("")}
-    ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${esc(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${esc(s.note)}</p></section>` : ""}</div><aside><h2>Sources</h2>${srcList(s.sources)}</aside></div></div>`;
+    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${s.body.map(x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.h ? `<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "").join("")}
+    ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${rich(s.note)}</p></section>` : ""}</div><aside><h2>Sources</h2>${srcList(s.sources)}</aside></div></div>`;
     if (/^#s\d+$/.test(location.hash)) $(location.hash)?.scrollIntoView();
+  }
+}
+
+if (page === "people") {
+  const plain = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, ""), g = {};
+  [...WWH.pe].sort((a, b) => a.sort.localeCompare(b.sort, "en")).forEach(p => (g[plain(p.sort)[0].toUpperCase()] ??= []).push(p));
+  $("#az").innerHTML = Object.keys(g).map(k => `<a class="ui" href="#l-${k}">${k}</a>`).join("");
+  $("#list").innerHTML = Object.entries(g).map(([k, a]) => `<section class="letter people" id="l-${k}"><h2>${k}</h2><ul>${a.map(p => `<li><span><a href="${peUrl(p)}">${esc(p.sort)}</a><small>${esc(p.role)}</small></span><span class="ui meta">${p.died ? `${parts(p.born)[0]} to ${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`).join("")}</ul></section>`).join("");
+}
+
+if (page === "person") {
+  const p = WWH.pe.find(x => x.id === q.get("id"));
+  if (!p) missing("biography"); else {
+    document.title = p.name + " | World War History Index";
+    linked.add(p.id);
+    const evs = WWH.ev.filter(e => mentions(p, evTexts(e))), sts = WWH.st.filter(s => mentions(p, stTexts(s)));
+    const wiki = { title: p.name, publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/" + encodeURI(p.wiki) };
+    const life = (d, at) => esc(fmt(d) + (at ? ", " + at : ""));
+    main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="biographies.html">Biographies</a></p><h1>${esc(p.name)}</h1><p class="lead">${esc(p.role)}</p></div></div>
+    <div class="band"><div class="wrap art"><div>
+      <dl class="life"><div><dt>Born</dt><dd>${life(p.born, p.bornAt)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${life(p.died, p.diedAt)}</dd></div>` : ""}</dl>
+      ${p.bio.map(x => `<p>${rich(x)}</p>`).join("")}
+      ${p.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(p.uncertain)}</p></section>` : ""}
+      ${evs.length ? `<section><h2 style="margin-top:28px">Events that mention this person</h2>${evList(evs.map(e => e.id))}</section>` : ""}</div>
+      <aside>${sts.length ? `<section><h2>In the backstories</h2><ul class="src">${sts.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}
+      <section><h2>Sources</h2>${srcList([...(WWH.src[(p.sources || []).find(k => WWH.src[k]?.url === wiki.url)] ? [] : [wiki]), ...(p.sources || [])])}</section></aside></div></div>`;
   }
 }
 

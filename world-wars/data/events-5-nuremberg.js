@@ -34,7 +34,7 @@ WWH.events([
   summary: "The International Military Tribunal for the Far East tried 28 Japanese leaders. Seven were sentenced to death, 16 to life in prison and two to shorter terms. Two died during the trial and one was found unfit.",
   why: "The Allies wanted Japan's leaders held to the same standard as Germany's.",
   result: "Former prime minister Hideki Tojo was hanged in December 1948. Emperor Hirohito was never charged, a choice that is still debated.",
-  sources: ["army-tokyo", "usc-nanjing"], check: "partly", uncertain: "The sentences match the linked page. The opening day, Tojo's execution date and the decision about Hirohito still need a source.", related: ["japan-surrenders", "nanjing", "nuremberg-verdicts"]
+  sources: ["army-tokyo", "usc-nanjing", "wiki-tojo"], check: "partly", uncertain: "The sentences match the linked page. The opening day and the decision about Hirohito still need a source.", related: ["japan-surrenders", "nanjing", "nuremberg-verdicts"]
 },
 {
   id: "nuremberg-verdicts", date: "1946-10-01",

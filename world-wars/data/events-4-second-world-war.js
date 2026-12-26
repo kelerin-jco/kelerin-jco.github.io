@@ -191,8 +191,8 @@ WWH.events([
   era: "ww2", place: "Philippines", topics: ["Battle", "Genocide and war crimes"],
   summary: "American and Filipino forces surrendered after three months. Japan forced the prisoners, about 66,000 Filipinos and 12,000 Americans, to march some 65 miles with little food or water. Those who fell behind were killed.",
   why: "The defenders were starving and cut off. Their captors were unprepared for so many prisoners and treated surrender as shameful.",
-  result: "Thousands died on the march and in the camps. The Japanese commander, Masaharu Homma, was executed after the war.",
-  sources: ["usaf-bataan", "wwii-bataan"], check: "partly", uncertain: "Prisoner numbers range from 60,000 to 80,000. The death toll and Homma's execution still need a source.", related: ["pearl-harbor", "leyte"]
+  result: "Thousands died on the march and in the camps. The Japanese commander, Masaharu Homma, was executed in April 1946.",
+  sources: ["usaf-bataan", "wwii-bataan", "wiki-homma"], check: "partly", uncertain: "Prisoner numbers range from 60,000 to 80,000. The death toll still needs a firm source.", related: ["pearl-harbor", "leyte"]
 },
 {
   id: "midway", date: "1942-06-04", end: "1942-06-07",

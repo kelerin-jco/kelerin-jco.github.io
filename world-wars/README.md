@@ -8,6 +8,7 @@ A static website: plain HTML, CSS and JavaScript, with nothing to build. Open `i
 | --- | --- |
 | `data/events-1-road-to-war.js` to `data/events-5-nuremberg.js` | The events, one file for each period |
 | `data/backstories.js` | The longer articles |
+| `data/people.js` | The biographies. The first mention of a person on a page links to theirs |
 | `data/sources.js` | Sources that several events share |
 | `assets/` | The design and the code that draws the pages |
 
@@ -45,4 +46,8 @@ Copy an entry in `data/backstories.js`. The comment at the top explains the part
 
 ## Revised date
 
-Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app.js`. Change it each time you update the site, and raise the `app.js?v=` number in every HTML page.
+Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app.js`. It holds the date, the time and the offset from UTC, and is shown in US Central time. Change it each time you update the site, and raise the `app.js?v=` number in every HTML page.
+
+## Add a biography
+
+Copy an entry in `data/people.js`. The comment at the top of that file explains each field. `names` lists the ways the events and backstories refer to the person; those become links by themselves. Leave out a surname that could mean someone else.

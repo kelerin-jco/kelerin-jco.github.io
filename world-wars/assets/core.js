@@ -1,9 +1,10 @@
-/* Loads first. Data files call WWH.sources, WWH.events and WWH.stories. */
+/* Loads first. Data files call WWH.sources, WWH.events, WWH.stories and WWH.people. */
 const WWH = {
-  src: {}, ev: [], st: [],
+  src: {}, ev: [], st: [], pe: [],
   sources(o) { Object.assign(this.src, o); },
   events(a) { this.ev.push(...a); },
   stories(a) { this.st.push(...a); },
+  people(a) { this.pe.push(...a); },
   eras: [
     { id: "road", name: "The road to war", years: "1870 to 1914", text: "Rival alliances, a naval race and trouble in the Balkans." },
     { id: "ww1", name: "The First World War", years: "1914 to 1918", text: "From Sarajevo to the Armistice, and the empires it destroyed." },
