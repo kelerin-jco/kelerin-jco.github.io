@@ -478,7 +478,7 @@ WWH.stories([
       ["New York Times", "Herbert Mitgang", "\"A magisterial work.\""],
       ["New York Times Book Review", "Gordon A. Craig", "It \"brings the losses and the horrors of the war home to us more urgently than a more accented account might do\"."],
       ["Newsweek", "Not named", "A \"flowing narrative\", \"spiced with anecdotal details\" from diaries, memoirs and official documents."],
-      ["British Sunday press", "John Keegan", "\"There is indeed a relentless force about chronology when it is used as a tool.\""],
+      ["Sunday Telegraph", "John Keegan", "\"There is indeed a relentless force about chronology when it is used as a tool.\""],
       ["British Sunday press", "Max Hastings", "It leaves \"an overpowering sense of the absolute evil of Nazism\"."]
     ] },
     "Keegan had a rival book out. His own The Second World War was published in September 1989, a month after Gilbert's, and the London Review of Books covered the two together.",
@@ -488,14 +488,14 @@ WWH.stories([
     "The complaint came back ten years later. In 1999 Alex Danchev reviewed a different Gilbert book, the second volume of A History of the Twentieth Century, for Times Higher Education. He called it \"not so much a history as an almanac\" and its author \"enslaved by events\".",
     { h: "How it is seen now" },
     "Gilbert died in February 2015. The Irish Times remembered him as a chronicler who built his story from documents and left readers to judge for themselves. That November the historian Richard J. Evans praised his \"huge appetite for facts\" and called The Holocaust his masterpiece.",
-    "The war history is still in print and has been translated into at least eight languages. A revised American edition came out in 2004.",
+    "The war history is still in print and has been translated into at least eight languages. There is also a revised American edition, which this site cites by page.",
     { h: "How this site uses the book" },
     "Event pages from September 1939 on carry a guide to the chapters of this book that cover the same dates. The guide is built from the book's contents list. Only the opening, on Poland in September and October 1939, and page 85, on June 1940, have been read for this site. Five events cite those pages as a source: the German and Soviet invasions of Poland, the invasion of Denmark and Norway, the fall of France and the Battle of Britain.",
     { h: "Reading it beside Shirer" },
     "Gilbert and William L. Shirer make a useful pair. Shirer has a thesis about why Germany followed Hitler, and critics attacked the thesis. Gilbert mostly leaves the thesis out, and critics attacked the gap. Shirer stays with Germany and its leaders. Gilbert covers every front, and gives much of his space to ordinary people."
   ],
   sources: ["lrb-gilbert", "kirkus-gilbert", "pw-gilbert", "powells-gilbert", "openroad-gilbert", "gilbert-site", "gilbert-2004", "the-gilbert", "yv-gilbert", "irish-gilbert", "evans-gilbert"],
-  uncertain: "Sources disagree about where two reviews appeared. Gilbert's website gives Keegan's to the Sunday Times and Max Hastings's to the Sunday Telegraph. American booksellers give Keegan's to the Sunday Telegraph.",
+  uncertain: "Sources disagree about where Keegan's review appeared. The cover of the revised American edition and American booksellers say the Sunday Telegraph. Gilbert's website says the Sunday Times, and gives the Sunday Telegraph as the source of Max Hastings's review.",
   note: "The New York Times, Newsweek, Keegan and Hastings reviews were not read in full. Their words are extracts chosen by publishers, booksellers and Gilbert's own website, so they show only praise, and their dates are not given. The comparison with Shirer is this site's own."
 }
 ]);
