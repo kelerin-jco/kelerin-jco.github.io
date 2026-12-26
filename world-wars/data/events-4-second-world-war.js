@@ -1,13 +1,13 @@
 /* SECOND WORLD WAR, September 1939 to September 1945. How to add an event: see README.md. */
 WWH.events([
 {
-  id: "invasion-of-poland", date: "1939-09-01",
+  id: "invasion-of-poland", date: "1939-09-01", end: "1939-10-06",
   title: "Germany invades Poland",
   era: "ww2", place: "Poland", topics: ["Battle", "Turning point"],
-  summary: "German forces attacked Poland from three sides. Britain and France declared war on Germany on 3 September. Warsaw surrendered at the end of the month.",
+  summary: "Nearly 1.5 million German soldiers attacked Poland from the north, west and south. Britain and France declared war on Germany on 3 September. The Soviet Union invaded from the east on 17 September, Warsaw surrendered on 28 September, and the last large Polish force gave up on 6 October.",
   why: "Hitler wanted land in the east for German settlement. He did not expect Britain and France to fight for Poland.",
   result: "The Second World War in Europe had begun. Poles and Jews faced murder and terror from the first weeks of occupation.",
-  sources: ["ushmm-dates", "ushmm-ww2"], check: "checked", related: ["nazi-soviet-pact", "soviet-invasion-poland", "warsaw-ghetto"]
+  sources: ["ushmm-poland", "imt-poland", "ushmm-dates", "ushmm-ww2"], check: "checked", related: ["nazi-soviet-pact", "soviet-invasion-poland", "warsaw-ghetto"]
 },
 {
   id: "soviet-invasion-poland", date: "1939-09-17",
@@ -16,8 +16,8 @@ WWH.events([
   summary: "While Polish forces were fighting the Germans, the Red Army crossed the eastern border. Germany and the Soviet Union then divided the country.",
   why: "Stalin was collecting the territory promised in the secret protocol of the Nazi-Soviet Pact.",
   result: "Poland disappeared from the map. Hundreds of thousands of its people were deported east.",
-  sources: ["ushmm-pact", "ushmm-ww2"], check: "partly",
-  uncertain: "The dates and partition match the linked pages. The number deported still needs a source.",
+  sources: ["ushmm-pact", "ushmm-ww2", "ipn-soviet", "avalon-protocol2", "wiki-sovrep"], check: "checked",
+  uncertain: "Soviet police files point to roughly 350,000 people deported. Older estimates run from 800,000 to 1.5 million.",
   related: ["nazi-soviet-pact", "katyn"]
 },
 {
@@ -37,8 +37,8 @@ WWH.events([
   summary: "The Soviet secret police, the NKVD, murdered thousands of Polish officers and other prisoners and buried them in mass graves. German troops found the graves in the Katyn Forest in 1943.",
   why: "Stalin wanted to remove the people most likely to lead a free Poland.",
   result: "Moscow blamed Germany for decades. Soviet prosecutors even raised Katyn at Nuremberg, but the judgment did not mention it. The Soviet Union admitted responsibility in 1990.",
-  sources: ["na-katyn", "msu-katyn", "imt-warcrimes"], check: "partly",
-  uncertain: "The usual total is about 22,000 victims at several sites. That figure and the 1990 admission still need sources.",
+  sources: ["cia-katyn", "na-katyn", "msu-katyn", "imt-warcrimes"], check: "checked",
+  uncertain: "The order that Stalin approved on 5 March 1940 covered 21,857 people, killed at several sites. Some researchers think the total was higher.",
   related: ["soviet-invasion-poland", "nuremberg-opens"]
 },
 {
