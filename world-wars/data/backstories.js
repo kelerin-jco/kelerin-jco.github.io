@@ -175,6 +175,92 @@ WWH.stories([
   sources: ["ushmm-poland", "ushmm-danzig", "imt-poland", "jvl-poland", "naujocks", "avalon-guarantee", "avalon-memo", "avalon-ukpol", "avalon-protocol", "avalon-protocol2", "ukgov-enigma", "enrs-wielun", "ph-westerplatte", "dhm-bzura", "dhm-occupation", "ipn-soviet", "ipn-1939", "cia-katyn", "ushmm-poles", "hn-cavalry", "hnn-cavalry", "army-plan", "army-ops", "bjmh-tresckow", "jvl-blaskowitz", "wiki-brauchitsch", "wiki-bock", "wiki-rundstedt", "wiki-poland", "wiki-sovinv", "wiki-bzura", "wiki-siege", "wiki-starzynski", "wiki-kock", "wiki-saar", "wiki-crimes", "wiki-bydgoszcz", "wiki-plcas", "wiki-sovrep", "wiki-exile"]
 },
 {
+  id: "siege-of-leningrad-account", title: "The siege of Leningrad: a detailed account", era: "ww2",
+  intro: "For 872 days a city of more than two million people was cut off, shelled and starved on purpose. It did not surrender.",
+  body: [
+    "Leningrad is the city now called St. Petersburg. It was the capital of the tsars, and it was renamed after Lenin in 1924. In 1991 it took back its old name. From 8 September 1941 to 27 January 1944 it was under siege. People often call this the 900 days. The exact count is 872.",
+    "It was one of the deadliest sieges in history. Most of the civilians who died were not killed by bombs or shells. They starved.",
+    { h: "Why Leningrad?" },
+    "Leningrad was one of the three main goals of the German invasion that began on 22 June 1941. It made about a tenth of the Soviet Union's industrial goods, and its factories built tanks and guns. The Baltic Fleet was based nearby at Kronstadt. It was also the birthplace of the Bolshevik revolution, which Hitler wanted to wipe out.",
+    "Army Group North, about 500,000 men under Field Marshal Wilhelm Ritter von Leeb, drove through the Baltic states towards it. Civilians were sent out to dig trenches and anti-tank ditches. Marshal Kliment Voroshilov commanded the defence, and Andrei Zhdanov ran the city's Communist Party.",
+    { events: ["barbarossa", "winter-war"] },
+    { h: "The ring closes" },
+    { table: [
+      ["Date", "What happened"],
+      ["End of August 1941", "The Germans took the rail junction at Mga and cut the last railway to the rest of the country."],
+      ["4 September", "German guns began to shell the city."],
+      ["8 September", "The Germans took Shlisselburg on Lake Ladoga and closed the last road. Bombers set fire to food and oil stores the same day."],
+      ["September", "Georgy Zhukov replaced Voroshilov. The front held at the edge of the city, and Hitler moved most of his tanks away to attack Moscow."],
+      ["8 November", "The Germans took Tikhvin, the railway town that fed the lake route."],
+      ["December", "The Red Army won Tikhvin back, and the supply line survived."]
+    ] },
+    "About 2.5 million civilians were inside. More than 600,000 had left before the ring closed, but the authorities had been slow to send people away and had not stored enough food.",
+    { h: "A decision to starve the city" },
+    "Hitler had decided not to fight for Leningrad street by street. He meant to surround it, shell and bomb it, and let hunger do the rest. German leaders did not want to feed its people.",
+    "On 7 October 1941 General Alfred Jodl signed an order that Hitler would not accept the surrender of Leningrad or Moscow, even if it was offered. At Nuremberg he said that the army feared the cities would be mined, as Kyiv had been. No surrender was ever offered.",
+    "German commanders also feared that starving people would try to come out through their lines. Artillery was ordered to fire on them far from the front, so that the infantry would be spared from shooting civilians. A postwar court found that Leeb knew of this order and approved it.",
+    { h: "Finland's part" },
+    "Finland had lost land north of Leningrad to the Soviet Union in the Winter War. In 1941 it joined the German attack to win that land back. Its army stopped near the old border, north of the city, and at the River Svir to the east of Lake Ladoga. Its commander, Marshal Carl Gustaf Mannerheim, refused German requests to push on.",
+    "That refusal helped the city to survive. But the Finnish army also closed the northern side of the ring. Many Finnish historians have said that Finland did not really take part in the siege. Others, including two Finnish military historians, say that its troops were an essential part of it.",
+    { h: "125 grams of bread" },
+    "Bread was rationed according to a person's work, and the ration was cut again and again. Other food on the ration cards often could not be had.",
+    { table: [
+      ["Daily bread ration", "Manual workers", "Children", "Other dependants"],
+      ["2 September 1941", "600 grams", "300 grams", "300 grams"],
+      ["12 September 1941", "500 grams", "300 grams", "250 grams"],
+      ["20 November to 25 December 1941", "250 grams", "125 grams", "125 grams"]
+    ] },
+    "The smallest ration weighed about as much as three or four thin slices of bread, and part of it was sawdust and other fillers. People ate wallpaper paste and their pets. They burned furniture and books to keep warm. Most homes had no electricity, heating or running water, and in January the temperature fell to about 40 degrees below zero.",
+    "In the worst months of that winter as many as 100,000 people died. Families pulled their dead to the cemeteries on sledges, and many bodies lay in the streets until spring.",
+    "Hunger also led to crime. People were robbed and murdered for ration cards. Police records released decades later show that about 2,000 people were arrested for cannibalism. The secret police went on hunting for political enemies too. In the first 15 months of the war 5,360 people in the city were executed.",
+    { h: "Tanya Savicheva's diary" },
+    "Tanya Savicheva was 11 when the siege began. In a small notebook she wrote down the date on which each member of her family died: her sister Zhenya, her grandmother, her brother Leka, two uncles, and on 13 May 1942 her mother. The last pages say: \"The Savichevs are dead. Everyone is dead. Only Tanya is left.\"",
+    "She was taken out of the city that August but never recovered, and she died of tuberculosis on 1 July 1944. She did not know that a sister and a brother were still alive. Her sister Nina found the notebook after the war.",
+    { h: "The Road of Life" },
+    "Lake Ladoga, to the east, was the one gap in the ring. Barges crossed it under air attack in the autumn of 1941. When the lake froze, an army of drivers made a road over the ice. The first supplies went by horse and sledge, and the first column of 60 trucks crossed on 22 November. Trucks fell through the ice or were bombed, and about 1,000 were lost.",
+    { list: [
+      "Between 22 January and 15 April 1942 about 554,000 civilians were driven out over the ice.",
+      "In that first winter the road carried about 356,000 tons of supplies, most of it food.",
+      "From June 1942 a fuel pipeline ran along the bed of the lake. Electric cables followed.",
+      "The road opened again the next winter, until a railway could take over."
+    ] },
+    "Those who stayed cleared the streets of rubble and bodies in the spring of 1942 and planted vegetables in the parks. By the end of that year deaths and evacuation had cut the population to about 637,000.",
+    { h: "Science and music" },
+    "At the city's plant institute, scientists guarded one of the world's largest collections of seeds. About nine of them starved to death rather than eat it. Its founder, Nikolai Vavilov, had been arrested in 1940 and died in a Soviet prison in January 1943.",
+    "The composer Dmitri Shostakovich served in a fire brigade and wrote most of his Seventh Symphony in the city before he was evacuated. On 9 August 1942 it was played in Leningrad itself. Only about 15 members of the radio orchestra could still play, so the conductor, Karl Eliasberg, filled the seats with army musicians. Three players died during the rehearsals.",
+    "Soviet guns shelled the German batteries first to keep them quiet. Loudspeakers carried the concert through the city and towards the German lines.",
+    { h: "Breaking the ring" },
+    { table: [
+      ["Date", "Soviet attack", "Result"],
+      ["January to June 1942", "General Kirill Meretskov's forces attacked along the River Volkhov.", "The attack failed. The 2nd Shock Army was surrounded and destroyed. Its commander, Andrey Vlasov, was captured and later worked for the Germans."],
+      ["August to October 1942", "A second attack, near Sinyavino.", "It failed, but it spoiled a German plan under Erich von Manstein to take the city."],
+      ["12 to 18 January 1943", "Operation Iskra, or \"Spark\". Leonid Govorov attacked from the city and Meretskov from outside.", "The two forces met and opened a narrow corridor south of the lake. The first train arrived on 7 February."],
+      ["14 to 27 January 1944", "A great offensive with about 1.25 million men.", "The Germans were driven back from the city, and the siege was over."]
+    ] },
+    "On the evening of 27 January 1944 guns fired a salute over Leningrad.",
+    { h: "The cost" },
+    { table: [
+      ["Who", "Number", "Where the figure comes from"],
+      ["Civilians who died of hunger", "632,253", "Soviet report read at Nuremberg in 1946"],
+      ["Civilians, all causes", "About 800,000 to 1 million", "Later historians"],
+      ["Civilians killed by bombs and shells", "16,747, with 33,782 wounded", "The same Soviet report"],
+      ["Soviet soldiers dead or captured", "About 620,000", "One historian's estimate, for the fronts around the city"],
+      ["Civilians evacuated", "Between 1 and 1.7 million", "Estimates differ on the dates they cover"]
+    ] },
+    { h: "Was it a crime?" },
+    "Soviet prosecutors described the siege at the main Nuremberg trial in February 1946. The director of the Hermitage museum, Joseph Orbeli, gave evidence about the shelling of its buildings.",
+    "Leeb and his successor, Georg von Küchler, were tried in the later High Command case. The American judges ruled that starving a besieged place was legal under the laws of war as they stood. \"We might wish the law were otherwise,\" they wrote, \"but we must administer it as we find it.\" Both men were convicted of other crimes. Leeb was freed for time served, and Küchler was sentenced to 20 years.",
+    "Starving civilians as a method of war was banned in 1977, in new protocols to the Geneva Conventions. In October 2022 a St. Petersburg court called the siege a genocide. Some historians agree with that word, and others do not use it.",
+    { events: ["nuremberg-opens", "subsequent-trials"] },
+    { h: "How it was remembered" },
+    "The city's fame did not protect its leaders. In the Leningrad Affair of 1949 to 1951 many of them were dismissed and some were shot. The museum of the siege was closed, and it did not reopen until 1989. For decades official accounts spoke of heroism and said little about the worst of the hunger.",
+    "Piskaryovskoye cemetery, where about 420,000 civilians and 50,000 soldiers lie in mass graves, opened as a memorial in 1960. Words by the poet Olga Berggolts are cut into its wall: \"No one is forgotten, nothing is forgotten.\" The city still marks 27 January every year.",
+    { events: ["leningrad", "moscow-1941", "stalingrad", "kursk"] }
+  ],
+  uncertain: "The number of dead will never be known exactly. Records broke down in the first winter, and refugees in the city were often not counted. Estimates of civilian deaths run from about 600,000 to more than a million, and a Russian court used the figure 1,093,842 in 2022. Sources differ by a few days on when Mga fell and on when Zhukov took command. Historians also disagree about how much the burned food stores mattered, since they may have held only a small part of what the city needed. Some accounts say that Tanya's diary was shown at the Nuremberg trials, but this is probably not true. The figures for the ice road, the concert and the cemetery rest mainly on Wikipedia.",
+  sources: ["bidlack-leningrad", "ehne-leningrad", "we-leningrad", "history-leningrad", "imt-leningrad", "imt-orbeli", "imt-jodl-leningrad", "hct-leningrad", "wiki-starvation", "yle-leningrad", "npr-leningrad", "kean-seeds", "novaya-leningrad", "wiki-leningrad", "wiki-leningrad-effect", "wiki-road-of-life", "wiki-leningrad-premiere", "wiki-savicheva", "wiki-piskaryovskoye"]
+},
+{
   id: "the-holocaust", title: "How persecution became genocide", era: "ww2",
   intro: "The murder of six million Jews was reached by stages, and thousands of people had to take part in each one.",
   body: [

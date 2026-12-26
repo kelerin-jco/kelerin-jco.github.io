@@ -125,11 +125,19 @@ WWH.events([
 {
   id: "leningrad", date: "1941-09-08", end: "1944-01-27",
   title: "The siege of Leningrad",
-  era: "ww2", place: "Eastern Front", topics: ["Battle", "Genocide and war crimes"],
-  summary: "German and Finnish forces cut off Leningrad for almost 900 days. About one million civilians died, most of them from hunger.",
-  why: "Hitler chose to starve the city rather than storm it.",
-  result: "The city never fell. Supplies crossed frozen Lake Ladoga on the \"Road of Life\".",
-  sources: ["we-leningrad", "wwii-eastern"], check: "checked", uncertain: "Estimates of civilian deaths range from about 600,000 to more than a million.", related: ["barbarossa"]
+  era: "ww2", place: "Leningrad, now St. Petersburg", topics: ["Battle", "Genocide and war crimes"],
+  summary: "German forces, with the Finnish army to the north, cut off Leningrad for 872 days, often called the 900 days. Between about 600,000 and a million civilians died, most of them from hunger in the first winter.",
+  why: "Leningrad was a major arms centre, the home of the Baltic Fleet and the birthplace of the Bolshevik revolution. In September 1941 Hitler chose to surround and starve it rather than storm it, and ordered that no surrender be accepted.",
+  result: "The city never fell. A Soviet attack opened a narrow land corridor in January 1943, and another drove the Germans away on 27 January 1944.",
+  more: [
+    { h: "The hungry winter" },
+    "The last railway link was cut at the end of August 1941 and the last road on 8 September. From 20 November to 25 December most civilians received 125 grams of bread a day, stretched with sawdust and other fillers. In the worst months as many as 100,000 people died.",
+    { h: "The Road of Life" },
+    "The only way in or out was across Lake Ladoga, by boat in summer and by truck over the ice in winter. The ice road carried food in and more than half a million people out between January and April 1942."
+  ],
+  sources: ["bidlack-leningrad", "ehne-leningrad", "we-leningrad", "history-leningrad", "imt-jodl-leningrad", "wiki-road-of-life", "wiki-leningrad"], check: "checked",
+  uncertain: "Soviet prosecutors at Nuremberg reported 632,253 deaths from hunger. Many historians now put civilian deaths at 800,000 to a million. How far Finland took part in the siege is also argued over.",
+  related: ["winter-war", "barbarossa", "moscow-1941", "stalingrad", "subsequent-trials"]
 },
 {
   id: "babyn-yar", date: "1941-09-29", end: "1941-09-30",
