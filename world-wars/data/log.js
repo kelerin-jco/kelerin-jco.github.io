@@ -206,5 +206,14 @@ WWH.log([
   changed: {
     stories: ["invasion-of-poland-account", "the-holocaust", "making-of-nuremberg", "shirer-third-reich", "gilbert-second-world-war"]
   }
+},
+{
+  at: "2026-12-26T17:46-06:00", title: "The birth of the Nazi Party",
+  note: "A detailed account, four events from 1919 to 1921, and biographies of the people involved.",
+  added: {
+    events: ["dap-founded", "hitler-joins-dap", "nazi-party-named", "hitler-party-leader"],
+    stories: ["birth-of-the-nazi-party"],
+    people: ["drexler", "harrer", "eckart", "feder", "mayr", "rohm", "epp", "sebottendorf", "eisner", "maurice"]
+  }
 }
 ]);

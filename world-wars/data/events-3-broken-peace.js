@@ -1,6 +1,17 @@
 /* THE BROKEN PEACE, 1919 to August 1939. How to add an event: see README.md. */
 WWH.events([
 {
+  id: "dap-founded", date: "1919-01-05",
+  title: "The German Workers' Party is founded in Munich",
+  era: "peace", place: "Munich, Germany", topics: ["Revolution and politics"],
+  summary: "Anton Drexler, a railway locksmith, and Karl Harrer, a journalist, started a tiny nationalist party with somewhere between 20 and 40 members. A year later it became the Nazi Party.",
+  why: "They wanted to win workers away from the socialist parties and over to nationalism and antisemitism. Harrer acted for the Thule Society, a secret far-right group.",
+  result: "It was one of many small far-right groups in Munich and hardly anyone noticed it. That changed after Hitler joined in September 1919.",
+  sources: ["lemo-dap", "hlb-nsdap", "lemo-drexler", "wiki-dap"], check: "checked",
+  uncertain: "Some accounts also count Dietrich Eckart and Gottfried Feder as founders. The German Historical Museum names only Drexler and Harrer.",
+  related: ["armistice", "hitler-joins-dap", "nazi-party-named"]
+},
+{
   id: "versailles", date: "1919-06-28",
   title: "Treaty of Versailles",
   era: "peace", place: "Paris", topics: ["Treaty", "Turning point"],
@@ -20,6 +31,28 @@ WWH.events([
   sources: ["ushmm-weimar", "ushmm-rise"], check: "checked", related: ["hitler-chancellor", "ruhr-hyperinflation"]
 },
 {
+  id: "hitler-joins-dap", date: "1919-09-12",
+  title: "Hitler attends his first German Workers' Party meeting",
+  era: "peace", place: "Sterneckerbräu, Munich", topics: ["Revolution and politics"],
+  summary: "Hitler, still in the army and working for its propaganda section, went to a meeting of the German Workers' Party in a Munich beer hall. He argued with another guest, impressed Anton Drexler, and joined within days.",
+  why: "Captain Karl Mayr's army section watched political groups in the city, and Hitler was one of his informants. He was also looking for a political home, because the army was about to let him go.",
+  result: "He soon became the party's main speaker. He left the army on 31 March 1920 and worked for the party full time.",
+  sources: ["lemo-dap", "lemo-hitler", "deuerlein-1959", "wiki-dap"], check: "checked",
+  uncertain: "His membership number was 555, but the count began at about 500 to make the party look bigger. He later claimed to have been member number 7. He was the seventh member of its committee.",
+  related: ["dap-founded", "versailles", "nazi-party-named"]
+},
+{
+  id: "nazi-party-named", date: "1920-02-24",
+  title: "The Nazi Party gets its name and its programme",
+  era: "peace", place: "Hofbräuhaus, Munich", topics: ["Turning point", "Revolution and politics"],
+  summary: "About 2,000 people came to the German Workers' Party's first mass meeting. Hitler read out a 25-point programme, and the party became the National Socialist German Workers' Party, or NSDAP.",
+  why: "Hitler wanted a mass movement, not a discussion club. The new name was meant to appeal to both nationalists and workers.",
+  result: "The programme demanded the end of the Treaty of Versailles, more land for Germans, and a country in which no Jew could be a citizen. The party had about 3,000 members by 1921 and about 55,000 by November 1923.",
+  sources: ["hlb-nsdap", "lemo-dap", "ushmm-platform", "wissen-program"], check: "checked",
+  uncertain: "Most accounts say that the party was renamed at this meeting. The U.S. Holocaust Memorial Museum says that it happened shortly afterwards.",
+  related: ["dap-founded", "hitler-joins-dap", "versailles", "hitler-party-leader", "nuremberg-laws"]
+},
+{
   id: "league-of-nations", date: "1920-01-10",
   title: "The League of Nations begins",
   era: "peace", place: "Geneva", topics: ["Diplomacy"],
@@ -36,6 +69,16 @@ WWH.events([
   why: "Belgium and northern France had been devastated, and the Allies owed large war debts to the United States.",
   result: "Germany soon fell behind on payments. The sum was later cut, then in effect cancelled in 1932.",
   sources: ["state-dawes", "versailles-8"], check: "checked", related: ["versailles", "ruhr-hyperinflation", "dawes-plan"]
+},
+{
+  id: "hitler-party-leader", date: "1921-07-29",
+  title: "Hitler takes control of the Nazi Party",
+  era: "peace", place: "Munich, Germany", topics: ["Revolution and politics"],
+  summary: "A special party meeting made Hitler chairman with dictatorial powers. Anton Drexler, the founder, became honorary chairman and lost his influence.",
+  why: "Drexler and others had discussed joining forces with another group. Hitler resigned on 11 July and said that he would come back only as chairman with full power. The party could not afford to lose its best speaker.",
+  result: "The Nazi Party became a party with one leader whose word was final. Later that year its strong-arm squad took the name Sturmabteilung, the SA.",
+  sources: ["hlb-nsdap", "lemo-nsdap", "lemo-drexler", "wiki-nsdap"], check: "checked",
+  related: ["nazi-party-named", "beer-hall-putsch", "hitler-chancellor"]
 },
 {
   id: "march-on-rome", date: "1922-10-28", end: "1922-10-31",
