@@ -411,5 +411,53 @@ WWH.stories([
   sources: ["imt-judgment", "imt-sentences", "imt-charter", "imt-organizations", "imt-dissent", "imt-lawcharter", "imt-conspiracy", "imt-warcrimes", "imt-opening", "imt-vaillant", "jackson-report", "ushmm-imt", "ushmm-evidence", "ushmm-courtroom", "ushmm-trials", "ushmm-code", "ushmm-einsatz", "wwii-legacy", "wwii-nuremberg", "wwii-jackson", "nmb-choice", "nmb-judges", "nmb-verdicts", "harvard-imt", "pbs-judges", "msu-katyn", "wiki-spandau", "wiki-subsequent", "un-principles"],
   uncertain: "Sources differ on some details. Records put the end of the hearings at 31 August or 1 September 1946. The U.S. Holocaust Memorial Museum says the bodies were cremated at Dachau, while the Nuremberg trials museum says Munich. The Spandau dates and the list of the twelve trials' dates come from Wikipedia and should be confirmed elsewhere.",
   note: "These points come from general knowledge and have no citation yet: Göring's manner in court, historians' view of Speer's claims, how central the Holocaust was to the prosecution case, and the later courts for Rwanda and in The Hague."
+},
+{
+  id: "shirer-third-reich", title: "The Rise and Fall of the Third Reich: what the press said", era: "trials",
+  intro: "In 1960 a former radio correspondent published a history of Nazi Germany that sold more than a million copies. Newspapers praised it, many historians did not, and West Germany's chancellor attacked it.",
+  body: [
+    "William L. Shirer's The Rise and Fall of the Third Reich was published in New York on 17 October 1960. It ran to about 1,250 pages. For many readers it was, and still is, their way into the history of the war. This page follows what newspapers, magazines and historians said about it.",
+    { h: "The reporter who was there" },
+    "Shirer covered the Nazi Party rally at Nuremberg in 1934. In 1937 Edward R. Murrow recruited him for CBS. He was in Vienna when Germany annexed Austria in March 1938, and flew to London to broadcast the first uncensored account. He reported from wartime Berlin until December 1940, when he left after learning that the Gestapo was building a spying case against him. In 1945 he went back to cover the Nuremberg trials.",
+    "His job at CBS ended in 1947, and during the McCarthy years he was blacklisted. The Associated Press recalled that he later called his time out of work \"the best thing that happened to me\", because it let him finish the book. He drew on his own diaries, smuggled out of Germany, and on German records captured by the Allies.",
+    { events: ["anschluss", "invasion-of-poland", "fall-of-france", "nuremberg-opens"] },
+    { h: "What American and British reviewers said" },
+    { table: [
+      ["Where and when", "Reviewer", "Verdict"],
+      ["New York Times Book Review, 16 October 1960", "Hugh Trevor-Roper", "\"A splendid work of scholarship, objective in method, sound in judgment, inescapable in its conclusions.\""],
+      ["New York Times, 17 October 1960", "Orville Prescott", "\"One of the most important works of history of our time.\""],
+      ["Time, 17 October 1960", "Not named", "Shirer \"brings only modest writing gifts\", but the book \"seizes the reader's interest and holds it to the end\"."],
+      ["Detroit Jewish News, 21 October 1960", "Not named", "\"It is a fully-documented book.\" The reviewer thought his view of Hitler as a genius could be challenged."],
+      ["Kirkus Reviews, 1960", "Not named", "\"A book not only for reference, but for absorbed reading.\""],
+      ["Foreign Affairs, January 1961", "Not named", "\"A serious work of scholarship that reads well despite its length.\""],
+      ["International Affairs, April 1961", "Elizabeth Wiskemann", "\"Not sufficiently scholarly nor sufficiently well written to satisfy more academic demands\", though useful as a manual."]
+    ] },
+    "Trevor-Roper also praised it in London's Sunday Times on 6 November 1960. Alan Bullock, Hitler's biographer, gave a cooler view in the Guardian.",
+    { h: "A best-seller" },
+    "The first printing was 12,500 copies. More than a million were sold in the United States in the first year. The book was number one on the New York Times non-fiction list for 35 weeks of 1961, and it won that year's National Book Award. The Book of the Month Club took it to a very wide public, and Reader's Digest ran it in instalments.",
+    { h: "The case against it" },
+    "The fullest attack came from the historian Klaus Epstein in The Review of Politics in April 1961. He listed four main faults:",
+    { list: [
+      "It had a crude view of German history.",
+      "It was unbalanced. The Duke of Windsor affair got far too much space, while occupied Europe and the war economy got too little.",
+      "It did not explain how a modern totalitarian state works.",
+      "It ignored recent research, above all by German historians."
+    ] },
+    "The deepest quarrel was over one idea. Shirer wrote that Nazism was \"but a logical continuation of German history\". Epstein called this a rewarming of the wartime tale that German history is \"a one-way road leading from Luther to Hitler\". He later complained that the serious criticism appeared mostly in journals with few readers, while the mass media failed to question the book.",
+    { h: "Uproar in West Germany" },
+    "The German edition came out in the autumn of 1961. The historian Gavriel Rosenfeld, who studied the reaction, found the reviews almost all hostile. Critics called the book simplistic and years out of date, and some called Shirer a hater of Germans.",
+    "The headlines give the flavour. Der Spiegel ran \"Von Luther bis Hitler\" (From Luther to Hitler) on 4 October 1961. Die Zeit followed on 13 October with Paul Sethe's \"William Shirers halbe Wahrheiten\" (William Shirer's Half-Truths). Die Welt's headline on 3 November was \"Fragwürdiger 'Historiker'\" (Questionable \"Historian\").",
+    "Chancellor Konrad Adenauer called Shirer a \"German-hater\" and the book \"extremely harmful to German-American relations\". Late in 1961 his government sent American editors and reviewers a 24-page pamphlet of bad reviews. Shirer cancelled a tour of Germany after he was warned that he would probably be sued.",
+    "None of this stopped the book. It stayed on the German best-seller list for six months. On 12 November 1961 the New York Times headline was \"Sale of Shirer Book on Rise in Germany\". Golo Mann, who wrote the foreword to the German edition, praised its merits and hinted at serious reservations.",
+    { h: "On television" },
+    "ABC showed a three-part documentary based on the book on 6, 8 and 9 March 1968. Time told its readers that it used film clips, interviews with former Nazis and Shirer's own commentary.",
+    { h: "How it is seen now" },
+    "When Shirer died in December 1993, the German historian Hans Mommsen remembered him in the Süddeutsche Zeitung as a \"brilliant observer of German affairs\". In 2011 Time put the book on its list of the 100 best non-fiction books. In 2012 Ron Rosenbaum wrote in Smithsonian Magazine that it \"remains an awe-inspiring achievement\".",
+    "Professional historians have stayed cooler. Richard J. Evans called it a \"readable general history of Nazi Germany\" and said that there were good reasons for its success, but that Shirer worked outside the academic mainstream.",
+    "So how should you read it today? It is strongest as the work of an eyewitness who then read the captured files. Its claim that German history led straight to Hitler is the part that historians have most often rejected, and sixty years of research have been added since."
+  ],
+  sources: ["rosenfeld-1994", "rosenfeld-1999", "time-shirer-1960", "djn-shirer", "kirkus-shirer", "fa-shirer", "epstein-shirer", "epstein-apuz", "epstein-apuz-1963", "ifz-shirer", "ap-shirer", "ushmm-shirer", "time-shirer-1968", "time-shirer-2011", "smithsonian-shirer", "srg-shirer", "wiki-shirer-book", "wiki-nyt-1961"],
+  uncertain: "Richard J. Evans wrote that professional historians \"universally panned\" the book. The praise from Trevor-Roper, and from Gordon Craig and Geoffrey Barraclough, shows that this goes too far. Accounts also differ on whether Shirer resigned from CBS in 1947 or was forced out.",
+  note: "The original New York Times, Sunday Times, Guardian, International Affairs and West German articles were not read for this page. Their words, dates and headlines come from Rosenfeld's studies, the Munich institute's note and Wikipedia. Adenauer's words are Rosenfeld's English version. The first printing, the Reader's Digest instalments and the 35 weeks at number one rest on Wikipedia only."
 }
 ]);
