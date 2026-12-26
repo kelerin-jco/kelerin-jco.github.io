@@ -45,7 +45,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T16:16-06:00";
+const REVISED = "2026-12-26T16:18-06:00";
 const revised = (() => {
   const d = new Date(REVISED), part = o => d.toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
   return `${part({ day: "numeric" })} ${part({ month: "long" })} ${part({ year: "numeric" })}, ${part({ hour: "numeric", minute: "2-digit", timeZoneName: "short" })}`;
@@ -136,11 +136,14 @@ if (page === "story") {
   }
 }
 
+const flagsOf = p => (p.flags || []).map(k => WWH.flags[k]).filter(Boolean);
+const flagImg = (f, alt) => `<img src="assets/flags/${f.file}.svg" alt="${esc(alt)}" title="${esc(f.name)}">`;
+
 if (page === "people") {
   const plain = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, ""), g = {};
   [...WWH.pe].sort((a, b) => a.sort.localeCompare(b.sort, "en")).forEach(p => (g[plain(p.sort)[0].toUpperCase()] ??= []).push(p));
   $("#az").innerHTML = Object.keys(g).map(k => `<a class="ui" href="#l-${k}">${k}</a>`).join("");
-  $("#list").innerHTML = Object.entries(g).map(([k, a]) => `<section class="letter people" id="l-${k}"><h2>${k}</h2><ul>${a.map(p => `<li><span><a href="${peUrl(p)}">${esc(p.sort)}</a><small>${esc(p.role)}</small></span><span class="ui meta">${p.died ? `${parts(p.born)[0]} to ${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`).join("")}</ul></section>`).join("");
+  $("#list").innerHTML = Object.entries(g).map(([k, a]) => `<section class="letter people" id="l-${k}"><h2>${k}</h2><ul>${a.map(p => `<li><span class="flags">${flagsOf(p).map(f => flagImg(f, "Flag: " + f.name)).join("")}</span><span><a href="${peUrl(p)}">${esc(p.sort)}</a><small>${esc(p.role)}</small></span><span class="ui meta">${p.died ? `${parts(p.born)[0]} to ${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`).join("")}</ul></section>`).join("");
 }
 
 if (page === "person") {
@@ -154,6 +157,7 @@ if (page === "person") {
     main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="biographies.html">Biographies</a></p><h1>${esc(p.name)}</h1><p class="lead">${esc(p.role)}</p></div></div>
     <div class="band"><div class="wrap art"><div>
       <dl class="life"><div><dt>Born</dt><dd>${life(p.born, p.bornAt)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${life(p.died, p.diedAt)}</dd></div>` : ""}</dl>
+      ${flagsOf(p).length ? `<ul class="flagrow ui">${flagsOf(p).map(f => `<li>${flagImg(f, "")}<span>${esc(f.name)}</span></li>`).join("")}</ul>` : ""}${p.flagNote ? `<p class="meta">${esc(p.flagNote)}</p>` : ""}
       ${p.bio.map(x => `<p>${rich(x)}</p>`).join("")}
       ${p.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(p.uncertain)}</p></section>` : ""}
       ${evs.length ? `<section><h2 style="margin-top:28px">Events that mention this person</h2>${evList(evs.map(e => e.id))}</section>` : ""}</div>

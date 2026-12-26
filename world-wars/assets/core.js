@@ -13,5 +13,32 @@ const WWH = {
     { id: "trials", name: "The reckoning", years: "1945 to 1949", text: "Nuremberg, Tokyo and a new kind of law." }
   ],
   topics: ["Turning point", "Battle", "Diplomacy", "Treaty", "Naval", "Air war", "Civilian bombing", "Empire", "Revolution and politics", "Economy", "Technology", "Intelligence", "Resistance", "Home front and society", "Holocaust", "Genocide and war crimes", "War crimes trials"],
+  /* Period flags for the biographies. Each file is in assets/flags/. The drawings are simplified. */
+  flags: {
+    "german-empire": { name: "German Empire", file: "german-empire" },
+    "weimar": { name: "Germany, Weimar Republic", file: "black-red-gold" },
+    "nazi": { name: "Nazi Germany", file: "nazi-germany" },
+    "wehrmacht": { name: "Wehrmacht, war flag", file: "wehrmacht" },
+    "west-germany": { name: "West Germany", file: "black-red-gold" },
+    "habsburg": { name: "Austria-Hungary, imperial colours", file: "habsburg" },
+    "serb": { name: "Serb tricolour", file: "serb" },
+    "russia": { name: "Russian Empire", file: "russia" },
+    "ussr": { name: "Soviet Union", file: "ussr" },
+    "uk": { name: "United Kingdom", file: "uk" },
+    "us": { name: "United States, 48 stars", file: "us-48" },
+    "france": { name: "France", file: "france" },
+    "free-france": { name: "Free France", file: "free-france" },
+    "italy": { name: "Kingdom of Italy", file: "italy-kingdom" },
+    "japan": { name: "Japan", file: "japan" },
+    "japan-army": { name: "Imperial Japanese Army, war flag", file: "japan-army" },
+    "poland": { name: "Poland", file: "poland" },
+    "hungary": { name: "Kingdom of Hungary, plain version", file: "hungary" },
+    "finland": { name: "Finland", file: "finland" },
+    "netherlands": { name: "Netherlands", file: "netherlands" },
+    "sweden": { name: "Sweden", file: "sweden" },
+    "spain-republic": { name: "Spanish Republic", file: "spain-republic" },
+    "spain-nationalist": { name: "Nationalist Spain, plain version", file: "spain-nationalist" },
+    "australia": { name: "Australia", file: "australia" }
+  },
   checks: { checked: "Checked against sources", partly: "Partly checked", open: "Not yet checked" }
 };

@@ -51,3 +51,5 @@ Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app
 ## Add a biography
 
 Copy an entry in `data/people.js`. The comment at the top of that file explains each field. `names` lists the ways the events and backstories refer to the person; those become links by themselves. Leave out a surname that could mean someone else.
+
+`flags` lists the flags to show, from the list in `assets/core.js`. Use the country or armed forces the person belonged to at the time. To add a flag, put an SVG in `assets/flags/` and a line in that list.

@@ -88,3 +88,6 @@ td:first-child{font-weight:600}
 .people small{display:block;color:var(--soft);font-size:15px;line-height:1.4}.people li{padding:8px 0}
 .life{margin:0 0 20px;font-family:"Libre Franklin",Arial,sans-serif;font-size:16px}.life div{display:flex;gap:12px;padding:3px 0}.life dt{font-weight:700;flex:0 0 48px}.life dd{margin:0}
 @media(max-width:620px){header.top nav{font-size:14px;gap:0 9px}}
+.letter.people li{grid-template-columns:104px minmax(0,1fr) 150px}.flags{display:flex;gap:6px;padding-top:3px}.flags img{height:24px;width:auto;max-width:48px;border:1px solid var(--soft);align-self:flex-start}
+.flagrow{list-style:none;display:flex;flex-wrap:wrap;gap:16px 24px;margin:0 0 22px;padding:0;font-size:14px;font-weight:600}.flagrow img{display:block;height:84px;width:auto;border:1px solid var(--soft);margin-bottom:6px}
+@media(max-width:620px){.letter.people li{grid-template-columns:86px minmax(0,1fr)}.letter.people li>:last-child{grid-column:2}.flags img{height:20px;max-width:40px}.flagrow img{height:72px}}
