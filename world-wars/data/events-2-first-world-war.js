@@ -356,9 +356,10 @@ WWH.events([
   result: "The raiders did not reach the first trench. The division lost 19 men killed and 22 wounded. Four days later French and American troops raided the German trenches in their turn.",
   gallery: [{ src: "maryland-117th-mortar-1918.jpg", alt: "In a sandbagged pit, a soldier in a steel helmet lowers a large finned bomb onto the short barrel of a trench mortar while another soldier stands behind him",
     caption: "Men of Maryland's 117th Trench Mortar Battery load a French 58 mm trench mortar at Badonviller, France, March 1918.",
-    credit: "US Army Signal Corps", url: "https://www.slideshare.net/guimera/first-world-war-centenary-ww-i-in-photos-1", rights: "Public domain in the United States, as a work of the US Army" }],
+    credit: "US Army Signal Corps", url: "https://www.slideshare.net/guimera/first-world-war-centenary-ww-i-in-photos-1", rights: "Public domain in the United States, as a work of the US Army" },
+    { src: "chamois-farm-1918.jpg", alt: "A smashed trench with splintered timbers runs across churned ground towards bare trees and a wooded hill", caption: "No Man's Land at Chamois Farm, Badonviller, on 7 March 1918, just after the raid.", credit: "US Army Signal Corps, National Archives", url: "https://catalog.archives.gov/id/55176216", rights: "Unrestricted use, as a work of the US Army" }],
   sources: ["tompkins-rainbow", "valor-fanning", "stars-stripes-1918", "military-times-117th"], check: "partly",
-  uncertain: "Captions of the photo give 4 March. The division's story and the citation for Harry W. Fanning's Distinguished Service Cross both give 5 March. The German side has not been checked, and the reason given for the raid is the usual one for this kind of attack, not taken from a German source.",
+  uncertain: "Captions of the army's photos give 4 March. The division's story and the citation for Harry W. Fanning's Distinguished Service Cross both give 5 March. The German side has not been checked, and the reason given for the raid is the usual one for this kind of attack, not taken from a German source.",
   related: ["aef-arrives", "spring-offensive", "cantigny"]
 },
 {

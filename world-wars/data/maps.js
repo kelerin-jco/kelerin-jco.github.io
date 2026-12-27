@@ -32,7 +32,7 @@ WWH.maps([
   box: [1.7, 47.85, 7.4, 51.25], rivers: 7,
   intro: "From the first deaths in Lorraine to the heights above Sedan.",
   places: [
-    { name: "Bathelémont", at: [6.52, 48.7], side: "r", date: "3 November 1917", text: "A German raid killed three American soldiers, the first to die in battle in American units." },
+    { name: "Bathelémont", at: [6.52, 48.7], side: "t", date: "3 November 1917", text: "A German raid killed three American soldiers, the first to die in battle in American units." },
     { name: "Badonviller", at: [6.89, 48.5], side: "b", date: "5 March 1918", text: "The Rainbow Division threw back a German raid with the help of Maryland's trench mortars.", events: ["badonviller-raid"] },
     { name: "Cantigny", at: [2.49, 49.66], side: "l", date: "28 to 31 May 1918", text: "The 1st Division won the first American attack by a whole division.", events: ["cantigny"] },
     { name: "Belleau Wood", at: [3.29, 49.07], side: "l", date: "1 to 26 June 1918", text: "Marines and soldiers cleared the wood near Château-Thierry in three weeks of close fighting.", events: ["belleau-wood"] },

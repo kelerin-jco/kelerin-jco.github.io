@@ -393,5 +393,13 @@ WWH.log([
   changed: {
     stories: ["america-enters-ww1-account"]
   }
+},
+{
+  at: "2026-12-27T11:02-06:00", title: "Four National Archives photos for the 117th",
+  note: "The battery's officers, the order to go home, the march out of Kreuzberg, and the ground at Badonviller just after the raid.",
+  changed: {
+    events: ["badonviller-raid"],
+    stories: ["maryland-117th-trench-mortar"]
+  }
 }
 ]);
