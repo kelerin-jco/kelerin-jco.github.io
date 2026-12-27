@@ -374,5 +374,12 @@ WWH.log([
   changed: {
     stories: ["america-enters-ww1-account"]
   }
+},
+{
+  at: "2026-12-27T10:19-06:00", title: "American soldiers come home, 1919",
+  note: "Men of the 2nd Division see the Statue of Liberty, a photograph added to the account of America's entry into the war.",
+  changed: {
+    stories: ["america-enters-ww1-account"]
+  }
 }
 ]);
