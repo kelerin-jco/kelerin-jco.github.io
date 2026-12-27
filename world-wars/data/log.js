@@ -433,5 +433,14 @@ WWH.log([
   changed: {
     events: ["franco-prussian-war"]
   }
+},
+{
+  at: "2026-12-27T11:36-06:00", from: "2026-12-27T11:26-06:00", title: "The Rothschilds and the wars of the 1800s and 1900s",
+  note: "What the banking family did in each war, how much influence it had, and where the myths about it came from. With the Balfour Declaration as a new event.",
+  added: {
+    events: ["balfour-declaration"],
+    stories: ["rothschilds-and-war"],
+    people: ["nathan-rothschild", "james-rothschild", "alphonse-rothschild", "natty-rothschild", "walter-rothschild", "evelyn-rothschild", "louis-rothschild", "victor-rothschild", "elisabeth-rothschild", "balfour", "weizmann", "rhodes"]
+  }
 }
 ]);

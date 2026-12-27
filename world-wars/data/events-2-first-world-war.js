@@ -297,6 +297,18 @@ WWH.events([
   sources: ["history-caporetto"], check: "checked", related: ["italy-enters-ww1"]
 },
 {
+  id: "balfour-declaration", date: "1917-11-02",
+  title: "The Balfour Declaration",
+  era: "ww1", place: "London and Palestine", topics: ["Diplomacy", "Empire"],
+  summary: "The British foreign secretary, Arthur Balfour, wrote to Walter Rothschild that the government favoured \"a national home for the Jewish people\" in Palestine. The letter added that nothing should harm the civil and religious rights of the non-Jewish communities who lived there. It was published on 9 November.",
+  why: "Britain wanted a stronger claim to Palestine than its allies had. Ministers also hoped to win over Jewish opinion in Russia and the United States, and overrated the power it had. Chaim Weizmann and other Zionists had pressed the case for years.",
+  result: "The promise became part of Britain's mandate over Palestine. The Arab majority had not been consulted and opposed it. The conflict that followed has not ended.",
+  gallery: [{ src: "balfour-declaration-1917.jpg", label: "Letter", alt: "A short typed letter from the Foreign Office dated November 2nd, 1917, addressed to Dear Lord Rothschild and signed by Arthur James Balfour", caption: "The letter of 2 November 1917. Walter Rothschild gave the original to the British Library in 1924.", credit: "UK Government, British Library", url: "https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg" }],
+  sources: ["avalon-balfour", "roth-balfour", "wiki-balfour-declaration"], check: "checked",
+  uncertain: "Edwin Montagu, the only Jewish member of the cabinet, opposed the declaration. Historians still argue over which British motive counted most.",
+  related: ["megiddo", "ottoman-entry", "fourteen-points"]
+},
+{
   id: "october-revolution", date: "1917-11-07",
   title: "Russia's October Revolution",
   era: "ww1", place: "Russia", topics: ["Revolution and politics", "Turning point"],
