@@ -68,6 +68,8 @@ Run `node tools/build-sitemap.js` in every update. It rewrites `sitemap.xml` and
 Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app.js`. It holds the date, the time and the offset from UTC, and is shown in US Central time. Change it each time you update the site, and raise the `app.js?v=` number in every HTML page.
 
 ## Log every update
+The working time under the menu adds itself up from `data/log.js`. If the last entry is more than 30 minutes old when a new piece of work begins, give the new entry a `from`: the time the request came in.
+
 
 `log.html` shows what was added and when, and each event, backstory and biography shows the date it was added. Both come from `data/log.js`. For every update, add an entry at the end of that file in the same commit, and raise its `log.js?v=` number in every HTML page. The comment at the top explains the fields. Anything without an entry is listed on the log page under "Not logged yet".
 

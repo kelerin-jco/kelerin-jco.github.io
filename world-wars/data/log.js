@@ -2,10 +2,12 @@
    Add one entry for every update, in the same commit as the update.
    "at" is the date, the time and the offset from UTC: -06:00 is US Central time in winter, -05:00 in summer.
    "added" lists the ids of new events, stories and people. "changed" lists ids whose text was revised.
+   "from" is when the work began. Give it whenever the entry before is more than 30 minutes older: the time the request came in.
+   The working time under the menu is added up from these times (see "worked" in assets/app.js).
    "note" is optional. The times of the entries up to 26 December 2026, 5:00 PM come from the Git history. */
 WWH.log([
 {
-  at: "2026-12-24T15:53-06:00", title: "First version of the site",
+  at: "2026-12-24T15:53-06:00", from: "2026-12-24T14:57-06:00", title: "First version of the site",
   note: "125 events from 1870 to 1949, with five backstories.",
   added: {
     events: [
@@ -56,7 +58,7 @@ WWH.log([
   }
 },
 {
-  at: "2026-12-26T15:43-06:00", title: "Invasion of Poland",
+  at: "2026-12-26T15:43-06:00", from: "2026-12-26T15:38-06:00", title: "Invasion of Poland",
   note: "A detailed account, with sources for the 1939 and Katyn events.",
   added: {
     stories: ["invasion-of-poland-account"]
@@ -335,5 +337,9 @@ WWH.log([
   changed: {
     people: ["franco"]
   }
+},
+{
+  at: "2026-12-26T19:59-06:00", title: "Working time under the menu",
+  note: "Every page now shows how long the site has been worked on, below the revised date, which has more space around it."
 }
 ]);

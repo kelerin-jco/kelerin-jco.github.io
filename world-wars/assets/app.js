@@ -60,12 +60,23 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T19:56-06:00";
+const REVISED = "2026-12-26T19:59-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
 const stamp = at => `<time datetime="${esc(at)}">${dayOf(at)}, ${timeOf(at)}</time>`;
-$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><form class="find" action="search.html" role="search"><input type="search" name="q" id="find" placeholder="Search the index" aria-label="Search events, backstories, biographies and maps" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><button aria-label="Search"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8.5 2.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12ZM13 13l5 5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><ul id="hits" role="listbox" aria-label="Suggestions" hidden></ul></form><p class="revised ui">Revised Date: ${stamp(REVISED)}</p></div>`;
+/* Working time, in minutes, added up from data/log.js. Each entry counts from the one before it, or from its own "from".
+   A gap of more than 30 minutes with no "from" is a pause and counts for nothing. Work done side by side counts once. */
+const worked = (() => {
+  const days = new Map(); let last = 0;
+  for (const x of [...WWH.lg].sort((a, b) => new Date(a.at) - new Date(b.at))) {
+    const at = +new Date(x.at), from = x.from ? Math.max(+new Date(x.from), last) : at - last <= 18e5 ? last : at;
+    days.set(dayOf(x.at), (days.get(dayOf(x.at)) || 0) + Math.max(0, at - from) / 6e4); last = at;
+  }
+  return { days, all: [...days.values()].reduce((a, b) => a + b, 0) };
+})();
+const span = m => { const h = Math.floor(m / 60), r = Math.round(m % 60), s = (n, w) => n ? `${n} ${w}${n === 1 ? "" : "s"}` : ""; return [s(h, "hour"), s(r, "minute")].filter(Boolean).join(" ") || "0 minutes"; };
+$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><form class="find" action="search.html" role="search"><input type="search" name="q" id="find" placeholder="Search the index" aria-label="Search events, backstories, biographies and maps" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><button aria-label="Search"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8.5 2.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12ZM13 13l5 5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><ul id="hits" role="listbox" aria-label="Suggestions" hidden></ul></form><p class="revised ui">Revised Date: ${stamp(REVISED)}<br><a href="log.html#working-time">Working time so far</a>: about ${span(worked.all)}</p></div>`;
 $("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories, ${WWH.pe.length} biographies and ${WWH.mp.length} maps so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p><p class="credit ui">Conceived and produced by Joseph O'Malley</p></div>`;
 
 const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
@@ -279,7 +290,10 @@ if (page === "log") {
   /* A safety net: anything on the site that no log entry mentions is listed at the top. */
   const left = Object.fromEntries(kinds.map(k => [k[0], k[2].map(x => x.id).filter(id => !log.some(l => l.added?.[k[0]]?.includes(id)))]));
   const gaps = group("Missing a date:", left);
-  $("#list").innerHTML = (gaps ? `<section class="doubt"><h2>Not logged yet</h2>${gaps}</section>` : "") + h + "</section>";
+  const time = `<section id="working-time"><h2>Working time</h2><p>About <b>${span(worked.all)}</b> of work has gone into this site so far.</p>
+    <ul class="pts">${[...worked.days].map(([d, m]) => `<li>${d}: ${span(m)}</li>`).join("")}</ul>
+    <p>This is an estimate. It runs from the first request of a working session to each update in the log below. Pauses of more than 30 minutes, and the days in between, are left out. When several updates were made side by side, the time counts once.</p></section>`;
+  $("#list").innerHTML = time + (gaps ? `<section class="doubt"><h2>Not logged yet</h2>${gaps}</section>` : "") + h + "</section>";
 }
 
 /* "Added" and "Last revised" dates beside each event, backstory and biography. */
