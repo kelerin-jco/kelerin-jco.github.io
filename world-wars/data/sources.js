@@ -305,5 +305,14 @@ WWH.sources({
   "wiki-verona": { title: "Verona trial", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Verona_trial" },
   "wiki-ciano": { title: "Galeazzo Ciano", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Galeazzo_Ciano" },
   "wiki-holocaust-italy": { title: "The Holocaust in Italy", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Holocaust_in_Italy" },
-  "wiki-mussolini-death": { title: "Death of Benito Mussolini", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Death_of_Mussolini" }
+  "wiki-mussolini-death": { title: "Death of Benito Mussolini", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Death_of_Mussolini" },
+  "wannsee-minutes": { title: "Minutes of the Wannsee Conference, 20 January 1942 (English translation)", publisher: "House of the Wannsee Conference", url: "https://www.ghwk.de/fileadmin/Redaktion/PDF/Konferenz/texte/English_translation_wannsee_protocol_2020.pdf" },
+  "jasch-participants": { title: "The Participants: The Men of the Wannsee Conference (introduction)", publisher: "Hans-Christian Jasch and Christoph Kreutzmüller, Berghahn Books", url: "https://mail.berghahnbooks.com/downloads/intros/JaschParticipants_intro.pdf" },
+  "ghwk-fates": { title: "What became of the participants", publisher: "House of the Wannsee Conference", url: "https://ghwk.de/webapp/en/page680.html" },
+  "ghwk-secretary": { title: "The Wannsee Conference Participants - and a Secretary", publisher: "House of the Wannsee Conference", url: "https://ghwk.de/en/press/newsletter/newsletter-iii/2024-the-wannsee-conference-secretary" },
+  "lemo-wannsee": { title: "The Wannsee Conference (in German)", publisher: "LeMO, German Historical Museum", url: "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/holocaust/wannsee" },
+  "bpb-wannsee": { title: "Fifty years after the Wannsee Conference (in German)", publisher: "Federal Agency for Civic Education, Germany", url: "https://www.bpb.de/shop/zeitschriften/apuz/archiv/535896/die-vorbereitenden-arbeiten-sind-eingeleitet-zum-50-jahrestag-der-wannsee-konferenz-vom-20-januar-1942/" },
+  "jta-wannsee": { title: "Eichmann completes his testimony, 25 July 1961", publisher: "Jewish Telegraphic Agency", url: "https://www.jta.org/archive/eichmann-completes-his-testimony-court-plans-to-recess-for-a-week" },
+  "db-neumann": { title: "Erich Neumann, 1892-1951 (in German)", publisher: "Deutsche Biographie", url: "https://www.deutsche-biographie.de/133585476.html" },
+  "wiki-wannsee": { title: "Wannsee Conference", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Wannsee_Conference" }
 });

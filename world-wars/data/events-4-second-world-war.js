@@ -196,10 +196,10 @@ WWH.events([
   id: "wannsee", date: "1942-01-20",
   title: "The Wannsee Conference",
   era: "ww2", place: "Germany", topics: ["Holocaust", "Genocide and war crimes"],
-  summary: "Reinhard Heydrich of the SS met 14 other senior officials at a villa near Berlin to coordinate the murder of Europe's Jews, which the Nazis called the \"Final Solution\".",
+  summary: "Reinhard Heydrich of the SS met 14 other officials at a villa on the edge of Berlin, Am Großen Wannsee 56-58, to coordinate the murder of Europe's Jews, which the Nazis called the \"Final Solution\".",
   why: "The decision had already been taken in 1941. The SS needed ministries to cooperate and to accept that it was in charge.",
   result: "Deportations from across Europe to killing centres in occupied Poland grew quickly. Six million Jews were murdered in the Holocaust.",
-  sources: ["ushmm-wannsee", "ushmm-intro"], check: "checked", related: ["babyn-yar", "treblinka-deportations", "nuremberg-opens"]
+  sources: ["wannsee-minutes", "ushmm-wannsee", "ushmm-intro"], check: "checked", related: ["babyn-yar", "treblinka-deportations", "nuremberg-opens"]
 },
 {
   id: "singapore", date: "1942-02-15",
