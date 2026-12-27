@@ -60,18 +60,18 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T19:59-06:00";
+const REVISED = "2026-12-26T20:17-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
 const stamp = at => `<time datetime="${esc(at)}">${dayOf(at)}, ${timeOf(at)}</time>`;
 /* Working time, in minutes, added up from data/log.js. Each entry counts from the one before it, or from its own "from".
-   A gap of more than 30 minutes with no "from" is a pause and counts for nothing. Work done side by side counts once. */
+   A gap of more than 30 minutes with no "from" is a pause and counts for nothing. "off" minutes are taken away. Work done side by side counts once. */
 const worked = (() => {
   const days = new Map(); let last = 0;
   for (const x of [...WWH.lg].sort((a, b) => new Date(a.at) - new Date(b.at))) {
     const at = +new Date(x.at), from = x.from ? Math.max(+new Date(x.from), last) : at - last <= 18e5 ? last : at;
-    days.set(dayOf(x.at), (days.get(dayOf(x.at)) || 0) + Math.max(0, at - from) / 6e4); last = at;
+    days.set(dayOf(x.at), (days.get(dayOf(x.at)) || 0) + Math.max(0, (at - from) / 6e4 - (x.off || 0))); last = at;
   }
   return { days, all: [...days.values()].reduce((a, b) => a + b, 0) };
 })();
@@ -292,7 +292,7 @@ if (page === "log") {
   const gaps = group("Missing a date:", left);
   const time = `<section id="working-time"><h2>Working time</h2><p>About <b>${span(worked.all)}</b> of work has gone into this site so far.</p>
     <ul class="pts">${[...worked.days].map(([d, m]) => `<li>${d}: ${span(m)}</li>`).join("")}</ul>
-    <p>This is an estimate. It runs from the first request of a working session to each update in the log below. Pauses of more than 30 minutes, and the days in between, are left out. When several updates were made side by side, the time counts once.</p></section>`;
+    <p>This is an estimate. It runs from the first request of a working session to each update in the log below. Pauses of more than 30 minutes, and the days in between, are left out, and so is the time spent connecting GitHub on 24 December. When several updates were made side by side, the time counts once.</p></section>`;
   $("#list").innerHTML = time + (gaps ? `<section class="doubt"><h2>Not logged yet</h2>${gaps}</section>` : "") + h + "</section>";
 }
 
