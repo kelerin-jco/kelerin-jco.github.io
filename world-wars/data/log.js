@@ -412,5 +412,16 @@ WWH.log([
     events: ["cantigny"],
     stories: ["america-enters-ww1-account"]
   }
+},
+{
+  at: "2026-12-27T11:13-06:00", title: "The \"Hello Girls\", the army's telephone operators in France",
+  note: "The National Archives photograph of their arrival in March 1918, with a new section in the account of America's entry into the war.",
+  added: {
+    events: ["hello-girls"],
+    people: ["grace-banker", "inez-crittenden", "merle-anderson"]
+  },
+  changed: {
+    stories: ["america-enters-ww1-account"]
+  }
 }
 ]);

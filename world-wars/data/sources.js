@@ -1,6 +1,16 @@
 /* SOURCES: a shared list, so an event can cite a source by its short name.
    To add one: copy a line, give it a new short name, and fill in the title, publisher and web address. */
 WWH.sources({
+  "na-hello-photo": { title: "American telephone girls on arrival for \"hello\" duty in France (111-SC-8445)", publisher: "U.S. National Archives Catalog", url: "https://catalog.archives.gov/id/530718" },
+  "na-hello": { title: "Hello Girls: Women Telephone Operators during WWI", publisher: "U.S. National Archives, The Unwritten Record blog, 2021", url: "https://unwritten-record.blogs.archives.gov/2021/03/30/hello-girls-women-telephone-operators-during-wwi/" },
+  "congress-hello": { title: "Hello Girls Congressional Gold Medal Act, S. 815, findings", publisher: "U.S. Congress", url: "https://www.congress.gov/118/bills/s815/BILLS-118s815es.htm" },
+  "army-hello": { title: "Hello Girls of World War I", publisher: "U.S. Army", url: "https://www.army.mil/article/234046/hello_girls_of_world_war_i" },
+  "va-hello": { title: "Telephone operators' 60-year struggle for benefits after the Great War", publisher: "U.S. Department of Veterans Affairs", url: "https://department.va.gov/history/featured-stories/hello-girls/" },
+  "va-banker": { title: "America250: Army Veteran Grace Banker", publisher: "U.S. Department of Veterans Affairs", url: "https://news.va.gov/96381/america250-army-veteran-grace-banker/" },
+  "abmc-hello": { title: "Correcting the record: women receive recognition 100 years later", publisher: "American Battle Monuments Commission", url: "https://abmc.gov/news-events/news/correcting-record-women-receive-recognition-100-years-later" },
+  "abmc-crittenden": { title: "An Executive Assistant turned \"Hello Girl\" during WWI: Inez Ann Murphy Crittenden", publisher: "American Battle Monuments Commission", url: "https://abmc.gov/news-events/news/executive-assistant-turned-hello-girl-during-wwi-inez-ann-murphy-crittenden" },
+  "vfw-hello": { title: "Honoring the \"Hello Girls\"", publisher: "Veterans of Foreign Wars, 2025", url: "https://www.vfw.org/media-and-events/latest-releases/archives/2025/11/honoring-the-hello-girls" },
+  "wiki-banker": { title: "Grace Banker", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Grace_Banker" },
   "cantigny-park": { title: "History of Cantigny", publisher: "Cantigny Park, Wheaton, Illinois", url: "https://cantigny.org/about-cantigny/history/" },
   "mccormick-cantigny": { title: "Cantigny", publisher: "Robert R. McCormick Foundation", url: "https://www.mccormickfoundation.org/cantigny/" },
   "legion-lion": { title: "The Lion of Cantigny", publisher: "The American Legion, memorials list", url: "https://www.legion.org/memorials/united-states/illinois/united-states-illinois-the-lion-of-cantigny" },

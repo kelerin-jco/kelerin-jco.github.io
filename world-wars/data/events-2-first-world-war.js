@@ -372,6 +372,28 @@ WWH.events([
   sources: ["iwm-battles"], check: "checked", related: ["brest-litovsk", "hundred-days"]
 },
 {
+  id: "hello-girls", date: "1918-03-24", end: "1918-11-11",
+  title: "The \"Hello Girls\" run the army's telephones",
+  era: "ww1", place: "Western Front", topics: ["Home front and society", "Technology"],
+  summary: "American women who spoke French took over the army's switchboards in France. The first 33, led by Grace Banker, sailed in early March 1918 and were at work by 24 March. By the Armistice 223 were serving there.",
+  why: "Telephones carried orders to the front, but untrained soldiers took about a minute to connect a call. Experienced women took about ten seconds. On 8 November 1917 Pershing asked for women operators, and more than 7,000 applied for the first 100 places.",
+  result: "Calls rose from 13,000 a day to 150,000, and the women connected about 26 million by the end of the war. They had taken the army oath and worn its uniform, but the army told them afterwards that they had been civilians.",
+  gallery: [
+    { src: "hello-girls-1918.jpg", alt: "About thirty women in long dark uniforms, broad-brimmed hats and white armbands stand in rows with four army officers in front of a statue of a winged horse", caption: "American telephone operators on their arrival in France, March 1918. The army's caption says they could all speak both English and French.", credit: "US Army Signal Corps, US National Archives (111-SC-8445)", url: "https://catalog.archives.gov/id/530718" },
+    { src: "hello-girls-switchboard-1918.jpg", alt: "A row of women in uniform with headsets sit on high stools at a long telephone switchboard, seen from behind", caption: "Operators at the switchboard of Pershing's headquarters in Chaumont, 5 November 1918, six days before the Armistice.", credit: "Sergeant Abbott, US Army Signal Corps, US National Archives (111-SC-33446)", url: "https://catalog.archives.gov/id/55226041" }
+  ],
+  more: [
+    { h: "Close to the front" },
+    "In August 1918 Banker took five operators forward with the First Army. They handled orders, many of them in code, during Saint-Mihiel and the Meuse-Argonne, within reach of German guns and aircraft. When their building caught fire they stayed at the board until they were ordered out, and they had it working again within an hour of going back. Banker received the Distinguished Service Medal.",
+    "Two operators died of influenza in France. One was Inez Crittenden, chief of the second group, who died in Paris on Armistice Day.",
+    { h: "Sixty years to be called soldiers" },
+    "The women came home without discharge papers or veterans' benefits. Merle Egan Anderson and others petitioned Congress for decades. A law of 23 November 1977 opened the way, and in 1979 the few who were still alive received their discharges. In December 2024 Congress awarded the whole unit its Gold Medal."
+  ],
+  sources: ["na-hello-photo", "na-hello", "congress-hello", "army-hello", "va-hello", "abmc-hello", "vfw-hello", "wiki-banker"], check: "checked",
+  uncertain: "Sources differ on some numbers. Between 7,000 and 10,000 women applied, and 18 or 33 lived to receive their papers. The National Archives record of the group photo gives only March 1918 and no place or names, so it is not certain that it shows the first 33.",
+  related: ["aef-arrives", "saint-mihiel", "meuse-argonne", "influenza"]
+},
+{
   id: "romanovs-yekaterinburg", date: "1918-04-30",
   title: "The tsar is brought to Yekaterinburg",
   era: "ww1", place: "Russia", topics: ["Revolution and politics"],
