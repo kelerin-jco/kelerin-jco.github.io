@@ -472,5 +472,9 @@ WWH.log([
 {
   at: "2026-12-27T13:43-06:00", from: "2026-12-27T13:35-06:00", title: "More event photos from the National Archives",
   note: "More events have a photo, from records the US National Archives marks as unrestricted."
+},
+{
+  at: "2026-12-27T13:48-06:00", from: "2026-12-27T13:35-06:00", title: "Another batch of event photos",
+  note: "More events have a photo, from records the US National Archives marks as unrestricted."
 }
 ]);
