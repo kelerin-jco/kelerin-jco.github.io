@@ -1,6 +1,7 @@
 /* BACKSTORIES: longer pieces that connect several events.
    "body" is a list. Plain text is a paragraph. { h: "..." } is a heading.
-   { events: ["id", "id"] } shows links to events. { table: [[...],[...]] } shows a table, first row = headings. { list: ["...", "..."] } shows bullet points. 
+   { events: ["id", "id"] } shows links to events. { table: [[...],[...]] } shows a table, first row = headings. { list: ["...", "..."] } shows bullet points.
+   { gallery: [{ src, alt, caption, credit, url }] } shows several photos, with the same fields as "photo".
    "photo" is required: a black and white, public domain photo from the time, in assets/photos/ (at most 960 pixels a side).
    { src: "file.jpg", alt: "what it shows", caption: "Who, where and when.", credit: "photographer, archive", url: "page that states the rights" } */
 WWH.stories([
@@ -840,6 +841,20 @@ WWH.stories([
     { events: ["nuremberg-verdicts"] },
     { h: "Executions and prison" },
     "Göring poisoned himself on the night of 15 October, hours before he was due to hang. How he got the poison has never been settled. The other ten were hanged in the prison gymnasium early on 16 October 1946. Their ashes were scattered in a river so that no grave could become a shrine.",
+    "The US Army photographed the bodies of all eleven men. The pictures below show the ten who were hanged, then Göring.",
+    { gallery: [
+      { src: "nuremberg/ribbentrop.jpg", alt: "The body of Joachim von Ribbentrop lying on a coffin", caption: "Joachim von Ribbentrop, foreign minister.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_joachimribbentrop.jpg" },
+      { src: "nuremberg/keitel.jpg", alt: "The body of Wilhelm Keitel lying on a coffin", caption: "Wilhelm Keitel, chief of the armed forces high command.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_wilhelmkeitel.jpg" },
+      { src: "nuremberg/kaltenbrunner.jpg", alt: "The body of Ernst Kaltenbrunner lying on a coffin", caption: "Ernst Kaltenbrunner, head of the Reich Security Main Office.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_ernstkaltenbrunner.jpg" },
+      { src: "nuremberg/rosenberg.jpg", alt: "The body of Alfred Rosenberg lying on a coffin", caption: "Alfred Rosenberg, minister for the occupied eastern territories.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_alfredrosenberg.jpg" },
+      { src: "nuremberg/frank.jpg", alt: "The body of Hans Frank lying on a coffin", caption: "Hans Frank, governor general of occupied Poland.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_hansfrank.jpg" },
+      { src: "nuremberg/frick.jpg", alt: "The body of Wilhelm Frick lying on a coffin", caption: "Wilhelm Frick, interior minister.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_wilhelmfrick.jpg" },
+      { src: "nuremberg/streicher.jpg", alt: "The body of Julius Streicher lying on a coffin", caption: "Julius Streicher, publisher of Der Stürmer.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_Julius_Streicher.jpg" },
+      { src: "nuremberg/sauckel.jpg", alt: "The body of Fritz Sauckel lying on a coffin", caption: "Fritz Sauckel, head of the forced labour programme.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_Fritz_Sauckel.jpg" },
+      { src: "nuremberg/jodl.jpg", alt: "The body of Alfred Jodl lying on a coffin", caption: "Alfred Jodl, chief of the operations staff.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_alfredjodl.jpg" },
+      { src: "nuremberg/seyss-inquart.jpg", alt: "The body of Arthur Seyss-Inquart lying on a coffin", caption: "Arthur Seyss-Inquart, Reich commissioner for the occupied Netherlands.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Dead_arthurseyssinquart.jpg" },
+      { src: "nuremberg/goring.jpg", alt: "The body of Hermann Göring", caption: "Hermann Göring, head of the air force. He took poison hours before he was due to hang.", credit: "US Army, 16 October 1946", url: "https://commons.wikimedia.org/wiki/File:Goering-corpse.jpg" }
+    ] },
     "The seven with prison terms were moved to Spandau in Berlin in July 1947. Neurath, Raeder and Funk were let out early because of ill health, in 1954, 1955 and 1957. Dönitz served his full term and left in 1956. Speer and Schirach left in 1966. Hess stayed on as the only prisoner until he killed himself in 1987, aged 93.",
     { events: ["nuremberg-executions"] },
     { h: "The twelve trials that followed" },

@@ -275,5 +275,13 @@ WWH.log([
   changed: {
     people: ["shostakovich", "sophie", "bethmann-hollweg", "hitler", "hindenburg", "victor-emmanuel", "roosevelt", "de-gaulle", "eisenhower", "zhukov", "heydrich", "goebbels", "stauffenberg", "homma", "tojo", "hirohito", "dowding", "haakon", "alexandra", "tatiana", "anastasia", "olga", "maria", "grand-duke-michael", "maria-feodorovna", "gapon", "kornilov", "alexei", "elizabeth-feodorovna", "george-v", "kolchak", "sokolov", "meretskov", "harrer", "volchkov", "birkett", "rudenko", "prince-philip", "yeltsin", "adenauer", "franco", "ohlendorf", "flick", "neurath", "seyss-inquart", "hoss", "epp", "alan-brooke", "franz-six", "badoglio", "ciano", "de-bono", "skorzeny", "petacci", "schuster", "heinrich-muller", "otto-hofmann", "schongarth", "rudolf-lange", "leibbrandt", "erich-neumann", "josef-buhler", "martin-luther-diplomat", "kritzinger", "stuckart", "keitel", "jodl", "speer", "milch", "ribbentrop", "hess", "blaskowitz", "rundstedt", "manstein", "frank", "raeder", "kuchler", "leeb", "vlasov", "streicher", "papen", "krupp", "ley"]
   }
+},
+{
+  at: "2026-12-26T18:45-06:00", title: "Photos of the executed at Nuremberg, and more portraits",
+  note: "US Army photos from 16 October 1946 in the Nuremberg account, and public domain portraits for 11 more people.",
+  changed: {
+    stories: ["making-of-nuremberg"],
+    people: ["halder", "freisler", "rohm", "grandi", "audisio", "longo", "student", "feder", "maurice", "govorov", "galland"]
+  }
 }
 ]);
