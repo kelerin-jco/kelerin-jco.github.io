@@ -28,6 +28,28 @@ WWH.maps([
   note: "The arrows and the railway are approximate."
 },
 {
+  id: "americans-in-france", title: "The Americans on the Western Front, 1917 to 1918", era: "ww1", story: "america-enters-ww1-account",
+  box: [1.7, 47.85, 7.4, 51.25], rivers: 7,
+  intro: "From the first deaths in Lorraine to the heights above Sedan.",
+  places: [
+    { name: "Bathelémont", at: [6.52, 48.7], side: "b", date: "3 November 1917", text: "A German raid killed three American soldiers, the first to die in battle in American units." },
+    { name: "Cantigny", at: [2.49, 49.66], side: "l", date: "28 to 31 May 1918", text: "The 1st Division won the first American attack by a whole division.", events: ["cantigny"] },
+    { name: "Belleau Wood", at: [3.29, 49.07], side: "l", date: "1 to 26 June 1918", text: "Marines and soldiers cleared the wood near Château-Thierry in three weeks of close fighting.", events: ["belleau-wood"] },
+    { name: "Saint-Mihiel", at: [5.54, 48.89], side: "b", date: "12 to 16 September 1918", text: "The US First Army cut off the German bulge in its first battle.", events: ["saint-mihiel"] },
+    { name: "Meuse-Argonne", at: [5.1, 49.25], side: "l", date: "26 September to 11 November 1918", text: "The largest American battle of the war was fought between the Argonne Forest and the Meuse.", events: ["meuse-argonne"] },
+    { name: "Sedan", at: [4.94, 49.7], side: "r", date: "November 1918", text: "The Americans reached the heights above the town. The French entered it.", events: ["meuse-argonne", "armistice"] }
+  ],
+  towns: [["Paris", 2.35, 48.86, "l"], ["Compiègne", 2.83, 49.42, "l"], ["Reims", 4.03, 49.26, "b"], ["Verdun", 5.38, 49.16, "r"], ["Chaumont, Pershing's headquarters", 5.14, 48.11, "l"], ["Brussels", 4.35, 50.85, "r"], ["Metz", 6.18, 49.12, "r"]],
+  seas: [["France", 3.6, 48.45], ["Belgium", 4.9, 50.45], ["Germany", 6.75, 50.2]],
+  lines: [
+    { kind: "front", label: "Front line about 18 July 1918", points: [[2.75, 51.13], [2.9, 50.85], [2.62, 50.63], [2.8, 50.42], [2.8, 50.2], [2.6, 50], [2.53, 49.68], [2.9, 49.5], [3.15, 49.36], [3.2, 49.1], [3.42, 49.05], [3.75, 49.08], [4.0, 49.2], [4.15, 49.27], [4.6, 49.19], [5.05, 49.2], [5.4, 49.27], [5.6, 49.1], [5.5, 48.9], [5.65, 48.84], [6.05, 48.93], [6.45, 48.75], [6.85, 48.5], [7.05, 48.2], [7.1, 47.85]] },
+    { kind: "border", label: "Front line at the Armistice, 11 November 1918", points: [[3.75, 51.22], [3.75, 51], [3.85, 50.7], [4.05, 50.45], [4.2, 50.15], [4.4, 49.9], [4.75, 49.76], [4.98, 49.66], [5.25, 49.5], [5.45, 49.3], [5.75, 49.1], [6.05, 48.95]] },
+    { kind: "other", label: "Main American attacks", points: [[5.12, 49.2], [5.08, 49.4], [4.98, 49.6]] },
+    { kind: "other", label: "Main American attacks", points: [[5.95, 48.86], [5.85, 48.98]] }
+  ],
+  note: "The front lines and arrows are approximate, drawn by hand from general descriptions."
+},
+{
   id: "western-front", title: "The Western Front, 1914 to 1918", era: "ww1",
   box: [0.6, 47.4, 8.2, 51.7], rivers: 6,
   intro: "After the first autumn the line hardly moved for more than three years.",

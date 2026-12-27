@@ -120,7 +120,7 @@ WWH.events([
   summary: "A German submarine sank the British liner Lusitania off southern Ireland. About 1,200 people died, including 128 Americans.",
   why: "Germany had declared the waters around Britain a war zone, in answer to the British naval blockade.",
   result: "American opinion turned against Germany. After further sinkings Germany limited its submarine attacks, until 1917.",
-  sources: ["na-america", "iwm-naval"], check: "checked", related: ["zimmermann", "us-enters-ww1"]
+  sources: ["na-america", "iwm-naval"], check: "checked", related: ["sussex-pledge", "zimmermann", "us-enters-ww1"]
 },
 {
   id: "italy-enters-ww1", date: "1915-05-23",
@@ -143,6 +143,15 @@ WWH.events([
   sources: ["iwm-battles", "iwm-verdun"], check: "checked",
   uncertain: "Falkenhayn later claimed that he meant to \"bleed France white\". Historians dispute whether that was the original plan. Casualty estimates also vary.",
   related: ["somme"]
+},
+{
+  id: "sussex-pledge", date: "1916-05-04",
+  title: "Germany's Sussex pledge",
+  era: "ww1", place: "Atlantic", topics: ["Diplomacy", "Naval"],
+  summary: "Germany promised the United States that its submarines would stop attacking passenger ships.",
+  why: "In March 1916 a U-boat had torpedoed the unarmed French ferry Sussex in the English Channel. President Wilson threatened to break off relations unless such attacks ended.",
+  result: "The promise kept the peace between the two countries for nine months. When Germany went back on it in January 1917, Wilson had already said what would follow.",
+  sources: ["state-us-entry"], check: "checked", related: ["lusitania", "zimmermann", "us-enters-ww1"]
 },
 {
   id: "jutland", date: "1916-05-31", end: "1916-06-01",
@@ -191,7 +200,7 @@ WWH.events([
   result: "The telegram caused outrage when the American press published it, and President Wilson moved toward war.",
   sources: ["na-america", "na-zimmermann"], check: "checked",
   uncertain: "The National Archives article gives 24 February as the date the telegram became public. Many histories give 1 March, when newspapers printed it.",
-  related: ["lusitania", "us-enters-ww1"]
+  related: ["lusitania", "sussex-pledge", "us-enters-ww1"]
 },
 {
   id: "february-revolution", date: "1917-03-08", end: "1917-03-16",
@@ -208,12 +217,33 @@ WWH.events([
   id: "us-enters-ww1", date: "1917-04-06",
   title: "The United States enters the war",
   era: "ww1", place: "United States", topics: ["Turning point", "Diplomacy"],
-  summary: "Congress declared war on Germany after votes of 82 to 6 in the Senate and 373 to 50 in the House. Jeannette Rankin, the first woman in Congress, voted no.",
-  why: "Submarine attacks on American ships and the Zimmermann Telegram ended public support for neutrality.",
-  result: "American money, supplies and eventually more than a million troops tipped the balance in 1918.",
-  sources: ["na-america", "iwm-hundred"], check: "partly",
-  uncertain: "The date and the Senate vote match the National Archives article. Check the House count of 50 votes against, which is the usual figure.",
-  related: ["zimmermann", "fourteen-points", "hundred-days"]
+  summary: "President Wilson asked Congress for war on the evening of 2 April 1917. The Senate agreed on 4 April by 82 votes to 6, and the House of Representatives in the early hours of 6 April by 373 to 50. Jeannette Rankin, the first woman in Congress, voted no.",
+  why: "Germany had resumed submarine attacks without warning on 1 February, and American ships and sailors were being lost. The Zimmermann Telegram showed that Germany was also seeking an alliance with Mexico.",
+  result: "American money, supplies and ships helped the Allies at once. The army took a year to arrive in strength. About two million Americans reached France, and they tipped the balance in 1918. War on Austria-Hungary followed on 7 December 1917.",
+  sources: ["na-america", "state-us-entry", "na-war-message", "wiki-us-declaration", "iwm-hundred"], check: "checked",
+  uncertain: "The National Archives article prints the House vote as 373 to 6. The usual figure, and the one other accounts give, is 50 votes against. Accounts put the House vote at 3 or 4 in the morning.",
+  related: ["lusitania", "sussex-pledge", "zimmermann", "selective-service", "aef-arrives", "fourteen-points", "hundred-days"]
+},
+{
+  id: "selective-service", date: "1917-05-18",
+  title: "The United States brings in the draft",
+  era: "ww1", place: "United States", topics: ["Home front and society"],
+  summary: "The Selective Service Act made men aged 21 to 30 register for military service. In 1918 the ages were widened to 18 to 45.",
+  why: "The regular army had only about 127,000 men when war was declared. Volunteers alone could not build an army for the Western Front.",
+  result: "About 2.7 million men were drafted, more than half of all the Americans who served.",
+  sources: ["na-america", "wiki-selective-service", "crs-casualties"], check: "checked",
+  uncertain: "Sources give slightly different totals for the men drafted, from 2.7 to 2.8 million.",
+  related: ["us-enters-ww1", "aef-arrives"]
+},
+{
+  id: "aef-arrives", date: "1917-06-26", end: "1917-06-30",
+  title: "The first American troops land in France",
+  era: "ww1", place: "Western Front", topics: ["Naval", "Turning point"],
+  summary: "A convoy brought the first soldiers of the American Expeditionary Forces to Saint-Nazaire. On 4 July one battalion marched through Paris to cheering crowds.",
+  why: "The French were worn out and wanted to see Americans at once. John J. Pershing, their commander, had reached France earlier that month to prepare the way.",
+  result: "It was a promise more than an army. Less than one division had arrived, and it needed months of training. By the summer of 1918, 10,000 men were landing each day.",
+  sources: ["abmc-first-ships", "wiki-us-ww1"], check: "checked",
+  related: ["us-enters-ww1", "selective-service", "cantigny"]
 },
 {
   id: "passchendaele", date: "1917-07-31", end: "1917-11-10",
@@ -338,6 +368,28 @@ WWH.events([
   related: ["romanovs-to-siberia", "romanov-murder"]
 },
 {
+  id: "cantigny", date: "1918-05-28", end: "1918-05-31",
+  title: "Battle of Cantigny",
+  era: "ww1", place: "Western Front", topics: ["Battle"],
+  summary: "The US 1st Division, under Robert Lee Bullard, took the village of Cantigny in the first American attack of the war by a whole division. It then held off several German counterattacks.",
+  why: "The Germans were advancing on Paris, and Pershing wanted to prove that Americans could plan and win a battle of their own. George C. Marshall worked out the plan.",
+  result: "The gain was small, but the Allies learned that the new army would fight. It cost more than 1,000 American casualties.",
+  sources: ["abmc-cantigny", "wiki-cantigny", "wiki-marshall"], check: "partly",
+  uncertain: "Casualty figures were compared with Wikipedia only, and it gives two different numbers for the American dead: 199 and 318.",
+  related: ["spring-offensive", "belleau-wood"]
+},
+{
+  id: "belleau-wood", date: "1918-06-01", end: "1918-06-26",
+  title: "Battle of Belleau Wood",
+  era: "ww1", place: "Western Front", topics: ["Battle"],
+  summary: "US Marines and soldiers of the 2nd Division stopped the Germans near the Marne, then spent three weeks clearing a wood full of machine guns. The Marine brigade was led by an army officer, James Harbord.",
+  why: "The German attack of late May had reached the Marne, about 50 miles from Paris. American divisions were rushed in to help close the gap.",
+  result: "The wood was taken on 26 June at a cost of 9,777 American casualties, 1,811 of them killed. It became the founding legend of the modern Marine Corps, and France renamed it the Wood of the Marine Brigade.",
+  sources: ["wiki-belleau", "nps-wwi"], check: "partly",
+  uncertain: "The casualty figures were compared with Wikipedia only.",
+  related: ["cantigny", "spring-offensive", "saint-mihiel"]
+},
+{
   id: "influenza", date: "1918", end: "1919",
   title: "The influenza pandemic",
   era: "ww1", place: "Worldwide", topics: ["Home front and society"],
@@ -378,6 +430,28 @@ WWH.events([
   why: "Germany's spring attacks had left it overstretched, while the Allies were growing stronger with American help.",
   result: "German commander Erich Ludendorff called the first day the \"black day\" of the German army. The Hindenburg Line was broken on 29 September. Casualties were about 700,000 Allied and 760,000 German.",
   sources: ["iwm-hundred", "iwm-battles"], check: "checked", related: ["spring-offensive", "armistice"]
+},
+{
+  id: "saint-mihiel", date: "1918-09-12", end: "1918-09-16",
+  title: "Battle of Saint-Mihiel",
+  era: "ww1", place: "Western Front", topics: ["Battle", "Air war"],
+  summary: "The new US First Army, about half a million men with 110,000 French troops, cut off a bulge in the front that the Germans had held for four years. Billy Mitchell directed nearly 1,500 Allied aircraft, the largest air operation of the war so far.",
+  why: "Pershing wanted an American army under American command, and a victory to show for it. The bulge also threatened the railways behind the coming attack in the Argonne.",
+  result: "The Germans were already preparing to leave, and the bulge was gone in four days. The Allies lost about 7,000 men and took about 15,000 prisoners and 450 guns.",
+  sources: ["wiki-saint-mihiel", "nps-wwi", "wiki-mitchell"], check: "partly",
+  uncertain: "Strengths and losses differ between sources. That it was the largest air operation so far, and that the Germans had begun to withdraw, are widely stated but still need their own citations here.",
+  related: ["belleau-wood", "meuse-argonne", "hundred-days"]
+},
+{
+  id: "meuse-argonne", date: "1918-09-26", end: "1918-11-11",
+  title: "The Meuse-Argonne offensive",
+  era: "ww1", place: "Western Front", topics: ["Battle", "Turning point"],
+  summary: "About 1.2 million Americans fought for 47 days between the Meuse River and the Argonne Forest. It was the largest battle the United States had ever fought, and it is still the one that killed the most Americans: 26,277.",
+  why: "It was the American part of the general attack that Ferdinand Foch had ordered along the whole front. The aim was the railway through Sedan, which supplied the German armies in the west.",
+  result: "The first attacks bogged down in mud, traffic jams and four lines of defences. After fresh divisions came in and Hunter Liggett took over the First Army in October, the front broke open. The Americans were on the heights above Sedan when the Armistice came.",
+  sources: ["loc-meuse-argonne", "na-meuse-argonne", "army-meuse-argonne", "nps-wwi", "wiki-meuse-argonne"], check: "checked",
+  uncertain: "Total American casualties are given as between 117,000 and 122,000.",
+  related: ["saint-mihiel", "hundred-days", "influenza", "armistice"]
 },
 {
   id: "megiddo", date: "1918-09-19", end: "1918-09-25",

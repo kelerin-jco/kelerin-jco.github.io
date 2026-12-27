@@ -81,6 +81,17 @@ WWH.events([
   related: ["nazi-party-named", "beer-hall-putsch", "hitler-chancellor"]
 },
 {
+  id: "us-german-peace", date: "1921-08-25",
+  title: "The United States makes its own peace with Germany",
+  era: "peace", place: "Berlin", topics: ["Treaty", "Diplomacy"],
+  summary: "American and German diplomats signed a separate peace treaty in Berlin. Congress had declared the war over on 2 July 1921.",
+  why: "The US Senate had refused to ratify the Treaty of Versailles, above all because it would have brought the country into the League of Nations.",
+  result: "The treaty took effect on 11 November 1921, three years after the Armistice. The United States stayed outside the League, which had been its own president's idea.",
+  sources: ["wiki-us-german-peace", "nps-wwi"], check: "partly",
+  uncertain: "The dates were compared with Wikipedia only.",
+  related: ["us-enters-ww1", "versailles", "league-of-nations"]
+},
+{
   id: "march-on-rome", date: "1922-10-28", end: "1922-10-31",
   title: "Mussolini takes power in Italy",
   era: "peace", place: "Italy", topics: ["Revolution and politics"],
@@ -146,6 +157,17 @@ WWH.events([
   sources: ["state-mukden"], check: "checked",
   uncertain: "The linked page says only that some suspected Japanese officers of planting the bomb. Most historians now accept that they did.",
   related: ["portsmouth-treaty", "league-of-nations", "marco-polo-bridge"]
+},
+{
+  id: "bonus-army", date: "1932-07-28",
+  title: "The army drives out the Bonus Marchers",
+  era: "peace", place: "United States", topics: ["Home front and society", "Economy"],
+  summary: "Troops under Douglas MacArthur, the army's chief of staff, cleared veterans of the First World War and their families out of their camps in Washington. About 43,000 people had come there that summer, 17,000 of them veterans. George Patton led the cavalry, and Dwight D. Eisenhower was MacArthur's aide.",
+  why: "Many veterans had lost their jobs in the Depression. They wanted early payment of a bonus that Congress had promised them for 1945.",
+  result: "In the army's operation 55 veterans were injured and 135 arrested. Police had shot two veterans dead earlier the same day. Public anger helped to bring Franklin Roosevelt to power that November.",
+  sources: ["wiki-bonus-army"], check: "partly",
+  uncertain: "The facts here were compared with Wikipedia only. It says that MacArthur ignored an order to stop at the bridge to the main camp.",
+  related: ["great-depression", "us-enters-ww1"]
 },
 {
   id: "hitler-chancellor", date: "1933-01-30",

@@ -346,5 +346,18 @@ WWH.log([
 {
   at: "2026-12-26T20:17-06:00", from: "2026-12-26T20:17-06:00", title: "GitHub setup left out of the working time",
   note: "The 42 minutes spent connecting GitHub on 24 December no longer count."
+},
+{
+  at: "2026-12-26T20:41-06:00", from: "2026-12-26T20:08-06:00", title: "America enters the First World War",
+  note: "Why the United States went to war in 1917, where its army fought, and what became of its commanders, with a map, nine new events and 26 new biographies. The Truman Library Institute's website is now one of the sources.",
+  added: {
+    events: ["sussex-pledge", "selective-service", "aef-arrives", "cantigny", "belleau-wood", "saint-mihiel", "meuse-argonne", "us-german-peace", "bonus-army"],
+    stories: ["america-enters-ww1-account"],
+    people: ["pershing", "bliss", "peyton-march", "liggett", "bullard", "dickman", "harbord", "summerall", "lejeune", "mitchell", "sims", "benson", "conner", "drum", "marshall", "patton", "newton-baker", "daniels", "lansing", "bryan", "colonel-house", "la-follette", "bernstorff", "zimmermann-arthur", "york", "henry-johnson"]
+  },
+  changed: {
+    events: ["us-enters-ww1"],
+    people: ["wilson", "macarthur", "eisenhower", "truman", "roosevelt"]
+  }
 }
 ]);
