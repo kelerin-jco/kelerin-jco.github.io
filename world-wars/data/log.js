@@ -446,5 +446,9 @@ WWH.log([
 {
   at: "2026-12-27T11:41-06:00", title: "A new look for the whole site",
   note: "A wartime photo opens the home page, with subjects grouped by period. Biographies are shown as portraits, and long backstories keep their contents list beside the text."
+},
+{
+  at: "2026-12-27T12:01-06:00", from: "2026-12-27T12:00-06:00", title: "Bigger flags in the biographies",
+  note: "The flags are larger under each portrait and on each person's page."
 }
 ]);
