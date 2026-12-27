@@ -268,5 +268,12 @@ WWH.log([
   changed: {
     events: ["wannsee"]
   }
+},
+{
+  at: "2026-12-26T18:31-06:00", title: "More portraits, and photos that link",
+  note: "Public domain portraits for 83 more people. On the Biographies page each photo now links to the biography, as the name does.",
+  changed: {
+    people: ["shostakovich", "sophie", "bethmann-hollweg", "hitler", "hindenburg", "victor-emmanuel", "roosevelt", "de-gaulle", "eisenhower", "zhukov", "heydrich", "goebbels", "stauffenberg", "homma", "tojo", "hirohito", "dowding", "haakon", "alexandra", "tatiana", "anastasia", "olga", "maria", "grand-duke-michael", "maria-feodorovna", "gapon", "kornilov", "alexei", "elizabeth-feodorovna", "george-v", "kolchak", "sokolov", "meretskov", "harrer", "volchkov", "birkett", "rudenko", "prince-philip", "yeltsin", "adenauer", "franco", "ohlendorf", "flick", "neurath", "seyss-inquart", "hoss", "epp", "alan-brooke", "franz-six", "badoglio", "ciano", "de-bono", "skorzeny", "petacci", "schuster", "heinrich-muller", "otto-hofmann", "schongarth", "rudolf-lange", "leibbrandt", "erich-neumann", "josef-buhler", "martin-luther-diplomat", "kritzinger", "stuckart", "keitel", "jodl", "speer", "milch", "ribbentrop", "hess", "blaskowitz", "rundstedt", "manstein", "frank", "raeder", "kuchler", "leeb", "vlasov", "streicher", "papen", "krupp", "ley"]
+  }
 }
 ]);
