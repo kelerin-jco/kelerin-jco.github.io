@@ -381,5 +381,17 @@ WWH.log([
   changed: {
     stories: ["america-enters-ww1-account"]
   }
+},
+{
+  at: "2026-12-27T10:20-06:00", title: "Maryland's 117th Trench Mortar Battery",
+  note: "The story of the Maryland coast artillerymen who fought with the Rainbow Division, with the photo of two of them loading a mortar.",
+  added: {
+    events: ["badonviller-raid"],
+    stories: ["maryland-117th-trench-mortar"],
+    people: ["robert-gill", "james-potts", "dupont-wolf"]
+  },
+  changed: {
+    stories: ["america-enters-ww1-account"]
+  }
 }
 ]);

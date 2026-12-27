@@ -348,6 +348,20 @@ WWH.events([
   sources: ["brest"], check: "checked", related: ["october-revolution", "spring-offensive"]
 },
 {
+  id: "badonviller-raid", date: "1918-03-05",
+  title: "The raid at Badonviller",
+  era: "ww1", place: "Western Front", topics: ["Battle"],
+  summary: "German raiders attacked Le Chamois, a ruined farm in Lorraine held by Iowa infantry of the American 42nd, or Rainbow, Division. Maryland's 117th Trench Mortar Battery and Georgia machine gunners helped to drive them off.",
+  why: "The division had come into the line in February to learn trench warfare in a quiet sector. The Germans wanted to test the newcomers.",
+  result: "The raiders did not reach the first trench. The division lost 19 men killed and 22 wounded. Four days later French and American troops raided the German trenches in their turn.",
+  gallery: [{ src: "maryland-117th-mortar-1918.jpg", alt: "In a sandbagged pit, a soldier in a steel helmet lowers a large finned bomb onto the short barrel of a trench mortar while another soldier stands behind him",
+    caption: "Men of Maryland's 117th Trench Mortar Battery load a French 58 mm trench mortar at Badonviller, France, March 1918.",
+    credit: "US Army Signal Corps", url: "https://www.slideshare.net/guimera/first-world-war-centenary-ww-i-in-photos-1", rights: "Public domain in the United States, as a work of the US Army" }],
+  sources: ["tompkins-rainbow", "valor-fanning", "stars-stripes-1918", "military-times-117th"], check: "partly",
+  uncertain: "Captions of the photo give 4 March. The division's story and the citation for Harry W. Fanning's Distinguished Service Cross both give 5 March. The German side has not been checked, and the reason given for the raid is the usual one for this kind of attack, not taken from a German source.",
+  related: ["aef-arrives", "spring-offensive", "cantigny"]
+},
+{
   id: "spring-offensive", date: "1918-03-21", end: "1918-07-18",
   title: "Germany's Spring Offensives",
   era: "ww1", place: "Western Front", topics: ["Battle"],
