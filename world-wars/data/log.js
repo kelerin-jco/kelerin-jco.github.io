@@ -250,5 +250,12 @@ WWH.log([
   changed: {
     stories: ["birth-of-the-nazi-party"]
   }
+},
+{
+  at: "2026-12-26T18:16-06:00", title: "Portraits in the biographies",
+  note: "Public domain portraits for the first 89 people. The rest are being looked for.",
+  changed: {
+    people: ["bismarck", "wilhelm-ii", "franz-ferdinand", "princip", "hoyos", "nicholas-ii", "samsonov", "haig", "foch", "falkenhayn", "ludendorff", "cadorna", "brusilov", "wilson", "rankin", "mussolini", "dawes", "van-der-lubbe", "picasso", "chamberlain", "fritsch", "stalin", "clark", "churchill", "attlee", "truman", "montgomery", "morgan", "macarthur", "eichmann", "horthy", "wallenberg", "nimitz", "rydz-smigly", "kutrzeba", "kleeberg", "sikorski", "sucharski", "starzynski", "naujocks", "goring", "kaltenbrunner", "rosenberg", "frick", "funk", "schacht", "donitz", "schirach", "sauckel", "lawrence", "shawcross", "biddle", "parker", "jackson", "donnedieu", "falco", "menthon", "champetier", "nikitchenko", "vaillant-couturier", "fritzsche", "mannerheim", "voroshilov", "zhdanov", "savicheva", "vavilov", "berggolts", "shirer", "murrow", "martin-gilbert", "rasputin", "yusupov", "lvov", "kerensky", "trotsky", "goloshchyokin", "yurovsky", "yakovlev", "botkin", "demidova", "trupp", "kharitonov", "gilliard", "anna-anderson", "drexler", "eckart", "eisner", "lenin", "sverdlov"]
+  }
 }
 ]);

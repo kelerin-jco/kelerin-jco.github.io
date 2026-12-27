@@ -60,3 +60,6 @@ Copy an entry in `data/people.js`. The comment at the top of that file explains 
 
 `flags` lists the flags to show, from the list in `assets/core.js`. Use the country or armed forces the person belonged to at the time. To add a flag, put an SVG in `assets/flags/` and a line in that list.
 
+## Portraits in the biographies
+
+Everyone in `data/people.js` should have a `photo` when a public domain one can be verified. Save it as `assets/photos/people/<id>.jpg`, black and white, at most 480 by 640 pixels. Give `src`, `credit` and `url`, the page that states the rights. If none can be verified, leave the field out.
