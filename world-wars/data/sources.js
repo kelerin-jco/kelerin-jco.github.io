@@ -420,5 +420,20 @@ WWH.sources({
   "wiki-42nd": { title: "42nd Infantry Division (United States)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/42nd_Infantry_Division_(United_States)" },
   "wiki-58mm": { title: "Mortier de 58 mm type 2", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Mortier_de_58_mm_type_2" },
   "wiki-newton": { title: "Newton 6-inch mortar", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Newton_6-inch_mortar" },
-  "wiki-wannsee": { title: "Wannsee Conference", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Wannsee_Conference" }
+  "wiki-wannsee": { title: "Wannsee Conference", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Wannsee_Conference" },
+  "constitution-1871": { title: "Constitution of the German Empire, 16 April 1871 (translation)", publisher: "German History in Documents and Images", url: "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/constitution-of-the-german-empire-april-16-1871" },
+  "versailles-1871": { title: "The proclamation of the German Empire, 1871", publisher: "Palace of Versailles", url: "https://en.chateauversailles.fr/discover/history/key-dates/proclamation-german-empire-1871" },
+  "cdm-1870": { title: "Understanding the Franco-Prussian War", publisher: "Chemins de mémoire, French Ministry of the Armed Forces", url: "https://www.cheminsdememoire.gouv.fr/en/node/7347" },
+  "ht-prussia-1701": { title: "The Kingdom of Prussia is Founded", publisher: "History Today", url: "https://www.historytoday.com/archive/kingdom-prussia-founded" },
+  "dhm-preussenschlag": { title: "Der \"Preußenschlag\" 1932 (in German)", publisher: "German Historical Museum, LeMO", url: "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/preussenschlag-1932" },
+  "dhm-laender": { title: "Gleichschaltung der Länder (in German)", publisher: "German Historical Museum, LeMO", url: "https://www.dhm.de/lemo/kapitel/ns-regime/innenpolitik/laendergleichschaltung" },
+  "frus-prussia-1947": { title: "Telegram from Berlin, 26 February 1947, on the law abolishing Prussia", publisher: "US Department of State, Office of the Historian", url: "https://history.state.gov/historicaldocuments/frus1947v02/d327" },
+  "wiki-prussia": { title: "Kingdom of Prussia", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Kingdom_of_Prussia" },
+  "wiki-brandenburg-prussia": { title: "Brandenburg-Prussia", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Brandenburg-Prussia" },
+  "wiki-unification": { title: "Unification of Germany", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Unification_of_Germany" },
+  "wiki-austro-prussian": { title: "Austro-Prussian War", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Austro-Prussian_War" },
+  "wiki-north-german": { title: "North German Confederation", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/North_German_Confederation" },
+  "wiki-franco-prussian": { title: "Franco-Prussian War", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Franco-Prussian_War" },
+  "wiki-proclamation-1871": { title: "Proclamation of the German Empire", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Proclamation_of_the_German_Empire" },
+  "wiki-abolition-prussia": { title: "Abolition of Prussia", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Abolition_of_Prussia" }
 });

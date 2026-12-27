@@ -8,6 +8,28 @@
    After you add a map or change a box, run tools/build-map-shapes.js, which draws the coasts and rivers into data/map-shapes.js. */
 WWH.maps([
 {
+  id: "prussia-germany", title: "Prussia and the making of Germany, 1701 to 1871", era: "road",
+  box: [1, 46.9, 23.6, 56.3], rivers: 5,
+  intro: "Seven places on the road from a Baltic kingdom to a German empire.",
+  places: [
+    { name: "Königsberg", at: [20.51, 54.71], side: "b", date: "18 January 1701", text: "The first Prussian king crowned himself here. The city is now Kaliningrad, in Russia." },
+    { name: "Berlin", at: [13.4, 52.52], side: "r", date: "Capital of Prussia, and of Germany from 1871", text: "Bismarck took charge of the Prussian government here in September 1862." },
+    { name: "Frankfurt", at: [8.68, 50.11], side: "b", date: "1849, 1866 and 1871", text: "The first elected German parliament met here. Prussia annexed the city in 1866, and the peace with France was signed here on 10 May 1871." },
+    { name: "Königgrätz", at: [15.83, 50.21], side: "b", date: "3 July 1866", text: "Prussia defeated Austria and ended its say in German affairs. The town is now Hradec Králové, in the Czech Republic." },
+    { name: "Bad Ems", at: [7.71, 50.33], side: "l", date: "13 July 1870", text: "The meeting of Wilhelm I and the French ambassador at this spa gave Bismarck his telegram." },
+    { name: "Sedan", at: [4.94, 49.7], side: "l", date: "1 to 2 September 1870", text: "Napoleon III surrendered with his army." },
+    { name: "Versailles", at: [2.12, 48.8], side: "b", date: "18 January 1871", text: "The German Empire was proclaimed in the Hall of Mirrors. In 1919 the treaty that punished Germany was signed in the same room.", events: ["franco-prussian-war", "versailles"] }
+  ],
+  towns: [["Paris", 2.35, 48.86, "r"], ["Hanover", 9.73, 52.37, "b"], ["Dresden", 13.74, 51.05, "l"], ["Breslau", 17.03, 51.11, "r"], ["Munich", 11.58, 48.14, "b"], ["Stuttgart", 9.18, 48.78, "b"], ["Strasbourg", 7.75, 48.58, "l"], ["Vienna", 16.37, 48.21, "r"]],
+  seas: [["Prussia", 15.6, 53.2], ["Bavaria", 11.7, 49.0], ["France", 4.4, 47.6], ["Austria-Hungary", 19.3, 48.9], ["Russian Empire", 21.3, 52.3], ["Denmark", 9.2, 55.95], ["North Sea", 5, 54.6], ["Baltic Sea", 17.6, 55.4]],
+  lines: [
+    { kind: "border", label: "German Empire, 1871", points: [[8.65, 55.28], [9, 55.42], [9.6, 55.45]] },
+    { kind: "border", label: "German Empire, 1871", points: [[21.05, 56.07], [21.4, 55.95], [21.6, 55.65], [22, 55.2], [22.6, 55.05], [22.85, 54.9], [22.75, 54.35], [22.55, 54.1], [22.6, 53.8], [22.2, 53.6], [21.6, 53.47], [21, 53.35], [20.5, 53.2], [20.2, 53.12], [19.7, 53.1], [19.3, 52.95], [18.75, 52.87], [18.4, 52.7], [18.1, 52.4], [17.75, 52.25], [17.8, 51.95], [17.95, 51.75], [18.2, 51.15], [18.6, 50.85], [19.05, 50.4], [19.2, 50.15], [18.9, 49.95], [18.6, 49.92], [18.3, 49.87], [17.9, 49.97], [17.6, 50.15], [17.7, 50.32], [17.35, 50.28], [16.9, 50.45], [17, 50.22], [16.7, 50.1], [16.2, 50.42], [16.35, 50.6], [15.8, 50.74], [15.3, 50.83], [15, 51], [14.8, 50.87], [14.3, 51], [13.9, 50.78], [13.5, 50.7], [13, 50.45], [12.5, 50.38], [12.1, 50.3], [12.5, 50], [12.4, 49.75], [12.7, 49.4], [13.1, 49.15], [13.5, 48.95], [13.83, 48.77], [13.5, 48.58], [13.4, 48.35], [12.95, 48.2], [12.85, 47.95], [13, 47.7], [13.05, 47.5], [12.75, 47.68], [12.2, 47.65], [11.6, 47.58], [11.2, 47.42], [10.9, 47.5], [10.45, 47.55], [10.25, 47.3], [9.75, 47.55], [9.2, 47.65], [8.6, 47.75], [8.4, 47.6], [7.6, 47.57], [7.2, 47.45], [7, 47.6], [6.95, 47.85], [7.1, 48.1], [7.15, 48.35], [7.1, 48.5], [6.9, 48.65], [6.5, 48.8], [6.2, 48.95], [5.95, 49.1], [5.9, 49.35], [5.97, 49.47], [6.35, 49.47], [6.5, 49.75], [6.2, 49.95], [6.13, 50.15], [5.95, 50.35], [5.95, 50.6], [6, 50.75], [6, 51], [6.2, 51.3], [6.1, 51.6], [5.95, 51.8], [6.4, 51.87], [6.75, 51.95], [7.05, 52.25], [7, 52.5], [6.75, 52.6], [7.05, 52.7], [7.2, 53.2]] },
+    { kind: "route", label: "Southern edge of the North German Confederation, 1867 to 1870", points: [[6.37, 49.47], [6.85, 49.2], [7.3, 49.15], [7.3, 49.45], [7.6, 49.65], [7.9, 49.97], [8.25, 50.02], [8.7, 50.05], [9, 50.1], [9.5, 50.2], [9.6, 50.4], [10, 50.5], [10.6, 50.2], [11, 50.2], [11.4, 50.5], [11.9, 50.4], [12.1, 50.3]] }
+  ],
+  note: "The borders are approximate, drawn by hand. Prussia itself covered most of the north, but Saxony and some smaller states lay between its lands."
+},
+{
   id: "russo-japanese-war", title: "The Russo-Japanese War, 1904 to 1905", era: "road", story: "russo-japanese-war-account",
   box: [117.5, 32.2, 136.5, 45], rivers: 5,
   intro: "Two empires fought over Korea and Manchuria, mostly on Chinese soil.",

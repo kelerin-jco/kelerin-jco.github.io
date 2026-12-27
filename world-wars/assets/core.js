@@ -36,6 +36,7 @@ const WWH = {
   /* Period flags for the biographies. Each file is in assets/flags/. The drawings are simplified.
      "country" is the name in the country filter, when it differs from "name". */
   flags: {
+    "prussia": { name: "Kingdom of Prussia, black and white colours", file: "prussia", country: "Germany" },
     "german-empire": { name: "German Empire", file: "german-empire", country: "Germany" },
     "weimar": { name: "Germany, Weimar Republic", file: "black-red-gold", country: "Germany" },
     "nazi": { name: "Nazi Germany", file: "nazi-germany", country: "Germany" },

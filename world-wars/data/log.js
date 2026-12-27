@@ -423,5 +423,15 @@ WWH.log([
   changed: {
     stories: ["america-enters-ww1-account"]
   }
+},
+{
+  at: "2026-12-27T11:21-06:00", from: "2026-12-27T11:13-06:00", title: "Prussia and its place in Germany",
+  note: "The page on the Franco-Prussian War now explains what Prussia was, where it lay and how it united Germany, with a dated table, a map and a painting of the proclamation at Versailles.",
+  added: {
+    people: ["frederick-the-great", "frederick-william-iv", "wilhelm-i", "napoleon-iii"]
+  },
+  changed: {
+    events: ["franco-prussian-war"]
+  }
 }
 ]);

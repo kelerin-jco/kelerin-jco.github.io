@@ -54,13 +54,15 @@ const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
   linked.add(p.id); return `<a href="${peUrl(p)}">${esc(x)}</a>`;
 }).join("");
 const mentions = (p, texts) => texts.some(t => [...String(t ?? "").matchAll(nameRe)].some(m => byName[m[0]] === p));
-const evTexts = e => [e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).map(x => x.h || x)];
-const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x => typeof x === "string" ? x : x.h || x.list || x.gallery?.map(p => p.caption) || (x.table || []).flat())];
+/* The texts in one part of a backstory's "body" or an event's "more". */
+const partTexts = x => typeof x === "string" ? [x] : x.h ? [x.h] : x.list || x.gallery?.map(p => p.caption) || (x.table || []).flat();
+const evTexts = e => [e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts)];
+const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(partTexts)];
 
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T11:13-06:00";
+const REVISED = "2026-12-27T11:21-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -101,7 +103,7 @@ if (page === "timeline") {
   F.topic.innerHTML += [...new Set([...WWH.topics, ...WWH.ev.flatMap(e => e.topics || [])])].filter(t => WWH.ev.some(e => (e.topics || []).includes(t))).map(t => `<option>${esc(t)}</option>`).join("");
   F.check.innerHTML += Object.entries(WWH.checks).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
   for (const k in F) if (q.get(k)) F[k].value = q.get(k);
-  const text = new Map(WWH.ev.map(e => [e, norm([e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).map(p => p.h || p), e.place, range(e), ...(e.topics || [])].join(" "))]));
+  const text = new Map(WWH.ev.map(e => [e, norm([e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts), e.place, range(e), ...(e.topics || [])].join(" "))]));
   const draw = () => {
     const words = norm(F.q.value).split(/\s+/).filter(Boolean);
     const l = WWH.ev.filter(e => (!F.era.value || e.era === F.era.value) && (!F.topic.value || (e.topics || []).includes(F.topic.value)) && (!F.check.value || check(e) === F.check.value) && words.every(w => text.get(e).includes(w)));
@@ -149,25 +151,6 @@ const rights = p => p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</
 const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>${esc(p.label || "Photo")}: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
 const gallery = a => `<div class="gallery${a.length === 1 ? " one" : a.length === 2 ? " pair" : ""}">${a.map(photoFig).join("")}</div>`;
 
-if (page === "event") {
-  const e = byId[q.get("id")];
-  if (!e) missing("event"); else {
-    const years = [...new Set([e.date, e.end || e.date].map(d => parts(d)[0]))].join(" to ");
-    describe({ title: /\b1[89]\d\d\b/.test(e.title) ? e.title : `${e.title} (${years})`, text: `${range(e)}: ${e.summary}`, file: evUrl(e), image: WWH.st.find(s => s.photo && s.body.some(x => x.events?.includes(e.id)))?.photo.src.replace(/^/, "photos/"), data: { "@type": "Article", headline: e.title, about: { "@type": "Event", name: e.title, startDate: e.date, endDate: e.end || e.date, location: e.place } } });
-    const i = WWH.ev.indexOf(e), a = WWH.ev[i - 1], b = WWH.ev[i + 1], sec = (t, x) => x ? `<section><h2>${t}</h2><p>${rich(x)}</p></section>` : "";
-    const inSt = WWH.st.filter(s => s.body.some(x => x.events?.includes(e.id)));
-    main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="timeline.html?era=${esc(e.era)}">${esc(era(e.era).name)}</a></p><h1>${esc(e.title)}</h1><p class="ui lead"><b>${range(e)}</b>${e.place ? ", " + esc(e.place) : ""}</p></div></div>
-    <div class="band"><div class="wrap"><div class="art"><div>
-      <p class="lead">${rich(e.summary)}</p>${e.gallery ? gallery(e.gallery) : ""}${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(p => p.h ? `<h2 style="margin-top:28px">${esc(p.h)}</h2>` : `<p>${rich(p)}</p>`).join("")}
-      ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(e.uncertain)}</p></section>` : ""}
-      ${(e.related || []).length ? `<section><h2>Connected events</h2>${evList(e.related)}</section>` : ""}</div>
-      <aside><section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
-      ${onMap(e)}${gilbert(e)}${inSt.length ? `<section><h2>In the backstories</h2><ul class="src">${inSt.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}
-      <section><h2>Topics</h2><p>${(e.topics || []).map(t => `<a href="timeline.html?topic=${encodeURIComponent(t)}">${esc(t)}</a>`).join(", ")}</p></section></aside></div>
-      <div class="pn ui">${a ? `<a href="${evUrl(a)}">Before: ${esc(a.title)}</a>` : "<span></span>"}${b ? `<a href="${evUrl(b)}">Next: ${esc(b.title)}</a>` : ""}</div></div></div>`;
-  }
-}
-
 /* Maps, from data/maps.js. The coasts and rivers are in data/map-shapes.js, which only the pages that show maps load. */
 const LINE = { attack: "red arrow", other: "blue arrow", front: "red dashes", border: "grey dashes", route: "blue dots", coast: "thick red line" };
 const mapFig = (m, level = 2) => {
@@ -185,8 +168,30 @@ const mapFig = (m, level = 2) => {
     <svg viewBox="0 0 ${n(pr.w)} ${n(pr.h)}" role="img" aria-label="Map: ${esc(m.title)}. The numbered places are listed next to it."><defs>${head("attack")}${head("other")}</defs><path class="land" d="${sh.land || ""}"/><path class="river" d="${sh.rivers || ""}"/><path class="lake" d="${sh.lakes || ""}"/>${m.lines.map(line).join("")}</svg>
     ${m.seas.map(([t, ...at]) => `<span class="area" aria-hidden="true" style="${pos(at)}">${esc(t)}</span>`).join("")}${m.towns.map(([t, lon, lat, side]) => `<span class="town ${side}" aria-hidden="true" style="${pos([lon, lat])}"><b>${esc(t)}</b></span>`).join("")}${m.places.map((p, i) => `<a class="pin ${p.side || "r"}" href="#${id}-${i + 1}" aria-label="${i + 1}, ${esc(p.name)}" style="${pos(p.at)}${p.shift ? `;translate:${p.shift[0]}px ${p.shift[1]}px` : ""}">${i + 1}<b aria-hidden="true">${esc(p.name)}</b></a>`).join("")}</div>
     <figcaption class="ui">${key.length ? `<ul class="mapkey">${key.map(([t, k]) => `<li><svg viewBox="0 0 36 12" role="img" aria-label="${LINE[k]}"><path class="${k}" d="M2 6H${k === "attack" || k === "other" ? 26 : 34}"/>${k === "attack" || k === "other" ? `<path class="${k}h" d="M24 1L35 6L24 11Z"/>` : ""}</svg>${esc(t)}</li>`).join("")}</ul>` : ""}<span>${esc(m.note)} Coasts and rivers are modern, from <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>, public domain.</span></figcaption></figure>
-    <ol class="places">${m.places.map((p, i) => `<li id="${id}-${i + 1}"><span class="num" aria-hidden="true">${i + 1}</span><div><h${level + 1}>${esc(p.name)}</h${level + 1}><span class="date">${esc(p.date)}</span><p>${esc(p.text)}</p>${(p.events || []).map(k => byId[k]).filter(Boolean).map(e => `<a class="ui more" href="${evUrl(e)}">${esc(e.title)}</a>`).join("")}</div></li>`).join("")}</ol></div></section>`;
+    <ol class="places">${m.places.map((p, i) => `<li id="${id}-${i + 1}"><span class="num" aria-hidden="true">${i + 1}</span><div><h${level + 1}>${esc(p.name)}</h${level + 1}><span class="date">${esc(p.date)}</span><p>${esc(p.text)}</p>${(p.events || []).map(k => byId[k]).filter(e => e && !(page === "event" && e.id === q.get("id"))).map(e => `<a class="ui more" href="${evUrl(e)}">${esc(e.title)}</a>`).join("")}</div></li>`).join("")}</ol></div></section>`;
 };
+
+/* One part of a backstory's "body" or an event's "more", other than a heading. */
+const part = x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? gallery(x.gallery) : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
+
+if (page === "event") {
+  const e = byId[q.get("id")];
+  if (!e) missing("event"); else {
+    const years = [...new Set([e.date, e.end || e.date].map(d => parts(d)[0]))].join(" to ");
+    describe({ title: /\b1[89]\d\d\b/.test(e.title) ? e.title : `${e.title} (${years})`, text: `${range(e)}: ${e.summary}`, file: evUrl(e), image: WWH.st.find(s => s.photo && s.body.some(x => x.events?.includes(e.id)))?.photo.src.replace(/^/, "photos/"), data: { "@type": "Article", headline: e.title, about: { "@type": "Event", name: e.title, startDate: e.date, endDate: e.end || e.date, location: e.place } } });
+    const i = WWH.ev.indexOf(e), a = WWH.ev[i - 1], b = WWH.ev[i + 1], sec = (t, x) => x ? `<section><h2>${t}</h2><p>${rich(x)}</p></section>` : "";
+    const inSt = WWH.st.filter(s => s.body.some(x => x.events?.includes(e.id)));
+    main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="timeline.html?era=${esc(e.era)}">${esc(era(e.era).name)}</a></p><h1>${esc(e.title)}</h1><p class="ui lead"><b>${range(e)}</b>${e.place ? ", " + esc(e.place) : ""}</p></div></div>
+    <div class="band"><div class="wrap"><div class="art"><div>
+      <p class="lead">${rich(e.summary)}</p>${e.gallery ? gallery(e.gallery) : ""}${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(x => x.h ? `<h2 style="margin-top:28px">${esc(x.h)}</h2>` : x.map ? mapFig(WWH.mp.find(m => m.id === x.map), 3) : part(x)).join("")}
+      ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(e.uncertain)}</p></section>` : ""}
+      ${(e.related || []).length ? `<section><h2>Connected events</h2>${evList(e.related)}</section>` : ""}</div>
+      <aside><section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
+      ${onMap(e)}${gilbert(e)}${inSt.length ? `<section><h2>In the backstories</h2><ul class="src">${inSt.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}
+      <section><h2>Topics</h2><p>${(e.topics || []).map(t => `<a href="timeline.html?topic=${encodeURIComponent(t)}">${esc(t)}</a>`).join(", ")}</p></section></aside></div>
+      <div class="pn ui">${a ? `<a href="${evUrl(a)}">Before: ${esc(a.title)}</a>` : "<span></span>"}${b ? `<a href="${evUrl(b)}">Next: ${esc(b.title)}</a>` : ""}</div></div></div>`;
+  }
+}
 
 if (page === "maps") {
   $("#jump").innerHTML = WWH.mp.map(m => `<a href="#${esc(m.id)}">${esc(m.title)}</a>`).join("");
@@ -209,7 +214,7 @@ if (page === "story") {
     const maps = WWH.mp.filter(m => m.story === s.id).map(m => mapFig(m)).join("");
     const hs = s.body.filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="backstories.html">Backstories</a></p><h1>${esc(s.title)}</h1><p class="lead">${esc(s.intro)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>
-    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${hs.length ? "" : maps}${s.body.map(x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.h ? `${x === hs[0] ? maps : ""}<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? gallery(x.gallery) : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "").join("")}
+    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${hs.length ? "" : maps}${s.body.map(x => x.h ? `${x === hs[0] ? maps : ""}<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : part(x)).join("")}
     ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${rich(s.note)}</p></section>` : ""}</div><aside><h2>Sources</h2>${srcList(s.sources)}</aside></div></div>`;
     if (/^#s\d+$/.test(location.hash)) $(location.hash)?.scrollIntoView();
   }
@@ -312,7 +317,7 @@ const makeIndex = () => {
   const item = (type, title, url, meta, strong, passages) => ({ type, title, url, meta, passages, t: plainText(title), s: plainText([...strong, ...(title.match(/\p{L}+-\p{L}+/gu) || []).map(w => w.replace("-", ""))].join(" ")), b: plainText(passages.map(p => p.text).join(" ")) });
   const sections = s => { let n = 0, hash = "", name = ""; const out = [{ text: s.intro }]; for (const x of s.body) { if (x.h) { hash = "#s" + ++n; name = x.h; out.push({ text: x.h, hash, name }); } else for (const t of typeof x === "string" ? [x] : x.list || x.gallery?.map(p => p.caption) || x.table?.map(r => r.join(". ")) || []) out.push({ text: t, hash, name }); } return [...out, ...[s.uncertain, s.note].filter(Boolean).map(text => ({ text }))]; };
   return index = [
-    ...WWH.ev.map(e => item("Events", e.title, evUrl(e), [range(e), e.place].filter(Boolean).join(", "), [range(e), e.place, ...(e.topics || []), era(e.era).name, ERAWORDS[e.era] || ""], [e.summary, e.why, e.result, ...(e.more || []).map(p => p.h || p), e.uncertain].filter(Boolean).map(text => ({ text })))),
+    ...WWH.ev.map(e => item("Events", e.title, evUrl(e), [range(e), e.place].filter(Boolean).join(", "), [range(e), e.place, ...(e.topics || []), era(e.era).name, ERAWORDS[e.era] || ""], [e.summary, e.why, e.result, ...(e.more || []).flatMap(x => x.table ? x.table.map(r => r.join(". ")) : partTexts(x)), e.uncertain].filter(Boolean).map(text => ({ text })))),
     ...WWH.st.map(s => item("Backstories", s.title, stUrl(s), era(s.era).name, [s.topic, s.intro, ERAWORDS[s.era] || ""], sections(s))),
     ...WWH.pe.map(p => item("Biographies", p.name, peUrl(p), p.role, [p.sort, p.role, ...p.names, ...flagsOf(p).map(country)], [...p.bio, p.uncertain, p.flagNote].filter(Boolean).map(text => ({ text })))).map((x, i) => ({ ...x, names: WWH.pe[i].names.map(plainText) })),
     ...WWH.mp.map(m => item("Maps", m.title, "maps.html#" + m.id, "Map", [...m.places.map(p => p.name), ...m.towns.map(t => t[0]), "map"], [m.intro, ...m.places.map(p => `${p.name}, ${p.date}: ${p.text}`)].map(text => ({ text }))))
