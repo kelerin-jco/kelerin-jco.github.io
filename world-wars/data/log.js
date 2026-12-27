@@ -476,5 +476,13 @@ WWH.log([
 {
   at: "2026-12-27T13:48-06:00", from: "2026-12-27T13:35-06:00", title: "Another batch of event photos",
   note: "More events have a photo, from records the US National Archives marks as unrestricted."
+},
+{
+  at: "2026-12-27T13:49-06:00", from: "2026-12-27T13:28-06:00", title: "The Battle of Midway, day by day",
+  note: "The Midway page now tells the battle day by day, with photos, a map and lists of the Americans and Japanese who made their mark. Most of them have a new biography.",
+  added: {
+    people: ["spruance", "halsey", "rochefort", "layton", "mitscher", "buckmaster", "murray", "browning", "kiefer", "shannon", "mcclusky", "best", "gallaher", "kleiss", "leslie", "thach", "waldron", "gay", "lindsey", "massey", "osmus", "oflaherty", "gaido", "henderson", "norris", "fleming", "parks", "carl", "fieberling", "earnest", "ferrier", "muri", "reid", "ford", "brockman", "true", "tinker", "yamamoto", "ugaki", "nagumo", "yamaguchi", "kusaka", "genda", "fuchida", "tomonaga", "kaku", "yanagimoto", "okada-jisaku", "egusa", "murata", "fujita", "kondo", "kurita", "tanaka-raizo", "tanabe"]
+  },
+  changed: { events: ["midway"] }
 }
 ]);

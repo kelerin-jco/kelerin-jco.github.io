@@ -62,7 +62,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T13:48-06:00";
+const REVISED = "2026-12-27T13:49-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -195,15 +195,18 @@ if (page === "event") {
     describe({ title: /\b1[89]\d\d\b/.test(e.title) ? e.title : `${e.title} (${years})`, text: `${range(e)}: ${e.summary}`, file: evUrl(e), image: WWH.st.find(s => s.photo && s.body.some(x => x.events?.includes(e.id)))?.photo.src.replace(/^/, "photos/"), data: { "@type": "Article", headline: e.title, about: { "@type": "Event", name: e.title, startDate: e.date, endDate: e.end || e.date, location: e.place } } });
     const i = WWH.ev.indexOf(e), a = WWH.ev[i - 1], b = WWH.ev[i + 1], sec = (t, x) => x ? `<section><h2>${t}</h2><p>${rich(x)}</p></section>` : "";
     const inSt = WWH.st.filter(s => s.body.some(x => x.events?.includes(e.id)));
+    /* A long event page gets a list of its headings, with links. */
+    const hs = (e.more || []).filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="timeline.html?era=${esc(e.era)}">${esc(era(e.era).name)}</a></p><h1>${esc(e.title)}</h1><p class="ui lead"><b>${range(e)}</b>${e.place ? ", " + esc(e.place) : ""}</p></div></div>
     <div class="band"><div class="wrap"><div class="art"><div>
-      <p class="lead">${rich(e.summary)}</p>${e.gallery ? gallery(e.gallery) : ""}${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(x => x.h ? `<h2 style="margin-top:28px">${esc(x.h)}</h2>` : x.map ? mapFig(WWH.mp.find(m => m.id === x.map), 3) : part(x)).join("")}
+      <p class="lead">${rich(e.summary)}</p>${e.gallery ? gallery(e.gallery) : ""}${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(x => x.h ? `<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.map ? mapFig(WWH.mp.find(m => m.id === x.map), 3) : part(x)).join("")}
       ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(e.uncertain)}</p></section>` : ""}
       ${(e.related || []).length ? `<section><h2>Connected events</h2>${evList(e.related)}</section>` : ""}</div>
-      <aside><section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
+      <aside>${hs.length > 7 ? `<section aria-label="On this page"><h2>On this page</h2><ul class="src">${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ul></section>` : ""}<section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
       ${onMap(e)}${gilbert(e)}${inSt.length ? `<section><h2>In the backstories</h2><ul class="src">${inSt.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}
       <section><h2>Topics</h2><p>${(e.topics || []).map(t => `<a href="timeline.html?topic=${encodeURIComponent(t)}">${esc(t)}</a>`).join(", ")}</p></section></aside></div>
       <div class="pn ui">${a ? `<a href="${evUrl(a)}">Before: ${esc(a.title)}</a>` : "<span></span>"}${b ? `<a href="${evUrl(b)}">Next: ${esc(b.title)}</a>` : ""}</div></div></div>`;
+    if (/^#s\d+$/.test(location.hash)) $(location.hash)?.scrollIntoView();
   }
 }
 

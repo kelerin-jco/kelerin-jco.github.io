@@ -205,7 +205,7 @@ WWH.maps([
     { name: "Pearl Harbor", at: [202.04, 21.36], side: "l", date: "7 December 1941", text: "Japanese carrier aircraft struck the U.S. Pacific Fleet.", events: ["pearl-harbor"] },
     { name: "Singapore", at: [103.82, 1.35], side: "r", date: "15 February 1942", text: "Britain's great base in Asia surrendered.", events: ["singapore"] },
     { name: "Bataan", at: [120.5, 14.65], side: "l", date: "9 April 1942", text: "American and Filipino forces surrendered, and the Death March followed.", events: ["bataan"] },
-    { name: "Midway", at: [182.63, 28.2], side: "t", date: "4 to 7 June 1942", text: "Four Japanese carriers were sunk.", events: ["midway"] },
+    { name: "Midway", at: [182.63, 28.2], side: "t", date: "3 to 7 June 1942", text: "Four Japanese carriers were sunk.", events: ["midway"] },
     { name: "Guadalcanal", at: [160.1, -9.6], side: "t", date: "August 1942 to February 1943", text: "Six months of fighting for an airfield.", events: ["guadalcanal"] },
     { name: "Leyte", at: [125, 10.9], side: "r", date: "October 1944", text: "American forces returned to the Philippines, and Japan's navy was decisively beaten.", events: ["leyte"] },
     { name: "Iwo Jima", at: [141.32, 24.78], side: "r", date: "February to March 1945", text: "More than five weeks of fighting for a small volcanic island.", events: ["iwo-jima"] },
@@ -216,6 +216,28 @@ WWH.maps([
   seas: [["China", 105, 27], ["Australia", 133, -13.2], ["Pacific Ocean", 167, 12]],
   lines: [],
   note: "This map stretches distances towards the north."
+},
+{
+  id: "midway-1942", title: "The Battle of Midway, 3 to 7 June 1942", era: "ww2",
+  box: [169.5, 26, 189, 33.6], rivers: 1,
+  intro: "The fleets fought without seeing each other. Only their aircraft and submarines met.",
+  places: [
+    { name: "Midway", at: [182.63, 28.21], side: "b", date: "4 June, about 6:30 AM", text: "Japanese aircraft bombed the American base. The invasion never came.", events: ["midway"] },
+    { name: "Troopships sighted", at: [171.4, 27.2], side: "r", date: "3 June, about 9 AM", text: "Jack Reid's flying boat found the invasion force some 700 miles west of the island." },
+    { name: "Kaga, Soryu and Akagi", at: [180.95, 30.5], side: "l", date: "4 June, about 10:25 AM", text: "Three carriers were wrecked within minutes. They sank here that evening and the next morning." },
+    { name: "Hiryu", at: [180.6, 31.46], side: "l", date: "4 June, about 5 PM", text: "The fourth carrier was hit by four bombs. She sank on the morning of 5 June." },
+    { name: "Yorktown", at: [183.43, 30.6], side: "r", date: "4 to 7 June", text: "Bombed, torpedoed and left, she stayed afloat until a submarine hit her on 6 June. She sank at dawn the next day." },
+    { name: "Mikuma", at: [173.5, 29.33], side: "b", date: "6 June, evening", text: "The heavy cruiser sank after three attacks by carrier aircraft." }
+  ],
+  towns: [],
+  seas: [["Pacific Ocean", 176.5, 27]],
+  lines: [
+    { kind: "route", label: "Japanese carriers, 3 to 4 June", points: [[176.6, 33.4], [178.6, 32.6], [180.3, 31.7]] },
+    { kind: "attack", label: "Japanese air attacks, 4 June", points: [[180.5, 31.6], [181.8, 30], [182.5, 28.6]] },
+    { kind: "attack", label: "Japanese air attacks, 4 June", points: [[181, 31.6], [182.3, 31.5], [183.3, 31]] },
+    { kind: "other", label: "American carrier strikes, 4 June", points: [[185.2, 31.4], [183.4, 30.1], [181.3, 30.35]] }
+  ],
+  note: "The places where the ships sank are from published positions. The arrows and the route are approximate, drawn by hand. The three carriers sank several miles apart and share one marker."
 },
 {
   id: "italy-1943-1945", title: "The downfall of Mussolini, 1943 to 1945", era: "ww2", story: "mussolini-downfall-account",
