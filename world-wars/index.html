@@ -14,25 +14,27 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=21">
 </head>
 <body data-page="home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"></header>
 <main id="main">
-<div class="band field"><div class="wrap">
-<h1>From the causes of the First World War to the Nuremberg trials</h1>
-<p class="credit ui">Conceived and produced by Joseph O'Malley</p>
+<div class="opening"><img src="assets/photos/leningrad-1941.jpg" alt="Anti-aircraft guns fire into a night sky near the dome of St. Isaac's Cathedral in Leningrad"><div class="wrap band-in">
+<div class="words"><h1>From the causes of the First World War to the Nuremberg trials</h1>
 <p class="lead">What happened, why it happened and what came of it, with sources for each event.</p>
-<div class="links"><a class="big" href="timeline.html">Open the timeline</a><a class="ui" href="events.html">Index of events</a><a class="ui" href="biographies.html">Biographies</a><a class="ui" href="maps.html">Maps</a></div>
+<p class="credit ui">Conceived and produced by Joseph O'Malley</p>
+<div class="links"><a class="big" href="timeline.html">Open the timeline</a><a class="ui" href="events.html">Index of events</a></div></div>
+<p class="cap ui">Leningrad, 24 November 1941. Photo: Boris Kudoyarov, <a href="backstory.html?id=siege-of-leningrad-account">from the siege of Leningrad</a></p>
 </div></div>
-<div class="band"><div class="wrap"><h2>Start with a subject</h2><ul class="cards" id="topics"></ul><p class="ui" style="margin:32px 0 0"><a href="backstories.html"><b>All backstories, by era</b></a></p></div></div>
-<div class="band field"><div class="wrap"><h2>Events by year</h2>
+<div class="totals"><ul id="totals"></ul></div>
+<div class="band"><div class="wrap" id="eras"></div></div>
+<div class="band panel"><div class="wrap"><h2>The people</h2><p>Leaders and commanders, resisters, judges, and a girl who kept a diary.</p><ul class="faces" id="faces"></ul><p class="ui" style="margin:0"><a href="biographies.html"><b>All biographies, by country and role</b></a></p></div></div>
+<div class="band field"><div class="wrap split"><div><h2>Events by year</h2>
 <div class="chart" role="group" aria-label="Number of events in this index for each year"><div class="bars" id="bars"></div><div class="axis ui" id="axis" aria-hidden="true"></div>
 <p class="read ui" id="read" aria-live="polite">Events in this index by year, with the war years in red. Choose a year to go to it.</p></div>
-</div></div>
-<div class="band"><div class="wrap"><h2>Five periods</h2><div class="eras" id="eras" style="margin-top:24px"></div></div></div>
+</div><div><h2>Added lately</h2><ul class="news" id="news"></ul><p class="ui" style="margin:12px 0 0;font-size:15px"><a href="log.html">Everything added, and when</a></p></div></div></div>
 </main>
 <footer></footer>
 <noscript><p style="padding:20px">This site needs JavaScript turned on to show its events.</p></noscript>
@@ -46,7 +48,7 @@
 <script src="data/backstories.js?v=33"></script>
 <script src="data/people.js?v=27"></script>
 <script src="data/maps.js?v=5"></script>
-<script src="data/log.js?v=34"></script>
-<script src="assets/app.js?v=46"></script>
+<script src="data/log.js?v=35"></script>
+<script src="assets/app.js?v=47"></script>
 </body>
 </html>

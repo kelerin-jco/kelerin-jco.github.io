@@ -62,7 +62,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T11:36-06:00";
+const REVISED = "2026-12-27T11:41-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -93,8 +93,13 @@ if (page === "home") {
   $("#axis").innerHTML = [lo, 1890, 1914, 1929, 1939, hi].map((y, i, a) => `<span style="left:${i === 0 ? 0 : i === a.length - 1 ? 100 : at(y)}%">${y}</span>`).join("");
   const show = ev => { const a = ev.target.closest("[data-y]"); if (!a) return; const y = +a.dataset.y, l = WWH.ev.filter(e => parts(e.date)[0] === y); $("#read").textContent = `${y}: ${l.slice(0, 2).map(e => e.title).join("; ")}${l.length > 2 ? `; and ${l.length - 2} more` : ""}`; };
   $("#bars").addEventListener("mouseover", show); $("#bars").addEventListener("focusin", show);
-  $("#eras").innerHTML = WWH.eras.map(r => `<a href="timeline.html?era=${r.id}"><h3>${r.name}</h3><span class="date">${r.years}</span><p>${r.text}</p><span class="ui meta">${WWH.ev.filter(e => e.era === r.id).length} events</span></a>`).join("");
-  $("#topics").innerHTML = WWH.st.filter(s => s.topic && s.photo).map(s => `<li><a href="${stUrl(s)}">${photoImg(s.photo, "")}<h3>${esc(s.topic)}</h3><p>${esc(s.intro)}</p></a></li>`).join("");
+  /* Subjects by period. Rows of at most four cards, sized so that each row fills the width. */
+  const widths = n => n < 5 ? Array(n).fill(n) : n === 5 ? [2, 2, 3, 3, 3] : [...(n % 3 === 1 ? [2, 2, 2, 2] : n % 3 === 2 ? [2, 2] : []), ...Array(n % 3 === 1 ? n - 4 : n % 3 === 2 ? n - 2 : n).fill(3)];
+  const subjects = r => { const l = WWH.st.filter(s => s.topic && s.photo && s.era === r.id), w = widths(l.length); return l.map((s, i) => `<li class="w${w[i]}"><a href="${stUrl(s)}"><span class="pic">${photoImg(s.photo, "")}</span><div><h3>${esc(s.topic)}</h3><p>${esc(s.intro)}</p></div></a></li>`).join(""); };
+  $("#eras").innerHTML = WWH.eras.map(r => `<section class="period"><header><h2>${r.name}</h2><span class="date">${r.years}</span><p class="ui"><a href="timeline.html?era=${r.id}">${WWH.ev.filter(e => e.era === r.id).length} events on the timeline</a></p></header><ul class="shelf">${subjects(r)}</ul></section>`).join("");
+  $("#totals").innerHTML = [[WWH.ev.length, "events", "timeline.html"], [WWH.st.length, "backstories", "backstories.html"], [WWH.pe.length, "biographies", "biographies.html"], [WWH.mp.length, "maps", "maps.html"]].map(([n, t, u]) => `<li><a class="ui" href="${u}"><b>${n}</b>${t}</a></li>`).join("");
+  $("#faces").innerHTML = ["franz-ferdinand", "wilson", "nicholas-ii", "churchill", "zhukov", "savicheva", "wallenberg", "jackson"].map(id => WWH.pe.find(p => p.id === id)).filter(p => p?.photo).map(p => `<li><a href="${peUrl(p)}">${photoImg(p.photo, "")}<b>${esc(p.name)}</b></a></li>`).join("");
+  $("#news").innerHTML = [...WWH.lg].sort((a, b) => new Date(b.at) - new Date(a.at)).filter(x => x.added).slice(0, 4).map(x => `<li><b>${esc(x.title)}</b><time class="ui" datetime="${esc(x.at)}">${dayOf(x.at)}</time></li>`).join("");
 }
 
 if (page === "timeline") {
@@ -214,8 +219,9 @@ if (page === "story") {
     const maps = WWH.mp.filter(m => m.story === s.id).map(m => mapFig(m)).join("");
     const hs = s.body.filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="backstories.html">Backstories</a></p><h1>${esc(s.title)}</h1><p class="lead">${esc(s.intro)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>
-    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${hs.length ? "" : maps}${s.body.map(x => x.h ? `${x === hs[0] ? maps : ""}<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : part(x)).join("")}
-    ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${rich(s.note)}</p></section>` : ""}</div><aside><h2>Sources</h2>${srcList(s.sources)}</aside></div></div>`;
+    <div class="band"><div class="wrap read-on"><aside><div class="side">${hs.length ? `<nav aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}<li><a href="#sources">Sources (${s.sources.length})</a></li></ol></nav>` : ""}</div></aside><div class="text art-text">${hs.length ? "" : maps}${s.body.map(x => x.h ? `${x === hs[0] ? maps : ""}<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : part(x)).join("")}
+    ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${rich(s.note)}</p></section>` : ""}</div></div></div>
+    <div class="band panel" id="sources"><div class="wrap"><h2>Sources</h2>${srcList(s.sources).replace('class="src"', 'class="src srcs"')}</div></div>`;
     if (/^#s\d+$/.test(location.hash)) $(location.hash)?.scrollIntoView();
   }
 }
@@ -232,7 +238,7 @@ if (page === "people") {
   F.country.innerHTML += Object.keys(count).sort((a, b) => a.localeCompare(b)).map(c => `<option value="${esc(c)}">${esc(c)} (${count[c]})</option>`).join("");
   F.role.innerHTML += Object.entries(WWH.roles).map(([k, v]) => [k, v, all.filter(p => p.roles?.includes(k)).length]).filter(x => x[2]).map(([k, v, n]) => `<option value="${k}">${esc(v)} (${n})</option>`).join("");
   for (const k in F) if (q.get(k)) F[k].value = q.get(k);
-  const row = p => `<li><span class="face">${p.photo ? `<a href="${peUrl(p)}">${photoImg(p.photo, p.name)}</a>` : ""}</span><span class="flags">${flagsOf(p).map(f => flagImg(f, "Flag: " + f.name)).join("")}</span><span><a href="${peUrl(p)}">${esc(p.sort)}</a><small>${esc(p.role)}</small></span><span class="ui meta">${p.died ? `${parts(p.born)[0]} to ${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`;
+  const row = p => `<li class="folk"><a href="${peUrl(p)}">${p.photo ? photoImg(p.photo, "") : `<span class="blank" aria-hidden="true">${esc(p.sort[0])}</span>`}<b>${esc(p.name)}</b><small>${esc(p.role)}</small></a><span class="ui meta"><span class="flags">${flagsOf(p).map(f => flagImg(f, "Flag: " + f.name)).join("")}</span>${p.died ? `${parts(p.born)[0]}–${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`;
   const draw = () => {
     const words = norm(F.q.value).split(/\s+/).filter(Boolean), g = {};
     const l = all.filter(p => (!F.country.value || lands.get(p).has(F.country.value)) && (!F.role.value || p.roles?.includes(F.role.value)) && words.every(w => text.get(p).includes(w)));
@@ -305,7 +311,7 @@ if (page === "log") {
 const kind = kinds.find(k => k[1] === ({ event: "event", story: "backstory", person: "person" })[page]);
 if (kind) {
   const id = q.get("id"), when = set => log.filter(x => x[set]?.[kind[0]]?.includes(id)), add = when("added").at(-1), rev = when("changed")[0];
-  if (add) $("main aside")?.insertAdjacentHTML("beforeend", `<section><h2>In this index</h2><p class="meta">Added ${stamp(add.at)}${rev ? `<br>Last revised ${stamp(rev.at)}` : ""}<br><a href="log.html">See the log</a></p></section>`);
+  if (add) ($("main .side") || $("main aside"))?.insertAdjacentHTML("beforeend", `<section><h2>In this index</h2><p class="meta">Added ${stamp(add.at)}${rev ? `<br>Last revised ${stamp(rev.at)}` : ""}<br><a href="log.html">See the log</a></p></section>`);
 }
 
 /* Search over everything on the site. The index is made the first time it is needed. */

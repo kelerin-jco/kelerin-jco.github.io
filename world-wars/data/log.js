@@ -442,5 +442,9 @@ WWH.log([
     stories: ["rothschilds-and-war"],
     people: ["nathan-rothschild", "james-rothschild", "alphonse-rothschild", "natty-rothschild", "walter-rothschild", "evelyn-rothschild", "louis-rothschild", "victor-rothschild", "elisabeth-rothschild", "balfour", "weizmann", "rhodes"]
   }
+},
+{
+  at: "2026-12-27T11:41-06:00", title: "A new look for the whole site",
+  note: "A wartime photo opens the home page, with subjects grouped by period. Biographies are shown as portraits, and long backstories keep their contents list beside the text."
 }
 ]);
