@@ -389,7 +389,13 @@ WWH.events([
   summary: "The US 1st Division, under Robert Lee Bullard, took the village of Cantigny in the first American attack of the war by a whole division. It then held off several German counterattacks.",
   why: "The Germans were advancing on Paris, and Pershing wanted to prove that Americans could plan and win a battle of their own. George C. Marshall worked out the plan.",
   result: "The gain was small, but the Allies learned that the new army would fight. It cost more than 1,000 American casualties.",
-  sources: ["abmc-cantigny", "wiki-cantigny", "wiki-marshall"], check: "partly",
+  more: [
+    { h: "The memorial in Wheaton, Illinois" },
+    "The battle has a memorial in America too: Cantigny Park, at 1S151 Winfield Road in Wheaton, Illinois, about 30 miles west of Chicago. It was the country estate of Robert R. McCormick, publisher of the Chicago Tribune. He commanded an artillery battalion of the 1st Division at Cantigny while ill with influenza, and named his farm after the village when he came home.",
+    "McCormick died there in 1955 and left the estate to the public as a park and museum. The park opened in 1958. The museum followed in 1960 as the Cantigny War Memorial Museum of the First Division. Today it is the First Division Museum, in its own building since 1992, with memorial markers, tanks and guns outside. It tells the story of the 1st Division, the \"Big Red One\", from 1917 to recent times.",
+    "A sculpture in the park, The Lion of Cantigny, was set up on 11 November 2008. It honours the battle and the 28th Infantry, the \"Black Lions\", who did most of the fighting. On 28 May 2018, the battle's 100th anniversary, a wreath was laid at the museum for the division's war dead. In France, an American monument to the battle from 1919 was moved into the village that same weekend, paid for by the foundation that bears McCormick's name."
+  ],
+  sources: ["abmc-cantigny", "wiki-cantigny", "wiki-marshall", "cantigny-park", "mccormick-cantigny", "legion-lion", "herald-museum", "army-cantigny-100", "herald-monument", "heritage-mccormick"], check: "partly",
   uncertain: "Casualty figures were compared with Wikipedia only, and it gives two different numbers for the American dead: 199 and 318.",
   related: ["spring-offensive", "belleau-wood"]
 },

@@ -188,6 +188,7 @@ WWH.stories([
     ] },
     "Saint-Mihiel was what Pershing had wanted: an American army winning under its own command. Then it had to turn round. George C. Marshall was one of the main planners who moved about 600,000 men and 3,000 guns some 50 miles, mostly by night, to be ready for the next attack two weeks later.",
     "The Meuse-Argonne began on 26 September. Many divisions had never been in battle. Roads jammed, the attack stalled, and Pershing had to stop and start again on 4 October. Four days later Corporal Alvin York and a handful of men brought in 132 prisoners. In mid-October Pershing split his force in two. Hunter Liggett took the First Army, rested it, and broke through at the start of November. Robert Lee Bullard led the new Second Army.",
+    "Cantigny is also remembered in Wheaton, Illinois. Robert R. McCormick, who led an artillery battalion in the battle, named his estate there after the village. It is now Cantigny Park, home of the First Division Museum.",
     { events: ["cantigny", "belleau-wood", "saint-mihiel", "meuse-argonne"] },
     { h: "Captain Truman's war" },
     "One artillery officer in the Argonne later became president. Harry S. Truman was a farmer of 33, too old for the draft and with bad eyes, when he went back into the National Guard in 1917. He landed at Brest on 13 April 1918. On 11 July he took over Battery D of the 129th Field Artillery, about 200 men from the Kansas City area known for being rowdy.",

@@ -401,5 +401,16 @@ WWH.log([
     events: ["badonviller-raid"],
     stories: ["maryland-117th-trench-mortar"]
   }
+},
+{
+  at: "2026-12-27T11:09-06:00", from: "2026-12-27T11:04-06:00", title: "The Cantigny memorial in Wheaton, Illinois",
+  note: "Cantigny Park and the First Division Museum, added to the Battle of Cantigny, with the biography of the officer who named the place.",
+  added: {
+    people: ["mccormick"]
+  },
+  changed: {
+    events: ["cantigny"],
+    stories: ["america-enters-ww1-account"]
+  }
 }
 ]);

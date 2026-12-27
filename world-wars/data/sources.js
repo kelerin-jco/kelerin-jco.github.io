@@ -1,6 +1,13 @@
 /* SOURCES: a shared list, so an event can cite a source by its short name.
    To add one: copy a line, give it a new short name, and fill in the title, publisher and web address. */
 WWH.sources({
+  "cantigny-park": { title: "History of Cantigny", publisher: "Cantigny Park, Wheaton, Illinois", url: "https://cantigny.org/about-cantigny/history/" },
+  "mccormick-cantigny": { title: "Cantigny", publisher: "Robert R. McCormick Foundation", url: "https://www.mccormickfoundation.org/cantigny/" },
+  "legion-lion": { title: "The Lion of Cantigny", publisher: "The American Legion, memorials list", url: "https://www.legion.org/memorials/united-states/illinois/united-states-illinois-the-lion-of-cantigny" },
+  "herald-museum": { title: "65 Years: exhibit on the First Division Museum", publisher: "Daily Herald, 2023", url: "https://www.dailyherald.com/20230524/submitted-content/65-years-exhibit-featuring-first-division-museum-history-storytelling-and-artifacts-marks-cantig/" },
+  "herald-monument": { title: "McCormick Foundation has Battle of Cantigny monument relocated in France", publisher: "Daily Herald, 2018", url: "https://www.dailyherald.com/20180528/news/mccormick-foundation-has-battle-of-cantigny-monument-relocated-in-france/" },
+  "army-cantigny-100": { title: "Ceremony at First Division Museum honors the 100th anniversary of Cantigny", publisher: "U.S. Army, 2018", url: "https://www.army.mil/article/206770/ceremony_at_first_division_museum_honors_100th_anniversary_of_first_major_big_red_one_victory_of_w" },
+  "heritage-mccormick": { title: "Colonel McCormick's War", publisher: "American Heritage", url: "https://www.americanheritage.com/colonel-mccormicks-war?page=2" },
   "state-us-entry": { title: "American Entry into World War I, 1917", publisher: "Office of the Historian, U.S. State Department", url: "https://history.state.gov/milestones/1914-1920/wwi" },
   "na-war-message": { title: "Address to Congress Requesting a Declaration of War Against Germany (1917)", publisher: "U.S. National Archives, Milestone Documents", url: "https://www.archives.gov/milestone-documents/address-to-congress-declaration-of-war-against-germany" },
   "na-meuse-argonne": { title: "The Meuse-Argonne Offensive", publisher: "U.S. National Archives", url: "https://www.archives.gov/research/military/ww1/meuse-argonne" },
