@@ -1,0 +1,209 @@
+/* MAPS: campaign maps, drawn by assets/app.js on maps.html, in the backstory named by "story", and linked from each event in "places".
+   box: [west, south, east, north] in degrees. East of 180 the count goes on, so Hawaii is 202.
+   places: numbered in the order given. at: [longitude, latitude]. side: where the name goes (l, r, t or b; r if left out). shift: [x, y] in pixels, for a number that would cover another. events: ids of connected events.
+   towns: other names for orientation, as [name, longitude, latitude, side].   seas: names set in the water or across a country.
+   lines: "attack" (red arrow), "other" (blue arrow), "front" (red dashes), "border" (grey dashes), "route" (blue dots) or "coast" (thick red).
+          points: [longitude, latitude] pairs. Lines with the same label share one row in the key.
+   note: what is simplified. Say so honestly: arrows and lines here are drawn by hand from the text, not traced from a survey.
+   After you add a map or change a box, run tools/build-map-shapes.js, which draws the coasts and rivers into data/map-shapes.js. */
+WWH.maps([
+{
+  id: "russo-japanese-war", title: "The Russo-Japanese War, 1904 to 1905", era: "road", story: "russo-japanese-war-account",
+  box: [117.5, 32.2, 136.5, 45], rivers: 5,
+  intro: "Two empires fought over Korea and Manchuria, mostly on Chinese soil.",
+  places: [
+    { name: "Port Arthur", at: [121.26, 38.81], side: "l", date: "February 1904 to January 1905", text: "Japan attacked the Russian fleet at anchor, then besieged the fortress until it surrendered.", events: ["port-arthur-1904"] },
+    { name: "Yalu River", at: [124.4, 40.13], side: "r", date: "1 May 1904", text: "Japan's First Army forced the crossing from Korea into Manchuria." },
+    { name: "Mukden", at: [123.43, 41.8], side: "l", date: "February to March 1905", text: "About half a million men fought here, after an earlier battle at Liaoyang to the south. Mukden is now Shenyang.", events: ["mukden-1905"] },
+    { name: "Tsushima", at: [129.6, 34.6], side: "r", date: "27 to 28 May 1905", text: "Admiral Tōgō destroyed the Russian Baltic Fleet in the strait between Korea and Japan.", events: ["tsushima"] }
+  ],
+  towns: [["Vladivostok", 131.9, 43.12, "b"], ["Seoul", 126.98, 37.57, "r"], ["Changchun", 125.32, 43.88, "r"]],
+  seas: [["Manchuria", 121.4, 43.6], ["Korea", 127.4, 39.3], ["Japan", 133.4, 34.75], ["Yellow Sea", 122.9, 35.9], ["Sea of Japan", 132.6, 39.6]],
+  lines: [
+    { kind: "attack", label: "Japan's First Army", points: [[126.7, 37.6], [125.8, 38.9], [124.75, 39.9]] },
+    { kind: "attack", label: "Japan's First Army", points: [[124.2, 40.4], [123.7, 41], [123.45, 41.5]] },
+    { kind: "other", label: "Russia's Baltic Fleet, on the last stretch of its voyage", points: [[126.2, 32.3], [127.8, 33.2], [129.2, 34.2]] },
+    { kind: "route", label: "Railway that Russia handed to Japan", points: [[121.26, 38.95], [121.75, 39.4], [122.35, 40.3], [123.1, 41.2], [123.43, 41.8], [124.1, 42.6], [124.35, 43.2], [125.32, 43.88]] }
+  ],
+  note: "The arrows and the railway are approximate."
+},
+{
+  id: "western-front", title: "The Western Front, 1914 to 1918", era: "ww1",
+  box: [0.6, 47.4, 8.2, 51.7], rivers: 6,
+  intro: "After the first autumn the line hardly moved for more than three years.",
+  places: [
+    { name: "The Marne", at: [3.2, 48.96], side: "b", date: "September 1914", text: "French and British armies turned the Germans back near Paris.", events: ["marne"] },
+    { name: "Ypres", at: [2.89, 50.85], side: "r", date: "1915 and 1917", text: "Poison gas in April 1915, then the mud of Passchendaele in 1917.", events: ["second-ypres", "passchendaele"] },
+    { name: "Verdun", at: [5.38, 49.16], side: "r", date: "February to December 1916", text: "The longest battle of the war. France held on.", events: ["verdun"] },
+    { name: "The Somme", at: [2.72, 50.05], side: "r", date: "July to November 1916", text: "More than 57,000 British losses on the first day.", events: ["somme"] },
+    { name: "Amiens", at: [2.3, 49.89], side: "l", date: "8 August 1918", text: "The Hundred Days began here and ended with the war.", events: ["hundred-days"] },
+    { name: "Compiègne", at: [2.9, 49.42], side: "l", date: "11 November 1918", text: "Germany signed the Armistice in a railway carriage in the forest.", events: ["armistice"] }
+  ],
+  towns: [["Paris", 2.35, 48.86, "l"], ["Brussels", 4.35, 50.85, "r"], ["Reims", 4.03, 49.26, "b"], ["Strasbourg", 7.75, 48.58, "l"], ["Cologne", 6.96, 50.94, "l"]],
+  seas: [["France", 3.9, 48], ["Belgium", 4.9, 50.45], ["Germany", 7.4, 50.2]],
+  lines: [{ kind: "front", label: "Front line, late 1914 to early 1917", points: [[2.73, 51.14], [2.86, 51], [3.0, 50.87], [2.9, 50.68], [2.78, 50.45], [2.82, 50.28], [2.72, 50.02], [2.82, 49.87], [2.75, 49.7], [2.98, 49.56], [3.35, 49.42], [4.05, 49.31], [4.85, 49.2], [5.35, 49.32], [5.62, 49.12], [5.5, 48.9], [6.05, 48.88], [6.65, 48.55], [7.05, 48.2], [7.12, 47.75], [7.1, 47.5]] }],
+  note: "The front line is approximate, and it moved by some kilometres in many places."
+},
+{
+  id: "romanovs", title: "The last journey of the Romanovs, 1917 to 1918", era: "ww1", story: "last-tsar-account",
+  box: [27, 51.8, 74, 62.6], rivers: 3,
+  intro: "The family was sent to Siberia, then brought back to the Urals.",
+  places: [
+    { name: "Tsarskoye Selo", at: [30.4, 59.72], side: "r", date: "March to August 1917", text: "Nicholas II and his family were held under guard in the Alexander Palace near Petrograd.", events: ["february-revolution"] },
+    { name: "Tobolsk", at: [68.25, 58.2], side: "t", date: "August 1917 to spring 1918", text: "They were held in the former governor's house.", events: ["romanovs-to-siberia"] },
+    { name: "Yekaterinburg", at: [60.6, 56.84], side: "b", date: "April to July 1918", text: "Nicholas, Alexandra and Maria were brought here on 30 April, and the other children on 23 May. All were shot on 17 July.", events: ["romanovs-yekaterinburg", "romanov-murder"] },
+    { name: "Alapayevsk", at: [61.7, 57.85], shift: [6, -8], side: "t", date: "18 July 1918", text: "The empress's sister, five other Romanovs, a nun and a secretary were killed at a mine.", events: ["alapayevsk"] }
+  ],
+  towns: [["Moscow", 37.62, 55.75, "r"], ["Tyumen", 65.53, 57.15, "b"], ["Omsk", 73.37, 54.99, "l"], ["Perm", 56.25, 58.01, "t"]],
+  seas: [["Russia", 46, 57], ["Siberia", 69.5, 60.8]],
+  lines: [
+    { kind: "route", label: "By train and river steamer to Tobolsk, August 1917", points: [[30.4, 59.72], [39.9, 59.22], [49.66, 58.6], [56.25, 58.01], [60.6, 56.84], [65.53, 57.15], [66.6, 57.6], [68.25, 58.2]] },
+    { kind: "attack", label: "Nicholas, Alexandra and Maria to Yekaterinburg, April 1918", points: [[68, 57.85], [65.9, 56.9], [71.6, 55.2], [66.5, 56], [61.4, 56.65]] }
+  ],
+  note: "The routes are sketches. In April 1918 the train was stopped near Omsk and sent back."
+},
+{
+  id: "poland-1939", title: "The invasion of Poland, 1939", era: "ww2", story: "invasion-of-poland-account",
+  box: [14, 47.9, 30.2, 56], rivers: 5,
+  intro: "Germany attacked from three sides on 1 September and the Soviet Union from the fourth on 17 September.",
+  places: [
+    { name: "Gleiwitz", at: [18.67, 50.29], side: "l", date: "31 August", text: "SS men posing as Poles seized the radio station, to give Hitler an excuse." },
+    { name: "Wieluń", at: [18.57, 51.22], side: "r", date: "1 September", text: "German aircraft bombed the sleeping town before dawn.", events: ["invasion-of-poland"] },
+    { name: "Westerplatte", at: [18.67, 54.41], side: "r", date: "1 to 7 September", text: "About 200 men held a depot at the mouth of Danzig harbour for almost seven days." },
+    { name: "Kraków", at: [19.94, 50.06], side: "b", date: "6 September", text: "The city fell to Army Group South." },
+    { name: "The Bzura", at: [19.7, 52.12], side: "t", date: "9 to 19 September", text: "Poland's main counterattack, and the largest battle of the campaign." },
+    { name: "Brest", at: [23.7, 52.1], side: "r", date: "14 to 22 September", text: "German tanks reached the city, then handed it to the Red Army.", events: ["soviet-invasion-poland"] },
+    { name: "Warsaw", at: [21.01, 52.23], side: "r", date: "28 September", text: "The capital surrendered after a siege of nearly three weeks." },
+    { name: "Kock", at: [22.45, 51.64], side: "b", date: "6 October", text: "The last sizeable Polish force surrendered." }
+  ],
+  towns: [["Poznań", 16.93, 52.41, "b"], ["Königsberg", 20.5, 54.71, "r"], ["Vilnius", 25.28, 54.69, "r"], ["Lwów", 24.03, 49.84, "l"], ["Breslau", 17.03, 51.11, "l"], ["Grodno", 23.83, 53.68, "l"]],
+  seas: [["Germany", 15.2, 53.3], ["East Prussia", 21.2, 54.12], ["Soviet Union", 28.65, 52.6], ["Lithuania", 23.7, 55.4], ["Slovakia", 19.2, 48.6], ["Baltic Sea", 17.6, 55.4]],
+  lines: [
+    { kind: "attack", label: "German attacks", points: [[16.4, 53.95], [17.6, 53.7], [18.7, 53.45]] },
+    { kind: "attack", label: "German attacks", points: [[20.7, 53.65], [21.9, 53], [23.3, 52.35]] },
+    { kind: "attack", label: "German attacks", points: [[17.5, 51.4], [18.9, 51.6], [20.5, 52]] },
+    { kind: "attack", label: "German attacks", points: [[17.9, 49.95], [18.7, 49.85], [19.55, 50]] },
+    { kind: "other", label: "Soviet advance from 17 September", points: [[28.8, 54.05], [26.6, 53.95], [24.5, 53.75]] },
+    { kind: "other", label: "Soviet advance from 17 September", points: [[28.4, 50.2], [26.6, 50.1], [24.7, 49.92]] },
+    { kind: "border", label: "Poland's border before the invasion", points: [[18.0, 54.83], [17.85, 54.45], [17.4, 53.95], [17.35, 53.6], [17.0, 53.3], [16.7, 53.05], [15.9, 52.75], [15.85, 52.3], [16.2, 51.9], [16.6, 51.65], [17.2, 51.6], [17.85, 51.2], [18.3, 51.05], [18.65, 50.85], [18.7, 50.5], [18.95, 50.35], [18.7, 50.2], [18.35, 49.95], [18.55, 49.55], [19, 49.4], [19.5, 49.55], [20.07, 49.18], [20.9, 49.35], [22, 49.25], [22.55, 49.08], [23.5, 48.6], [24.6, 47.98], [25.2, 48.1], [26.4, 48.53], [26.2, 49.3], [26.2, 50], [26.6, 50.4], [27.2, 50.7], [27.6, 51.5], [27.2, 52.1], [27.2, 52.8], [26.85, 53.25], [26.7, 53.8], [27.15, 54.1], [27.4, 54.5], [27.95, 54.85], [28.2, 55.4], [27.6, 55.8], [26.6, 55.67], [26.2, 55.25], [25.7, 54.95], [25, 54.8], [24.6, 54.4], [23.9, 54], [23.3, 54.25], [22.8, 54.35], [22.6, 53.95], [22.35, 53.7], [21.6, 53.45], [20.9, 53.3], [20.3, 53.12], [19.95, 53.3], [19.55, 53.5], [19, 53.6], [18.85, 53.95], [18.4, 54.15], [18.5, 54.42]] },
+    { kind: "front", label: "Dividing line agreed on 28 September", points: [[22.1, 53.5], [21.6, 53.1], [22.1, 52.65], [23.2, 52.3], [23.65, 52.05], [23.6, 51.5], [24.1, 50.6], [23.5, 50.3], [22.8, 50.05], [22.8, 49.7], [22.6, 49.1]] }
+  ],
+  note: "Borders and arrows are approximate, and the arrows show only the main thrusts. The dates are all in 1939."
+},
+{
+  id: "operation-sea-lion", title: "Operation Sea Lion, 1940", era: "ww2", story: "operation-sea-lion-account",
+  box: [-3.4, 49.3, 5, 52.1], rivers: 6,
+  intro: "The army wanted to land along the whole south coast. The navy could protect only a narrow strip.",
+  places: [
+    { name: "Dunkirk", at: [2.38, 51.04], side: "r", date: "26 May to 4 June 1940", text: "More than 338,000 Allied soldiers escaped, but most of their heavy equipment stayed behind.", events: ["dunkirk"] },
+    { name: "Folkestone", at: [1.17, 51.08], side: "t", date: "Planned for September 1940", text: "The eastern end of the landings in the final plan. Airborne troops were to come down near Hythe, next door.", events: ["sea-lion"] },
+    { name: "Brighton", at: [-0.14, 50.83], side: "t", date: "Planned for September 1940", text: "The western end of the landings in the final plan." },
+    { name: "London", at: [-0.12, 51.51], side: "l", date: "7 September 1940", text: "Mass bombing began. That evening the code word Cromwell warned that invasion was thought to be imminent.", events: ["battle-of-britain"] }
+  ],
+  towns: [["Lyme Bay", -2.9, 50.68, "t"], ["Ramsgate", 1.42, 51.33, "t"], ["Calais", 1.86, 50.95, "b"], ["Portsmouth", -1.09, 50.8, "t"], ["Antwerp", 4.4, 51.22, "b"]],
+  seas: [["England", -1.7, 51.75], ["France", 2.4, 49.95], ["Belgium", 4.2, 50.7], ["English Channel", -1.2, 50.1], ["North Sea", 3, 51.85]],
+  lines: [
+    { kind: "border", label: "The wide front that the army asked for", points: [[1.6, 51.28], [1.45, 51.05], [1, 50.8], [0.2, 50.62], [-0.8, 50.55], [-1.9, 50.42], [-2.85, 50.58]] },
+    { kind: "coast", label: "Landing coast in the final plan", points: [[1.17, 51.07], [0.97, 50.93], [0.6, 50.86], [0.26, 50.74], [-0.14, 50.82]] }
+  ],
+  note: "Both landing fronts are approximate. The invasion never took place."
+},
+{
+  id: "leningrad", title: "The siege of Leningrad, 1941 to 1944", era: "ww2", story: "siege-of-leningrad-account",
+  box: [28.9, 59.2, 34, 61.1], rivers: 9,
+  intro: "The ring had one gap: Lake Ladoga.",
+  places: [
+    { name: "Mga", at: [31.06, 59.76], side: "b", date: "End of August 1941", text: "The Germans took the rail junction and cut the last railway to the rest of the country." },
+    { name: "Shlisselburg", at: [31.03, 59.94], side: "r", date: "8 September 1941", text: "Its fall closed the last road. In January 1943 Soviet forces opened a narrow corridor just south of the lake." },
+    { name: "Tikhvin", at: [33.52, 59.65], side: "b", date: "November to December 1941", text: "The Germans took the railway town that fed the lake route, and lost it again a month later." },
+    { name: "Road of Life", at: [31.35, 60.06], side: "r", date: "From 22 November 1941", text: "Trucks crossed the frozen lake with food and took people out." },
+    { name: "River Svir", at: [33.5, 60.75], side: "b", date: "Autumn 1941", text: "Finland's army stopped here and went no further." },
+    { name: "Leningrad", at: [30.32, 59.94], side: "t", date: "27 January 1944", text: "Guns fired a salute over the city. The siege was over after 872 days.", events: ["leningrad"] }
+  ],
+  towns: [["Kronstadt", 29.77, 59.99, "l"]],
+  seas: [["Lake Ladoga", 31.9, 60.6], ["Gulf of Finland", 29.45, 60.1]],
+  lines: [
+    { kind: "front", label: "German front, winter of 1941 to 1942", points: [[30.12, 59.85], [30.32, 59.77], [30.55, 59.73], [30.78, 59.78], [30.95, 59.86], [31.03, 59.93], [31.25, 59.9], [31.35, 59.75], [31.6, 59.58], [32.02, 59.45], [31.9, 59.22]] },
+    { kind: "border", label: "Finnish front north of the city", points: [[29.96, 60.17], [30.2, 60.25], [30.55, 60.35], [30.95, 60.42]] },
+    { kind: "route", label: "The Road of Life over the ice", points: [[31.08, 60.06], [31.35, 60.06], [31.56, 60.02]] }
+  ],
+  note: "The lines are approximate. A pocket that the Red Army kept on the coast west of the city is not shown."
+},
+{
+  id: "eastern-front", title: "The Eastern Front, 1941 to 1945", era: "ww2",
+  box: [11, 43.5, 48.5, 61.3], rivers: 4,
+  intro: "The Germans came within reach of Moscow and the Volga, and were driven back to Berlin.",
+  places: [
+    { name: "Leningrad", at: [30.32, 59.94], side: "r", date: "September 1941 to January 1944", text: "Cut off and starved for 872 days.", events: ["leningrad"] },
+    { name: "Kyiv", at: [30.52, 50.45], side: "b", date: "29 to 30 September 1941", text: "33,771 Jews were shot in two days at the ravine of Babyn Yar.", events: ["babyn-yar"] },
+    { name: "Moscow", at: [37.62, 55.75], side: "r", date: "December 1941", text: "Fresh Soviet armies drove the Germans away from the city.", events: ["moscow-1941"] },
+    { name: "Stalingrad", at: [44.5, 48.7], side: "t", date: "August 1942 to February 1943", text: "The German 6th Army was surrounded and its survivors surrendered.", events: ["stalingrad"] },
+    { name: "Kursk", at: [36.19, 51.73], side: "r", date: "July to August 1943", text: "Germany attacked a bulge in the Soviet line and failed.", events: ["kursk"] },
+    { name: "Belarus", at: [27.56, 53.9], side: "b", date: "June to August 1944", text: "Operation Bagration destroyed the German Army Group Centre.", events: ["bagration"] },
+    { name: "Warsaw", at: [21.01, 52.23], side: "b", date: "August to October 1944", text: "The Polish Home Army rose and fought for 63 days.", events: ["warsaw-uprising"] },
+    { name: "Berlin", at: [13.4, 52.52], side: "b", date: "April to May 1945", text: "The Red Army fought its way in, and Hitler killed himself.", events: ["berlin"] }
+  ],
+  towns: [["Riga", 24.1, 56.95, "l"], ["Odesa", 30.73, 46.48, "r"]],
+  seas: [["Black Sea", 34, 43.9], ["Baltic Sea", 18.6, 56.4], ["Soviet Union", 43, 53.7]],
+  lines: [
+    { kind: "attack", label: "Germany's three army groups, summer 1941", points: [[22, 55], [25.5, 57.2], [29.4, 59.2]] },
+    { kind: "attack", label: "Germany's three army groups, summer 1941", points: [[23.4, 52.9], [28.5, 54.4], [33, 55]] },
+    { kind: "attack", label: "Germany's three army groups, summer 1941", points: [[24.3, 50.9], [27.5, 50.9], [29.6, 50.65]] }
+  ],
+  note: "The arrows show only the first main directions of the invasion of 22 June 1941."
+},
+{
+  id: "pacific", title: "The war in the Pacific, 1941 to 1945", era: "ww2", story: "road-to-pearl-harbor",
+  box: [96, -14, 208, 49], rivers: 1,
+  intro: "Japan struck across an ocean. It took the Allies three and a half years to cross it the other way.",
+  places: [
+    { name: "Pearl Harbor", at: [202.04, 21.36], side: "l", date: "7 December 1941", text: "Japanese carrier aircraft struck the U.S. Pacific Fleet.", events: ["pearl-harbor"] },
+    { name: "Singapore", at: [103.82, 1.35], side: "r", date: "15 February 1942", text: "Britain's great base in Asia surrendered.", events: ["singapore"] },
+    { name: "Bataan", at: [120.5, 14.65], side: "l", date: "9 April 1942", text: "American and Filipino forces surrendered, and the Death March followed.", events: ["bataan"] },
+    { name: "Midway", at: [182.63, 28.2], side: "t", date: "4 to 7 June 1942", text: "Four Japanese carriers were sunk.", events: ["midway"] },
+    { name: "Guadalcanal", at: [160.1, -9.6], side: "t", date: "August 1942 to February 1943", text: "Six months of fighting for an airfield.", events: ["guadalcanal"] },
+    { name: "Leyte", at: [125, 10.9], side: "r", date: "October 1944", text: "American forces returned to the Philippines, and Japan's navy was decisively beaten.", events: ["leyte"] },
+    { name: "Iwo Jima", at: [141.32, 24.78], side: "r", date: "February to March 1945", text: "More than five weeks of fighting for a small volcanic island.", events: ["iwo-jima"] },
+    { name: "Okinawa", at: [127.9, 26.45], side: "l", date: "April to June 1945", text: "The last big battle of the war.", events: ["okinawa"] },
+    { name: "Hiroshima and Nagasaki", at: [132.45, 34.4], side: "l", date: "6 and 9 August 1945", text: "Atomic bombs were dropped on two cities. The marker is at Hiroshima.", events: ["hiroshima", "nagasaki"] }
+  ],
+  towns: [["Tokyo", 139.7, 35.68, "r"]],
+  seas: [["China", 105, 27], ["Australia", 133, -13.2], ["Pacific Ocean", 167, 12]],
+  lines: [],
+  note: "This map stretches distances towards the north."
+},
+{
+  id: "italy-1943-1945", title: "The downfall of Mussolini, 1943 to 1945", era: "ww2", story: "mussolini-downfall-account",
+  box: [5.5, 36.2, 19.6, 47.2], rivers: 6,
+  intro: "He fell in Rome, was freed on a mountain and died on a lake shore in the north.",
+  places: [
+    { name: "Sicily", at: [14.35, 37], side: "t", date: "9 to 10 July 1943", text: "The Allies landed on the south coast during the night.", events: ["italy-surrenders"] },
+    { name: "Rome", at: [12.49, 41.89], side: "l", date: "24 to 25 July 1943", text: "The Grand Council voted against Mussolini, and the king had him arrested.", events: ["fall-of-mussolini"] },
+    { name: "Gran Sasso", at: [13.56, 42.45], side: "r", date: "12 September 1943", text: "German gliders landed beside the mountain hotel where he was held.", events: ["gran-sasso-raid"] },
+    { name: "Verona", at: [10.99, 45.44], side: "r", date: "8 to 11 January 1944", text: "A court of his new state, which had offices at Salò on Lake Garda, tried the men who had voted against him.", events: ["verona-trial"] },
+    { name: "Dongo", at: [9.28, 46.12], side: "r", date: "27 to 28 April 1945", text: "Partisans caught him on the shore of Lake Como. He was shot the next day.", events: ["mussolini-killed"] },
+    { name: "Milan", at: [9.19, 45.46], side: "l", date: "29 April 1945", text: "The bodies were hung up in Piazzale Loreto.", events: ["mussolini-killed"] }
+  ],
+  towns: [["Ponza", 12.96, 40.9, "b"], ["La Maddalena", 9.41, 41.21, "b"], ["Feltre", 11.91, 46.02, "r"], ["Brindisi", 17.94, 40.64, "t"]],
+  seas: [["Tyrrhenian Sea", 11.6, 39.4], ["Adriatic Sea", 15.6, 43.3]],
+  lines: [{ kind: "route", label: "Mussolini as a prisoner: Ponza, La Maddalena, Gran Sasso", points: [[12.49, 41.89], [12.96, 40.95], [9.45, 41.25], [13.56, 42.45]] }],
+  note: "The dotted line joins the places in order. It is not the exact route."
+},
+{
+  id: "normandy-to-berlin", title: "From Normandy to Berlin, 1944 to 1945", era: "ww2",
+  box: [-5, 46.8, 15.5, 54.2], rivers: 5,
+  intro: "Eleven months from the beaches to the surrender.",
+  places: [
+    { name: "Normandy", at: [-0.85, 49.35], side: "b", date: "June to August 1944", text: "The largest seaborne invasion ever, then a hard battle that lasted into late August.", events: ["d-day", "overlord"] },
+    { name: "Paris", at: [2.35, 48.86], side: "b", date: "25 August 1944", text: "French and American troops entered the city after its people had risen.", events: ["paris-liberated"] },
+    { name: "The Ardennes", at: [5.72, 50.05], side: "r", date: "December 1944 to January 1945", text: "Germany's surprise attack became the Battle of the Bulge.", events: ["bulge"] },
+    { name: "Berlin", at: [13.4, 52.52], side: "l", date: "April to May 1945", text: "The Red Army took the city, and Hitler killed himself.", events: ["berlin"] },
+    { name: "Reims", at: [4.03, 49.26], side: "b", date: "7 May 1945", text: "Germany signed an unconditional surrender.", events: ["ve-day"] },
+    { name: "Nuremberg", at: [11.08, 49.45], side: "b", date: "From November 1945", text: "The surviving leaders were put on trial.", events: ["nuremberg-opens"] }
+  ],
+  towns: [["London", -0.12, 51.51, "l"], ["Brussels", 4.35, 50.85, "r"], ["Cologne", 6.96, 50.94, "r"]],
+  seas: [["Germany", 10, 51.3], ["France", 1.6, 47.5], ["English Channel", -2.9, 50], ["North Sea", 3.6, 53.3]],
+  lines: [{ kind: "other", label: "Allied landings, 6 June 1944", points: [[-1, 50.6], [-0.95, 50.1], [-0.85, 49.6]] }],
+  note: "The arrow is approximate."
+}
+]);

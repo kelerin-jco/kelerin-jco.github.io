@@ -1,4 +1,5 @@
 /* BACKSTORIES: longer pieces that connect several events.
+   "topic" is the short name on its photo card on the home page. Leave it out to keep the backstory off the home page.
    "body" is a list. Plain text is a paragraph. { h: "..." } is a heading.
    { events: ["id", "id"] } shows links to events. { table: [[...],[...]] } shows a table, first row = headings. { list: ["...", "..."] } shows bullet points.
    { gallery: [{ src, alt, caption, credit, url }] } shows several photos, with the same fields as "photo".
@@ -6,7 +7,7 @@
    { src: "file.jpg", alt: "what it shows", caption: "Who, where and when.", credit: "photographer, archive", url: "page that states the rights" } */
 WWH.stories([
 {
-  id: "why-1914", title: "Why did the First World War start?", era: "road",
+  id: "why-1914", title: "Why did the First World War start?", era: "road", topic: "What caused the First World War",
   intro: "An assassination lit the fuse. The explosives had been piling up for forty years.",
   photo: { src: "sarajevo-1914.jpg", alt: "Archduke Franz Ferdinand and Sophie sit in an open car outside the city hall in Sarajevo as officials salute from the steps",
     caption: "Franz Ferdinand and Sophie leave the city hall in Sarajevo on 28 June 1914, shortly before they were shot.",
@@ -31,7 +32,7 @@ WWH.stories([
   note: "The paragraph on historians' views is a summary from general knowledge and should get its own citations."
 },
 {
-  id: "russo-japanese-war-account", title: "The Russo-Japanese War, 1904 to 1905", era: "road",
+  id: "russo-japanese-war-account", title: "The Russo-Japanese War, 1904 to 1905", era: "road", topic: "The Russo-Japanese War",
   intro: "Ten years before Sarajevo, two empires fought over Manchuria and Korea with trenches, machine guns and huge siege guns. The loser went on to revolution, and the winner to a wider empire.",
   photo: { src: "port-arthur-howitzer-1904.jpg", alt: "A very large Japanese siege howitzer in an earth emplacement, with soldiers beside it and tents on the hills behind",
     caption: "A Japanese 28 cm howitzer at the siege of Port Arthur, 1904.",
@@ -112,7 +113,7 @@ WWH.stories([
   note: "The points that Russia's humiliation over Bosnia made it firmer in 1914, that armies drew the lesson of the offensive from Japan's success, and that the railway garrison grew into the Kwantung Army are widely held but are summarized here from general knowledge. They should get their own citations."
 },
 {
-  id: "russian-revolution-account", title: "The Russian Revolution: a detailed account", era: "ww1",
+  id: "russian-revolution-account", title: "The Russian Revolution: a detailed account", era: "ww1", topic: "The Russian Revolution",
   intro: "In eight months of 1917 Russia went from an emperor to a republic to a communist state. The war made it possible.",
   body: [
     "Russia had two revolutions in 1917. The first, in March, brought down the tsar. The second, in November, brought the Bolsheviks to power. A civil war followed that killed far more people than either revolution.",
@@ -180,7 +181,7 @@ WWH.stories([
 
 },
 {
-  id: "last-tsar-account", title: "The last tsar and his family: captivity, murder and burial", era: "ww1",
+  id: "last-tsar-account", title: "The last tsar and his family: captivity, murder and burial", era: "ww1", topic: "The murder of the Romanovs",
   intro: "Nicholas II, his wife and their five children were prisoners for 16 months. It took nearly 90 years to find them all, and two of them are still not buried.",
   body: [
     "In the early hours of 17 July 1918, in a cellar in the Ural city of Yekaterinburg, Tsar Nicholas II, his wife, their five children and four people who had stayed with them were shot. The Bolsheviks admitted one death out of eleven and hid the bodies. This page follows the family from the throne to the grave, and the long search that came after.",
@@ -287,7 +288,7 @@ WWH.stories([
 
 },
 {
-  id: "birth-of-the-nazi-party", title: "The birth of the Nazi Party", era: "peace",
+  id: "birth-of-the-nazi-party", title: "The birth of the Nazi Party", era: "peace", topic: "The birth of the Nazi Party",
   intro: "It began in January 1919 with a locksmith, a journalist and a few dozen members. Less than five years later it had 55,000 members and tried to overthrow the government.",
   photo: { src: "hofbrauhaus-hall.jpg", alt: "A large beer hall with a painted barrel vault and long rows of wooden tables and chairs, empty of people",
     caption: "The festival hall of the Hofbräuhaus in Munich, on a postcard from about 1900. The party announced its programme here on 24 February 1920.",
@@ -366,7 +367,7 @@ WWH.stories([
   note: "The quarrel with the professor, the vote of 533 to 1, the price of the newspaper and the origin of the word \"Nazi\" rest on Wikipedia only. The section on whether the party was socialist is partly a summary from general knowledge."
 },
 {
-  id: "versailles-to-hitler", title: "Did Versailles cause the Second World War?", era: "peace",
+  id: "versailles-to-hitler", title: "Did Versailles cause the Second World War?", era: "peace", topic: "From Versailles to Hitler",
   intro: "The treaty left a grievance. It took the Depression, and a series of choices, to turn that into a dictatorship.",
   photo: { src: "council-of-four-1919.jpg", alt: "Four men in dark suits stand talking on the steps of a building",
     caption: "David Lloyd George, Vittorio Orlando, Georges Clemenceau and Woodrow Wilson at the Paris peace conference, 27 May 1919.",
@@ -389,7 +390,7 @@ WWH.stories([
   sources: ["iwm-treaties", "ushmm-weimar", "state-dawes", "ushmm-rise", "versailles-8"]
 },
 {
-  id: "road-to-pearl-harbor", title: "Japan's road to Pearl Harbor", era: "ww2",
+  id: "road-to-pearl-harbor", title: "Japan's road to Pearl Harbor", era: "ww2", topic: "Japan and Pearl Harbor",
   intro: "The war in the Pacific began in China, ten years before the bombs fell on Hawaii.",
   photo: { src: "uss-arizona-1941.jpg", alt: "The wrecked battleship USS Arizona leans over in thick black smoke",
     caption: "The USS Arizona burns after the Japanese attack on Pearl Harbor, 7 December 1941.",
@@ -409,7 +410,7 @@ WWH.stories([
   sources: ["state-mukden", "state-pearl", "iwm-pearl", "usc-nanjing"]
 },
 {
-  id: "invasion-of-poland-account", title: "The invasion of Poland: a detailed account", era: "ww2",
+  id: "invasion-of-poland-account", title: "The invasion of Poland: a detailed account", era: "ww2", topic: "The invasion of Poland",
   intro: "Two dictators destroyed Poland in five weeks. Its allies declared war for it but did not save it, and the terror that followed was planned as part of the conquest.",
   photo: { src: "warsaw-1939.jpg", alt: "German soldiers march in ranks through a street in Warsaw",
     caption: "German troops parade through Warsaw after the city surrendered, 1939.",
@@ -525,7 +526,7 @@ WWH.stories([
   sources: ["ushmm-poland", "ushmm-danzig", "imt-poland", "jvl-poland", "naujocks", "avalon-guarantee", "avalon-memo", "avalon-ukpol", "avalon-protocol", "avalon-protocol2", "ukgov-enigma", "enrs-wielun", "ph-westerplatte", "dhm-bzura", "dhm-occupation", "ipn-soviet", "ipn-1939", "cia-katyn", "ushmm-poles", "hn-cavalry", "hnn-cavalry", "army-plan", "army-ops", "bjmh-tresckow", "jvl-blaskowitz", "wiki-brauchitsch", "wiki-bock", "wiki-rundstedt", "wiki-poland", "wiki-sovinv", "wiki-bzura", "wiki-siege", "wiki-starzynski", "wiki-kock", "wiki-saar", "wiki-crimes", "wiki-bydgoszcz", "wiki-plcas", "wiki-sovrep", "wiki-exile"]
 },
 {
-  id: "operation-sea-lion-account", title: "Operation Sea Lion: the invasion that never came", era: "ww2",
+  id: "operation-sea-lion-account", title: "Operation Sea Lion: the invasion that never came", era: "ww2", topic: "Operation Sea Lion",
   intro: "In the summer of 1940 Germany gathered barges, tugs and troops on the Channel coast to invade England. Its navy never believed in the plan, and it was never tried.",
   body: [
     "Operation Sea Lion, or Unternehmen Seelöwe, was the German plan to land an army on the south coast of England in September 1940. Thousands of vessels were collected and the troops practised for it. Hitler put it off again and again, and then turned to the Soviet Union.",
@@ -601,7 +602,7 @@ WWH.stories([
   photo: { src: "sea-lion-barges.jpg", alt: "Black and white aerial photograph of rows of barges packed into the harbour at Boulogne", caption: "German invasion barges waiting in Boulogne harbour, photographed from the air by the RAF in 1940.", credit: "RAF official photographer, Imperial War Museums MH 6657", url: "https://commons.wikimedia.org/wiki/File:BoulogneBarges1940.jpg" }
 },
 {
-  id: "siege-of-leningrad-account", title: "The siege of Leningrad: a detailed account", era: "ww2",
+  id: "siege-of-leningrad-account", title: "The siege of Leningrad: a detailed account", era: "ww2", topic: "The siege of Leningrad",
   intro: "For 872 days a city of more than two million people was cut off, shelled and starved on purpose. It did not surrender.",
   photo: { src: "leningrad-1941.jpg", alt: "Anti-aircraft guns fire at night, with the dome of a cathedral behind them",
     caption: "Anti-aircraft guns fire near St. Isaac's Cathedral in Leningrad, 24 November 1941.",
@@ -691,7 +692,7 @@ WWH.stories([
   sources: ["bidlack-leningrad", "ehne-leningrad", "we-leningrad", "history-leningrad", "imt-leningrad", "imt-orbeli", "imt-jodl-leningrad", "hct-leningrad", "wiki-starvation", "yle-leningrad", "npr-leningrad", "kean-seeds", "novaya-leningrad", "wiki-leningrad", "wiki-leningrad-effect", "wiki-road-of-life", "wiki-leningrad-premiere", "wiki-savicheva", "wiki-piskaryovskoye"]
 },
 {
-  id: "the-holocaust", title: "How persecution became genocide", era: "ww2",
+  id: "the-holocaust", title: "How persecution became genocide", era: "ww2", topic: "The Holocaust",
   intro: "The murder of six million Jews was reached by stages, and thousands of people had to take part in each one.",
   photo: { src: "warsaw-ghetto-1943.jpg", alt: "A frightened boy with his hands raised stands among women and children as German soldiers point guns at them",
     caption: "Jews forced out of hiding during the Warsaw ghetto uprising, spring 1943. The SS took this photograph for its own report.",
@@ -717,7 +718,7 @@ WWH.stories([
   sources: ["ushmm-intro", "ushmm-dates", "ushmm-1933", "ushmm-shootings", "ushmm-wannsee", "ushmm-warsaw"]
 },
 {
-  id: "wannsee-conference-account", title: "The Wannsee Conference: who was there and what became of them", era: "ww2",
+  id: "wannsee-conference-account", title: "The Wannsee Conference: who was there and what became of them", era: "ww2", topic: "The Wannsee Conference",
   intro: "Fifteen officials met for about ninety minutes in a lakeside villa to organize the murder of Europe's Jews. Three of them were hanged. Three others lived into the 1980s.",
   photo: { src: "wannsee-villa-1916.jpg", alt: "A long white villa of three floors seen across a lawn, with a curved path leading up to it between bare tree trunks",
     caption: "The villa in 1916, when it was a private house. The SS owned it by the time of the conference.",
@@ -771,7 +772,7 @@ WWH.stories([
   sources: ["wannsee-minutes", "jasch-participants", "ghwk-fates", "ghwk-secretary", "ushmm-wannsee", "lemo-wannsee", "bpb-wannsee", "jta-wannsee", "db-neumann", "wiki-wannsee"]
 },
 {
-  id: "mussolini-downfall-account", title: "The downfall of Mussolini: a detailed account", era: "ww2",
+  id: "mussolini-downfall-account", title: "The downfall of Mussolini: a detailed account", era: "ww2", topic: "The downfall of Mussolini",
   photo: { src: "mussolini-downfall.jpg", alt: "Mussolini and Hitler sit side by side in the back of an open car, both in uniform",
     caption: "Mussolini and Hitler in Munich, about June 1940, days after Italy entered the war. Three years later his own party voted against him.",
     credit: "Eva Braun's albums, U.S. National Archives", url: "https://commons.wikimedia.org/wiki/File:Hitler_and_Mussolini_June_1940.jpg" },
@@ -832,7 +833,7 @@ WWH.stories([
   sources: ["wwii-italy", "ushmm-italy", "arsof-eiche", "wfn-oak", "history-duce-final", "history-duce-falls", "ilpost-mussolini", "ilpost-rome", "wiki-25-luglio", "wiki-gran-sasso", "wiki-rsi", "wiki-verona", "wiki-holocaust-italy", "wiki-mussolini-death"]
 },
 {
-  id: "making-of-nuremberg", title: "The Nuremberg trials: a detailed account", era: "trials",
+  id: "making-of-nuremberg", title: "The Nuremberg trials: a detailed account", era: "trials", topic: "The Nuremberg trials",
   intro: "How the victors of 1945 chose a courtroom over a firing squad, what they proved there, and what happened to each of the accused.",
   photo: { src: "nuremberg-dock.jpg", alt: "The accused sit in two rows in the dock, with military police standing behind them",
     caption: "The accused in the dock at Nuremberg, 1945 or 1946.",

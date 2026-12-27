@@ -17,7 +17,7 @@ p{margin:0 0 14px;max-width:68ch}a{color:inherit;text-underline-offset:3px;text-
 .field{background:var(--field);color:var(--field-ink)}.field p{color:var(--field-soft)}
 .panel{background:var(--panel)}
 header.top{background:var(--field);color:var(--field-ink);padding:8px max(5vw,16px)}
-header.top .wrap{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;justify-content:space-between}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center}header.top nav{margin-left:auto}
 .brand{font-weight:800;font-size:18px;text-decoration:none;padding:10px 0}
 nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:15px;font-weight:600}
 nav a{padding:10px 0;text-decoration:none;border-bottom:3px solid transparent}nav a[aria-current]{border-color:currentColor}nav a:hover{color:inherit;text-decoration:underline}
@@ -35,7 +35,7 @@ nav a{padding:10px 0;text-decoration:none;border-bottom:3px solid transparent}na
 .axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
 .read{min-height:26px;font-size:15px;font-weight:600;margin:10px 0 0}
 /* eras */
-.eras{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:28px 32px}
+.eras{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));gap:28px 32px}
 .eras a{text-decoration:none;display:block;border-top:2px solid var(--ink);padding-top:12px}.eras a:hover h3{text-decoration:underline}
 .eras p{font-size:16px;margin:6px 0}
 .rows{list-style:none;margin:0;padding:0}
@@ -105,3 +105,41 @@ span.face img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-
 span.face a{display:block;border-radius:3px}span.face a:hover img,span.face a:focus-visible img{outline:3px solid currentColor;outline-offset:2px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:28px 24px;margin:24px 0 32px}.gallery img{display:block;width:100%;aspect-ratio:5/4;object-fit:contain;background:#111;border-radius:4px;filter:grayscale(1)}
 .gallery.one{grid-template-columns:minmax(0,600px)}.gallery.one img{aspect-ratio:auto}
+/* search box in the header, and its suggestions */
+.find{position:relative;display:flex;flex:0 1 250px;margin:4px 0}.find input{margin:0;min-height:44px;border:1px solid var(--field-ink);border-right:0;border-radius:4px 0 0 4px;-webkit-appearance:none;appearance:none}
+.find button{flex:0 0 44px;border:0;border-radius:0 4px 4px 0;background:var(--btn);color:var(--btn-ink);cursor:pointer;display:grid;place-items:center}.find button:hover{background:var(--red);color:var(--bg)}
+#hits{position:absolute;z-index:8;top:calc(100% + 4px);right:0;width:max(100%,min(420px,90vw));margin:0;padding:6px;list-style:none;background:var(--bg);color:var(--ink);border:1px solid var(--soft);border-radius:4px;box-shadow:0 10px 28px rgb(0 0 0/.22);font-family:"Libre Franklin",Arial,sans-serif;font-size:15px;line-height:1.35}
+#hits a{display:block;padding:9px 10px;text-decoration:none;border-radius:3px}#hits b{font-weight:600}#hits span{display:block;color:var(--soft);font-size:14px}#hits a:hover,#hits [aria-selected=true] a{background:var(--panel);color:var(--ink)}#hits .none{padding:9px 10px}
+mark{background:none;color:inherit;font-weight:800;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+@media(max-width:1120px){header.top nav{order:3;flex-basis:100%;margin:0}.find{margin-left:auto}.revised{order:4;text-align:left}}
+@media(max-width:620px){.find{flex:1 0 100%;margin:0 0 4px}#hits{left:0;width:100%}header.top nav{font-size:15px;gap:0 14px}header.top nav a{padding:9px 0}}
+/* buttons and links that choose a part of a page */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}.chips a,.chips button{display:inline-flex;gap:8px;align-items:center;min-height:44px;padding:8px 14px;background:var(--panel);color:var(--ink);border:1px solid transparent;border-radius:4px;font:600 15px/1.3 "Libre Franklin",Arial,sans-serif;text-decoration:none;cursor:pointer}
+.chips span{color:var(--soft);font-weight:500}.chips a:hover,.chips button:hover{border-color:currentColor}.chips [aria-pressed=true]{background:var(--btn);color:var(--btn-ink)}.chips [aria-pressed=true] span{color:inherit}
+.results h3{margin:0}.results .meta{display:block}.results p{max-width:75ch}
+.filters.three{grid-template-columns:1.4fr 1fr 1.4fr}@media(max-width:860px){.filters.three{grid-template-columns:1fr 1fr}}@media(max-width:620px){.filters.three{grid-template-columns:minmax(0,1fr)}}
+/* photo cards on the home page */
+.cards{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 28px}.cards li{grid-column:span 2}.cards li:nth-child(-n+2){grid-column:span 3}
+.cards a{display:block;text-decoration:none;color:inherit}.cards img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 35%;border-radius:4px;filter:grayscale(1)}.cards h3{font-size:21px;line-height:1.2;margin:14px 0 4px}.cards li:nth-child(-n+2) h3{font-size:clamp(22px,2.4vw,28px);font-weight:800}
+.cards p{margin:0;font-size:16px;line-height:1.5;color:var(--soft)}.cards a:hover h3,.cards a:focus-visible h3{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}.cards a:hover img{filter:grayscale(1) brightness(1.1)}
+@media(max-width:860px){.cards li,.cards li:nth-child(-n+2){grid-column:span 3}}@media(max-width:520px){.cards li,.cards li:nth-child(-n+2){grid-column:1/-1}.cards{gap:28px}}
+.eragroup{margin-bottom:44px}.eragroup .erahead{margin-top:0;border-top:2px solid var(--ink);padding-top:14px}
+/* maps */
+.map{--sea:light-dark(#c9dce8,#1a3040);--land:light-dark(#f6f3ea,#33414b);--water:light-dark(#8fb3c9,#4f7690);--blue:light-dark(#1c5583,#8cc4ee);--grey:light-dark(#5d666d,#a9b5bd);margin-bottom:56px}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:24px 40px;align-items:start;margin-top:18px}.mapgrid figure{position:sticky;top:16px}.art .mapgrid{grid-template-columns:minmax(0,1fr)}.art .mapgrid figure{position:static}
+.mapbox{position:relative;overflow:hidden;background:var(--sea);border-radius:4px;font-family:"Libre Franklin",Arial,sans-serif}.mapbox svg{position:absolute;inset:0;width:100%;height:100%}
+.land{fill:var(--land);fill-rule:evenodd}.lake{fill:var(--sea);fill-rule:evenodd}.river{fill:none;stroke:var(--water);stroke-width:1.6}
+.map path.attack,.map path.other,.map path.front,.map path.border,.map path.route,.map path.coast{fill:none;stroke-width:6;stroke-linejoin:round}
+.map path.attack,.map path.front,.map path.coast{stroke:var(--red)}.map path.other,.map path.route{stroke:var(--blue)}.map path.border{stroke:var(--grey);stroke-width:3.5;stroke-dasharray:12 7}.map path.front{stroke-width:4.5;stroke-dasharray:16 7}.map path.route{stroke-width:5;stroke-linecap:round;stroke-dasharray:.1 11}.map path.coast{stroke-width:10;stroke-linecap:round}
+.attackh{fill:var(--red)}.otherh{fill:var(--blue)}
+.pin,.town,.area{position:absolute}.pin{width:26px;height:26px;margin:-13px 0 0 -13px;display:grid;place-items:center;border-radius:50%;background:var(--ink);color:var(--bg);font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 0 0 2px var(--land);z-index:2}.pin:hover,.pin:focus-visible{background:var(--red);color:var(--bg);z-index:3}
+.pin b,.town b{position:absolute;white-space:nowrap;color:var(--ink);line-height:1.2;text-shadow:0 0 3px var(--land),0 0 3px var(--land),0 0 3px var(--land),0 0 2px var(--land)}.pin b{font-size:15px;font-weight:700}
+.town{width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:var(--ink)}.town b{font-size:13px;font-weight:500}
+.r b{left:calc(100% + 5px);top:50%;transform:translateY(-50%)}.l b{right:calc(100% + 5px);top:50%;transform:translateY(-50%)}.t b{bottom:calc(100% + 3px);left:50%;transform:translateX(-50%)}.b b{top:calc(100% + 3px);left:50%;transform:translateX(-50%)}
+.area{transform:translate(-50%,-50%);white-space:nowrap;font-size:14px;font-weight:500;font-style:italic;color:var(--soft)}
+.mapkey{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px}.mapkey li{display:flex;gap:8px;align-items:center}.mapkey svg{flex:0 0 36px;height:12px}.mapkey path.attack,.mapkey path.other{stroke-width:4}.mapkey path.border{stroke-width:2;stroke-dasharray:6 4}.mapkey path.front{stroke-width:3;stroke-dasharray:8 4}.mapkey path.route{stroke-width:3.5;stroke-dasharray:.1 7}.mapkey path.coast{stroke-width:6}
+.places{list-style:none;margin:0;padding:0}.places li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:0 12px;padding:11px 0;border-top:1px solid var(--line)}.places li:target{background:var(--panel)}.places h3,.places h4{font-size:17px;margin:0;line-height:1.35}.places p{margin:2px 0;font-size:16px;line-height:1.45}.places .date{font-size:14px}
+.num{width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--ink);color:var(--bg);font:700 14px/1 "Libre Franklin",Arial,sans-serif}.more{display:block;font-size:14px;font-weight:600;padding:4px 0}.map .after{margin-top:16px;font-weight:600}
+.art .places{columns:2;column-gap:32px}.art .places li{break-inside:avoid}
+@media(max-width:860px){.mapgrid{grid-template-columns:minmax(0,1fr)}.mapgrid figure{position:static}}
+@media(max-width:620px){.pin{width:20px;height:20px;margin:-10px 0 0 -10px;font-size:12px;box-shadow:0 0 0 1.5px var(--land)}.pin b{display:none}.town b,.area{font-size:11px}.art .places{columns:1}}

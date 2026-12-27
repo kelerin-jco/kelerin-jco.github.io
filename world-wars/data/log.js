@@ -314,5 +314,12 @@ WWH.log([
   changed: {
     stories: ["siege-of-leningrad-account"]
   }
+},
+{
+  at: "2026-12-26T19:33-06:00", title: "Site search, photo cards, filters and ten maps",
+  note: "One search box in the menu covers events, backstories, biographies and maps. The home page opens with a photo card for each major subject, backstories are grouped by era, and biographies can be filtered by country and role. Ten campaign maps have their own page, and seven also appear in their backstories.",
+  changed: {
+    stories: ["russo-japanese-war-account", "last-tsar-account", "invasion-of-poland-account", "operation-sea-lion-account", "siege-of-leningrad-account", "road-to-pearl-harbor", "mussolini-downfall-account"]
+  }
 }
 ]);

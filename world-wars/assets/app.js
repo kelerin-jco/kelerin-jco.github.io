@@ -25,7 +25,22 @@ const srcList = a => `<ul class="src">${(a || []).map(s => typeof s === "string"
   const ok = /^https?:\/\//.test(s.url || ""); return `<li>${ok ? `<a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}<small>${esc(s.publisher)}</small></li>`; }).join("") || "<li>No source listed yet.</li>"}</ul>`;
 const check = e => WWH.checks[e.check] ? e.check : "open";
 const tag = e => `<span class="ui tag ${check(e) === "checked" ? "" : "no"}">${WWH.checks[check(e)]}</span>`;
-const missing = what => { main.innerHTML = `<div class="band"><div class="wrap"><h1>That ${what} was not found</h1><p>It may have been renamed. Try the <a href="timeline.html">timeline</a> or the <a href="events.html">index of events</a>.</p></div></div>`; };
+/* Page title, description and link previews for search engines. "file" is the page's own address, "image" a file in assets/. */
+const SITE = "https://kelerin-jco.github.io/world-wars/";
+const short = (t, n = 158) => { t = String(t ?? "").replace(/\s+/g, " ").trim(); return t.length <= n ? t : t.slice(0, t.lastIndexOf(" ", n - 1)).replace(/[,;:.]$/, "") + "…"; };
+const describe = ({ title, text, file, image, type = "article", data }) => {
+  const put = (sel, tagName, attrs) => { const el = document.head.querySelector(sel) || document.head.appendChild(document.createElement(tagName)); for (const k in attrs) el.setAttribute(k, attrs[k]); };
+  const full = title + " | World War History Index", about = short(text), url = SITE + file, pic = SITE + "assets/" + (image || "photos/warsaw-1939.jpg");
+  document.title = full;
+  put('meta[name="description"]', "meta", { name: "description", content: about });
+  put('link[rel="canonical"]', "link", { rel: "canonical", href: url });
+  for (const [k, v] of [["og:title", full], ["og:description", about], ["og:url", url], ["og:type", type], ["og:image", pic]]) put(`meta[property="${k}"]`, "meta", { property: k, content: v });
+  if (data) { const el = document.head.appendChild(document.createElement("script")); el.type = "application/ld+json"; el.textContent = JSON.stringify({ "@context": "https://schema.org", ...data, description: about, url }); }
+};
+const missing = what => { main.innerHTML = `<div class="band"><div class="wrap"><h1>That ${what} was not found</h1><p>It may have been renamed. Try the search box at the top, the <a href="timeline.html">timeline</a> or the <a href="events.html">index of events</a>.</p></div></div>`; };
+
+/* Lower case without accents, so that "Itō" and "ito" match. */
+const norm = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/ł/g, "l").replace(/ø/g, "o").replace(/ß/g, "ss");
 
 /* People. The first mention of a person on a page links to their biography. */
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -42,16 +57,18 @@ const mentions = (p, texts) => texts.some(t => [...String(t ?? "").matchAll(name
 const evTexts = e => [e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).map(x => x.h || x)];
 const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x => typeof x === "string" ? x : x.h || x.list || x.gallery?.map(p => p.caption) || (x.table || []).flat())];
 
-const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
+const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T19:23-06:00";
+const REVISED = "2026-12-26T19:33-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
 const stamp = at => `<time datetime="${esc(at)}">${dayOf(at)}, ${timeOf(at)}</time>`;
-$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><p class="revised ui">Revised Date: ${stamp(REVISED)}</p></div>`;
-$("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories and ${WWH.pe.length} biographies so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p><p class="credit ui">Conceived and produced by Joseph O'Malley</p></div>`;
+$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><form class="find" action="search.html" role="search"><input type="search" name="q" id="find" placeholder="Search the index" aria-label="Search events, backstories, biographies and maps" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><button aria-label="Search"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8.5 2.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12ZM13 13l5 5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><ul id="hits" role="listbox" aria-label="Suggestions" hidden></ul></form><p class="revised ui">Revised Date: ${stamp(REVISED)}</p></div>`;
+$("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories, ${WWH.pe.length} biographies and ${WWH.mp.length} maps so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p><p class="credit ui">Conceived and produced by Joseph O'Malley</p></div>`;
+
+const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
 
 if (page === "home") {
   const lo = 1870, hi = Math.max(1949, ...WWH.ev.map(e => parts(e.date)[0])), n = {};
@@ -64,7 +81,7 @@ if (page === "home") {
   const show = ev => { const a = ev.target.closest("[data-y]"); if (!a) return; const y = +a.dataset.y, l = WWH.ev.filter(e => parts(e.date)[0] === y); $("#read").textContent = `${y}: ${l.slice(0, 2).map(e => e.title).join("; ")}${l.length > 2 ? `; and ${l.length - 2} more` : ""}`; };
   $("#bars").addEventListener("mouseover", show); $("#bars").addEventListener("focusin", show);
   $("#eras").innerHTML = WWH.eras.map(r => `<a href="timeline.html?era=${r.id}"><h3>${r.name}</h3><span class="date">${r.years}</span><p>${r.text}</p><span class="ui meta">${WWH.ev.filter(e => e.era === r.id).length} events</span></a>`).join("");
-  $("#stories").innerHTML = WWH.st.map(s => `<li><h3><a href="${stUrl(s)}">${esc(s.title)}</a></h3><p>${esc(s.intro)}</p></li>`).join("");
+  $("#topics").innerHTML = WWH.st.filter(s => s.topic && s.photo).map(s => `<li><a href="${stUrl(s)}">${photoImg(s.photo, "")}<h3>${esc(s.topic)}</h3><p>${esc(s.intro)}</p></a></li>`).join("");
 }
 
 if (page === "timeline") {
@@ -73,7 +90,6 @@ if (page === "timeline") {
   F.topic.innerHTML += [...new Set([...WWH.topics, ...WWH.ev.flatMap(e => e.topics || [])])].filter(t => WWH.ev.some(e => (e.topics || []).includes(t))).map(t => `<option>${esc(t)}</option>`).join("");
   F.check.innerHTML += Object.entries(WWH.checks).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
   for (const k in F) if (q.get(k)) F[k].value = q.get(k);
-  const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const text = new Map(WWH.ev.map(e => [e, norm([e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).map(p => p.h || p), e.place, range(e), ...(e.topics || [])].join(" "))]));
   const draw = () => {
     const words = norm(F.q.value).split(/\s+/).filter(Boolean);
@@ -110,10 +126,17 @@ const gilbert = e => {
   return `<section><h2>In Martin Gilbert's history</h2><ul class="src">${g.chapters.slice(r[0] - 1, r[1]).map((t, i) => `<li>Chapter ${r[0] + i}<small>${esc(t)}</small></li>`).join("")}</ul><p class="meta" style="margin-top:12px">Chapters of <a href="backstory.html?id=gilbert-second-world-war">The Second World War</a> on these dates, matched from its <a href="${g.contents}" rel="noopener">contents list</a>. A reading guide, not a source check.</p></section>`;
 };
 
+/* Links from an event to the maps that show it. */
+const onMap = e => {
+  const l = WWH.mp.filter(m => m.places.some(p => p.events?.includes(e.id)));
+  return l.length ? `<section><h2>On the map</h2><ul class="src">${l.map(m => `<li><a href="maps.html#${esc(m.id)}">${esc(m.title)}</a></li>`).join("")}</ul></section>` : "";
+};
+
 if (page === "event") {
   const e = byId[q.get("id")];
   if (!e) missing("event"); else {
-    document.title = e.title + " | World War History Index";
+    const years = [...new Set([e.date, e.end || e.date].map(d => parts(d)[0]))].join(" to ");
+    describe({ title: /\b1[89]\d\d\b/.test(e.title) ? e.title : `${e.title} (${years})`, text: `${range(e)}: ${e.summary}`, file: evUrl(e), image: WWH.st.find(s => s.photo && s.body.some(x => x.events?.includes(e.id)))?.photo.src.replace(/^/, "photos/"), data: { "@type": "Article", headline: e.title, about: { "@type": "Event", name: e.title, startDate: e.date, endDate: e.end || e.date, location: e.place } } });
     const i = WWH.ev.indexOf(e), a = WWH.ev[i - 1], b = WWH.ev[i + 1], sec = (t, x) => x ? `<section><h2>${t}</h2><p>${rich(x)}</p></section>` : "";
     const inSt = WWH.st.filter(s => s.body.some(x => x.events?.includes(e.id)));
     main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="timeline.html?era=${esc(e.era)}">${esc(era(e.era).name)}</a></p><h1>${esc(e.title)}</h1><p class="ui lead"><b>${range(e)}</b>${e.place ? ", " + esc(e.place) : ""}</p></div></div>
@@ -122,28 +145,60 @@ if (page === "event") {
       ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(e.uncertain)}</p></section>` : ""}
       ${(e.related || []).length ? `<section><h2>Connected events</h2>${evList(e.related)}</section>` : ""}</div>
       <aside><section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
-      ${gilbert(e)}${inSt.length ? `<section><h2>In the backstories</h2><ul class="src">${inSt.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}
+      ${onMap(e)}${gilbert(e)}${inSt.length ? `<section><h2>In the backstories</h2><ul class="src">${inSt.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}
       <section><h2>Topics</h2><p>${(e.topics || []).map(t => `<a href="timeline.html?topic=${encodeURIComponent(t)}">${esc(t)}</a>`).join(", ")}</p></section></aside></div>
       <div class="pn ui">${a ? `<a href="${evUrl(a)}">Before: ${esc(a.title)}</a>` : "<span></span>"}${b ? `<a href="${evUrl(b)}">Next: ${esc(b.title)}</a>` : ""}</div></div></div>`;
   }
 }
 
-const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
 /* Photos are in the public domain unless they carry a "license". Creative Commons photos must name the license and link to it. */
 const LICENSES = { "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/" };
 const rights = p => p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">Public domain</a>`;
 const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>Photo: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
 const gallery = a => `<div class="gallery${a.length === 1 ? " one" : ""}">${a.map(photoFig).join("")}</div>`;
 
-if (page === "stories") $("#list").innerHTML = WWH.st.map(s => `<li class="withphoto">${s.photo ? photoImg(s.photo, "") : "<span></span>"}<div><span class="date">${esc(era(s.era).name)}</span><h3><a href="${stUrl(s)}">${esc(s.title)}</a></h3><p>${esc(s.intro)}</p></div></li>`).join("");
+/* Maps, from data/maps.js. The coasts and rivers are in data/map-shapes.js, which only the pages that show maps load. */
+const LINE = { attack: "red arrow", other: "blue arrow", front: "red dashes", border: "grey dashes", route: "blue dots", coast: "thick red line" };
+const mapFig = (m, level = 2) => {
+  const pr = WWH.project(m), sh = WWH.shapes[m.id] || {}, id = "map-" + m.id, n = v => v.toFixed(1);
+  const pos = ([lon, lat]) => { const [x, y] = pr(lon, lat); return `left:${n(x / pr.w * 100)}%;top:${n(y / pr.h * 100)}%`; };
+  /* A smooth curve through the points, for arrows and routes. */
+  const curve = p => p.slice(1).reduce((d, b, i) => {
+    const a = p[i], o = p[i - 1] || a, c = p[i + 2] || b;
+    return d + `C${n(a[0] + (b[0] - o[0]) / 6)} ${n(a[1] + (b[1] - o[1]) / 6)} ${n(b[0] - (c[0] - a[0]) / 6)} ${n(b[1] - (c[1] - a[1]) / 6)} ${n(b[0])} ${n(b[1])}`;
+  }, "M" + p[0].map(n).join(" "));
+  const line = l => { const p = l.points.map(x => pr(...x)), arrow = l.kind === "attack" || l.kind === "other"; return `<path class="${l.kind}" d="${arrow || l.kind === "route" ? curve(p) : "M" + p.map(x => x.map(n).join(" ")).join("L")}"${arrow ? ` marker-end="url(#${id}-${l.kind})"` : ""}/>`; };
+  const head = k => `<marker id="${id}-${k}" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path class="${k}h" d="M0 0L10 5L0 10Z"/></marker>`;
+  const key = [...new Map(m.lines.map(l => [l.label, l.kind]))];
+  return `<section class="map" id="${esc(m.id)}"><h${level}>${esc(m.title)}</h${level}><p>${esc(m.intro)}</p><div class="mapgrid"><figure><div class="mapbox" style="aspect-ratio:${n(pr.w)}/${n(pr.h)}">
+    <svg viewBox="0 0 ${n(pr.w)} ${n(pr.h)}" role="img" aria-label="Map: ${esc(m.title)}. The numbered places are listed next to it."><defs>${head("attack")}${head("other")}</defs><path class="land" d="${sh.land || ""}"/><path class="river" d="${sh.rivers || ""}"/><path class="lake" d="${sh.lakes || ""}"/>${m.lines.map(line).join("")}</svg>
+    ${m.seas.map(([t, ...at]) => `<span class="area" aria-hidden="true" style="${pos(at)}">${esc(t)}</span>`).join("")}${m.towns.map(([t, lon, lat, side]) => `<span class="town ${side}" aria-hidden="true" style="${pos([lon, lat])}"><b>${esc(t)}</b></span>`).join("")}${m.places.map((p, i) => `<a class="pin ${p.side || "r"}" href="#${id}-${i + 1}" aria-label="${i + 1}, ${esc(p.name)}" style="${pos(p.at)}${p.shift ? `;translate:${p.shift[0]}px ${p.shift[1]}px` : ""}">${i + 1}<b aria-hidden="true">${esc(p.name)}</b></a>`).join("")}</div>
+    <figcaption class="ui">${key.length ? `<ul class="mapkey">${key.map(([t, k]) => `<li><svg viewBox="0 0 36 12" role="img" aria-label="${LINE[k]}"><path class="${k}" d="M2 6H${k === "attack" || k === "other" ? 26 : 34}"/>${k === "attack" || k === "other" ? `<path class="${k}h" d="M24 1L35 6L24 11Z"/>` : ""}</svg>${esc(t)}</li>`).join("")}</ul>` : ""}<span>${esc(m.note)} Coasts and rivers are modern, from <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>, public domain.</span></figcaption></figure>
+    <ol class="places">${m.places.map((p, i) => `<li id="${id}-${i + 1}"><span class="num" aria-hidden="true">${i + 1}</span><div><h${level + 1}>${esc(p.name)}</h${level + 1}><span class="date">${esc(p.date)}</span><p>${esc(p.text)}</p>${(p.events || []).map(k => byId[k]).filter(Boolean).map(e => `<a class="ui more" href="${evUrl(e)}">${esc(e.title)}</a>`).join("")}</div></li>`).join("")}</ol></div></section>`;
+};
+
+if (page === "maps") {
+  $("#jump").innerHTML = WWH.mp.map(m => `<a href="#${esc(m.id)}">${esc(m.title)}</a>`).join("");
+  $("#list").innerHTML = WWH.mp.map(m => { const s = WWH.st.find(x => x.id === m.story); return mapFig(m).replace(/<\/section>$/, s ? `<p class="ui after"><a href="${stUrl(s)}">Read the backstory: ${esc(s.title)}</a></p></section>` : "</section>"); }).join("");
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+
+if (page === "stories") {
+  const row = s => `<li class="withphoto">${s.photo ? photoImg(s.photo, "") : "<span></span>"}<div><h3><a href="${stUrl(s)}">${esc(s.title)}</a></h3><p>${esc(s.intro)}</p></div></li>`;
+  const groups = WWH.eras.map(r => [r, WWH.st.filter(s => s.era === r.id)]).filter(g => g[1].length);
+  $("#jump").innerHTML = groups.map(([r, l]) => `<a href="#${r.id}">${esc(r.name)} <span>${l.length}</span></a>`).join("");
+  $("#list").innerHTML = groups.map(([r, l]) => `<section class="eragroup" id="${r.id}"><div class="erahead"><h2>${esc(r.name)}</h2><span class="ui meta">${r.years}</span></div><ul class="rows">${l.map(row).join("")}</ul></section>`).join("");
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
 
 if (page === "story") {
   const s = WWH.st.find(x => x.id === q.get("id"));
   if (!s) missing("backstory"); else {
-    document.title = s.title + " | World War History Index";
+    describe({ title: s.title, text: s.intro, file: stUrl(s), image: s.photo && "photos/" + s.photo.src, data: { "@type": "Article", headline: s.title } });
+    const maps = WWH.mp.filter(m => m.story === s.id).map(m => mapFig(m)).join("");
     const hs = s.body.filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="backstories.html">Backstories</a></p><h1>${esc(s.title)}</h1><p class="lead">${esc(s.intro)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>
-    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${s.body.map(x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.h ? `<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? gallery(x.gallery) : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "").join("")}
+    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${hs.length ? "" : maps}${s.body.map(x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.h ? `${x === hs[0] ? maps : ""}<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? gallery(x.gallery) : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "").join("")}
     ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${rich(s.note)}</p></section>` : ""}</div><aside><h2>Sources</h2>${srcList(s.sources)}</aside></div></div>`;
     if (/^#s\d+$/.test(location.hash)) $(location.hash)?.scrollIntoView();
   }
@@ -152,17 +207,37 @@ if (page === "story") {
 const flagsOf = p => (p.flags || []).map(k => WWH.flags[k]).filter(Boolean);
 const flagImg = (f, alt) => `<img src="assets/flags/${f.file}.svg" alt="${esc(alt)}" title="${esc(f.name)}">`;
 
+const country = f => f.country || f.name;
+
 if (page === "people") {
-  const plain = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, ""), g = {};
-  [...WWH.pe].sort((a, b) => a.sort.localeCompare(b.sort, "en")).forEach(p => (g[plain(p.sort)[0].toUpperCase()] ??= []).push(p));
-  $("#az").innerHTML = Object.keys(g).map(k => `<a class="ui" href="#l-${k}">${k}</a>`).join("");
-  $("#list").innerHTML = Object.entries(g).map(([k, a]) => `<section class="letter people" id="l-${k}"><h2>${k}</h2><ul>${a.map(p => `<li><span class="face">${p.photo ? `<a href="${peUrl(p)}">${photoImg(p.photo, p.name)}</a>` : ""}</span><span class="flags">${flagsOf(p).map(f => flagImg(f, "Flag: " + f.name)).join("")}</span><span><a href="${peUrl(p)}">${esc(p.sort)}</a><small>${esc(p.role)}</small></span><span class="ui meta">${p.died ? `${parts(p.born)[0]} to ${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`).join("")}</ul></section>`).join("");
+  const F = { q: $("#q"), country: $("#country"), role: $("#role") }, all = [...WWH.pe].sort((a, b) => a.sort.localeCompare(b.sort, "en"));
+  const lands = new Map(all.map(p => [p, new Set(flagsOf(p).map(country))])), text = new Map(all.map(p => [p, norm([p.name, p.sort, p.role, ...p.names].join(" "))]));
+  const count = {}; lands.forEach(s => s.forEach(c => count[c] = (count[c] || 0) + 1));
+  F.country.innerHTML += Object.keys(count).sort((a, b) => a.localeCompare(b)).map(c => `<option value="${esc(c)}">${esc(c)} (${count[c]})</option>`).join("");
+  F.role.innerHTML += Object.entries(WWH.roles).map(([k, v]) => [k, v, all.filter(p => p.roles?.includes(k)).length]).filter(x => x[2]).map(([k, v, n]) => `<option value="${k}">${esc(v)} (${n})</option>`).join("");
+  for (const k in F) if (q.get(k)) F[k].value = q.get(k);
+  const row = p => `<li><span class="face">${p.photo ? `<a href="${peUrl(p)}">${photoImg(p.photo, p.name)}</a>` : ""}</span><span class="flags">${flagsOf(p).map(f => flagImg(f, "Flag: " + f.name)).join("")}</span><span><a href="${peUrl(p)}">${esc(p.sort)}</a><small>${esc(p.role)}</small></span><span class="ui meta">${p.died ? `${parts(p.born)[0]} to ${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`;
+  const draw = () => {
+    const words = norm(F.q.value).split(/\s+/).filter(Boolean), g = {};
+    const l = all.filter(p => (!F.country.value || lands.get(p).has(F.country.value)) && (!F.role.value || p.roles?.includes(F.role.value)) && words.every(w => text.get(p).includes(w)));
+    l.forEach(p => (g[norm(p.sort)[0].toUpperCase()] ??= []).push(p));
+    $("#az").innerHTML = l.length > 12 ? Object.keys(g).map(k => `<a class="ui" href="#l-${k}">${k}</a>`).join("") : "";
+    $("#list").innerHTML = l.length ? Object.entries(g).map(([k, a]) => `<section class="letter people" id="l-${k}"><h2>${k}</h2><ul>${a.map(row).join("")}</ul></section>`).join("") : "<p>No one matches. Clear a filter or try part of a name.</p>";
+    $("#count").textContent = `${l.length} of ${all.length} people`;
+    const p = new URLSearchParams(); for (const k in F) if (F[k].value) p.set(k, F[k].value);
+    try { history.replaceState(null, "", location.pathname + (p + "" ? "?" + p : "") + location.hash); } catch {}
+  };
+  for (const k in F) F[k].addEventListener(k === "q" ? "input" : "change", draw);
+  $("#clear").addEventListener("click", () => { for (const k in F) F[k].value = ""; draw(); F.q.focus(); });
+  draw();
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 
 if (page === "person") {
   const p = WWH.pe.find(x => x.id === q.get("id"));
   if (!p) missing("biography"); else {
-    document.title = p.name + " | World War History Index";
+    const lived = `${parts(p.born)[0]}${p.died ? " to " + parts(p.died)[0] : ""}`;
+    describe({ title: `${p.name}: ${p.role}`, text: `${p.name} (${p.died ? lived : "born " + lived}). ${p.bio[0]}`, file: peUrl(p), image: p.photo && "photos/" + p.photo.src, type: "profile", data: { "@type": "ProfilePage", mainEntity: { "@type": "Person", name: p.name, birthDate: p.born, ...(p.died ? { deathDate: p.died } : {}), jobTitle: p.role } } });
     linked.add(p.id);
     const evs = WWH.ev.filter(e => mentions(p, evTexts(e))), sts = WWH.st.filter(s => mentions(p, stTexts(s)));
     const wiki = { title: p.name, publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/" + encodeURI(p.wiki) };
@@ -212,5 +287,93 @@ const kind = kinds.find(k => k[1] === ({ event: "event", story: "backstory", per
 if (kind) {
   const id = q.get("id"), when = set => log.filter(x => x[set]?.[kind[0]]?.includes(id)), add = when("added").at(-1), rev = when("changed")[0];
   if (add) $("main aside")?.insertAdjacentHTML("beforeend", `<section><h2>In this index</h2><p class="meta">Added ${stamp(add.at)}${rev ? `<br>Last revised ${stamp(rev.at)}` : ""}<br><a href="log.html">See the log</a></p></section>`);
+}
+
+/* Search over everything on the site. The index is made the first time it is needed. */
+const plainText = t => " " + norm(t).replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
+const SKIP = new Set("a an and at by did for from how in is of on or the to was were what when where which who why with".split(" "));
+const ERAWORDS = { ww1: "world war one 1 i ww1 wwi great war", ww2: "world war two 2 ii ww2 wwii" };
+let index;
+const makeIndex = () => {
+  const item = (type, title, url, meta, strong, passages) => ({ type, title, url, meta, passages, t: plainText(title), s: plainText([...strong, ...(title.match(/\p{L}+-\p{L}+/gu) || []).map(w => w.replace("-", ""))].join(" ")), b: plainText(passages.map(p => p.text).join(" ")) });
+  const sections = s => { let n = 0, hash = "", name = ""; const out = [{ text: s.intro }]; for (const x of s.body) { if (x.h) { hash = "#s" + ++n; name = x.h; out.push({ text: x.h, hash, name }); } else for (const t of typeof x === "string" ? [x] : x.list || x.gallery?.map(p => p.caption) || x.table?.map(r => r.join(". ")) || []) out.push({ text: t, hash, name }); } return [...out, ...[s.uncertain, s.note].filter(Boolean).map(text => ({ text }))]; };
+  return index = [
+    ...WWH.ev.map(e => item("Events", e.title, evUrl(e), [range(e), e.place].filter(Boolean).join(", "), [range(e), e.place, ...(e.topics || []), era(e.era).name, ERAWORDS[e.era] || ""], [e.summary, e.why, e.result, ...(e.more || []).map(p => p.h || p), e.uncertain].filter(Boolean).map(text => ({ text })))),
+    ...WWH.st.map(s => item("Backstories", s.title, stUrl(s), era(s.era).name, [s.topic, s.intro, ERAWORDS[s.era] || ""], sections(s))),
+    ...WWH.pe.map(p => item("Biographies", p.name, peUrl(p), p.role, [p.sort, p.role, ...p.names, ...flagsOf(p).map(country)], [...p.bio, p.uncertain, p.flagNote].filter(Boolean).map(text => ({ text })))).map((x, i) => ({ ...x, names: WWH.pe[i].names.map(plainText) })),
+    ...WWH.mp.map(m => item("Maps", m.title, "maps.html#" + m.id, "Map", [...m.places.map(p => p.name), ...m.towns.map(t => t[0]), "map"], [m.intro, ...m.places.map(p => `${p.name}, ${p.date}: ${p.text}`)].map(text => ({ text }))))
+  ];
+};
+/* Words match from their start, so "lenin" finds "Leningrad" too. Single letters and short numbers must match whole. */
+const has = (t, w) => t.includes(" " + w + (/^(\d{1,3}|.)$/.test(w) ? " " : ""));
+const near = (a, b, max) => { let row = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const next = [i]; for (let j = 1; j <= b.length; j++) next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] !== b[j - 1])); row = next; } return row[b.length] <= max ? row[b.length] : 99; };
+const search = text => {
+  const list = index || makeIndex(), every = plainText(text).trim().split(" ").filter(Boolean);
+  let words = every.filter(w => !SKIP.has(w)), fixed = false; if (!words.length) words = every;
+  if (!words.length) return { hits: [], words };
+  /* A word that is nowhere on the site is probably misspelled: use the closest word from the titles and names. */
+  const known = w => list.some(x => has(x.t, w) || has(x.s, w) || has(x.b, w));
+  words = words.map(w => {
+    if (w.length < 4 || /\d/.test(w) || known(w)) return w;
+    const max = w.length > 5 ? 2 : 1, names = new Set(list.flatMap(x => (x.t + x.s).split(" ")).filter(v => v.length > 3 && Math.abs(v.length - w.length) <= max));
+    const best = [...names].map(v => [near(w, v, max), v]).sort((a, b) => a[0] - b[0])[0];
+    if (!best || best[0] > max) return w; fixed = true; return best[1];
+  });
+  const phrase = " " + words.join(" ");
+  const rate = x => { let score = 0, found = 0; for (const w of words) { const v = has(x.t, w) ? (x.t.includes(` ${w} `) ? 14 : 9) : has(x.s, w) ? (x.s.includes(` ${w} `) ? 7 : 4) : has(x.b, w) ? 1 : 0; if (v) found++; score += v; } if (x.t.includes(phrase)) score += 12; if (x.t === phrase + " " || x.names?.includes(phrase + " ")) score += 15; if (x.s.includes(phrase + " ")) score += 5; return { x, score, found }; };
+  const rated = list.map(rate).filter(r => r.found), full = rated.filter(r => r.found === words.length), some = rated.filter(r => r.found >= words.length / 2);
+  return { hits: (full.length ? full : some).sort((a, b) => b.found - a.found || b.score - a.score).map(r => r.x), words, fixed, partial: !full.length && some.length > 0 };
+};
+const mark = (t, words) => String(t).split(/([\p{L}\p{N}]+)/u).map((x, i) => i % 2 && words.some(w => has(plainText(x), w)) ? `<mark>${esc(x)}</mark>` : esc(x)).join("");
+/* The passage that says most about the words, cut to a readable length. Words that are not in the title count for more. */
+const passage = (x, words) => {
+  const best = x.passages.map(p => { const t = plainText(p.text); return [words.reduce((n, w) => n + (has(t, w) ? (has(x.t, w) ? 1 : 3) : 0), 0), p]; }).reduce((a, b) => b[0] > a[0] ? b : a, [0, x.passages[0]]), p = best[1];
+  let t = p.text; const at = best[0] ? [...t.matchAll(/[\p{L}\p{N}]+/gu)].filter(m => words.some(w => has(plainText(m[0]), w))).sort((a, b) => words.some(w => has(x.t, w) && has(plainText(a[0]), w)) - words.some(w => has(x.t, w) && has(plainText(b[0]), w)))[0]?.index || 0 : 0;
+  if (at > 120) t = "…" + t.slice(t.indexOf(" ", at - 80));
+  return { ...p, text: short(t, 230), found: best[0] };
+};
+
+const find = $("#find"), hits = $("#hits"), form = find.form, TYPE = { Events: "Event", Backstories: "Backstory", Biographies: "Biography", Maps: "Map" };
+let pick = -1;
+const shut = () => { hits.hidden = true; pick = -1; find.setAttribute("aria-expanded", "false"); find.removeAttribute("aria-activedescendant"); };
+const choose = n => { const l = [...hits.querySelectorAll("[role=option]")]; pick = (n + l.length + 1) % (l.length + 1); l.forEach((o, i) => o.setAttribute("aria-selected", i === pick)); if (l[pick]) find.setAttribute("aria-activedescendant", l[pick].id); else find.removeAttribute("aria-activedescendant"); };
+const suggest = () => {
+  const text = find.value.trim(); if (text.length < 2) return shut();
+  const r = search(text), top = r.hits.slice(0, 7);
+  hits.innerHTML = top.map((x, i) => `<li role="option" id="hit${i}" aria-selected="false" data-url="${esc(x.url)}"><a href="${esc(x.url)}" tabindex="-1"><b>${mark(x.title, r.words)}</b><span>${TYPE[x.type]}${x.type === "Maps" ? "" : ": " + esc(x.meta)}</span></a></li>`).join("")
+    + (r.hits.length > top.length ? `<li role="option" id="hit${top.length}" aria-selected="false" data-url="search.html?q=${encodeURIComponent(text)}"><a href="search.html?q=${encodeURIComponent(text)}" tabindex="-1"><b>See all ${r.hits.length} results</b></a></li>` : "")
+    + (top.length ? "" : `<li class="none" role="presentation">Nothing found. Try fewer words.</li>`);
+  hits.hidden = false; pick = -1; find.setAttribute("aria-expanded", "true"); find.removeAttribute("aria-activedescendant");
+};
+find.addEventListener("input", suggest);
+find.addEventListener("focus", () => { if (page !== "search") suggest(); });
+find.addEventListener("keydown", ev => {
+  if (ev.key === "Escape") shut();
+  if (hits.hidden || !["ArrowDown", "ArrowUp", "Enter"].includes(ev.key)) return;
+  if (ev.key === "Enter") { const o = hits.querySelector('[aria-selected="true"]'); if (o) { ev.preventDefault(); location.href = o.dataset.url; } return; }
+  ev.preventDefault(); choose(pick + (ev.key === "ArrowDown" ? 1 : -1));
+});
+form.addEventListener("submit", ev => { if (!find.value.trim()) { ev.preventDefault(); find.focus(); } });
+document.addEventListener("click", ev => { if (!form.contains(ev.target)) shut(); });
+form.addEventListener("focusout", ev => { if (ev.relatedTarget && !form.contains(ev.relatedTarget)) shut(); });
+
+if (page === "search") {
+  const text = (q.get("q") || "").trim(); find.value = text;
+  if (!text) $("#head").innerHTML = `<h1>Search</h1><p class="lead">Type a name, a place, a year or a subject in the box at the top. It looks through every event, backstory, biography and map.</p>`;
+  else {
+    document.title = `${text}: search | World War History Index`;
+    const r = search(text), groups = Object.keys(TYPE).map(k => [k, r.hits.filter(x => x.type === k)]).filter(g => g[1].length);
+    $("#head").innerHTML = `<h1>${r.hits.length} result${r.hits.length === 1 ? "" : "s"} for “${esc(text)}”</h1>${r.fixed ? `<p>Showing results for <b>${esc(r.words.join(" "))}</b>, the closest words in the index.</p>` : ""}${r.partial ? `<p>${r.words.length > 1 ? "No page has every one of these words. The pages below have some of them." : ""}</p>` : ""}${r.hits.length ? "" : `<p>Try fewer words or another spelling, or browse the <a href="events.html">index of events</a> and the <a href="biographies.html">biographies</a>.</p>`}`;
+    const row = x => { const p = passage(x, r.words); return `<li><h3><a href="${esc(x.url + (x.type === "Backstories" && p.found && p.hash || ""))}">${mark(x.title, r.words)}</a></h3><span class="ui meta">${TYPE[x.type]}${x.type === "Maps" ? "" : ", " + esc(x.meta)}${x.type === "Backstories" && p.found && p.name ? ", in “" + esc(p.name) + "”" : ""}</span><p>${mark(p.text, r.words)}</p></li>`; };
+    let type = Object.hasOwn(TYPE, q.get("type") || "") ? q.get("type") : "", max = 25;
+    const draw = () => {
+      const l = type ? r.hits.filter(x => x.type === type) : r.hits;
+      $("#types").innerHTML = groups.length > 1 ? [["", r.hits], ...groups].map(([k, a]) => `<button type="button" data-type="${k}" aria-pressed="${k === type}">${k || "All"} <span>${a.length}</span></button>`).join("") : "";
+      $("#list").innerHTML = l.length ? `<ul class="rows results">${l.slice(0, max).map(row).join("")}</ul>${l.length > max ? `<button type="button" class="big" id="more">Show ${Math.min(25, l.length - max)} more</button>` : ""}` : "";
+    };
+    $("#types").addEventListener("click", ev => { const b = ev.target.closest("[data-type]"); if (!b) return; type = b.dataset.type; max = 25; draw(); $(`#types [data-type="${type}"]`)?.focus(); });
+    $("#list").addEventListener("click", ev => { if (ev.target.id !== "more") return; max += 25; draw(); $(`.results li:nth-child(${max - 24}) a`)?.focus(); });
+    draw();
+  }
 }
 }

@@ -9,9 +9,12 @@ A static website: plain HTML, CSS and JavaScript, with nothing to build. Open `i
 | `data/events-1-road-to-war.js` to `data/events-5-nuremberg.js` | The events, one file for each period |
 | `data/backstories.js` | The longer articles |
 | `data/people.js` | The biographies. The first mention of a person on a page links to theirs |
+| `data/maps.js` | The campaign maps: places, arrows and lines. The comment at the top explains the fields |
+| `data/map-shapes.js` | Coasts and rivers for the maps, made by `tools/build-map-shapes.js` |
 | `data/gilbert.js` | Which chapters of Martin Gilbert's The Second World War cover each event |
 | `data/log.js` | What was added to the site and when |
 | `data/sources.js` | Sources that several events share |
+| `sitemap.xml` | Every page, for search engines, made by `tools/build-sitemap.js` |
 | `assets/` | The design and the code that draws the pages |
 
 The timeline, index, counts and links are all drawn from the data files, so you never edit a page to add an event.
@@ -46,6 +49,20 @@ Put a comma between entries. If a page loses all the events of one period after 
 
 Copy an entry in `data/backstories.js`. The comment at the top explains the parts. Each one needs a `photo`: put a public domain black and white picture in `assets/photos/` and give its alt text, caption, credit and the address of the page that shows its rights.
 
+Give it a `topic`, a short name, to put it among the photo cards on the home page. `era` decides its group on the Backstories page.
+
+## Add a map
+
+Copy an entry in `data/maps.js`, then run `node tools/build-map-shapes.js <folder>` with the Natural Earth files (public domain) that its comment lists. Raise `maps.js?v=` and `map-shapes.js?v=` in every HTML page that has them. A map with `story` appears in that backstory, and every event named in `places` links to it. Arrows and lines are drawn by hand, so keep the `note` that says they are approximate.
+
+## Search
+
+The box in the menu searches events, backstories, biographies and maps. It reads the data files, so new entries are found without any extra step.
+
+## Search engines
+
+Run `node tools/build-sitemap.js` in every update. It rewrites `sitemap.xml` and reports a page that misses a data file, a person without `roles` and a map without coasts. Titles and descriptions of event, backstory and biography pages come from the data, in `describe` in `assets/app.js`. The other pages have theirs in their HTML.
+
 ## Revised date
 
 Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app.js`. It holds the date, the time and the offset from UTC, and is shown in US Central time. Change it each time you update the site, and raise the `app.js?v=` number in every HTML page.
@@ -59,6 +76,8 @@ Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app
 Copy an entry in `data/people.js`. The comment at the top of that file explains each field. `names` lists the ways the events and backstories refer to the person; those become links by themselves. Leave out a surname that could mean someone else.
 
 `flags` lists the flags to show, from the list in `assets/core.js`. Use the country or armed forces the person belonged to at the time. To add a flag, put an SVG in `assets/flags/` and a line in that list.
+
+`roles` lists what kind of person this is, with keys from `roles` in `assets/core.js`. Together with the countries of the flags, it feeds the filters on the Biographies page.
 
 ## Portraits in the biographies
 

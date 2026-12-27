@@ -3,13 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Biographies | World War History Index</title>
-<meta name="description" content="Short, sourced biographies of the people in the index.">
+<title>Biographies of the World Wars: leaders, commanders and witnesses | World War History Index</title>
+<meta name="description" content="Short, sourced biographies with portraits. Filter by country and by role, from heads of state and generals to resisters, judges and writers.">
+<link rel="canonical" href="https://kelerin-jco.github.io/world-wars/biographies.html">
+<meta property="og:title" content="Biographies of the World Wars: leaders, commanders and witnesses | World War History Index">
+<meta property="og:description" content="Short, sourced biographies with portraits. Filter by country and by role, from heads of state and generals to resisters, judges and writers.">
+<meta property="og:url" content="https://kelerin-jco.github.io/world-wars/biographies.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://kelerin-jco.github.io/world-wars/assets/photos/warsaw-1939.jpg">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=15">
+<link rel="stylesheet" href="assets/style.css?v=16">
 </head>
 <body data-page="people">
 <a class="skip" href="#main">Skip to content</a>
@@ -17,20 +23,23 @@
 <main id="main">
 <div class="band field"><div class="wrap"><h1>Biographies</h1><p class="lead">The people who appear in the events and backstories, from A to Z by surname. Choose a name to read about them.</p>
 <p>The flags show the country or armed forces each person belonged to at the time. They do not show what a person believed. Some are simplified drawings, and Nazi symbols appear only as a historical record.</p></div></div>
-<div class="band"><div class="wrap"><nav class="az" id="az" aria-label="Letters" style="margin:0 0 32px"></nav><div id="list"></div></div></div>
+<div class="band"><div class="wrap"><div class="filters three"><label>Name or word<input id="q" type="search" placeholder="Try Zhukov or admiral"></label><label>Country<select id="country"><option value="">All countries</option></select></label><label>Role<select id="role"><option value="">All roles</option></select></label></div>
+<div class="bar"><span class="ui" id="count" aria-live="polite"></span><button class="plain" id="clear" type="button">Clear filters</button></div>
+<nav class="az" id="az" aria-label="Letters" style="margin:8px 0 32px"></nav><div id="list"></div></div></div>
 </main>
 <footer></footer>
 <noscript><p style="padding:20px">This site needs JavaScript turned on to show its events.</p></noscript>
-<script src="assets/core.js?v=7"></script>
+<script src="assets/core.js?v=8"></script>
 <script src="data/sources.js?v=18"></script>
 <script src="data/events-1-road-to-war.js?v=3"></script>
 <script src="data/events-2-first-world-war.js?v=2"></script>
 <script src="data/events-3-broken-peace.js?v=4"></script>
 <script src="data/events-4-second-world-war.js?v=7"></script>
 <script src="data/events-5-nuremberg.js"></script>
-<script src="data/backstories.js?v=23"></script>
-<script src="data/people.js?v=18"></script>
-<script src="data/log.js?v=18"></script>
-<script src="assets/app.js?v=31"></script>
+<script src="data/backstories.js?v=24"></script>
+<script src="data/people.js?v=19"></script>
+<script src="data/maps.js?v=1"></script>
+<script src="data/log.js?v=19"></script>
+<script src="assets/app.js?v=32"></script>
 </body>
 </html>
