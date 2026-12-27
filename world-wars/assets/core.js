@@ -3,6 +3,7 @@ const WWH = {
   src: {}, ev: [], st: [], pe: [], lg: [], mp: [], shapes: {},
   sources(o) { Object.assign(this.src, o); },
   events(a) { this.ev.push(...a); },
+  eventPhotos(m) { for (const e of this.ev) if (m[e.id] && !e.gallery) e.gallery = [m[e.id]]; },
   stories(a) { this.st.push(...a); },
   people(a) { this.pe.push(...a); },
   log(a) { this.lg.push(...a); },

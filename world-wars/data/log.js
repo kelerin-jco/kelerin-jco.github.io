@@ -464,5 +464,9 @@ WWH.log([
 {
   at: "2026-12-27T12:55-06:00", from: "2026-12-27T12:55-06:00", title: "Photos on the timeline's topic buttons",
   note: "Each main topic on the timeline now has a public domain photo from the time, with credits below the buttons."
+},
+{
+  at: "2026-12-27T13:08-06:00", from: "2026-12-27T12:55-06:00", title: "Photos for events, first batch",
+  note: "Events now show a photo on the timeline and on their own page where one is in place. More are being added."
 }
 ]);

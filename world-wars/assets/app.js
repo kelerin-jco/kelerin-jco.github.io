@@ -62,7 +62,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T12:55-06:00";
+const REVISED = "2026-12-27T13:08-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -127,7 +127,8 @@ if (page === "timeline") {
       const y = parts(e.date)[0];
       if (e.era !== er) { if (yr) h += "</div></div>"; yr = ""; er = e.era; h += `<div class="erahead"><h2>${esc(era(er).name)}</h2><span class="ui meta">${era(er).years}</span></div>`; }
       if (y !== yr) { if (yr) h += "</div></div>"; h += `<div class="yr" id="y${y}"><h2>${y}</h2><div>`; yr = y; }
-      h += `<article class="ev"><span class="date">${range(e)}</span><div><h3>${evLink(e)}</h3><p>${esc(e.summary)}</p><span class="ui meta">${esc(e.place)}</span> ${check(e) === "checked" ? "" : "&nbsp; " + tag(e)}</div></article>`;
+      const pic = (e.gallery || (e.more || []).flatMap(m => m.gallery || []))[0];
+      h += `<article class="ev${pic ? " has-pic" : ""}"><span class="date">${range(e)}</span><div><h3>${evLink(e)}</h3><p>${esc(e.summary)}</p><span class="ui meta">${esc(e.place)}</span> ${check(e) === "checked" ? "" : "&nbsp; " + tag(e)}</div>${pic ? `<a class="thumb" href="${evUrl(e)}" tabindex="-1" aria-hidden="true">${photoImg(pic, "")}</a>` : ""}</article>`;
     }
     $("#list").innerHTML = l.length ? h + "</div></div>" : "<p>No events match. Try fewer words or clear the filters.</p>";
     $("#count").textContent = `${l.length} of ${WWH.ev.length} events`;
