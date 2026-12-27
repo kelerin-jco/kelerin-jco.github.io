@@ -384,5 +384,14 @@ WWH.events([
   result: "Poland was doomed. Germany invaded nine days later.",
   sources: ["ushmm-pact"], check: "checked",
   uncertain: "Some sources give 24 August, because it was signed after midnight.", related: ["invasion-of-poland", "soviet-invasion-poland", "barbarossa"]
+},
+{
+  id: "canaris-abwehr", date: "1935-01-01",
+  title: "Canaris takes over German military intelligence",
+  era: "peace", place: "Germany", topics: ["Intelligence"],
+  summary: "Captain Wilhelm Canaris became head of the Abwehr, the intelligence service of the German armed forces. He replaced Conrad Patzig.",
+  why: "Patzig had clashed with the SS and the Nazi Party, and the war minister let him go. Canaris had experience of intelligence work, languages and contacts abroad.",
+  result: "The Abwehr grew from about 150 people to nearly 1,000 by 1937. Under Canaris it served Hitler's plans, and it also sheltered some of his most determined opponents.",
+  sources: ["lemo-canaris", "krausnick-1955", "wiki-canaris", "wiki-abwehr"], check: "partly", uncertain: "Some sources give 2 January 1935. The staff figures rest on Wikipedia, which cites Richard Bassett's biography.", related: ["rearmament", "spanish-civil-war", "canaris-protest", "canaris-execution"]
 }
 ]);

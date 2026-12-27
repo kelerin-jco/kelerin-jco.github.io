@@ -61,6 +61,7 @@ const WWH = {
     "poland": { name: "Poland", file: "poland" },
     "hungary": { name: "Kingdom of Hungary, plain version", file: "hungary", country: "Hungary" },
     "norway": { name: "Norway", file: "norway" },
+    "denmark": { name: "Denmark", file: "denmark" },
     "finland": { name: "Finland", file: "finland" },
     "netherlands": { name: "Netherlands", file: "netherlands" },
     "sweden": { name: "Sweden", file: "sweden" },

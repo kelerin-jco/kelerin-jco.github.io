@@ -484,5 +484,15 @@ WWH.log([
     people: ["spruance", "halsey", "rochefort", "layton", "mitscher", "buckmaster", "murray", "browning", "kiefer", "shannon", "mcclusky", "best", "gallaher", "kleiss", "leslie", "thach", "waldron", "gay", "lindsey", "massey", "osmus", "oflaherty", "gaido", "henderson", "norris", "fleming", "parks", "carl", "fieberling", "earnest", "ferrier", "muri", "reid", "ford", "brockman", "true", "tinker", "yamamoto", "ugaki", "nagumo", "yamaguchi", "kusaka", "genda", "fuchida", "tomonaga", "kaku", "yanagimoto", "okada-jisaku", "egusa", "murata", "fujita", "kondo", "kurita", "tanaka-raizo", "tanabe"]
   },
   changed: { events: ["midway"] }
+},
+{
+  at: "2026-12-27T16:49-06:00", from: "2026-12-27T16:13-06:00", title: "Admiral Canaris, Hitler's spy chief",
+  note: "His life from the cruiser Dresden to Flossenbürg, with four photos, three events and 22 biographies of him and the people around him.",
+  added: {
+    events: ["canaris-abwehr", "canaris-protest", "canaris-execution"],
+    stories: ["admiral-canaris"],
+    people: ["canaris", "oster", "dohnanyi", "bonhoeffer", "lahousen", "gisevius", "schellenberg", "patzig", "hansen", "beck", "karl-sack", "gehre", "huppenkothen", "thorbeck", "vogel", "luxemburg", "liebknecht", "weygand", "giraud", "schneersohn", "vermehren", "lunding"]
+  },
+  changed: { events: ["july-20-plot"] }
 }
 ]);

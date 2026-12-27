@@ -25,6 +25,7 @@ WWH.gilbert = {
     "tokyo-trial": [52, 52], "nuremberg-verdicts": [52, 52], "nuremberg-executions": [52, 52], "subsequent-trials": [52, 52],
     "battle-of-the-atlantic": [1, 48], "rationing-britain": [4, 4], "ultra": [4, 48], "blitz": [9, 14], "lend-lease": [12, 12], "war-bonds": [14, 14], "sorge-arrest": [18, 18], "women-ww2": [20, 20],
     "japanese-american-internment": [23, 23], "doolittle-raid": [23, 23], "coral-sea": [24, 24], "bombing-of-germany": [24, 45], "propaganda-ww2": [24, 24], "manhattan-project": [26, 50], "mincemeat": [31, 31], "hamburg-1943": [32, 32],
-    "fortitude": [37, 38], "dresden": [45, 45], "atomic-spies": [49, 49], "marshall-plan": [52, 52]
+    "fortitude": [37, 38], "dresden": [45, 45], "atomic-spies": [49, 49], "marshall-plan": [52, 52],
+    "canaris-protest": [1, 1], "canaris-execution": [46, 47]
   }
 };

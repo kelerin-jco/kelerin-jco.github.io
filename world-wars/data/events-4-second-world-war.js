@@ -788,7 +788,7 @@ WWH.events([
   summary: "Colonel Claus von Stauffenberg planted a bomb at Hitler's headquarters. Hitler survived, and the attempted coup in Berlin collapsed that night.",
   why: "A group of officers and civilians believed that Hitler was leading Germany to ruin. Some were also moved by the regime's crimes.",
   result: "More than 7,000 people were arrested and 4,980 were executed.",
-  sources: ["ushmm-july20"], check: "checked", related: ["d-day"]
+  sources: ["ushmm-july20"], check: "checked", related: ["d-day", "canaris-execution"]
 },
 {
   id: "warsaw-uprising", date: "1944-08-01", end: "1944-10-02",
@@ -926,5 +926,23 @@ WWH.events([
   why: "The atomic bombs, the Soviet attack and the naval blockade had left no way to continue.",
   result: "The deadliest war in history was over. About 15 million soldiers had died in battle, and about 45 million civilians had died.",
   sources: ["wwii-vj", "na-surrender", "wwii-deaths"], check: "checked", uncertain: "Worldwide totals vary widely. The figures here come from the National WWII Museum, which warns that deaths in China may be badly undercounted.", related: ["nagasaki", "tokyo-trial"]
+},
+{
+  id: "canaris-protest", date: "1939-09-12",
+  title: "Canaris protests on Hitler's train",
+  era: "ww2", place: "Poland", topics: ["Genocide and war crimes", "Resistance", "Intelligence"],
+  summary: "In Hitler's command train, Wilhelm Canaris warned Wilhelm Keitel about the planned shooting of Polish nobles, clergy and educated people. He said the world would one day hold the Wehrmacht responsible.",
+  why: "As head of military intelligence, Canaris knew of the plans to destroy Poland's leading classes.",
+  result: "Keitel answered that Hitler had already decided, and the killings went on. Erwin Lahousen wrote the talk down. In November 1945 he described it to the court at Nuremberg.",
+  sources: ["avalon-lahousen", "wiki-canaris"], check: "checked", uncertain: "The account comes from Lahousen's testimony and notes. German Wikipedia dates the protest to 14 September.", related: ["invasion-of-poland", "canaris-abwehr", "canaris-execution", "nuremberg-opens"]
+},
+{
+  id: "canaris-execution", date: "1945-04-09",
+  title: "Canaris, Oster and Bonhoeffer are hanged at Flossenbürg",
+  era: "ww2", place: "Germany", topics: ["Resistance", "Genocide and war crimes"],
+  summary: "The SS hanged Wilhelm Canaris, Hans Oster, Dietrich Bonhoeffer, Karl Sack and Ludwig Gehre in the prison yard of Flossenbürg concentration camp, after a trial the day before without witnesses or defense lawyers.",
+  why: "Canaris's diary had been found at Zossen in early April. When Hitler was shown it, he ordered the conspirators killed.",
+  result: "American troops reached the camp two weeks later. The SS judge, Otto Thorbeck, was cleared by West Germany's highest criminal court in 1956, a ruling that the court's president called shameful in 2002.",
+  sources: ["gdw-canaris", "lemo-canaris", "cryptocellar-huppenkothen", "wiki-thorbeck", "wiki-dohnanyi", "de-wiki-canaris"], check: "checked", uncertain: "The only accounts of the trial come from its judge and its prosecutor. How the diary reached Hitler rests on Wikipedia.", related: ["july-20-plot", "canaris-abwehr", "canaris-protest", "berlin"]
 }
 ]);
