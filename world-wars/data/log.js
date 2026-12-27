@@ -328,5 +328,12 @@ WWH.log([
   changed: {
     people: ["heydrich", "himmler", "eichmann", "naujocks", "hottl", "kaltenbrunner", "ohlendorf", "franz-six", "skorzeny", "heinrich-muller", "otto-hofmann", "schongarth", "rudolf-lange", "hitler", "hess", "ribbentrop", "bormann", "seyss-inquart", "neurath", "sauckel", "stuckart", "klopfer", "erich-neumann", "hoss", "maurice", "werlemann"]
   }
+},
+{
+  at: "2026-12-26T19:56-06:00", title: "A fuller life of Francisco Franco",
+  note: "From Ferrol and Morocco to the civil war, the Second World War, his death in 1975 and the Saturday Night Live joke about it.",
+  changed: {
+    people: ["franco"]
+  }
 }
 ]);
