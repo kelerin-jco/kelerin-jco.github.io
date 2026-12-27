@@ -180,6 +180,7 @@ WWH.stories([
       ["Meuse-Argonne", "26 September to 11 November", "The largest American battle of the war", "26,277 killed, about 95,000 wounded"]
     ] },
     { gallery: [
+      { src: "american-infantry-verdun-1918.jpg", alt: "A long file of Black American soldiers in steel helmets, with rifles and packs, marches along a country road", caption: "American infantry on the march near Verdun, France, 5 November 1918.", credit: "US Army Signal Corps, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:USA_infantry_Verdun_WWI.jpg" },
       { src: "gun-crew-1918.jpg", alt: "American soldiers in helmets fire a small cannon in a shattered wood, with smoke around them", caption: "A gun crew of the US 23rd Infantry fires a 37 mm gun at German positions, France, 1918.", credit: "US Army Signal Corps, National Archives", url: "https://commons.wikimedia.org/wiki/File:US23rdInfantry37mmGunInActionFrance1918-ARC531005.gif" },
       { src: "patton-tank-1918.jpg", alt: "A young officer stands in front of a small French-built tank", caption: "George Patton with a French Renault tank, France, summer of 1918.", credit: "US Army Signal Corps", url: "https://commons.wikimedia.org/wiki/File:George_S._Patton_-_France_-_1918.jpg" }
     ] },

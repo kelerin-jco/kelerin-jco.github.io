@@ -367,5 +367,12 @@ WWH.log([
     events: ["romanov-murder"],
     stories: ["last-tsar-account"]
   }
+},
+{
+  at: "2026-12-27T10:13-06:00", title: "American infantry on the march, 1918",
+  note: "A photograph from 5 November 1918, added to the account of America's entry into the war.",
+  changed: {
+    stories: ["america-enters-ww1-account"]
+  }
 }
 ]);
