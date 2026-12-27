@@ -494,5 +494,9 @@ WWH.log([
     people: ["canaris", "oster", "dohnanyi", "bonhoeffer", "lahousen", "gisevius", "schellenberg", "patzig", "hansen", "beck", "karl-sack", "gehre", "huppenkothen", "thorbeck", "vogel", "luxemburg", "liebknecht", "weygand", "giraud", "schneersohn", "vermehren", "lunding"]
   },
   changed: { events: ["july-20-plot"] }
+},
+{
+  at: "2026-12-27T17:24-06:00", from: "2026-12-27T16:50-06:00", title: "Event photos from Wikimedia Commons",
+  note: "More events have a photo, all marked public domain on Wikimedia Commons."
 }
 ]);
