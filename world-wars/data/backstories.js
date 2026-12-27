@@ -207,6 +207,9 @@ WWH.stories([
 {
   id: "birth-of-the-nazi-party", title: "The birth of the Nazi Party", era: "peace",
   intro: "It began in January 1919 with a locksmith, a journalist and a few dozen members. Less than five years later it had 55,000 members and tried to overthrow the government.",
+  photo: { src: "hofbrauhaus-hall.jpg", alt: "A large beer hall with a painted barrel vault and long rows of wooden tables and chairs, empty of people",
+    caption: "The festival hall of the Hofbräuhaus in Munich, on a postcard from about 1900. The party announced its programme here on 24 February 1920.",
+    credit: "Postcard by K. Sanguinetti, Munich, Zeno.org", url: "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen,_Bayern_-_Hofbr%C3%A4uhaus,_Festsaal_(Zeno_Ansichtskarten).jpg" },
   body: [
     "Hitler did not found the Nazi Party. He joined a tiny group that already existed, became its best-known speaker, and then took it over. It could grow because Germany had just lost a war, and because Munich in 1919 was one of the angriest cities in the country.",
     { h: "Munich after the war" },

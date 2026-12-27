@@ -243,5 +243,12 @@ WWH.log([
   changed: {
     people: ["mussolini", "victor-emmanuel"]
   }
+},
+{
+  at: "2026-12-26T18:00-06:00", title: "Photo beside the birth of the Nazi Party backstory",
+  note: "The beer hall where the party announced its programme, on a postcard from about 1900.",
+  changed: {
+    stories: ["birth-of-the-nazi-party"]
+  }
 }
 ]);
