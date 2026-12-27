@@ -39,6 +39,7 @@ const WWH = {
     "german-empire": { name: "German Empire", file: "german-empire", country: "Germany" },
     "weimar": { name: "Germany, Weimar Republic", file: "black-red-gold", country: "Germany" },
     "nazi": { name: "Nazi Germany", file: "nazi-germany", country: "Germany" },
+    "ss": { name: "SS flag", file: "ss", country: "Germany" },
     "wehrmacht": { name: "Wehrmacht, war flag", file: "wehrmacht", country: "Germany" },
     "west-germany": { name: "West Germany", file: "black-red-gold", country: "Germany" },
     "habsburg": { name: "Austria-Hungary, imperial colours", file: "habsburg", country: "Austria-Hungary" },

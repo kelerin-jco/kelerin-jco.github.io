@@ -321,5 +321,12 @@ WWH.log([
   changed: {
     stories: ["russo-japanese-war-account", "last-tsar-account", "invasion-of-poland-account", "operation-sea-lion-account", "siege-of-leningrad-account", "road-to-pearl-harbor", "mussolini-downfall-account"]
   }
+},
+{
+  at: "2026-12-26T19:47-06:00", title: "SS flag on the biographies",
+  note: "The SS flag now stands beside the national flag of 26 people who belonged to or worked for the SS.",
+  changed: {
+    people: ["heydrich", "himmler", "eichmann", "naujocks", "hottl", "kaltenbrunner", "ohlendorf", "franz-six", "skorzeny", "heinrich-muller", "otto-hofmann", "schongarth", "rudolf-lange", "hitler", "hess", "ribbentrop", "bormann", "seyss-inquart", "neurath", "sauckel", "stuckart", "klopfer", "erich-neumann", "hoss", "maurice", "werlemann"]
+  }
 }
 ]);

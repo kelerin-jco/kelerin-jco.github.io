@@ -141,6 +141,7 @@ WWH.sources({
   "na-surrender": { title: "Surrender of Japan (1945)", publisher: "U.S. National Archives", url: "https://www.archives.gov/milestone-documents/surrender-of-japan" },
   "wwii-deaths": { title: "Worldwide Deaths in World War II", publisher: "The National WWII Museum", url: "https://www.nationalww2museum.org/students-teachers/student-resources/research-starters/research-starters-worldwide-deaths-world-war" },
   "imt-charter": { title: "Charter of the International Military Tribunal (text)", publisher: "Avalon Project, Yale Law School", url: "https://avalon.law.yale.edu/imt/imtconst.asp" },
+  "imt-ribbentrop": { title: "Nazi Conspiracy and Aggression, chapter 16: Joachim von Ribbentrop", publisher: "Avalon Project, Yale Law School", url: "https://avalon.law.yale.edu/imt/chap16_part03.asp" },
   "imt-indictment": { title: "Nuremberg indictment (text)", publisher: "Avalon Project, Yale Law School", url: "https://avalon.law.yale.edu/imt/count.asp" },
   "imt-sentences": { title: "Judgment: The Sentences (text)", publisher: "Avalon Project, Yale Law School", url: "https://avalon.law.yale.edu/imt/judsent.asp" },
   "imt-judgment": { title: "Judgment of the International Military Tribunal (full text)", publisher: "Avalon Project, Yale Law School", url: "https://avalon.law.yale.edu/subject_menus/judcont.asp" },
