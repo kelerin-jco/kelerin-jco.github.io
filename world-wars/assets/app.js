@@ -45,7 +45,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T18:46-06:00";
+const REVISED = "2026-12-26T19:04-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -130,6 +130,7 @@ if (page === "event") {
 
 const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
 const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>Photo: ${esc(p.credit)}. <a href="${esc(p.url)}" rel="noopener">Public domain</a></span></figcaption></figure>`;
+const gallery = a => `<div class="gallery${a.length === 1 ? " one" : ""}">${a.map(photoFig).join("")}</div>`;
 
 if (page === "stories") $("#list").innerHTML = WWH.st.map(s => `<li class="withphoto">${s.photo ? photoImg(s.photo, "") : "<span></span>"}<div><span class="date">${esc(era(s.era).name)}</span><h3><a href="${stUrl(s)}">${esc(s.title)}</a></h3><p>${esc(s.intro)}</p></div></li>`).join("");
 
@@ -139,7 +140,7 @@ if (page === "story") {
     document.title = s.title + " | World War History Index";
     const hs = s.body.filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="backstories.html">Backstories</a></p><h1>${esc(s.title)}</h1><p class="lead">${esc(s.intro)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>
-    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${s.body.map(x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.h ? `<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? `<div class="gallery">${x.gallery.map(photoFig).join("")}</div>` : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "").join("")}
+    <div class="band"><div class="wrap art"><div>${hs.length > 7 ? `<nav class="toc" aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ol></nav>` : ""}${s.body.map(x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.h ? `<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? gallery(x.gallery) : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "").join("")}
     ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${rich(s.note)}</p></section>` : ""}</div><aside><h2>Sources</h2>${srcList(s.sources)}</aside></div></div>`;
     if (/^#s\d+$/.test(location.hash)) $(location.hash)?.scrollIntoView();
   }
@@ -167,7 +168,7 @@ if (page === "person") {
     <div class="band"><div class="wrap art"><div>
       <dl class="life"><div><dt>Born</dt><dd>${life(p.born, p.bornAt)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${life(p.died, p.diedAt)}</dd></div>` : ""}</dl>
       ${flagsOf(p).length ? `<ul class="flagrow ui">${flagsOf(p).map(f => `<li>${flagImg(f, "")}<span>${esc(f.name)}</span></li>`).join("")}</ul>` : ""}${p.flagNote ? `<p class="meta">${esc(p.flagNote)}</p>` : ""}
-      ${p.bio.map(x => `<p>${rich(x)}</p>`).join("")}
+      ${p.bio.map(x => `<p>${rich(x)}</p>`).join("")}${p.photos ? gallery(p.photos) : ""}
       ${p.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(p.uncertain)}</p></section>` : ""}
       ${evs.length ? `<section><h2 style="margin-top:28px">Events that mention this person</h2>${evList(evs.map(e => e.id))}</section>` : ""}</div>
       <aside>${sts.length ? `<section><h2>In the backstories</h2><ul class="src">${sts.map(s => `<li><a href="${stUrl(s)}">${esc(s.title)}</a></li>`).join("")}</ul></section>` : ""}

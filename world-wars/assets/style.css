@@ -104,3 +104,4 @@ span.face img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-
 .hero.face img{width:auto;min-width:180px;max-width:100%}
 span.face a{display:block;border-radius:3px}span.face a:hover img,span.face a:focus-visible img{outline:3px solid currentColor;outline-offset:2px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:28px 24px;margin:24px 0 32px}.gallery img{display:block;width:100%;aspect-ratio:5/4;object-fit:contain;background:#111;border-radius:4px;filter:grayscale(1)}
+.gallery.one{grid-template-columns:minmax(0,600px)}.gallery.one img{aspect-ratio:auto}

@@ -4,6 +4,7 @@
    flags: the state or army the person served at the time, main one first. The keys are in assets/core.js.
    flagNote: optional line that explains the choice.
    photo: optional portrait: src (in assets/photos/), credit, url of the page that shows it is in the public domain.
+   photos: optional list of further public domain photos, shown under the text, with src, alt, caption, credit and url.
    role: one line for the list.   bio: paragraphs.
    names: how the text refers to them. The first time one appears on a page, it becomes a link.
    wiki: the last part of the Wikipedia address.   sources: extra source keys.
@@ -230,6 +231,7 @@ WWH.people([
 { id: "eichmann", name: "Adolf Eichmann", sort: "Eichmann, Adolf", born: "1906-03-19", bornAt: "Solingen, Germany", died: "1962-06-01", diedAt: "Ramla, Israel, hanged",
   flags: ["nazi"],
   photo: { src: "people/eichmann.jpg", credit: "Photographer unknown, about 1941 or 1942", url: "https://commons.wikimedia.org/wiki/File:Adolf_Eichmann,_1942.jpg" },
+  photos: [{ src: "eichmann-trial.jpg", alt: "Adolf Eichmann, wearing headphones, writes at a desk inside a glass booth, with police guards beside him", caption: "Adolf Eichmann takes notes in the glass booth at his trial in Jerusalem, 29 May 1961. His lawyer, Robert Servatius, sits in front with headphones.", credit: "Israel Government Press Office", url: "https://commons.wikimedia.org/wiki/File:Adolf_Eichmann_takes_notes_during_his_trial_USHMM_65268.jpg" }],
   role: "SS officer who organized the deportation of Jews", names: ["Adolf Eichmann", "Eichmann"], wiki: "Adolf_Eichmann",
   bio: ["Eichmann took part in the Wannsee Conference in January 1942 and prepared its minutes. After Germany occupied Hungary in March 1944 he organized the deportation of Hungary's Jews.", "He escaped after the war. Israeli agents captured him in Buenos Aires in May 1960. He was tried in Israel, sentenced to death in December 1961 and hanged."] },
 { id: "horthy", name: "Miklós Horthy", sort: "Horthy, Miklós", born: "1868-06-18", bornAt: "Kenderes, Hungary", died: "1957-02-09", diedAt: "Estoril, Portugal",

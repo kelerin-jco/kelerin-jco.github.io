@@ -292,5 +292,13 @@ WWH.log([
     stories: ["russo-japanese-war-account"],
     people: ["ito", "katsura", "komura", "oyama", "nogi", "kuroki", "togo", "alekseyev", "kuropatkin", "stessel", "kondratenko", "makarov", "vitgeft", "rozhestvensky", "nebogatov", "witte", "theodore-roosevelt", "schiff"]
   }
+},
+{
+  at: "2026-12-26T19:04-06:00", title: "Prison guards at Nuremberg, Eichmann on trial, and the Wannsee link",
+  note: "The Nuremberg account now shows the prison and explains how the Wannsee minutes came to light. A photo of Eichmann at his 1961 trial is in his biography and the Wannsee account.",
+  changed: {
+    stories: ["making-of-nuremberg", "wannsee-conference-account"],
+    people: ["eichmann"]
+  }
 }
 ]);
