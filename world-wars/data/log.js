@@ -283,5 +283,14 @@ WWH.log([
     stories: ["making-of-nuremberg"],
     people: ["halder", "freisler", "rohm", "grandi", "audisio", "longo", "student", "feder", "maurice", "govorov", "galland"]
   }
+},
+{
+  at: "2026-12-26T18:46-06:00", title: "The Russo-Japanese War",
+  note: "How the war of 1904 to 1905 started, its outcome and its consequences, with five events and 18 new biographies.",
+  added: {
+    events: ["anglo-japanese-alliance", "port-arthur-1904", "mukden-1905", "tsushima", "portsmouth-treaty"],
+    stories: ["russo-japanese-war-account"],
+    people: ["ito", "katsura", "komura", "oyama", "nogi", "kuroki", "togo", "alekseyev", "kuropatkin", "stessel", "kondratenko", "makarov", "vitgeft", "rozhestvensky", "nebogatov", "witte", "theodore-roosevelt", "schiff"]
+  }
 }
 ]);

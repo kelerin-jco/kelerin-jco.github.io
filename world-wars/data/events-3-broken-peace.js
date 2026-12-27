@@ -145,7 +145,7 @@ WWH.events([
   result: "The League of Nations criticized Japan, and Japan walked out in 1933. Aggression had succeeded.",
   sources: ["state-mukden"], check: "checked",
   uncertain: "The linked page says only that some suspected Japanese officers of planting the bomb. Most historians now accept that they did.",
-  related: ["league-of-nations", "marco-polo-bridge"]
+  related: ["portsmouth-treaty", "league-of-nations", "marco-polo-bridge"]
 },
 {
   id: "hitler-chancellor", date: "1933-01-30",

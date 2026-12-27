@@ -43,13 +43,34 @@ WWH.events([
   related: ["triple-entente", "jutland"]
 },
 {
+  id: "anglo-japanese-alliance", date: "1902-01-30",
+  title: "Britain and Japan sign an alliance",
+  era: "road", place: "London", topics: ["Diplomacy", "Treaty", "Empire"],
+  summary: "Britain and Japan agreed in London to protect each other's interests in China and Korea. If either went to war with one power, the other would stay neutral. If a second power joined in, it would fight.",
+  why: "Both wanted to check Russia, which had kept its troops in Manchuria after the Boxer Rebellion.",
+  result: "Japan could fight Russia in 1904 without fear that France, Russia's ally, would join in. The alliance was also the basis on which Japan entered the First World War against Germany in 1914.",
+  sources: ["wiki-anglo-japanese", "online-russo-japanese"], check: "checked",
+  related: ["port-arthur-1904", "franco-russian-alliance", "triple-entente"]
+},
+{
+  id: "port-arthur-1904", date: "1904-02-08", end: "1905-01-02",
+  title: "Japan attacks Port Arthur: the Russo-Japanese War begins",
+  era: "road", place: "Manchuria", topics: ["Battle", "Naval", "Empire"],
+  summary: "On the night of 8 to 9 February 1904 Japanese destroyers torpedoed three Russian warships at Port Arthur, before Japan had declared war. A siege followed that summer. The fortress surrendered on 2 January 1905.",
+  why: "Russia and Japan both wanted control of Manchuria and Korea. Talks had dragged on since August 1903, and Japan broke them off on 6 February.",
+  result: "The siege cost Japan about 58,000 killed, wounded and missing, and Russia about 31,000 besides the men captured. Russia's Pacific squadron was destroyed.",
+  sources: ["online-russo-japanese", "wiki-port-arthur-attack", "wiki-port-arthur-siege"], check: "checked",
+  uncertain: "Estimates of the casualties vary. Japan's formal declaration of war is dated 10 February, though some accounts give the 8th.",
+  related: ["anglo-japanese-alliance", "mukden-1905", "tsushima", "pearl-harbor"]
+},
+{
   id: "triple-entente", date: "1904", end: "1907",
   title: "Britain settles with France and Russia",
   era: "road", place: "Europe", topics: ["Diplomacy"],
   summary: "Britain settled its colonial quarrels with France in 1904 and with Russia in 1907. The three-way understanding became known as the Triple Entente.",
   why: "Britain was worried by German naval growth and wanted fewer rivals elsewhere.",
   result: "The Entente was looser than an alliance, but German leaders felt encircled by it.",
-  sources: ["iwm-alliances"], check: "checked", related: ["naval-race", "first-moroccan-crisis"]
+  sources: ["iwm-alliances"], check: "checked", related: ["anglo-japanese-alliance", "portsmouth-treaty", "naval-race", "first-moroccan-crisis"]
 },
 {
   id: "bloody-sunday", date: "1905-01-22", end: "1905-10",
@@ -60,7 +81,18 @@ WWH.events([
   result: "About 414,000 workers went on strike that month. In October the tsar promised civil rights and a parliament, the Duma, but kept the power to block and dissolve it.",
   sources: ["wiki-bloody-sunday", "wiki-nicholas"], check: "partly",
   uncertain: "The number of marchers and the number of dead are both disputed. Police spoke of 3,000 marchers and the organizers of 50,000. So far these figures were compared with Wikipedia only. The old Russian date is 9 January.",
-  related: ["february-revolution", "franco-russian-alliance"]
+  related: ["port-arthur-1904", "portsmouth-treaty", "february-revolution", "franco-russian-alliance"]
+},
+{
+  id: "mukden-1905", date: "1905-02-20", end: "1905-03-10",
+  title: "Battle of Mukden, 1905",
+  era: "road", place: "Manchuria", topics: ["Battle"],
+  summary: "About half a million men fought for almost three weeks around Mukden, now Shenyang. The Japanese under Ōyama Iwao turned the Russian flank, and Aleksey Kuropatkin retreated north.",
+  why: "Port Arthur had fallen, and Japan brought up the army freed by the siege to try to destroy the Russians before more troops arrived by rail.",
+  result: "Russia lost about 89,000 men and Japan about 70,000. Japan won the ground but not a final victory, and was running out of men and money. It was the last great land battle of the war.",
+  sources: ["wiki-mukden-1905", "steinberg-rjw", "encyclopedia-rjw"], check: "partly",
+  uncertain: "Sources start the battle on 19, 20 or 21 February. The casualty figures come from Wikipedia. The Encyclopedia of Modern Europe gives about 70,000 for Russia and 76,000 for Japan.",
+  related: ["port-arthur-1904", "tsushima", "mukden"]
 },
 {
   id: "first-moroccan-crisis", date: "1905-03", end: "1906-04",
@@ -72,6 +104,27 @@ WWH.events([
   sources: ["we-morocco"], check: "checked", related: ["triple-entente", "agadir-crisis"]
 },
 {
+  id: "tsushima", date: "1905-05-27", end: "1905-05-28",
+  title: "Battle of Tsushima",
+  era: "road", place: "Tsushima Strait", topics: ["Battle", "Naval", "Turning point"],
+  summary: "Russia's Baltic Fleet sailed about 18,000 nautical miles to fight Japan. Admiral Tōgō met it in the strait between Korea and Japan and destroyed it in two days.",
+  why: "The fleet had been sent to relieve Port Arthur. After the fortress fell it tried to reach Vladivostok instead.",
+  result: "Russia lost all 11 of its battleships there, sunk or captured, with about 5,000 dead and 6,000 prisoners. Japan lost three torpedo boats and 117 men. Russia agreed to talk peace.",
+  sources: ["wiki-tsushima", "online-russo-japanese"], check: "checked",
+  uncertain: "Counts of the Russian battleships differ, because some sources leave out the small coastal ones. One page gives 116 Japanese dead.",
+  related: ["port-arthur-1904", "portsmouth-treaty", "naval-race"]
+},
+{
+  id: "portsmouth-treaty", date: "1905-09-05",
+  title: "Treaty of Portsmouth ends the Russo-Japanese War",
+  era: "road", place: "United States", topics: ["Treaty", "Diplomacy", "Empire"],
+  summary: "With President Theodore Roosevelt as go-between, Russia and Japan made peace at Portsmouth, New Hampshire. Japan won a free hand in Korea, the lease of Port Arthur, the railway in southern Manchuria and the southern half of Sakhalin.",
+  why: "Japan had won the battles but was short of money. Russia had lost its fleet and faced revolution at home.",
+  result: "Russia paid no indemnity, and crowds rioted in Tokyo in anger. Japan made Korea a protectorate that November and annexed it in 1910. Theodore Roosevelt won the Nobel Peace Prize.",
+  sources: ["state-portsmouth", "text-portsmouth", "wiki-hibiya", "wiki-korea-1905"], check: "checked",
+  related: ["tsushima", "bloody-sunday", "triple-entente", "mukden"]
+},
+{
   id: "bosnian-crisis", date: "1908-10",
   title: "Austria-Hungary annexes Bosnia",
   era: "road", place: "Balkans", topics: ["Diplomacy", "Empire"],
@@ -80,7 +133,7 @@ WWH.events([
   result: "Serbia and Russia were humiliated, and Russia was less willing to back down next time. Serbian nationalist groups grew more determined.",
   sources: ["nz-origins"], check: "partly",
   uncertain: "The linked page confirms the year and the outcome. The month and the 1878 occupation date still need a source.",
-  related: ["balkan-wars", "sarajevo"]
+  related: ["portsmouth-treaty", "balkan-wars", "sarajevo"]
 },
 {
   id: "agadir-crisis", date: "1911-07-01", end: "1911-11-04",
