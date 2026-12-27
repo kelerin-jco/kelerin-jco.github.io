@@ -46,6 +46,7 @@ nav a{padding:10px 0;text-decoration:none;border-bottom:3px solid transparent}na
 .big:hover{background:var(--red);color:var(--bg)}
 .links{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px}
 /* filters */
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.quick button{font:inherit;font-size:14.5px;min-height:40px;padding:6px 14px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;cursor:pointer}.quick button:hover{border-color:#fff}.quick button[aria-pressed=true]{background:#fff;color:#1b1b1b;border-color:#fff}@media print{.quick{display:none}}
 .filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;align-items:end}
 label{display:block;font-size:14px;font-weight:600}
 input,select,textarea{display:block;width:100%;min-height:44px;margin-top:4px;padding:9px 11px;border:1px solid var(--soft);border-radius:4px;background:var(--bg);color:var(--ink);font-size:16px}

@@ -1,6 +1,234 @@
 /* SECOND WORLD WAR, September 1939 to September 1945. How to add an event: see README.md. */
 WWH.events([
 {
+  id: "battle-of-the-atlantic", date: "1939-09-03", end: "1945-05-08",
+  title: "The Battle of the Atlantic",
+  era: "ww2", place: "Atlantic Ocean", topics: ["Battle", "Naval", "Intelligence", "Turning point"],
+  summary: "German submarines tried to cut the sea routes that kept Britain fed and armed. It was the longest campaign of the war. The first convoy had already sailed on 2 September 1939, and the last sinkings came in the final hours before Germany's surrender.",
+  why: "Britain imported most of its fuel and raw materials and much of its food. Karl Dönitz believed that enough submarines, attacking in groups at night, could force it out of the war.",
+  result: "The Allies won. Without that there could have been no aid to Russia by the northern route, no bombing from British airfields and no landing in Normandy.",
+  more: [
+    { h: "How the balance shifted" },
+    { table: [
+      ["When", "What changed"],
+      ["June 1940", "The fall of France gave the submarines bases on the open Atlantic."],
+      ["Spring 1941", "Wolf packs grew. Britain captured Enigma material and began to read naval messages, so that convoys could be steered away from danger."],
+      ["Early 1942", "Submarines sank nearly 500 ships sailing without escort off the American east coast, until convoys were brought in."],
+      ["1942", "Germany changed its submarine cipher, and for much of the year the Allies could not read it."],
+      ["May 1943", "Long-range aircraft, small carriers, radar and new escort groups came together. Germany lost about 40 submarines in one month, and Dönitz pulled them out of the North Atlantic."]
+    ] },
+    { h: "What it cost" },
+    "About 3,500 merchant ships were lost in the Atlantic and 36,000 merchant seamen died. Many were from India, China and other parts of the empire. Germany lost 783 submarines and about 30,000 of their crews, the worst loss rate of any German force."
+  ],
+  sources: ["iwm-atlantic", "iwm-turing", "wiki-atlantic"], check: "checked", uncertain: "The totals for ships and lives come from Wikipedia and differ from one history to another, because some count the whole war at sea.",
+  related: ["convoys-1917", "ultra", "lend-lease", "d-day"]
+},
+{
+  id: "rationing-britain", date: "1940-01-08", end: "1954-07-04",
+  title: "Food rationing begins in Britain",
+  era: "ww2", place: "Britain", topics: ["Economy", "Home front and society"],
+  summary: "Bacon, butter and sugar went on ration on 8 January 1940. Meat, tea, cheese, eggs and milk followed, and clothes in June 1941. Everyone had a ration book and had to register with a shop.",
+  why: "Much of Britain's food came by sea, and ships were needed for war supplies. In the first war rationing had come late, after long queues and anger over prices.",
+  result: "Rich and poor got the same basic ration, and many poorer families ate better than before. People dug up lawns to grow vegetables. Bread was never rationed during the war itself, only after it. Meat was the last food to come off ration, on 4 July 1954.",
+  sources: ["wiki-rationing-uk"], check: "partly", related: ["blockade", "battle-of-the-atlantic", "war-bonds"]
+},
+{
+  id: "ultra", date: "1940-01-14",
+  title: "Bletchley Park breaks Enigma",
+  era: "ww2", place: "Bletchley, England", topics: ["Intelligence", "Technology", "Turning point"],
+  summary: "British codebreakers read their first wartime Enigma messages in January 1940. They built on the work of Polish mathematicians, who had solved the machine in the 1930s and shared everything at a meeting near Warsaw in July 1939. The secret that came out of it was called Ultra.",
+  why: "The German forces sent their orders by radio in a cipher that they believed no one could break. The settings changed every day, so the answer had to be found again every day.",
+  result: "From mid-1940 the Allies could read much of the German air force's traffic, and later the army's and navy's too. It helped to guide convoys, to beat Rommel's supply ships and to show that the D-Day deception was believed. The public learned of it only in the 1970s.",
+  more: [
+    { h: "Who did what" },
+    { list: [
+      "Marian Rejewski and his colleagues in Poland worked out the wiring of Enigma and built the first machine to attack it, the bomba.",
+      "Alan Turing and Gordon Welchman designed the British bombe, a machine that searched for each day's settings. Turing also led the attack on the naval Enigma.",
+      "Thousands of women ran the machines, kept the card indexes and translated the messages.",
+      "Tommy Flowers, a Post Office engineer, built Colossus, which was working by early 1944. It attacked a different German cipher, Lorenz, used by the high command. It was one of the first electronic computers."
+    ] },
+    { h: "The American side" },
+    "In 1940 a US Army team led by William Friedman and Frank Rowlett solved Japan's diplomatic cipher, which they called Purple. The messages gave no warning of where the blow would fall in December 1941, because Tokyo did not tell its diplomats. The US Navy's work on a Japanese naval code did make the victory at Midway possible."
+  ],
+  sources: ["gchq-pyry", "febreaks", "iwm-turing", "nsa-purple", "wiki-colossus"], check: "checked",
+  uncertain: "It is often said that Ultra shortened the war by two years or more. No one can prove such a figure.",
+  related: ["room-40", "battle-of-the-atlantic", "midway", "fortitude", "pearl-harbor"]
+},
+{
+  id: "blitz", date: "1940-09-07", end: "1941-05-11",
+  title: "The Blitz",
+  era: "ww2", place: "Britain", topics: ["Civilian bombing", "Air war", "Home front and society"],
+  summary: "After failing to beat the Royal Air Force by day, the German air force bombed British cities by night. London was hit first, on 7 September 1940. Coventry, Liverpool, Plymouth, Belfast, Hull and others followed.",
+  why: "Hitler hoped to wreck British industry and ports and to break the will to fight on without the risk of an invasion.",
+  result: "More than 43,000 civilians were killed. The worst night was the last big raid on London, 10 to 11 May 1941, when 1,436 died. War production went on, and morale did not collapse. The bombers were then moved east for the attack on the Soviet Union.",
+  sources: ["iwm-blitz", "iwm-allied-bombing"], check: "checked", related: ["battle-of-britain", "sea-lion", "air-raids-ww1", "bombing-of-germany", "barbarossa"]
+},
+{
+  id: "lend-lease", date: "1941-03-11",
+  title: "The Lend-Lease Act",
+  era: "ww2", place: "Washington, D.C.", topics: ["Economy", "Diplomacy", "Turning point"],
+  summary: "The United States agreed to supply weapons, food and raw materials to any country whose defence mattered to its own, without asking for payment at once. Britain came first, then China and the Soviet Union. In the end more than 30 countries had agreements, worth about $50 billion.",
+  why: "Churchill had told Roosevelt in December 1940 that Britain could soon no longer pay. American law and memories of unpaid debts from the first war ruled out loans. Roosevelt compared it to lending a neighbour a garden hose when his house is on fire.",
+  result: "The United States was now openly on Britain's side, nine months before Pearl Harbor. American trucks, boots, tinned meat and aircraft helped the Red Army to move and eat. Most of the debt was later written off or settled for a small part of its value.",
+  gallery: [{ src: "lend-lease-food-1941.jpg", alt: "Three men eat at a table with a white cloth in the open, in front of a building gutted by bombs", caption: "A lunch of American eggs and bacon, served beside a bombed building in London in 1941.", credit: "Ministry of Information, Imperial War Museums D 4318", url: "https://commons.wikimedia.org/wiki/File:Aid_From_America-_Lend-lease_Food,_London,_England,_1941_D4318.jpg" }],
+  sources: ["state-lend-lease", "na-lend-lease"], check: "checked", uncertain: "How far Lend-Lease decided the war on the Eastern Front is still argued over. Soviet histories played it down for decades.",
+  related: ["atlantic-charter", "battle-of-the-atlantic", "barbarossa", "marshall-plan"]
+},
+{
+  id: "war-bonds", date: "1941-05", end: "1946-01",
+  title: "War bonds and rationing in the United States",
+  era: "ww2", place: "United States", topics: ["Economy", "Home front and society"],
+  summary: "The Treasury began to sell Series E savings bonds in spring 1941 and called them war bonds after Pearl Harbor. A $25 bond cost $18.75 and was paid in full after ten years. Children filled albums with ten-cent stamps. Eight big drives and steady sales brought in about $185 billion.",
+  why: "The government needed the money. Just as important, people were earning well and there was little to buy, and savings kept prices from running away.",
+  result: "Rationing did the rest. Tires came first, in January 1942, then sugar, petrol, coffee, meat and shoes, run by some 5,600 local boards. Drivers kept to 35 miles an hour to save rubber, and people planted 20 million victory gardens. Most rationing ended in 1945, and that of sugar a year or two later.",
+  gallery: [{ src: "ration-book-1943.jpg", alt: "A small boy in a hat hands over a paper across a counter beside a tin can marked with a V", caption: "A schoolboy uses War Ration Book Two, February 1943.", credit: "Office of War Information, US National Archives 535567", url: "https://commons.wikimedia.org/wiki/File:%22An_eager_school_boy_gets_his_first_experience_in_using_War_Ration_Book_Two._With_many_parents_engaged_in_war_work,_chil_-_NARA_-_535567.jpg" }],
+  sources: ["ebsco-war-bonds", "wwii-home-front", "wiki-rationing-us"], check: "checked", uncertain: "Totals for the bonds depend on what is counted. The National WWII Museum gives $136 billion for seven drives, and other accounts about $185 billion in all. Large investors bought most of it. Accounts also differ on when sugar rationing ended, in 1946 or 1947.",
+  related: ["liberty-bonds", "rationing-britain", "women-ww2", "propaganda-ww2"]
+},
+{
+  id: "sorge-arrest", date: "1941-10-18",
+  title: "Richard Sorge, the Soviet spy in Tokyo, is arrested",
+  era: "ww2", place: "Tokyo", topics: ["Intelligence"],
+  summary: "Richard Sorge was a German journalist, a Nazi Party member and a friend of the German ambassador. He was also an officer of Soviet military intelligence. With Hotsumi Ozaki, an adviser close to the Japanese prime minister, he had sent Moscow secrets for eight years.",
+  why: "Japanese police had been tracking the ring's radio for a long time. One arrest led to the next.",
+  result: "Sorge had warned Stalin of the German attack in June 1941 and was not believed. In September he reported that Japan would strike south and not attack the Soviet Union, and by then he was. Both men were hanged on 7 November 1944. Moscow did not admit that he was its agent until the 1960s.",
+  sources: ["nippon-sorge"], check: "checked", uncertain: "It is often said that his report let Stalin move Siberian divisions to save Moscow. Stalin had other sources too, and some of the troops were moved earlier.",
+  related: ["barbarossa", "moscow-1941", "pearl-harbor"]
+},
+{
+  id: "women-ww2", date: "1941-12", end: "1945-09-02",
+  title: "Women are called to war work",
+  era: "ww2", place: "Britain and the United States", topics: ["Home front and society", "Economy"],
+  summary: "In December 1941 Britain began to conscript women, at first single women aged 20 to 30. They could choose between industry and the women's services. In the United States the government used posters instead of the law. The number of women at work there rose from about 12 million in 1940 to 18.6 million in 1945.",
+  why: "The armed forces had taken the men, and factories needed workers. Labour minister Ernest Bevin organized the effort in Britain.",
+  result: "Women built aircraft and ships, ran anti-aircraft posts and worked at Bletchley Park. In 1944 married women outnumbered single women in the American workforce for the first time. They were usually paid less than men. When the war ended many were dismissed, one in four women factory workers in the United States by September 1945.",
+  sources: ["iwm-women-ww2", "gov-women-ww2", "ebsco-women-us"], check: "checked", related: ["women-ww1", "war-bonds", "ultra", "propaganda-ww2"]
+},
+{
+  id: "japanese-american-internment", date: "1942-02-19", end: "1946-03",
+  title: "The internment of Japanese Americans",
+  era: "ww2", place: "Western United States", topics: ["Home front and society"],
+  summary: "Ten weeks after Pearl Harbor, Roosevelt signed Executive Order 9066. General John L. DeWitt used it to force about 122,000 people of Japanese descent from their homes on the West Coast into ten guarded camps inland. Nearly 70,000 of them were American citizens. None was charged with a crime.",
+  why: "Fear of an attack was real, but no evidence of spying by them was ever produced. Old hostility to Asian immigrants and rivals' interest in their farms also played a part. In Hawaii, where they were far more numerous, most were left alone.",
+  result: "Families lost homes, land and businesses. More than 30,000 Japanese Americans still served in the US forces. Fred Korematsu refused to go, and the Supreme Court ruled against him in 1944 by six to three. In 1988 Congress apologized and paid $20,000 to each survivor. In 2018 the court itself called the Korematsu ruling gravely wrong.",
+  gallery: [{ src: "manzanar-1942.jpg", alt: "An American flag flies over two long rows of wooden barracks in a desert, with mountains behind", caption: "The camp at Manzanar, California, on 3 July 1942.", credit: "Dorothea Lange, US National Archives 538128", url: "https://commons.wikimedia.org/wiki/File:Manzanar_Relocation_Center,_Manzanar,_California._Street_scene_of_barrack_homes..._-_NARA_-_538128_-_restored.png" }],
+  sources: ["na-eo9066", "wiki-korematsu"], check: "checked", uncertain: "Counts of the people held run from about 110,000 to 125,000, depending on whether later arrivals and births in the camps are included. Many survivors and historians prefer the word incarceration, because internment is a legal term for enemy aliens.",
+  related: ["pearl-harbor", "women-ww2"]
+},
+{
+  id: "doolittle-raid", date: "1942-04-18",
+  title: "The Doolittle Raid on Tokyo",
+  era: "ww2", place: "Japan", topics: ["Air war", "Naval"],
+  summary: "Sixteen army bombers led by James Doolittle took off from the carrier Hornet, about 650 miles from Japan. They bombed Tokyo and other cities. They were too big to land on the ship again and flew on towards China.",
+  why: "Roosevelt wanted to strike back for Pearl Harbor and lift spirits at home.",
+  result: "The damage was small and all the aircraft were lost, but most of the crews survived. Three captured airmen were executed. The Japanese army killed very many Chinese in the areas that had sheltered the crews. The raid also ended the doubts in Tokyo about attacking Midway.",
+  sources: ["nhhc-doolittle"], check: "checked", uncertain: "Chinese deaths in the reprisals are often put at as many as 250,000. The source used here gives no figure, and the real number is not known.",
+  related: ["pearl-harbor", "coral-sea", "midway"]
+},
+{
+  id: "coral-sea", date: "1942-05-04", end: "1942-05-08",
+  title: "The Battle of the Coral Sea",
+  era: "ww2", place: "South Pacific", topics: ["Battle", "Naval", "Air war", "Intelligence"],
+  summary: "American and Australian ships under Frank Jack Fletcher met a Japanese force on its way to take Port Moresby in New Guinea. It was the first sea battle in which the ships never saw each other. Carrier aircraft did all the fighting.",
+  why: "Port Moresby would have given Japan an air base within reach of Australia. American codebreakers had learned of the plan.",
+  result: "The Americans lost the carrier Lexington, a destroyer and a tanker, and Japan the light carrier Shoho. Japan came out ahead in ships sunk, but it called off the landing. One of its big carriers was damaged and another had lost its aircrews, so both missed Midway a month later.",
+  gallery: [{ src: "lexington-1942.jpg", alt: "Smoke pours from an aircraft carrier on the horizon, seen from another warship", caption: "The carrier Lexington explodes and burns on 8 May 1942.", credit: "US Navy, 80-G-7413", url: "https://commons.wikimedia.org/wiki/File:A_heavy_explosion_on_board_USS_Lexington_(CV-2)_blows_an_aircraft_over_her_side,_8_May_1942_(80-G-7413).jpg" }],
+  sources: ["nhhc-coral-sea", "nhhc-coral-photos"], check: "checked", related: ["doolittle-raid", "midway", "guadalcanal", "ultra"]
+},
+{
+  id: "bombing-of-germany", date: "1942-02-14", end: "1945-04",
+  title: "The bombing of Germany",
+  era: "ww2", place: "Germany", topics: ["Civilian bombing", "Air war"],
+  summary: "In 1942 the British government approved the bombing of whole cities, and Arthur Harris took over Bomber Command. On the night of 30 May 1942 he sent 1,047 aircraft to Cologne. The RAF flew by night, and from 1943 the US Eighth Air Force attacked factories by day.",
+  why: "For years it was the only way for the Western Allies to hit Germany directly. Early raids on precise targets had missed badly. Harris believed that destroying cities would destroy the war industry and the will to go on.",
+  result: "Bombing tied down guns, fighters and soldiers that Germany needed at the front, and in 1944 attacks on oil and railways crippled the army. It did not break morale. Several hundred thousand civilians died, foreign forced workers among them. More than 55,000 men of Bomber Command were killed.",
+  gallery: [{ src: "cologne-1945.jpg", alt: "An aerial view of a ruined city with a cathedral still standing and a broken bridge in the river", caption: "Cologne on 24 April 1945. The cathedral was hit many times but stood.", credit: "US Army Signal Corps", url: "https://commons.wikimedia.org/wiki/File:Koeln_1945.jpg" }],
+  sources: ["iwm-bomber-command", "iwm-allied-bombing", "wiki-cologne-bombing", "wiki-strategic-bombing"], check: "checked",
+  uncertain: "Estimates of German civilian deaths run from about 353,000 to 635,000. Whether area bombing was justified, or was itself a crime, has been debated since the war.",
+  related: ["blitz", "hamburg-1943", "dresden", "overlord"]
+},
+{
+  id: "propaganda-ww2", date: "1942-06-13", end: "1945-09-15",
+  title: "The war of words: the US Office of War Information",
+  era: "ww2", place: "United States", topics: ["Home front and society", "Intelligence"],
+  summary: "Roosevelt created one office for war news and propaganda, under the radio newsman Elmer Davis. It made posters, films and broadcasts, read Hollywood scripts and ran the Voice of America abroad. Norman Rockwell's four paintings of Roosevelt's Four Freedoms toured the country in 1943 to sell war bonds.",
+  why: "Every country at war needed its people to work, save and keep quiet about secrets. American officials wanted to do it without copying Joseph Goebbels, whose ministry in Berlin controlled all news and culture.",
+  result: "The posters are still famous. The office mostly avoided plain lies, but it played down bad news, and wartime images of the Japanese were often openly racist. Congress distrusted it and cut its money in 1943. It closed two weeks after Japan's surrender.",
+  sources: ["na-persuasion", "wiki-owi"], check: "checked", uncertain: "Exaggerated atrocity stories from the first war had an effect in the second. Many people doubted early reports of the murder of the Jews because they had been misled before.",
+  related: ["invasion-of-belgium", "women-ww2", "war-bonds"]
+},
+{
+  id: "manhattan-project", date: "1942-08-13", end: "1945-07-16",
+  title: "The Manhattan Project and the Trinity test",
+  era: "ww2", place: "United States", topics: ["Technology", "Turning point"],
+  summary: "The US Army ran a secret programme to build an atomic bomb, with British and Canadian help. General Leslie Groves directed it, and J. Robert Oppenheimer led the laboratory at Los Alamos. The first bomb was tested in the New Mexico desert at 5:30 in the morning on 16 July 1945.",
+  why: "Scientists who had fled Europe warned that Germany might build such a weapon first. In fact the German programme never came close.",
+  result: "The blast equalled about 21,000 tons of TNT. Truman heard the news at Potsdam. Three weeks later a bomb of another type destroyed Hiroshima, and the design tested at Trinity was used on Nagasaki.",
+  sources: ["osti-trinity"], check: "checked", related: ["atomic-spies", "potsdam", "hiroshima", "nagasaki"]
+},
+{
+  id: "mincemeat", date: "1943-04-30",
+  title: "Operation Mincemeat: the dead man with false papers",
+  era: "ww2", place: "Huelva, Spain", topics: ["Intelligence"],
+  summary: "A British submarine put a body into the sea off Spain, dressed as a Royal Marines officer, Major Martin. Letters in his briefcase hinted that the Allies would land in Greece and Sardinia. A fisherman found him, and Spanish officials let German agents copy the letters.",
+  why: "Sicily was the obvious target for 1943. The planners wanted Hitler to look somewhere else.",
+  result: "It worked. Germany sent troops to Greece and strengthened Sardinia, and the Allies landed in Sicily on 9 to 10 July. The dead man was Glyndwr Michael, a homeless Welshman who had died after swallowing rat poison. His name became public only in the 1990s.",
+  sources: ["wwii-mincemeat", "iwm-mincemeat"], check: "checked", related: ["italy-surrenders", "fortitude"]
+},
+{
+  id: "hamburg-1943", date: "1943-07-24", end: "1943-08-03",
+  title: "The firestorm at Hamburg",
+  era: "ww2", place: "Hamburg, Germany", topics: ["Civilian bombing", "Air war"],
+  summary: "British and American bombers attacked Hamburg for ten days in Operation Gomorrah. On the night of 27 July the fires joined into one storm, with winds that pulled people off their feet. About 37,000 died.",
+  why: "Hamburg was a great port that built submarines. The RAF used strips of foil for the first time, which blinded German radar.",
+  result: "Around 900,000 people fled the city. The raid shook the German leaders more than any before it. Production in the city was partly running again within months.",
+  sources: ["iwm-bomber-command", "wiki-hamburg-bombing"], check: "checked", uncertain: "Estimates of the dead run from about 35,000 to 40,000.",
+  related: ["bombing-of-germany", "dresden", "battle-of-the-atlantic"]
+},
+{
+  id: "fortitude", date: "1944-01", end: "1944-07",
+  title: "Operation Fortitude: the army that did not exist",
+  era: "ww2", place: "England", topics: ["Intelligence", "Turning point"],
+  summary: "To hide the plan to land in Normandy, the Allies invented an army group in south-east England, aimed at Calais. George Patton was named as its commander. It had inflatable tanks, dummy landing craft and a great deal of false radio traffic.",
+  why: "The Germans had more divisions in the west than the Allies could land in the first days. If they gathered quickly, the invasion could fail.",
+  result: "Joan Pujol, a Spanish double agent known as Garbo, sent Germany reports from 27 helpers who did not exist. On 9 June, three days after D-Day, he told the Germans that Normandy was only a trick. German divisions waited near Calais for weeks for a second landing that never came. Both sides decorated him.",
+  gallery: [{ src: "dummy-tank.jpg", alt: "An inflatable copy of a Sherman tank stands on grass in front of trees", caption: "An inflatable Sherman tank, one of the dummies used to mislead German observers.", credit: "War Office, Imperial War Museums H 42531", url: "https://commons.wikimedia.org/wiki/File:Dummy_Vehicles_and_Equipment_USED_For_Deception_during_the_Second_World_War_H42531.jpg" }],
+  sources: ["iwm-fortitude", "wiki-double-cross", "wiki-pujol"], check: "checked", related: ["ultra", "overlord", "d-day", "mincemeat"]
+},
+{
+  id: "dresden", date: "1945-02-13", end: "1945-02-15",
+  title: "The bombing of Dresden",
+  era: "ww2", place: "Dresden, Germany", topics: ["Civilian bombing", "Air war"],
+  summary: "Almost 800 British bombers attacked Dresden in two waves on the night of 13 February, and American bombers followed on the next two days. The old city burned in a firestorm. It was full of refugees from the east.",
+  why: "Dresden was a railway centre behind the Eastern Front, and the Allies had promised the Soviets to disrupt German movements. The aiming point was the crowded city centre.",
+  result: "Up to 25,000 people were killed, by the count of a commission of historians in 2010. The war was nearly over, and the raid was questioned at once, even by Churchill. Goebbels claimed ten times as many dead, and that false figure still circulates on the far right.",
+  sources: ["dresden-commission", "whe-dresden", "iwm-allied-bombing"], check: "checked", uncertain: "The commission of historians appointed by the city counted up to 25,000 dead. Some writers still give 30,000 or more.",
+  related: ["bombing-of-germany", "hamburg-1943", "yalta"]
+},
+{
+  id: "atomic-spies", date: "1945-06", end: "1953-06-19",
+  title: "The atomic spies",
+  era: "ww2", place: "New Mexico, New York and Moscow", topics: ["Intelligence", "Technology"],
+  summary: "While the bomb was being built, several people at Los Alamos passed its secrets to the Soviet Union. In June 1945 the courier Harry Gold collected papers from the physicist Klaus Fuchs in Santa Fe and from the machinist David Greenglass in Albuquerque. Theodore Hall, a physicist aged 19, had made contact on his own.",
+  why: "Most of them were communists or sympathizers. Some thought it dangerous for one country alone to have such a weapon.",
+  result: "The first Soviet bomb, tested in August 1949, was close to the American design used at Nagasaki. Fuchs confessed in January 1950, and the trail led to Gold, Greenglass and Greenglass's brother-in-law, Julius Rosenberg.",
+  more: [
+    { h: "What became of them" },
+    { table: [
+      ["Name", "What they did", "Outcome"],
+      ["Klaus Fuchs", "Gave detailed information on the plutonium bomb", "Sentenced to 14 years in Britain in 1950, freed in 1959, moved to East Germany"],
+      ["Harry Gold", "Carried the papers to Soviet officers", "Arrested in May 1950, sentenced to 30 years, released in 1965"],
+      ["David Greenglass", "Drew rough sketches of a bomb part", "Sentenced to 15 years, released in 1960"],
+      ["Theodore Hall", "Gave information on implosion from late 1944", "Questioned by the FBI but never charged"],
+      ["Julius Rosenberg", "Ran a spy ring and passed on Greenglass's material", "Executed on 19 June 1953"],
+      ["Ethel Rosenberg", "Knew of the ring and sometimes helped", "Executed on 19 June 1953"]
+    ] }
+  ],
+  sources: ["osti-espionage", "fbi-atom-spy", "ahf-gold", "wiki-fuchs"], check: "checked",
+  uncertain: "Whether Ethel Rosenberg took an active part is still disputed. Greenglass later said that he had given false evidence against her in court. How much time the spies saved the Soviet Union is also uncertain, with estimates of one to two years.",
+  related: ["manhattan-project", "nagasaki", "potsdam"]
+},
+{
   id: "invasion-of-poland", date: "1939-09-01", end: "1939-10-06",
   title: "Germany invades Poland",
   era: "ww2", place: "Poland", topics: ["Battle", "Turning point"],

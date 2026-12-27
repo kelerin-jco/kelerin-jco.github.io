@@ -62,7 +62,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T12:01-06:00";
+const REVISED = "2026-12-27T12:33-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -108,6 +108,10 @@ if (page === "timeline") {
   F.topic.innerHTML += [...new Set([...WWH.topics, ...WWH.ev.flatMap(e => e.topics || [])])].filter(t => WWH.ev.some(e => (e.topics || []).includes(t))).map(t => `<option>${esc(t)}</option>`).join("");
   F.check.innerHTML += Object.entries(WWH.checks).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
   for (const k in F) if (q.get(k)) F[k].value = q.get(k);
+  /* One-press buttons for the main subjects. They set the topic list, which holds every topic. */
+  const QUICK = [["", "All"], ["Flashpoint", "Flashpoints"], ["Battle", "Battles"], ["Naval", "War at sea"], ["Diplomacy", "Diplomacy"], ["Economy", "Economy"], ["Intelligence", "Intelligence"], ["Home front and society", "Home front"]];
+  $("#quick").innerHTML = QUICK.map(([v, n]) => `<button type="button" data-topic="${esc(v)}">${n}</button>`).join("");
+  $("#quick").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { F.topic.value = b.dataset.topic; draw(); } });
   const text = new Map(WWH.ev.map(e => [e, norm([e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts), e.place, range(e), ...(e.topics || [])].join(" "))]));
   const draw = () => {
     const words = norm(F.q.value).split(/\s+/).filter(Boolean);
@@ -121,6 +125,7 @@ if (page === "timeline") {
     }
     $("#list").innerHTML = l.length ? h + "</div></div>" : "<p>No events match. Try fewer words or clear the filters.</p>";
     $("#count").textContent = `${l.length} of ${WWH.ev.length} events`;
+    $("#quick").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.topic === F.topic.value));
     const p = new URLSearchParams(); for (const k in F) if (F[k].value) p.set(k, F[k].value);
     try { history.replaceState(null, "", location.pathname + (p + "" ? "?" + p : "") + location.hash); } catch {}
   };
@@ -151,7 +156,7 @@ const onMap = e => {
 };
 
 /* Photos are in the public domain unless they carry a "license". Creative Commons photos must name the license and link to it. */
-const LICENSES = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/" };
+const LICENSES = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/" };
 const rights = p => p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">${p.rights ? "Source" : "Public domain"}</a>${p.rights ? ". " + esc(p.rights) : ""}`;
 const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>${esc(p.label || "Photo")}: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
 const gallery = a => `<div class="gallery${a.length === 1 ? " one" : a.length === 2 ? " pair" : ""}">${a.map(photoFig).join("")}</div>`;

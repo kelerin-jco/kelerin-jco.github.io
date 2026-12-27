@@ -22,6 +22,9 @@ WWH.gilbert = {
     "ghetto-uprising": [31, 31], "kursk": [32, 32], "italy-surrenders": [32, 33], "fall-of-mussolini": [32, 32], "gran-sasso-raid": [33, 33], "verona-trial": [35, 35], "mussolini-killed": [47, 47], "moscow-declaration": [33, 33], "tehran": [33, 34], "hungary-deportations": [37, 39], "overlord": [38, 40], "d-day": [38, 38], "bagration": [38, 40],
     "july-20-plot": [39, 39], "warsaw-uprising": [40, 41], "paris-liberated": [40, 40], "leyte": [43, 43], "bulge": [43, 44], "auschwitz-liberated": [44, 44], "yalta": [45, 45], "iwo-jima": [45, 45], "okinawa": [46, 49],
     "berlin": [47, 48], "ve-day": [48, 48], "potsdam": [50, 50], "hiroshima": [50, 50], "nagasaki": [50, 51], "japan-surrenders": [51, 51], "london-charter": [52, 52], "indictment": [52, 52], "nuremberg-opens": [52, 52],
-    "tokyo-trial": [52, 52], "nuremberg-verdicts": [52, 52], "nuremberg-executions": [52, 52], "subsequent-trials": [52, 52]
+    "tokyo-trial": [52, 52], "nuremberg-verdicts": [52, 52], "nuremberg-executions": [52, 52], "subsequent-trials": [52, 52],
+    "battle-of-the-atlantic": [1, 48], "rationing-britain": [4, 4], "ultra": [4, 48], "blitz": [9, 14], "lend-lease": [12, 12], "war-bonds": [14, 14], "sorge-arrest": [18, 18], "women-ww2": [20, 20],
+    "japanese-american-internment": [23, 23], "doolittle-raid": [23, 23], "coral-sea": [24, 24], "bombing-of-germany": [24, 45], "propaganda-ww2": [24, 24], "manhattan-project": [26, 50], "mincemeat": [31, 31], "hamburg-1943": [32, 32],
+    "fortitude": [37, 38], "dresden": [45, 45], "atomic-spies": [49, 49], "marshall-plan": [52, 52]
   }
 };

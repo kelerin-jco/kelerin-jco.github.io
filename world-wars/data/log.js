@@ -450,5 +450,15 @@ WWH.log([
 {
   at: "2026-12-27T12:01-06:00", from: "2026-12-27T12:00-06:00", title: "Bigger flags in the biographies",
   note: "The flags are larger under each portrait and on each person's page."
+},
+{
+  at: "2026-12-27T12:33-06:00", from: "2026-12-27T12:08-06:00", title: "Flashpoints, spies, war economies, home fronts and peacetime treaties",
+  note: "New events and accounts on the crises before 1914, the First World War beyond the Western Front, the treaties of the 1920s, intelligence, war bonds and rationing, Lend-Lease, the Marshall Plan, women at work, propaganda and internment. The timeline has buttons for the main topics.",
+  added: {
+    events: ["triple-alliance", "fashoda", "young-turks", "italo-turkish-war", "liman-crisis", "russian-mobilization", "invasion-of-belgium", "tsingtao", "first-ypres", "room-40", "coronel-falklands", "blockade", "east-africa", "twenty-one-demands", "air-raids-ww1", "gorlice-tarnow", "women-ww1", "serbia-1915", "kut", "easter-rising", "sykes-picot", "arab-revolt", "romania-ww1", "vimy-ridge", "nivelle-mutinies", "liberty-bonds", "convoys-1917", "cambrai", "jerusalem-1917", "second-marne", "vittorio-veneto", "kiel-mutiny", "scapa-flow", "washington-conference", "rapallo", "lausanne", "locarno", "battle-of-the-atlantic", "rationing-britain", "ultra", "blitz", "lend-lease", "war-bonds", "sorge-arrest", "women-ww2", "japanese-american-internment", "doolittle-raid", "coral-sea", "bombing-of-germany", "propaganda-ww2", "manhattan-project", "mincemeat", "hamburg-1943", "fortitude", "dresden", "atomic-spies", "marshall-plan"],
+    stories: ["flashpoints-before-1914", "world-at-war-1914-1918", "peace-that-nearly-held", "secret-war", "paying-for-war", "home-fronts"],
+    people: ["marchand", "kitchener", "enver", "liman-von-sanders", "sazonov", "spee", "lettow-vorbeck", "mackensen", "townshend", "sykes", "georges-picot", "hussein", "faisal", "te-lawrence", "pearse", "nivelle", "petain", "allenby", "lloyd-george", "diaz", "reuter", "reginald-hall", "noske", "mcadoo", "hughes", "rathenau", "chicherin", "stresemann", "briand", "austen-chamberlain", "ataturk", "turing", "rejewski", "flowers", "sorge", "ozaki", "pujol", "fuchs", "harry-gold", "greenglass", "julius-rosenberg", "ethel-rosenberg", "ted-hall", "oppenheimer", "groves", "doolittle", "fletcher", "harris", "dewitt", "korematsu", "bevin", "glyndwr-michael"]
+  },
+  changed: { events: ["first-moroccan-crisis", "bosnian-crisis", "agadir-crisis", "balkan-wars", "sarajevo", "ultimatum"] }
 }
 ]);

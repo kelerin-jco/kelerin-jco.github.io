@@ -32,7 +32,7 @@ const WWH = {
     writers: "Writers, journalists and historians",
     other: "Science, arts, business and faith"
   },
-  topics: ["Turning point", "Battle", "Diplomacy", "Treaty", "Naval", "Air war", "Civilian bombing", "Empire", "Revolution and politics", "Economy", "Technology", "Intelligence", "Resistance", "Home front and society", "Holocaust", "Genocide and war crimes", "War crimes trials"],
+  topics: ["Turning point", "Flashpoint", "Battle", "Diplomacy", "Treaty", "Naval", "Air war", "Civilian bombing", "Empire", "Revolution and politics", "Economy", "Technology", "Intelligence", "Resistance", "Home front and society", "Holocaust", "Genocide and war crimes", "War crimes trials"],
   /* Period flags for the biographies. Each file is in assets/flags/. The drawings are simplified.
      "country" is the name in the country filter, when it differs from "name". */
   flags: {
@@ -67,7 +67,11 @@ const WWH = {
     "spain-nationalist": { name: "Nationalist Spain, plain version", file: "spain-nationalist", country: "Spain" },
     "switzerland": { name: "Switzerland", file: "switzerland" },
     "russian-federation": { name: "Russian Federation", file: "russia", country: "Russia and the Soviet Union" },
-    "australia": { name: "Australia", file: "australia" }
+    "australia": { name: "Australia", file: "australia" },
+    "ottoman": { name: "Ottoman Empire", file: "turkey", country: "Ottoman Empire and Turkey" },
+    "turkey": { name: "Turkey", file: "turkey", country: "Ottoman Empire and Turkey" },
+    "irish-republic": { name: "Irish Republic, tricolour", file: "ireland", country: "Ireland" },
+    "arab-revolt": { name: "Arab Revolt, 1916", file: "arab-revolt", country: "Arab lands" }
   },
   checks: { checked: "Checked against sources", partly: "Partly checked", open: "Not yet checked" }
 };

@@ -1,6 +1,53 @@
 /* THE BROKEN PEACE, 1919 to August 1939. How to add an event: see README.md. */
 WWH.events([
 {
+  id: "scapa-flow", date: "1919-06-21",
+  title: "The German fleet sinks itself at Scapa Flow",
+  era: "peace", place: "Orkney, Scotland", topics: ["Naval"],
+  summary: "Seventy-four German warships had been held at Scapa Flow since the Armistice. On 21 June, while the British squadron was out on exercise, Rear Admiral Ludwig von Reuter gave a signal and the crews opened the valves. Fifty-two ships went down in about five hours.",
+  why: "Reuter thought that the peace talks were about to fail and that Britain would seize the ships.",
+  result: "British guards shot nine Germans dead. The Allies made Germany hand over more ships and docks. Quietly, some British admirals were glad, because the fleet could no longer be shared out among rivals.",
+  gallery: [{ src: "scapa-flow-1919.jpg", alt: "A battleship goes down by the stern in calm water with hills behind", caption: "The battleship Bayern sinking at Scapa Flow on 21 June 1919.", credit: "C. W. Burrows, Royal Navy", url: "https://commons.wikimedia.org/wiki/File:SMS_Bayern_sinking.jpg" }],
+  sources: ["iwm-scapa", "wiki-scapa"], check: "checked", related: ["armistice", "versailles", "jutland", "washington-conference"]
+},
+{
+  id: "washington-conference", date: "1921-11-12", end: "1922-02-06",
+  title: "The Washington Naval Conference",
+  era: "peace", place: "Washington, D.C.", topics: ["Diplomacy", "Treaty", "Naval"],
+  summary: "US secretary of state Charles Evans Hughes invited eight nations to talk about warships and the Pacific, and opened by offering to scrap American battleships. The Five-Power Treaty fixed battleship tonnage at 500,000 each for the United States and Britain, 300,000 for Japan and 175,000 each for France and Italy.",
+  why: "A new naval race had begun between the winners of the war, and none of them could afford it. Washington also wanted to end Britain's alliance with Japan.",
+  result: "It was the first great arms limit that worked, for a while. Japan gave Shandong back to China, and nine powers promised to respect China's territory. Japanese navy men resented the lower limit. Smaller ships were not covered, so rivalry moved to cruisers. Japan left the system in 1936.",
+  gallery: [{ src: "washington-conference-1922.jpg", alt: "A large group of men and women in coats and hats stand on the steps of a building", caption: "The American delegation to the conference on the limitation of armaments.", credit: "National Photo Company, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:Am._Delegation_to_Arms_Conf._LCCN2016846026.jpg" }],
+  sources: ["state-naval-conference", "wiki-washington-conference"], check: "checked", related: ["anglo-japanese-alliance", "tsingtao", "kellogg-briand", "mukden"]
+},
+{
+  id: "rapallo", date: "1922-04-16",
+  title: "Germany and Soviet Russia sign the Treaty of Rapallo",
+  era: "peace", place: "Rapallo, near Genoa, Italy", topics: ["Diplomacy", "Treaty"],
+  summary: "During an international economic conference at Genoa, the two outcasts of Europe made a separate deal. Walther Rathenau signed for Germany and Georgy Chicherin for Soviet Russia. They restored relations and dropped all claims on each other from the war.",
+  why: "Neither had been treated as an equal since the war. Germany also feared that Russia would join the Allies in asking for reparations.",
+  result: "Britain and France were shocked. The treaty itself had no secret military part, but the two armies were already working together, and Germany later tested tanks, aircraft and gas in Russia, out of sight of the Allies. Rathenau was murdered by far-right gunmen ten weeks later.",
+  sources: ["lemo-rapallo", "avalon-rapallo"], check: "checked", related: ["brest-litovsk", "reparations", "locarno", "nazi-soviet-pact"]
+},
+{
+  id: "lausanne", date: "1923-07-24",
+  title: "The Treaty of Lausanne creates modern Turkey's borders",
+  era: "peace", place: "Lausanne, Switzerland", topics: ["Treaty", "Diplomacy", "Empire"],
+  summary: "The Treaty of Sèvres of 1920 would have carved up what was left of the Ottoman Empire. Mustafa Kemal's movement rejected it, defeated a Greek invasion and forced the Allies to negotiate again. The new treaty accepted Turkey within borders close to those of today.",
+  why: "The Allies were tired of war and not ready to fight for Sèvres. Kemal held Anatolia with an army.",
+  result: "It was the only peace treaty after the war that a defeated side was able to renegotiate. It also confirmed a compulsory exchange that uprooted well over a million Greek Orthodox Christians and Muslims. Hitler was among those who drew the lesson that force could undo a treaty.",
+  sources: ["wiki-lausanne"], check: "partly", related: ["ottoman-entry", "sykes-picot", "versailles"]
+},
+{
+  id: "locarno", date: "1925-10-05", end: "1925-12-01",
+  title: "The Locarno Treaties",
+  era: "peace", place: "Locarno, Switzerland, and London", topics: ["Diplomacy", "Treaty", "Turning point"],
+  summary: "Gustav Stresemann, Aristide Briand and Austen Chamberlain agreed that Germany's borders with France and Belgium were final. Britain and Italy promised to act against whoever broke them. The treaties were agreed on 16 October and signed in London on 1 December.",
+  why: "Stresemann wanted Germany back among the great powers and French troops off its soil. France wanted a British guarantee.",
+  result: "Germany joined the League of Nations in 1926, and people spoke of the spirit of Locarno. Chamberlain, Briand and Stresemann all received the Nobel Peace Prize. But Germany gave no such promise about its eastern borders, with Poland and Czechoslovakia. In 1936 Hitler sent troops into the Rhineland and broke the treaty, and no one stopped him.",
+  sources: ["uk-locarno"], check: "checked", related: ["dawes-plan", "league-of-nations", "kellogg-briand", "rhineland"]
+},
+{
   id: "dap-founded", date: "1919-01-05",
   title: "The German Workers' Party is founded in Munich",
   era: "peace", place: "Munich, Germany", topics: ["Revolution and politics"],

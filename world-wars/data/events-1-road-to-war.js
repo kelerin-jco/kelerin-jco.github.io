@@ -1,6 +1,52 @@
 /* ROAD TO WAR, 1870 to July 1914. How to add an event: see README.md. */
 WWH.events([
 {
+  id: "triple-alliance", date: "1882-05-20",
+  title: "Italy joins Germany and Austria-Hungary in the Triple Alliance",
+  era: "road", place: "Vienna", topics: ["Diplomacy", "Treaty"],
+  summary: "Italy signed a defensive treaty with Germany and Austria-Hungary. Each promised help if another great power attacked.",
+  why: "Italy wanted allies against France. Bismarck wanted France kept alone, and Austria-Hungary wanted Italy quiet on its southern border.",
+  result: "The treaty was renewed several times, the last time in 1912. In August 1914 Italy called Austria-Hungary the aggressor and stayed out. It left the alliance in May 1915 and joined the other side.",
+  sources: ["iwm-alliances", "wiki-triple-alliance"], check: "checked", related: ["dual-alliance", "franco-russian-alliance", "italy-enters-ww1"]
+},
+{
+  id: "fashoda", date: "1898-07-10", end: "1898-11-03",
+  title: "The Fashoda Incident",
+  era: "road", place: "Fashoda, on the White Nile, now in South Sudan", topics: ["Flashpoint", "Diplomacy", "Empire"],
+  summary: "A small French expedition under Jean-Baptiste Marchand raised its flag at Fashoda on the upper Nile. In September Herbert Kitchener arrived with about 1,500 British, Egyptian and Sudanese soldiers and told him to leave. For six weeks Britain and France were close to war.",
+  why: "Britain wanted the whole Nile valley, to protect Egypt. France wanted a belt of territory across Africa from west to east. The two plans crossed at Fashoda.",
+  result: "France was outnumbered on the Nile and at sea, and had Germany to think about. On 3 November it ordered Marchand to withdraw. The humiliation taught Paris that it could not quarrel with Britain and Germany at once, and helped lead to the agreement of 1904.",
+  sources: ["wiki-fashoda"], check: "partly", related: ["triple-entente", "first-moroccan-crisis"]
+},
+{
+  id: "young-turks", date: "1908-07-03", end: "1908-07-24",
+  title: "The Young Turk Revolution",
+  era: "road", place: "Ottoman Macedonia and Constantinople", topics: ["Flashpoint", "Revolution and politics"],
+  summary: "Army officers in Macedonia rebelled against the sultan. Within three weeks he gave way and restored the constitution he had suspended thirty years before. Enver Pasha, then a young officer, was one of the leaders.",
+  why: "The officers feared that the great powers would divide the empire. They thought that only a parliament and a stronger state could save it.",
+  result: "Neighbours acted before the empire could recover. That October Austria-Hungary annexed Bosnia and Bulgaria declared itself independent. Enver's group later took power and led the empire into the war in 1914.",
+  sources: ["wiki-young-turks"], check: "partly", related: ["bosnian-crisis", "balkan-wars", "ottoman-entry"]
+},
+{
+  id: "italo-turkish-war", date: "1911-09-29", end: "1912-10-18",
+  title: "Italy takes Libya: the Italo-Turkish War",
+  era: "road", place: "Libya and the Aegean Sea", topics: ["Flashpoint", "Battle", "Empire", "Air war"],
+  summary: "Italy attacked the Ottoman provinces that are now Libya, and also occupied Rhodes and other Aegean islands. On 1 November 1911 an Italian pilot, Giulio Gavotti, dropped the first bombs from an aeroplane in war.",
+  why: "Italy had come late to the race for colonies. With Europe busy over Morocco in 1911, its government saw a chance.",
+  result: "The Ottomans gave up Libya, although resistance there lasted for years. The Balkan states saw how weak the empire was. They attacked it in October 1912, before this war had even ended.",
+  sources: ["wiki-italo-turkish"], check: "partly", uncertain: "Figures for the dead vary widely, above all for Libyan civilians, so none is given here.",
+  related: ["agadir-crisis", "balkan-wars"]
+},
+{
+  id: "liman-crisis", date: "1913-12", end: "1914-01-15",
+  title: "The Liman von Sanders crisis",
+  era: "road", place: "Constantinople and St. Petersburg", topics: ["Flashpoint", "Diplomacy"],
+  summary: "A German general, Otto Liman von Sanders, was given command of the Ottoman army corps that guarded Constantinople. Russia protested. On 13 January 1914 its ministers met in secret and weighed the risk of war.",
+  why: "Much of Russia's trade passed through the Straits at Constantinople. Foreign minister Sergei Sazonov would not accept a German officer in charge there.",
+  result: "On 15 January the general was promoted to a rank too high for a corps command, and became inspector general instead. Both sides saved face. It was the last great-power crisis before Sarajevo, and it left Russia and Germany deeply suspicious of each other.",
+  sources: ["mf-liman", "online-sazonov", "wiki-liman"], check: "checked", related: ["balkan-wars", "ottoman-entry", "russian-mobilization"]
+},
+{
   id: "franco-prussian-war", date: "1870-07-19", end: "1871-05-10",
   title: "Franco-Prussian War and German unification",
   era: "road", place: "France and the German states", topics: ["Diplomacy", "Battle"],
@@ -142,7 +188,7 @@ WWH.events([
 {
   id: "first-moroccan-crisis", date: "1905-03", end: "1906-04",
   title: "First Moroccan Crisis",
-  era: "road", place: "North Africa", topics: ["Diplomacy", "Empire"],
+  era: "road", place: "North Africa", topics: ["Flashpoint", "Diplomacy", "Empire"],
   summary: "Kaiser Wilhelm II landed at Tangier and spoke up for Moroccan independence, challenging France's plans there. The Algeciras Conference followed in 1906.",
   why: "Germany hoped to test, and split, the new friendship between Britain and France.",
   result: "It had the opposite effect. Britain and Russia backed France, and Germany had to give way.",
@@ -172,7 +218,7 @@ WWH.events([
 {
   id: "bosnian-crisis", date: "1908-10",
   title: "Austria-Hungary annexes Bosnia",
-  era: "road", place: "Balkans", topics: ["Diplomacy", "Empire"],
+  era: "road", place: "Balkans", topics: ["Flashpoint", "Diplomacy", "Empire"],
   summary: "Austria-Hungary formally annexed Bosnia, which it had occupied since 1878. Serbia mobilized with Russian support, then backed down when Germany threatened war.",
   why: "Vienna wanted to block Serbia's hopes of uniting the South Slavs, many of whom lived in Bosnia.",
   result: "Serbia and Russia were humiliated, and Russia was less willing to back down next time. Serbian nationalist groups grew more determined.",
@@ -183,7 +229,7 @@ WWH.events([
 {
   id: "agadir-crisis", date: "1911-07-01", end: "1911-11-04",
   title: "Agadir Crisis (Second Moroccan Crisis)",
-  era: "road", place: "North Africa", topics: ["Diplomacy", "Empire", "Naval"],
+  era: "road", place: "North Africa", topics: ["Flashpoint", "Diplomacy", "Empire", "Naval"],
   summary: "Germany sent the gunboat Panther to Morocco after French troops marched on Fez. Months of tension ended in a treaty.",
   why: "Germany wanted compensation for France's growing control of Morocco.",
   result: "France won the right to make Morocco a protectorate, and Germany received part of the French Congo. Britain's backing for France tightened the Entente.",
@@ -192,7 +238,7 @@ WWH.events([
 {
   id: "balkan-wars", date: "1912-10-08", end: "1913-08-10",
   title: "The Balkan Wars",
-  era: "road", place: "Balkans", topics: ["Battle", "Empire"],
+  era: "road", place: "Balkans", topics: ["Flashpoint", "Battle", "Empire"],
   summary: "Serbia, Bulgaria, Greece and Montenegro drove the Ottoman Empire out of most of its European land. The winners then fought each other over the spoils.",
   why: "Ottoman power was fading, and each Balkan state wanted territory where its own people lived.",
   result: "Serbia came out much larger and more confident, which alarmed Austria-Hungary. Bulgaria came out resentful and later joined the Central Powers.",

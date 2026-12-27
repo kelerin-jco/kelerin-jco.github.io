@@ -1,6 +1,16 @@
 /* THE RECKONING, August 1945 to 1949. How to add an event: see README.md. */
 WWH.events([
 {
+  id: "marshall-plan", date: "1947-06-05", end: "1951-12-31",
+  title: "The Marshall Plan",
+  era: "trials", place: "Washington, D.C., and Western Europe", topics: ["Economy", "Diplomacy", "Turning point"],
+  summary: "Secretary of State George C. Marshall proposed at Harvard on 5 June 1947 that the United States should pay to rebuild Europe. Truman signed the act on 3 April 1948. About $13 billion in food, fuel, machines and credit went to Western Europe over four years.",
+  why: "Two years after the war Europe was hungry and short of coal and dollars, and the winter of 1946 to 1947 had been terrible. Washington feared that misery would help the communist parties, and remembered what debts and reparations had done after 1919.",
+  result: "The aid was offered to all of Europe. Stalin refused it and made his neighbours refuse. In the west, trade and industry recovered fast. Western Germany was included, only a few years after its defeat. Marshall received the Nobel Peace Prize in 1953.",
+  sources: ["state-marshall-plan", "na-marshall-plan"], check: "checked", uncertain: "Economists disagree about how much of the recovery was due to the money. It was a small part of Europe's income, but it paid for goods that could not be bought any other way.",
+  related: ["reparations", "dawes-plan", "lend-lease", "potsdam"]
+},
+{
   id: "london-charter", date: "1945-08-08",
   title: "The London Charter creates the tribunal",
   era: "trials", place: "London", topics: ["War crimes trials", "Treaty", "Turning point"],
