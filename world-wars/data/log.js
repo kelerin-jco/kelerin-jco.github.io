@@ -307,5 +307,12 @@ WWH.log([
   changed: {
     people: ["himmler", "bormann", "brauchitsch", "trevor-roper", "bock", "klopfer", "alfred-meyer"]
   }
+},
+{
+  at: "2026-12-26T19:23-06:00", title: "People drawing water in besieged Leningrad",
+  note: "A frame from a 1942 Soviet documentary, added to the detailed account of the siege.",
+  changed: {
+    stories: ["siege-of-leningrad-account"]
+  }
 }
 ]);
