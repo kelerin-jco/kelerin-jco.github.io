@@ -460,5 +460,9 @@ WWH.log([
     people: ["marchand", "kitchener", "enver", "liman-von-sanders", "sazonov", "spee", "lettow-vorbeck", "mackensen", "townshend", "sykes", "georges-picot", "hussein", "faisal", "te-lawrence", "pearse", "nivelle", "petain", "allenby", "lloyd-george", "diaz", "reuter", "reginald-hall", "noske", "mcadoo", "hughes", "rathenau", "chicherin", "stresemann", "briand", "austen-chamberlain", "ataturk", "turing", "rejewski", "flowers", "sorge", "ozaki", "pujol", "fuchs", "harry-gold", "greenglass", "julius-rosenberg", "ethel-rosenberg", "ted-hall", "oppenheimer", "groves", "doolittle", "fletcher", "harris", "dewitt", "korematsu", "bevin", "glyndwr-michael"]
   },
   changed: { events: ["first-moroccan-crisis", "bosnian-crisis", "agadir-crisis", "balkan-wars", "sarajevo", "ultimatum"] }
+},
+{
+  at: "2026-12-27T12:55-06:00", from: "2026-12-27T12:55-06:00", title: "Photos on the timeline's topic buttons",
+  note: "Each main topic on the timeline now has a public domain photo from the time, with credits below the buttons."
 }
 ]);

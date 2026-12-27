@@ -62,7 +62,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T12:33-06:00";
+const REVISED = "2026-12-27T12:55-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -82,6 +82,9 @@ $("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html
 $("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories, ${WWH.pe.length} biographies and ${WWH.mp.length} maps so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p><p class="credit ui">Conceived and produced by Joseph O'Malley</p></div>`;
 
 const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
+const LICENSES = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/" };
+const rights = p => p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">${p.rights ? "Source" : "Public domain"}</a>${p.rights ? ". " + esc(p.rights) : ""}`;
+const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>${esc(p.label || "Photo")}: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
 
 if (page === "home") {
   const lo = 1870, hi = Math.max(1949, ...WWH.ev.map(e => parts(e.date)[0])), n = {};
@@ -108,9 +111,12 @@ if (page === "timeline") {
   F.topic.innerHTML += [...new Set([...WWH.topics, ...WWH.ev.flatMap(e => e.topics || [])])].filter(t => WWH.ev.some(e => (e.topics || []).includes(t))).map(t => `<option>${esc(t)}</option>`).join("");
   F.check.innerHTML += Object.entries(WWH.checks).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
   for (const k in F) if (q.get(k)) F[k].value = q.get(k);
-  /* One-press buttons for the main subjects. They set the topic list, which holds every topic. */
-  const QUICK = [["", "All"], ["Flashpoint", "Flashpoints"], ["Battle", "Battles"], ["Naval", "War at sea"], ["Diplomacy", "Diplomacy"], ["Economy", "Economy"], ["Intelligence", "Intelligence"], ["Home front and society", "Home front"]];
-  $("#quick").innerHTML = QUICK.map(([v, n]) => `<button type="button" data-topic="${esc(v)}">${n}</button>`).join("");
+  /* One-press buttons for the main subjects. They set the topic list, which holds every topic.
+     Each one is [topic, label, picture in assets/photos/topics/, the photo it was cut from]. The credits come from that photo on its own page. */
+  const QUICK = [["", "All", "all", "leningrad-1941"], ["Flashpoint", "Flashpoints", "flashpoints", "sarajevo-1914"], ["Battle", "Battles", "battles", "cambrai-tank-1917"], ["Naval", "War at sea", "sea", "scapa-flow-1919"], ["Diplomacy", "Diplomacy", "diplomacy", "council-of-four-1919"], ["Economy", "Economy", "economy", "ration-book-1943"], ["Intelligence", "Intelligence", "intelligence", "colossus-1943"], ["Home front and society", "Home front", "home-front", "women-chippers-1942"]];
+  $("#quick").innerHTML = QUICK.map(([v, n, f]) => `<button type="button" data-topic="${esc(v)}"><img src="assets/photos/topics/${f}.jpg" alt="" width="320" height="213"><span>${n}</span></button>`).join("");
+  const photos = [...WWH.st.map(s => s.photo), ...WWH.ev.flatMap(e => (e.more || []).flatMap(m => m.gallery || [])), ...WWH.ev.flatMap(e => e.gallery || [])].filter(Boolean);
+  $("#quick-credits").innerHTML = "<summary>Photo credits</summary><ul>" + QUICK.map(([, n, , src]) => [n, photos.find(p => p.src === src + ".jpg")]).filter(([, p]) => p).map(([n, p]) => `<li>${n}: ${esc(p.caption || p.alt)} ${esc(p.credit)}. ${rights(p)}</li>`).join("") + "</ul>";
   $("#quick").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { F.topic.value = b.dataset.topic; draw(); } });
   const text = new Map(WWH.ev.map(e => [e, norm([e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts), e.place, range(e), ...(e.topics || [])].join(" "))]));
   const draw = () => {
@@ -156,9 +162,6 @@ const onMap = e => {
 };
 
 /* Photos are in the public domain unless they carry a "license". Creative Commons photos must name the license and link to it. */
-const LICENSES = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/" };
-const rights = p => p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">${p.rights ? "Source" : "Public domain"}</a>${p.rights ? ". " + esc(p.rights) : ""}`;
-const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>${esc(p.label || "Photo")}: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
 const gallery = a => `<div class="gallery${a.length === 1 ? " one" : a.length === 2 ? " pair" : ""}">${a.map(photoFig).join("")}</div>`;
 
 /* Maps, from data/maps.js. The coasts and rivers are in data/map-shapes.js, which only the pages that show maps load. */
