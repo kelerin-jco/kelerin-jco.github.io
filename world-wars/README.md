@@ -62,4 +62,4 @@ Copy an entry in `data/people.js`. The comment at the top of that file explains 
 
 ## Portraits in the biographies
 
-Everyone in `data/people.js` should have a `photo` when a public domain one can be verified. Save it as `assets/photos/people/<id>.jpg`, black and white, at most 480 by 640 pixels. Give `src`, `credit` and `url`, the page that states the rights. If none can be verified, leave the field out.
+Everyone in `data/people.js` should have a `photo` when a public domain one can be verified. If there is none, a Creative Commons photo from Wikimedia Commons may be used with its credit and a `license` field, which shows the license beside the photo. Save it as `assets/photos/people/<id>.jpg`, black and white, at most 480 by 640 pixels. Give `src`, `credit` and `url`, the page that states the rights. If none can be verified, leave the field out.

@@ -45,7 +45,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T19:04-06:00";
+const REVISED = "2026-12-26T19:17-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -129,7 +129,10 @@ if (page === "event") {
 }
 
 const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
-const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>Photo: ${esc(p.credit)}. <a href="${esc(p.url)}" rel="noopener">Public domain</a></span></figcaption></figure>`;
+/* Photos are in the public domain unless they carry a "license". Creative Commons photos must name the license and link to it. */
+const LICENSES = { "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/" };
+const rights = p => p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">Public domain</a>`;
+const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>Photo: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
 const gallery = a => `<div class="gallery${a.length === 1 ? " one" : ""}">${a.map(photoFig).join("")}</div>`;
 
 if (page === "stories") $("#list").innerHTML = WWH.st.map(s => `<li class="withphoto">${s.photo ? photoImg(s.photo, "") : "<span></span>"}<div><span class="date">${esc(era(s.era).name)}</span><h3><a href="${stUrl(s)}">${esc(s.title)}</a></h3><p>${esc(s.intro)}</p></div></li>`).join("");

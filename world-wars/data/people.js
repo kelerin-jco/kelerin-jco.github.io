@@ -3,7 +3,8 @@
    born, died: "1889-04-20" or just a year.   bornAt, diedAt: places.
    flags: the state or army the person served at the time, main one first. The keys are in assets/core.js.
    flagNote: optional line that explains the choice.
-   photo: optional portrait: src (in assets/photos/), credit, url of the page that shows it is in the public domain.
+   photo: optional portrait: src (in assets/photos/), credit, url of the page that states the rights.
+          Public domain first. If there is none, a Creative Commons photo will do: add license, one of the keys in LICENSES in assets/app.js.
    photos: optional list of further public domain photos, shown under the text, with src, alt, caption, credit and url.
    role: one line for the list.   bio: paragraphs.
    names: how the text refers to them. The first time one appears on a page, it becomes a link.
@@ -221,6 +222,7 @@ WWH.people([
   bio: ["Heydrich became head of the Reich Security Main Office, which controlled the Gestapo, in September 1939. According to Alfred Naujocks, he had ordered the staged raid at Gleiwitz a few weeks earlier.", "In September 1941 he was sent to Prague to govern the Czech lands. On 20 January 1942 he led the Wannsee Conference, where officials worked out how to carry out the murder of Europe's Jews. He was attacked in Prague that spring and died of infected wounds."] },
 { id: "himmler", name: "Heinrich Himmler", sort: "Himmler, Heinrich", born: "1900-10-07", bornAt: "Munich, Germany", died: "1945-05-23", diedAt: "Lüneburg, Germany, by suicide",
   flags: ["nazi"],
+  photo: { src: "people/himmler.jpg", credit: "Friedrich Franz Bauer, 1942, German Federal Archives, Bild 183-S72707", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S72707,_Heinrich_Himmler.jpg", license: "CC BY-SA 3.0 DE" },
   role: "Head of the SS and the German police", names: ["Heinrich Himmler", "Himmler"], wiki: "Heinrich_Himmler",
   bio: ["Himmler became leader of the SS in January 1929 and chief of the German police in June 1936. The SS ran the concentration and death camps under him.", "The British captured him in May 1945. He poisoned himself before he could be put on trial."] },
 { id: "goebbels", name: "Joseph Goebbels", sort: "Goebbels, Joseph", born: "1897-10-29", bornAt: "Rheydt, Germany", died: "1945-05-01", diedAt: "Berlin, by suicide",
@@ -272,10 +274,12 @@ WWH.people([
   bio: ["Nimitz was chosen to command the US Pacific Fleet ten days after Pearl Harbor. In March 1942 he was given command of the whole Pacific Ocean area.", "At Nuremberg his statement that the United States had also waged unrestricted submarine warfare helped Dönitz's defence. He was head of the US Navy from 1945 to 1947."] },
 { id: "brauchitsch", name: "Walther von Brauchitsch", sort: "Brauchitsch, Walther von", born: "1881-10-04", bornAt: "Berlin", died: "1948-10-18", diedAt: "Hamburg, Germany, in custody",
   flags: ["nazi", "wehrmacht"],
+  photo: { src: "people/brauchitsch.jpg", credit: "Photographer unknown, 1939, German Federal Archives, Bild 183-E00780", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E00780,_Walther_von_Brauchitsch_(cropped).jpg", license: "CC BY-SA 3.0 DE" },
   role: "German army chief, 1938 to 1941", names: ["Walther von Brauchitsch", "Brauchitsch"], wiki: "Walther_von_Brauchitsch",
   bio: ["Brauchitsch became commander in chief of the army in February 1938 and directed the invasion of Poland. He was made a field marshal in July 1940.", "Hitler dismissed him on 19 December 1941, when the attack on Moscow had failed. He died before the British could try him for war crimes. The invasion of Poland backstory has a longer profile."] },
 { id: "bock", name: "Fedor von Bock", sort: "Bock, Fedor von", born: "1880-12-03", bornAt: "Küstrin, now Kostrzyn in Poland", died: "1945-05-04", diedAt: "Oldenburg in Holstein, Germany, of wounds",
   flags: ["nazi", "wehrmacht"],
+  photo: { src: "people/bock.jpg", credit: "Photographer unknown, 1940, German Federal Archives, Bild 183-1986-0226-500 (cropped)", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0226-500,_Bock,_Fedor_von.jpg", license: "CC BY-SA 3.0 DE" },
   role: "German army group commander", names: ["Fedor von Bock", "Bock"], wiki: "Fedor_von_Bock",
   bio: ["Bock led Army Group North into Poland in 1939 and an army group in the west in 1940. In 1941 he commanded the drive on Moscow.", "Hitler removed him that December, brought him back, and removed him for good in July 1942. He was fatally wounded when Allied aircraft attacked his car. The invasion of Poland backstory has a longer profile."] },
 { id: "rundstedt", name: "Gerd von Rundstedt", sort: "Rundstedt, Gerd von", born: "1875-12-12", bornAt: "Aschersleben, Germany", died: "1953-02-24", diedAt: "Hanover, Germany",
@@ -414,6 +418,7 @@ WWH.people([
   bio: ["Jodl was chief of operations in the armed forces high command from August 1939. He helped to plan the invasions, and he signed Germany's surrender at Reims on 7 May 1945.", "At Nuremberg he was found guilty on all four counts, for the war plans and for signing criminal orders, and was sentenced to death."] },
 { id: "bormann", name: "Martin Bormann", sort: "Bormann, Martin", born: "1900-06-17", bornAt: "Wegeleben, Germany", died: "1945-05-02", diedAt: "Berlin, probably by suicide",
   flags: ["nazi"],
+  photo: { src: "people/bormann.jpg", credit: "Friedrich Franz Bauer, 1939, German Federal Archives, Bild 146-1968-100-21A", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1968-100-21A,_Martin_Bormann.jpg", license: "CC BY-SA 3.0 DE" },
   role: "Hitler's secretary, tried in his absence", names: ["Martin Bormann", "Bormann"], wiki: "Martin_Bormann", sources: ["imt-judgment", "imt-sentences"],
   bio: ["Bormann took over the running of the Nazi Party office in May 1941, after Hess flew to Scotland, and became Hitler's personal secretary in 1943.", "He vanished at the end of the war, and the Nuremberg court sentenced him to death in his absence. His remains were found in Berlin in 1972 and confirmed by a DNA test in 1998."] },
 { id: "papen", name: "Franz von Papen", sort: "Papen, Franz von", born: "1879-10-29", bornAt: "Werl, Germany", died: "1969-05-02", diedAt: "Obersasbach, West Germany",
@@ -621,6 +626,7 @@ WWH.people([
   bio: ["Murrow went to London in 1937 to run CBS's European operations and hired William L. Shirer the same year. His live reports during the Blitz brought the war into American homes.", "The two men fell out when Shirer left CBS in 1947. In March 1954 Murrow's television programme took on Senator Joseph McCarthy. He ran the United States Information Agency from 1961 to 1964."] },
 { id: "trevor-roper", name: "Hugh Trevor-Roper", sort: "Trevor-Roper, Hugh", born: "1914-01-15", bornAt: "Glanton, England", died: "2003-01-26", diedAt: "Oxford",
   flags: ["uk"],
+  photo: { src: "people/trevor-roper.jpg", credit: "Rob Mieremet, Anefo, 1975, Dutch National Archives (cropped)", url: "https://commons.wikimedia.org/wiki/File:Hugh_Trevor-Roper_(1975).jpg", license: "CC BY-SA 3.0" },
   role: "British intelligence officer and historian who investigated Hitler's death", names: ["Hugh Trevor-Roper", "Trevor-Roper"], wiki: "Hugh_Trevor-Roper",
   bio: ["During the war Trevor-Roper worked in British intelligence on intercepted German secret service messages. In 1945 he was asked to find out what had happened to Hitler. His answer became the book The Last Days of Hitler, published in 1947.", "He was Regius Professor of Modern History at Oxford from 1957 to 1980. In 1983 he vouched for the \"Hitler Diaries\", which soon proved to be forged, and his reputation suffered badly."] },
 { id: "bullock", name: "Alan Bullock", sort: "Bullock, Alan", born: "1914-12-13", bornAt: "Trowbridge, England", died: "2004-02-02", diedAt: "Oxford",
@@ -972,6 +978,7 @@ WWH.people([
   uncertain: "Accounts differ on whether he was killed in the fighting or took his own life. The exact date rests on Wikipedia." },
 { id: "alfred-meyer", name: "Alfred Meyer", sort: "Meyer, Alfred", born: "1891-10-05", bornAt: "Göttingen, Germany", died: "1945-04-11", diedAt: "near Hessisch Oldendorf, Germany, by suicide",
   flags: ["nazi"],
+  photo: { src: "people/alfred-meyer.jpg", credit: "Photographer unknown, 1941, German Federal Archives, Bild 183-1991-0712-500", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1991-0712-500,_Alfred_Meyer.jpg", license: "CC BY-SA 3.0 DE" },
   role: "Deputy minister for the occupied eastern territories", names: ["Alfred Meyer"], wiki: "Alfred_Meyer", sources: ["jasch-participants"],
   bio: ["Meyer became the Nazi Party's regional leader, or Gauleiter, in northern Westphalia in 1931. From 1941 he was also deputy to Alfred Rosenberg in the ministry for the occupied Soviet lands, and he represented it at the Wannsee Conference.", "He killed himself as the Allies advanced. His body was found by the River Weser weeks later."],
   uncertain: "The date of death is the one usually given. His body was not found until May 1945." },
@@ -1008,6 +1015,7 @@ WWH.people([
   bio: ["This Martin Luther was a Nazi official, not the church reformer. He led the Foreign Office department that dealt with the SS and represented the ministry at the Wannsee Conference. His copy of the minutes is the only one known to survive.", "In early 1943 he tried to bring down his minister, Joachim von Ribbentrop, and was sent to the Sachsenhausen camp. The Red Army freed him in April 1945, and he died weeks later."] },
 { id: "klopfer", name: "Gerhard Klopfer", sort: "Klopfer, Gerhard", born: "1905-02-18", bornAt: "Schreibersdorf, Silesia", died: "1987-01-29", diedAt: "Ulm, West Germany",
   flags: ["nazi"],
+  photo: { src: "people/klopfer.jpg", credit: "Photographer unknown, 1942, German Federal Archives, Bild 119-06-44-12", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-06-44-12,_Gerhard_Klopfer.jpg", license: "CC BY-SA 3.0 DE" },
   role: "Senior official in the Nazi Party Chancellery", names: ["Gerhard Klopfer", "Klopfer"], wiki: "Gerhard_Klopfer", sources: ["jasch-participants", "ghwk-fates"],
   bio: ["Klopfer was a lawyer and a close aide of Martin Bormann, whom he represented at the Wannsee Conference.", "He was arrested in 1946. A German tribunal classed him as a minor offender in 1949, with a fine and probation. He practised law again from 1956. An inquiry into his part in the conference was closed in 1962. He was the last of the participants to die."] },
 { id: "kritzinger", name: "Friedrich Wilhelm Kritzinger", sort: "Kritzinger, Friedrich Wilhelm", born: "1890-04-14", bornAt: "Grünfier, Province of Posen", died: "1947-04-25", diedAt: "Nuremberg, Germany",

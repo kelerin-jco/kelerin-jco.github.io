@@ -300,5 +300,12 @@ WWH.log([
     stories: ["making-of-nuremberg", "wannsee-conference-account"],
     people: ["eichmann"]
   }
+},
+{
+  at: "2026-12-26T19:17-06:00", title: "Portraits of Himmler, Bormann and five others",
+  note: "These come from Wikimedia Commons under Creative Commons licenses, so each shows its credit and license.",
+  changed: {
+    people: ["himmler", "bormann", "brauchitsch", "trevor-roper", "bock", "klopfer", "alfred-meyer"]
+  }
 }
 ]);
