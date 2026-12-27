@@ -104,6 +104,7 @@ span.face img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-
 .hero.face img{width:auto;min-width:180px;max-width:100%}
 span.face a{display:block;border-radius:3px}span.face a:hover img,span.face a:focus-visible img{outline:3px solid currentColor;outline-offset:2px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:28px 24px;margin:24px 0 32px}.gallery img{display:block;width:100%;aspect-ratio:5/4;object-fit:contain;background:#111;border-radius:4px;filter:grayscale(1)}
+.gallery.pair{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 .gallery.one{grid-template-columns:minmax(0,600px)}.gallery.one img{aspect-ratio:auto}
 /* search box in the header, and its suggestions */
 .find{position:relative;display:flex;flex:0 1 250px;margin:4px 0}.find input{margin:0;min-height:44px;border:1px solid var(--field-ink);border-right:0;border-radius:4px 0 0 4px;-webkit-appearance:none;appearance:none}

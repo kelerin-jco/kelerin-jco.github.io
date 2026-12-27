@@ -359,5 +359,13 @@ WWH.log([
     events: ["us-enters-ww1"],
     people: ["wilson", "macarthur", "eisenhower", "truman", "roosevelt"]
   }
+},
+{
+  at: "2026-12-27T09:59-06:00", from: "2026-12-27T09:57-06:00", title: "Two pictures of the Romanov murders",
+  note: "The cellar room after the investigators had searched it, and an artist's idea of the shooting.",
+  changed: {
+    events: ["romanov-murder"],
+    stories: ["last-tsar-account"]
+  }
 }
 ]);

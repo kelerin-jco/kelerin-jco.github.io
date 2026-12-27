@@ -3,6 +3,7 @@
    "body" is a list. Plain text is a paragraph. { h: "..." } is a heading.
    { events: ["id", "id"] } shows links to events. { table: [[...],[...]] } shows a table, first row = headings. { list: ["...", "..."] } shows bullet points.
    { gallery: [{ src, alt, caption, credit, url }] } shows several photos, with the same fields as "photo".
+   For a painting or drawing add label: "Picture". If the linked page names the source but not the rights, add rights: "Public domain in ...".
    "photo" is required: a black and white, public domain photo from the time, in assets/photos/ (at most 960 pixels a side).
    { src: "file.jpg", alt: "what it shows", caption: "Who, where and when.", credit: "photographer, archive", url: "page that states the rights" } */
 WWH.stories([
@@ -360,6 +361,10 @@ WWH.stories([
     "Yurovsky sent the kitchen boy away that evening. After midnight he woke the doctor, Eugene Botkin, and told him that there was unrest in the city and that everyone must move downstairs for their safety. The family took some time to dress. At about 2 a.m. they walked down to a small, empty cellar room. Alexandra asked for chairs. She sat on one, and Alexei, who could not walk, on another.",
     "Then the armed men came in. Yurovsky read out that the Ural Executive Committee had decided to shoot them. Nicholas turned and said, \"What? What?\" Yurovsky repeated it, and the shooting began. Nicholas died at once.",
     "Most of the others did not. The daughters had sewn diamonds and other jewels into their clothes, and bullets glanced off them. The room filled with smoke. The men went back in with bayonets and pistols, and it was perhaps 20 minutes before everyone was dead.",
+    { gallery: [
+      { src: "ipatiev-cellar-1919.jpg", alt: "An empty cellar room with striped wallpaper, a double door, and a wall torn open down to the laths, with plaster on the floor", caption: "The cellar room in the Ipatiev House, photographed in 1918 or 1919. Investigators tore open the wall to look for bullets.", credit: "unknown photographer, State Archive of the Russian Federation", url: "https://commons.wikimedia.org/wiki/File:Ipatyev_house_basement.jpg" },
+      { src: "romanov-execution-painting.jpg", alt: "Painting of armed men firing at the tsar, who sinks down holding his son, while the others press against the wall", caption: "An artist's idea of the shooting, not a photograph. No photograph of that night is known. It was made in France a few years later, before the killers' own accounts were known.", label: "Picture", credit: "S. Sarmat, for Histoire des Soviets by Henri de Weindel, about 1922 to 1924", rights: "Public domain in the United States", url: "https://www.meisterdrucke.us/fine-art-prints/S.-Sarmat/362760/Execution-of-Tsar-Nicholas-II-and-his-Family-at-Yekaterinburg,-17th-July-1918,-from-Histoire-des-Soviets-by-H.-de-Weindel,-1923-24.html" }
+    ] },
     { table: [
       ["Killed with the family", "Age", "Who they were"],
       ["Eugene Botkin", "53", "The family's doctor. In a last unfinished letter he wrote that he was already \"dead\" to his own children, because he had chosen to stay with his patients."],

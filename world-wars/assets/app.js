@@ -60,7 +60,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(x
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-26T20:41-06:00";
+const REVISED = "2026-12-27T09:59-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -143,6 +143,12 @@ const onMap = e => {
   return l.length ? `<section><h2>On the map</h2><ul class="src">${l.map(m => `<li><a href="maps.html#${esc(m.id)}">${esc(m.title)}</a></li>`).join("")}</ul></section>` : "";
 };
 
+/* Photos are in the public domain unless they carry a "license". Creative Commons photos must name the license and link to it. */
+const LICENSES = { "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/" };
+const rights = p => p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">${p.rights ? "Source" : "Public domain"}</a>${p.rights ? ". " + esc(p.rights) : ""}`;
+const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>${esc(p.label || "Photo")}: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
+const gallery = a => `<div class="gallery${a.length === 1 ? " one" : a.length === 2 ? " pair" : ""}">${a.map(photoFig).join("")}</div>`;
+
 if (page === "event") {
   const e = byId[q.get("id")];
   if (!e) missing("event"); else {
@@ -152,7 +158,7 @@ if (page === "event") {
     const inSt = WWH.st.filter(s => s.body.some(x => x.events?.includes(e.id)));
     main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="timeline.html?era=${esc(e.era)}">${esc(era(e.era).name)}</a></p><h1>${esc(e.title)}</h1><p class="ui lead"><b>${range(e)}</b>${e.place ? ", " + esc(e.place) : ""}</p></div></div>
     <div class="band"><div class="wrap"><div class="art"><div>
-      <p class="lead">${rich(e.summary)}</p>${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(p => p.h ? `<h2 style="margin-top:28px">${esc(p.h)}</h2>` : `<p>${rich(p)}</p>`).join("")}
+      <p class="lead">${rich(e.summary)}</p>${e.gallery ? gallery(e.gallery) : ""}${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(p => p.h ? `<h2 style="margin-top:28px">${esc(p.h)}</h2>` : `<p>${rich(p)}</p>`).join("")}
       ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(e.uncertain)}</p></section>` : ""}
       ${(e.related || []).length ? `<section><h2>Connected events</h2>${evList(e.related)}</section>` : ""}</div>
       <aside><section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
@@ -161,12 +167,6 @@ if (page === "event") {
       <div class="pn ui">${a ? `<a href="${evUrl(a)}">Before: ${esc(a.title)}</a>` : "<span></span>"}${b ? `<a href="${evUrl(b)}">Next: ${esc(b.title)}</a>` : ""}</div></div></div>`;
   }
 }
-
-/* Photos are in the public domain unless they carry a "license". Creative Commons photos must name the license and link to it. */
-const LICENSES = { "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/" };
-const rights = p => p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">Public domain</a>`;
-const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>Photo: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
-const gallery = a => `<div class="gallery${a.length === 1 ? " one" : ""}">${a.map(photoFig).join("")}</div>`;
 
 /* Maps, from data/maps.js. The coasts and rivers are in data/map-shapes.js, which only the pages that show maps load. */
 const LINE = { attack: "red arrow", other: "blue arrow", front: "red dashes", border: "grey dashes", route: "blue dots", coast: "thick red line" };

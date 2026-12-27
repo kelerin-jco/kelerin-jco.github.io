@@ -409,7 +409,11 @@ WWH.events([
   result: "The Bolsheviks announced only the death of Nicholas and hid the bodies in a forest. The main grave was found in 1979 and the last two children in 2007. Nine of the eleven were buried in St. Petersburg in 1998.",
   sources: ["wiki-romanov-murder", "yurovsky-note", "prlib-execution", "coble-2009"], check: "checked",
   uncertain: "How far Lenin and Yakov Sverdlov ordered the killing is still disputed. So is the number of men who fired.",
-  related: ["romanovs-yekaterinburg", "alapayevsk", "russian-civil-war"]
+  related: ["romanovs-yekaterinburg", "alapayevsk", "russian-civil-war"],
+  gallery: [
+    { src: "ipatiev-cellar-1919.jpg", alt: "An empty cellar room with striped wallpaper, a double door, and a wall torn open down to the laths, with plaster on the floor", caption: "The cellar room in the Ipatiev House, photographed in 1918 or 1919. Investigators tore open the wall to look for bullets.", credit: "unknown photographer, State Archive of the Russian Federation", url: "https://commons.wikimedia.org/wiki/File:Ipatyev_house_basement.jpg" },
+    { src: "romanov-execution-painting.jpg", alt: "Painting of armed men firing at the tsar, who sinks down holding his son, while the others press against the wall", caption: "An artist's idea of the shooting, not a photograph. No photograph of that night is known. It was made in France a few years later, before the killers' own accounts were known.", label: "Picture", credit: "S. Sarmat, for Histoire des Soviets by Henri de Weindel, about 1922 to 1924", rights: "Public domain in the United States", url: "https://www.meisterdrucke.us/fine-art-prints/S.-Sarmat/362760/Execution-of-Tsar-Nicholas-II-and-his-Family-at-Yekaterinburg,-17th-July-1918,-from-Histoire-des-Soviets-by-H.-de-Weindel,-1923-24.html" }
+  ]
 },
 {
   id: "alapayevsk", date: "1918-07-18",
