@@ -66,7 +66,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T22:32-06:00";
+const REVISED = "2026-12-27T22:36-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -86,6 +86,8 @@ $("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html
 $("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories, ${WWH.pe.length} biographies and ${WWH.mp.length} maps so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a> · <a href="log.html">Log of additions</a></p><p class="credit ui">Conceived and produced by Joseph O'Malley</p></div>`;
 
 const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
+/* Stands in where a person has no portrait. The two drawings are this site's own and show nobody in particular. */
+const silhouette = kind => `<img src="assets/silhouette-${kind || "man"}.svg" alt="" loading="lazy">`;
 const LICENSES = { "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/" };
 const rights = p => !p.url ? esc(p.rights) : p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">${p.rights ? "Source" : "Public domain"}</a>${p.rights ? ". " + esc(p.rights) : ""}`;
 /* A photo with "zoom" opens the full picture when it is selected. */
@@ -261,7 +263,7 @@ if (page === "people") {
   F.country.innerHTML += Object.keys(count).sort((a, b) => a.localeCompare(b)).map(c => `<option value="${esc(c)}">${esc(c)} (${count[c]})</option>`).join("");
   F.role.innerHTML += Object.entries(WWH.roles).map(([k, v]) => [k, v, all.filter(p => p.roles?.includes(k)).length]).filter(x => x[2]).map(([k, v, n]) => `<option value="${k}">${esc(v)} (${n})</option>`).join("");
   for (const k in F) if (q.get(k)) F[k].value = q.get(k);
-  const row = p => `<li class="folk"><a href="${peUrl(p)}">${p.photo ? photoImg(p.photo, "") : `<span class="blank" aria-hidden="true">${esc(p.sort[0])}</span>`}<b>${esc(p.name)}</b><small>${esc(p.role)}</small></a><span class="ui meta"><span class="flags">${flagsOf(p).map(f => flagImg(f, "Flag: " + f.name)).join("")}${branchesOf(p).map(b => emblemImg(b, "Service: " + b.name)).join("")}</span>${p.died ? `${parts(p.born)[0]}–${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`;
+  const row = p => `<li class="folk"><a href="${peUrl(p)}">${p.photo ? photoImg(p.photo, "") : silhouette(p.silhouette)}<b>${esc(p.name)}</b><small>${esc(p.role)}</small></a><span class="ui meta"><span class="flags">${flagsOf(p).map(f => flagImg(f, "Flag: " + f.name)).join("")}${branchesOf(p).map(b => emblemImg(b, "Service: " + b.name)).join("")}</span>${p.died ? `${parts(p.born)[0]}–${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`;
   const draw = () => {
     const words = norm(F.q.value).split(/\s+/).filter(Boolean), g = {};
     const l = all.filter(p => (!F.country.value || lands.get(p).has(F.country.value)) && (!F.role.value || p.roles?.includes(F.role.value)) && words.every(w => text.get(p).includes(w)));
@@ -287,7 +289,7 @@ if (page === "person") {
     const evs = WWH.ev.filter(e => mentions(p, evTexts(e))), sts = WWH.st.filter(s => mentions(p, stTexts(s)));
     const wiki = { title: p.name, publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/" + encodeURI(p.wiki) };
     const life = (d, at) => esc(fmt(d) + (at ? ", " + at : ""));
-    main.innerHTML = `<div class="band field"><div class="wrap${p.photo ? " hero face" : ""}"><div><p class="ui"><a href="biographies.html">Biographies</a></p><h1>${esc(p.name)}</h1><p class="lead">${esc(p.role)}</p></div>${p.photo ? photoFig({ alt: "Portrait of " + p.name, ...p.photo }) : ""}</div></div>
+    main.innerHTML = `<div class="band field"><div class="wrap hero face"><div><p class="ui"><a href="biographies.html">Biographies</a></p><h1>${esc(p.name)}</h1><p class="lead">${esc(p.role)}</p></div>${p.photo ? photoFig({ alt: "Portrait of " + p.name, ...p.photo }) : `<figure>${silhouette(p.silhouette)}<figcaption class="ui">No photo that is free to use has been found. This silhouette is a general drawing, not a likeness.</figcaption></figure>`}</div></div>
     <div class="band"><div class="wrap art"><div>
       <dl class="life"><div><dt>Born</dt><dd>${life(p.born, p.bornAt)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${life(p.died, p.diedAt)}</dd></div>` : ""}</dl>
       ${flagsOf(p).length || branchesOf(p).length ? `<ul class="flagrow ui">${flagsOf(p).map(f => `<li>${flagImg(f, "")}<span>${esc(f.name)}</span></li>`).join("")}${branchesOf(p).map(b => `<li>${emblemImg(b, "")}<span>${esc(b.name)}</span></li>`).join("")}</ul>` : ""}${p.flagNote ? `<p class="meta">${esc(p.flagNote)}</p>` : ""}${p.branchNote ? `<p class="meta">${esc(p.branchNote)}</p>` : ""}
@@ -348,7 +350,7 @@ if (page === "ship") {
     const fleet = WWH.fl.filter(f => f.ships?.includes(s.id)), evs = [...new Set(fleet.map(f => f.event).filter(Boolean))];
     const cap = k => {
       const p = WWH.pe.find(x => x.id === k.person), ph = k.photo || p?.photo, term = [k.from && `from ${fmt(k.from)}`, k.to && `to ${fmt(k.to)}`].filter(Boolean).join(" ");
-      return `<li>${ph ? photoImg(ph, "Portrait of " + k.name) : `<span class="blank" aria-hidden="true">${esc(k.name[0])}</span>`}<div><b>${p ? `<a href="${peUrl(p)}">${esc(k.name)}</a>` : esc(k.name)}</b><small class="ui">${esc(term)}${k.acting ? ", acting" : ""}${k.killed ? ". Lost with the ship" : ""}</small></div></li>`;
+      return `<li>${ph ? photoImg(ph, "Portrait of " + k.name) : silhouette(p?.silhouette)}<div><b>${p ? `<a href="${peUrl(p)}">${esc(k.name)}</a>` : esc(k.name)}</b><small class="ui">${esc(term)}${k.acting ? ", acting" : ""}${k.killed ? ". Lost with the ship" : ""}</small></div></li>`;
     };
     const credits = (s.captains || []).filter(k => k.photo).map(k => `<li>${esc(k.name)}: ${esc(k.photo.credit || "Wikimedia Commons")}. ${rights(k.photo)}</li>`).join("");
     main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="ships.html?navy=${esc(s.navy)}">Ships: ${esc(navy.name)}</a></p><h1>${esc(s.name.replace(/-(?=\d|\/)/g, "\u2011"))}</h1><p class="ui lead"><b>${esc(shipKind(s))}${s.hull ? ", " + esc(s.hull) : ""}</b></p><p class="lead">${esc(s.text)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>

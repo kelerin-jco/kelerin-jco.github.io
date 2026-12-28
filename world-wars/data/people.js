@@ -9,6 +9,7 @@
    branchNote: optional line that explains the choice.
    photo: optional portrait: src (in assets/photos/), credit, url of the page that states the rights.
           Public domain first. If there is none, a Creative Commons photo will do: add license, one of the keys in LICENSES in assets/app.js. No fair use photos.
+   silhouette: "woman" for a woman without a photo. Anyone else without one gets the drawing of a man by itself.
    photos: optional list of further public domain photos, shown under the text, with src, alt, caption, credit and url.
    role: one line for the list.   bio: paragraphs.
    names: how the text refers to them. The first time one appears on a page, it becomes a link.
@@ -1060,7 +1061,7 @@ WWH.people([
   role: "Senior official in the Reich Chancellery", names: ["Friedrich Wilhelm Kritzinger", "Kritzinger"], wiki: "Friedrich_Wilhelm_Kritzinger", sources: ["jasch-participants", "bpb-wannsee"],
   bio: ["Kritzinger was a career civil servant who joined the Reich Chancellery and the Nazi Party in 1938. He represented the Chancellery at the Wannsee Conference and became its state secretary later in 1942.", "He was arrested in May 1945 and again in December 1946, and released because of illness. He told an American questioner that he had been ashamed of German policy. Historians describe him as the only participant to show remorse."] },
 { id: "werlemann", name: "Ingeburg Werlemann", sort: "Werlemann, Ingeburg", born: "1919", died: "2010",
-  flags: ["nazi", "ss"], roles: ["ss"],
+  flags: ["nazi", "ss"], roles: ["ss"], silhouette: "woman",
   flagNote: "Werlemann worked in an SS office as a typist. The SS flag stands for her employer, not for membership.",
   role: "Typist in Adolf Eichmann's office", names: ["Ingeburg Werlemann", "Werlemann"], sources: ["ghwk-secretary"],
   bio: ["Werlemann worked in the SS department for Jewish affairs from March 1940, and later in the outer office of Adolf Eichmann. She had joined the Nazi Party in 1938.", "The historian Marcus Gryglewski used trial records to show that she took notes at the Wannsee Conference. She admitted taking notes at a meeting in Wannsee but said she could not remember whether Jewish matters were discussed. She was questioned as a witness between 1962 and 1970 and never prosecuted."] },

@@ -684,5 +684,9 @@ WWH.log([
   title: "National flags on the Ships list",
   note: "Every ship on the Ships list has the national flag of her time under her name. Ships that served in both wars, or changed flags, show each one.",
   changed: { ships: ["de-goeben", "de-breslau", "ru-oleg", "ru-andrei-pervozvanny"] }
+},
+{
+  at: "2026-12-27T22:36-06:00", title: "Silhouettes where there is no portrait",
+  note: "A biography without a photo that is free to use now shows a black silhouette of a man or a woman. So do captains without a portrait on the ship pages. The two drawings were made for this site."
 }
 ]);
