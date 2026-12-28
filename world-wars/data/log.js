@@ -549,5 +549,10 @@ WWH.log([
   at: "2026-12-27T19:03-06:00", title: "Karl Sack's memorial plaque",
   note: "A photo of the plaque in Berlin, under a Creative Commons license. No free portrait of him was found.",
   changed: { people: ["karl-sack"] }
+},
+{
+  at: "2026-12-27T19:10-06:00", title: "Karl Sack's plaque moved to the top",
+  note: "The photo of the memorial plaque now stands beside the name and on the Biographies page.",
+  changed: { people: ["karl-sack"] }
 }
 ]);
