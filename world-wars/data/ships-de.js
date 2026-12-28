@@ -1,4 +1,4 @@
-/* The surface warships of Germany in both world wars: battleships, battlecruisers, cruisers and aircraft carriers.
+/* The surface warships of Germany in both world wars: battleships, battlecruisers, cruisers, aircraft carriers, raiders and the smaller warships.
    The fields are explained in README.md, under "Add a warship". */
 WWH.shipClasses({
   "de-nassau": { name: "Nassau class", navy: "de", text: "Germany's first dreadnoughts. Six twin turrets stood in a hexagon, so only eight of the twelve heavy guns could fire to one side. Four ships; 18,873 metric tons normal load, 21,000 metric tons full load, about 20 knots." },
@@ -29,7 +29,17 @@ WWH.shipClasses({
   "de-emden-1925": { name: "Emden (1925)", navy: "de", text: "A single ship, the first large warship built in Germany after the First World War." },
   "de-konigsberg-1927": { name: "Königsberg class (1927)", navy: "de", text: "Three light cruisers with nine 15 cm guns in triple turrets, two of them set off the center line aft." },
   "de-leipzig-1929": { name: "Leipzig class", navy: "de", text: "Two ships developed from the Königsberg class, with all three triple 15 cm turrets on the center line." },
-  "de-graf-zeppelin": { name: "Graf Zeppelin class", navy: "de", text: "Germany's only aircraft carriers. Two were laid down and neither was finished." }
+  "de-graf-zeppelin": { name: "Graf Zeppelin class", navy: "de", text: "Germany's only aircraft carriers. Two were laid down and neither was finished." },
+  "de-gazelle": { name: "Gazelle class", navy: "de", text: "Ten small cruisers of 1898 to 1904, the first modern ones built for the Imperial Navy and the first with the 10.5 cm gun that armed German cruisers until 1914." },
+  "de-graudenz": { name: "Graudenz class", navy: "de", text: "Two cruisers of 1914, rearmed with 15 cm guns during the war. Both survived it and went to Italy and France." },
+  "de-pillau": { name: "Pillau class", navy: "de", text: "Two cruisers that Schichau of Danzig was building for Russia as Muravyov-Amurskiy and Admiral Nevelskoy. Germany took them over in August 1914; they were the first German small cruisers with 15 cm guns." },
+  "de-konigsberg-1915": { name: "Königsberg class (1915)", navy: "de", text: "Four wartime cruisers with eight 15 cm guns, each named after a cruiser lost in 1914." },
+  "de-coln-1916": { name: "Cöln class (1916)", navy: "de", text: "Ten were ordered and only two were finished. The other eight were broken up on the slips or before completion." },
+  "de-brummer": { name: "Brummer class", navy: "de", text: "Two fast minelaying cruisers, built around turbines ordered for the Russian battlecruiser Navarin. Each carried up to 400 mines and could be taken for a British cruiser at a distance." },
+  "de-nautilus": { name: "Nautilus and Albatross", navy: "de", text: "The first ships the Imperial Navy built for laying mines." },
+  "de-bussard": { name: "Bussard class", navy: "de", text: "Six small cruisers of the 1890s for service in the colonies." },
+  "de-raider-ww1": { name: "German auxiliary cruisers, First World War", navy: "de", text: "Liners and freighters armed to hunt merchant ships. The fast liners of 1914 burned too much coal and were soon finished; the disguised freighters of 1916 stayed at sea for months." },
+  "de-raider-ww2": { name: "German auxiliary cruisers, Second World War", navy: "de", text: "Nine freighters with hidden 15 cm guns that went to sea from 1940, and two more that never became raiders. The nine sank or captured 138 ships in eleven voyages." }
 });
 WWH.ships([
 {
@@ -936,7 +946,7 @@ WWH.ships([
   ]
 },
 {
-  id: "de-goeben", flags: ["german-empire", "ottoman"],
+  id: "de-goeben",
   name: "Goeben (Yavuz Sultan Selim)",
   navy: "de",
   type: "battlecruiser",
@@ -1786,7 +1796,7 @@ WWH.ships([
   ]
 },
 {
-  id: "de-breslau", flags: ["german-empire", "ottoman"],
+  id: "de-breslau",
   name: "Breslau (Midilli)",
   navy: "de",
   type: "light-cruiser",
@@ -2696,37 +2706,2094 @@ WWH.ships([
     { title: "Graf Zeppelin", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/carrier/grafzeppelin/index.html" },
     { title: "Graf Zeppelin (Schiff, 1938)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Graf_Zeppelin_(Schiff,_1938)" }
   ]
+},
+{
+  id: "de-prinz-heinrich",
+  name: "Prinz Heinrich",
+  navy: "de",
+  type: "armored-cruiser",
+  war: ["ww1"],
+  builder: "Imperial Dockyard, Kiel",
+  laid: "1898-12-01",
+  launched: "1900-03-22",
+  commissioned: "1902-03-11",
+  fate: "scrapped",
+  fateText: "Withdrawn in March 1916, broken up in 1920",
+  text: "Germany's second armored cruiser, twelve years old when the war began and used mostly in the Baltic.",
+  carried: "Two 24 cm guns, ten 15 cm guns, ten 8.8 cm guns, four 45 cm torpedo tubes.",
+  log: [
+    { d: "1914-12-15", to: "1914-12-16", k: "s", t: "Sails with the force behind the raid on Scarborough, Hartlepool and Whitby.", one: true },
+    { d: "1915-05-07", k: "b", t: "With Roon and Prinz Adalbert, takes part in the bombardment of Libau.", one: true },
+    { d: "1915-08-10", k: "b", t: "With Roon, shells the Russian defenses at Zerel in the Battle of the Gulf of Riga and hits one of the destroyers anchored there twice.", one: true },
+    { d: "1916-03-27", k: "f", t: "Taken out of service at Kiel and disarmed. From 1918 she supports the long-range U-boats.", one: true },
+    { d: "1920-01-25", k: "f", t: "Struck from the list and sold for scrap.", one: true }
+  ],
+  captains: [
+    { name: "Wilhelm von Krosigk", from: "1914-08", to: "1916-03" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-prinz-heinrich.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Prinz_Heinrich_in_port.jpg", alt: "Photograph of the ship Prinz Heinrich", caption: "Prinz Heinrich in harbor." },
+  sources: [
+    { title: "SMS Prinz Heinrich", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Prinz_Heinrich" },
+    { title: "Prinz Heinrich", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/prinzheinrich/index.html" },
+    { title: "Prinz Heinrich (Schiff, 1902)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Prinz_Heinrich_(Schiff,_1902)" }
+  ]
+},
+{
+  id: "de-ariadne",
+  name: "Ariadne",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-gazelle",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1899-12-14",
+  launched: "1900-08-10",
+  commissioned: "1901-05-18",
+  fate: "sunk",
+  fateText: "Sunk by British battlecruisers in the Battle of Heligoland Bight, 28 August 1914",
+  text: "An old coast defense cruiser that steamed toward the gunfire and met two battlecruisers.",
+  carried: "Ten 10.5 cm guns, two 45 cm torpedo tubes.",
+  log: [
+    { d: "1901-07-11", k: "d", t: "A boiler explodes on trials." },
+    { d: "1914-08-02", k: "s", t: "Back in service as leader of the harbor flotilla for the Jade and the Weser.", one: true },
+    { d: "1914-08-28", k: "f", t: "Battle of Heligoland Bight. Hit repeatedly by British battlecruisers at close range and set on fire, she sinks hours later. Danzig and Stralsund pick up the survivors.", one: true }
+  ],
+  losses: [
+    { d: "1901-07-11", t: "Boiler explosion on trials", killed: "3", wounded: "3" },
+    { d: "1914-08-28", t: "Battle of Heligoland Bight", killed: "64", wounded: "not found", note: "About 250 men were rescued. Other reports of the losses differ widely." }
+  ],
+  captains: [
+    { name: "Hans Seebohm", from: "1914-08-02", to: "1914-08-28" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-ariadne.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Ariadne_photo.png", alt: "Photograph of the ship Ariadne", caption: "Ariadne." },
+  sources: [
+    { title: "SMS Ariadne", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Ariadne" },
+    { title: "Ariadne", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/ariadne/index.html" },
+    { title: "Ariadne (Schiff, 1901)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Ariadne_(Schiff,_1901)" }
+  ]
+},
+{
+  id: "de-undine",
+  name: "Undine",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-gazelle",
+  war: ["ww1"],
+  builder: "Howaldtswerke, Kiel",
+  laid: "1901-09-28",
+  launched: "1902-12-11",
+  commissioned: "1904-01-05",
+  fate: "sunk",
+  fateText: "Torpedoed by the British submarine E19 in the Baltic, 7 November 1915",
+  text: "Sunk while guarding the Swedish train ferry route in the Baltic.",
+  carried: "Ten 10.5 cm guns, two 45 cm torpedo tubes.",
+  log: [
+    { d: "1905-11-17", k: "d", t: "Rams and sinks the torpedo boat S126 in a night exercise off Bülk. 33 men of the boat drown.", one: true },
+    { d: "1914-08-04", k: "s", t: "Recommissioned for coast defense in the Baltic." },
+    { d: "1915-04-13", to: "1915-04-18", k: "b", t: "Shells Russian positions.", one: true },
+    { d: "1915-11-07", k: "f", t: "Escorting the ferry Preussen from Trelleborg to Sassnitz, she is hit by two torpedoes from HMS E19 and sinks north of Arkona. The ferry and the torpedo boat V154 save most of the crew." }
+  ],
+  losses: [
+    { d: "1905-11-17", t: "Rams and sinks the torpedo boat S126 in a night exercise off Bülk", killed: "not found", wounded: "not found" },
+    { d: "1915-11-07", t: "Torpedoed by HMS E19", killed: "14 or 25", wounded: "not found", note: "Two standard histories differ; German Naval History has 25.", one: true }
+  ],
+  captains: [
+    { name: "Max Loesch", from: "1914-08-04", to: "1914-09" },
+    { name: "Karl Windmüller", from: "1914-09", to: "1915-11-07" }
+  ],
+  doubt: ["Gröner gives 14 killed; Hildebrand, Röhr and Steinmetz, and German Naval History, give 25.", "German Naval History dates the collision with S126 to October 1905.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-undine.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Undine.png", alt: "Photograph of the ship Undine", caption: "Undine." },
+  sources: [
+    { title: "SMS Undine", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Undine" },
+    { title: "Undine", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/undine/index.html" },
+    { title: "Undine (Schiff, 1904)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Undine_(Schiff,_1904)" }
+  ]
+},
+{
+  id: "de-frauenlob",
+  name: "Frauenlob",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-gazelle",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1901",
+  launched: "1902-03-22",
+  commissioned: "1903-02-17",
+  fate: "sunk",
+  fateText: "Torpedoed by HMS Southampton in the Battle of Jutland, 31 May 1916; nine survivors",
+  text: "She fought a newer British cruiser to a standstill in 1914 and was lost with almost everyone aboard at Jutland.",
+  carried: "Ten 10.5 cm guns, two 45 cm torpedo tubes.",
+  log: [
+    { d: "1914-08-28", k: "b", t: "Battle of Heligoland Bight. She duels with HMS Arethusa, takes ten hits and badly damages the British ship." },
+    { d: "1914-12-15", to: "1914-12-16", k: "s", t: "With the fleet covering the raid on Scarborough, Hartlepool and Whitby.", one: true },
+    { d: "1916-05-31", k: "f", t: "Battle of Jutland. In the night fight with British cruisers a torpedo from HMS Southampton hits her. She capsizes at once, still firing. A Dutch steamer picks up nine men, who are interned in the Netherlands." }
+  ],
+  losses: [
+    { d: "1914-08-28", t: "Battle of Heligoland Bight", killed: "5", wounded: "32", one: true },
+    { d: "1916-05-31", t: "Sunk in the Battle of Jutland", killed: "320 to 324", wounded: "not found", note: "Nine men survived." }
+  ],
+  captains: [
+    { name: "Konrad Mommsen", from: "1914-08-02", to: "1915-01-26" },
+    { name: "Georg Hoffmann", from: "1915-01-27", to: "1916-05-31", killed: true }
+  ],
+  doubt: ["Campbell counts 320 killed; Hildebrand, Röhr and Steinmetz count 324.", "German Naval History prints her commissioning as 17 March 1903 in one place and 17 February in another.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-frauenlob.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Frauenlob.jpg", alt: "Photograph of the ship Frauenlob", caption: "Frauenlob on the Kiel Canal." },
+  sources: [
+    { title: "SMS Frauenlob (1902)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Frauenlob_(1902)" },
+    { title: "Frauenlob", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/frauenlob/index.html" },
+    { title: "Frauenlob (Schiff, 1903)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Frauenlob_(Schiff,_1903)" }
+  ]
+},
+{
+  id: "de-bremen",
+  name: "Bremen",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-bremen",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1902-08-01",
+  launched: "1903-07-09",
+  commissioned: "1904-05-19",
+  fate: "sunk",
+  fateText: "Sunk by Russian mines off Windau, 17 December 1915",
+  text: "Spent almost ten years showing the flag in the Americas, then six months at war in the Baltic.",
+  carried: "Ten 10.5 cm guns, two 45 cm torpedo tubes; in 1915 two 15 cm guns replaced four of the 10.5 cm.",
+  log: [
+    { d: "1914-03-27", k: "r", t: "Paid off after almost ten years overseas and rebuilt.", one: true },
+    { d: "1915-05-27", k: "s", t: "Back in service and sent to the Baltic.", one: true },
+    { d: "1915-08-08", k: "b", t: "Battle of the Gulf of Riga. She rescues the crew of the torpedo boat T52, sunk by a mine.", one: true },
+    { d: "1915-12-17", k: "f", t: "On patrol off Windau the torpedo boat V191 strikes a mine. Going to her help, Bremen hits two mines and sinks quickly." }
+  ],
+  losses: [
+    { d: "1915-12-17", t: "Mined off Windau", killed: "250", wounded: "not found", note: "German Naval History says about 300.", one: true }
+  ],
+  captains: [
+    { name: "Axel Walter", from: "1915-05", to: "1915-12-17" }
+  ],
+  doubt: ["Wikipedia gives 250 killed; German Naval History says about 300.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-bremen.jpg", credit: "Bain News Service, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:SMS_Bremen_LOC_ggbain_09545.jpg", alt: "Photograph of the ship Bremen", caption: "Bremen." },
+  sources: [
+    { title: "SMS Bremen", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Bremen" },
+    { title: "Bremen", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/bremen/index.html" },
+    { title: "Bremen (Schiff, 1904)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Bremen_(Schiff,_1904)" }
+  ]
+},
+{
+  id: "de-lubeck",
+  name: "Lübeck",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-bremen",
+  war: ["ww1"],
+  builder: "AG Vulcan, Stettin",
+  laid: "1903-05-12",
+  launched: "1904-03-26",
+  commissioned: "1905-04-26",
+  fate: "scrapped",
+  fateText: "Handed to Britain in 1920, broken up in 1922 and 1923",
+  text: "The first German cruiser driven by turbines. She spent the war in the Baltic.",
+  carried: "Ten 10.5 cm guns, two 45 cm torpedo tubes; two 15 cm guns replaced four of the 10.5 cm in 1915.",
+  log: [
+    { d: "1914-10", to: "1914-12", k: "s", t: "Sweeps against Russian ships in the eastern Baltic, as far as the Åland Sea.", one: true },
+    { d: "1915-05-07", k: "b", t: "Bombardment of Libau.", one: true },
+    { d: "1915-07-02", k: "b", t: "Battle off Gotland, against Russian cruisers.", one: true },
+    { d: "1916-01-13", k: "d", t: "Strikes a mine in the Baltic and takes in about 250 tons of water.", one: true },
+    { d: "1916-03-08", k: "s", t: "Paid off so that her crew can man Stuttgart. Used as a training and target ship from 1917.", one: true },
+    { d: "1920-09-03", k: "f", t: "Handed to Britain as the war prize P.", one: true }
+  ],
+  losses: [
+    { d: "1916-01-13", t: "Struck a mine in the Baltic", killed: "2", wounded: "5", one: true }
+  ],
+  captains: [
+    { name: "Franz Lustig", from: "1914-08", to: "1914-09" },
+    { name: "Paul Fischer", from: "1914-09", to: "1914-10" },
+    { name: "Wilhelm Bunnemann", from: "1914-10", to: "1914-11" },
+    { name: "Franz Halm", from: "1914-11", to: "1916-01" },
+    { name: "Max Lutter", from: "1917-03", to: "1917-03" },
+    { name: "Paul Reichardt", from: "1917-03", to: "1917-11" },
+    { name: "Fritz Müller-Palm", from: "1917-11", to: "1918-03" }
+  ],
+  doubt: ["German Naval History gives 1919 for the handover and says she was at Jutland; Wikipedia has her out of service by then.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-lubeck.jpg", credit: "US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:SMS_Lübeck_NH_46820.jpg", alt: "Photograph of the ship Lübeck", caption: "Lübeck." },
+  sources: [
+    { title: "SMS Lübeck", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_L%C3%BCbeck" },
+    { title: "Lübeck", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/lubeck/index.html" },
+    { title: "Lübeck (Schiff, 1905)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/L%C3%BCbeck_(Schiff,_1905)" }
+  ]
+},
+{
+  id: "de-munchen",
+  name: "München",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-bremen",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1903-08-18",
+  launched: "1904-04-30",
+  commissioned: "1905-01-10",
+  fate: "sunk",
+  fateText: "Handed to Britain in 1920 and sunk as a target in the Firth of Forth, 28 October 1921",
+  text: "Fought in the night battle at Jutland and was crippled by a British submarine five months later.",
+  carried: "Ten 10.5 cm guns, two 45 cm torpedo tubes.",
+  log: [
+    { d: "1914-08-28", k: "b", t: "Battle of Heligoland Bight.", one: true },
+    { d: "1914-12-15", to: "1914-12-16", k: "s", t: "In the screen of the fleet during the raid on Scarborough, Hartlepool and Whitby.", one: true },
+    { d: "1916-01-18", k: "d", t: "Collides with the freighter Moskau off Rixhöft. Repairs at Danzig last until 6 March.", one: true },
+    { d: "1916-05-31", to: "1916-06-01", k: "b", t: "Battle of Jutland. Hit in the night fight with HMS Southampton and her squadron.", one: true },
+    { d: "1916-10-19", k: "d", t: "Torpedoed by the British submarine E38 off the Dogger Bank. Berlin tows her home, and she is not repaired.", one: true },
+    { d: "1920-07-06", k: "f", t: "Handed to Britain as the war prize Q.", one: true }
+  ],
+  losses: [
+    { d: "1916-01-18", t: "Collision with the freighter Moskau", killed: "not found", wounded: "not found" },
+    { d: "1916-05-31", to: "1916-06-01", t: "Battle of Jutland", killed: "4 or 8", wounded: "20", note: "Two standard histories differ.", one: true },
+    { d: "1916-10-19", t: "Torpedoed by HMS E38", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Oswald von Studnitz", from: "1912-10", to: "1915-03" },
+    { name: "Hans-Carl von Schlick", from: "1915-03", to: "1915-12" },
+    { name: "Fritz Rebensburg", from: "1915-12", to: "1916-03" },
+    { name: "Oskar Böcker", from: "1916-03", to: "1916-09" },
+    { name: "Johannes Tietgens", from: "1916-09", to: "1916-11" }
+  ],
+  doubt: ["Tarrant gives eight killed at Jutland; Hildebrand, Röhr and Steinmetz give four.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-munchen.jpg", credit: "US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:SMS_München_NH_46826.jpg", alt: "Photograph of the ship München", caption: "München." },
+  sources: [
+    { title: "SMS München", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_M%C3%BCnchen" },
+    { title: "München", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/munchen/index.html" },
+    { title: "München (Schiff, 1905)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/M%C3%BCnchen_(Schiff,_1905)" }
+  ]
+},
+{
+  id: "de-hamburg",
+  name: "Hamburg",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-bremen",
+  war: ["ww1", "ww2"],
+  builder: "AG Vulcan, Stettin",
+  laid: "1902",
+  launched: "1903-07-25",
+  commissioned: "1904-03-08",
+  fate: "sunk",
+  fateText: "A barracks hulk, sunk by British bombers at Hamburg, 27 July 1944; wreck broken up by 1956",
+  text: "Headquarters ship of the U-boat arm, a Jutland veteran, and in 1926 the first German warship to sail around the world after the war.",
+  carried: "Ten 10.5 cm guns, two 45 cm torpedo tubes.",
+  log: [
+    { d: "1914-08-06", k: "s", t: "With Stettin, takes a flotilla of U-boats into the North Sea to lie in wait for the British fleet." },
+    { d: "1914-12-15", to: "1914-12-16", k: "b", t: "Raid on Scarborough, Hartlepool and Whitby. She fires on British destroyers." },
+    { d: "1915-04-21", k: "d", t: "Accidentally rams the torpedo boat S21 off the Weser and cuts her in two." },
+    { d: "1916-05-31", to: "1916-06-01", k: "b", t: "Battle of Jutland. Hit several times in the night fighting." },
+    { d: "1920", k: "s", t: "One of the few cruisers left to the new Reichsmarine.", one: true },
+    { d: "1927-06-30", k: "s", t: "Paid off. From 1936 she houses U-boat crews at Kiel.", one: true },
+    { d: "1944-07-27", k: "f", t: "Sunk by British bombs at Hamburg, where she had been towed for scrapping.", one: true }
+  ],
+  losses: [
+    { d: "1915-04-21", t: "Collision with the torpedo boat S21", killed: "not found", wounded: "not found", note: "36 men of S21 were killed." },
+    { d: "1916-05-31", to: "1916-06-01", t: "Battle of Jutland", killed: "14", wounded: "25", one: true }
+  ],
+  captains: [
+    { name: "Gerhard von Gaudecker", from: "1914-04", to: "1917-03" },
+    { name: "Friedrich Lützow", from: "1917-03", to: "1918-05" },
+    { name: "Karl Hinsch", from: "1918-05", to: "1919-01" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-hamburg.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:German_light_cruiser_SMS_Hamburg_underway.jpg", alt: "Photograph of the ship Hamburg", caption: "Hamburg under way." },
+  sources: [
+    { title: "SMS Hamburg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Hamburg" },
+    { title: "Hamburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/hamburg/index.html" },
+    { title: "Hamburg (Schiff, 1904)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Hamburg_(Schiff,_1904)" }
+  ]
+},
+{
+  id: "de-danzig",
+  name: "Danzig",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-bremen",
+  war: ["ww1"],
+  builder: "Imperial Dockyard, Danzig",
+  laid: "1904",
+  launched: "1905-09-23",
+  commissioned: "1907-12-01",
+  fate: "scrapped",
+  fateText: "Handed to Britain in 1920 and broken up",
+  text: "Mined twice in six months and brought home both times.",
+  carried: "Ten 10.5 cm guns, two 45 cm torpedo tubes.",
+  log: [
+    { d: "1914-08-28", k: "b", t: "Battle of Heligoland Bight. Her captain refuses an order to rejoin the battlecruisers while he is saving men, and rescues about 170 from Ariadne." },
+    { d: "1915-05-18", k: "d", t: "Strikes a British mine near the Dogger Bank. Berlin takes her in tow.", one: true },
+    { d: "1915-11-13", k: "r", t: "Repairs at Bremen end.", one: true },
+    { d: "1915-11-25", k: "d", t: "Strikes a Russian mine south of Gotland. Her rudder is gone and her stern compartments flood." },
+    { d: "1916-07-12", k: "r", t: "Repairs at Bremen end.", one: true },
+    { d: "1917", k: "s", t: "Used as a target ship for the U-boat school after a last winter with the fleet." },
+    { d: "1920-09", k: "f", t: "Taken to Britain with Stettin.", one: true }
+  ],
+  losses: [
+    { d: "1915-05-18", t: "Struck a mine near the Dogger Bank", killed: "not found", wounded: "not found" },
+    { d: "1915-11-25", t: "Struck a mine off Gotland", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Fritz Reiss", from: "1914-04", to: "1915-05" },
+    { name: "Georg Hoffmann", from: "1915-11", to: "1915-12" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  sources: [
+    { title: "SMS Danzig (1905)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Danzig_(1905)" },
+    { title: "Danzig", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/danzig/index.html" },
+    { title: "Danzig (Schiff, 1907)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Danzig_(Schiff,_1907)" }
+  ]
+},
+{
+  id: "de-berlin",
+  name: "Berlin",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-bremen",
+  war: ["ww1", "ww2"],
+  builder: "Imperial Dockyard, Danzig",
+  laid: "1902",
+  launched: "1903-09-22",
+  commissioned: "1905-04-04",
+  fate: "scuttled",
+  fateText: "Filled with gas shells and sunk in the Skagerrak, 31 May 1946",
+  text: "A coast defense cruiser that became the Weimar navy's training ship and ended as a coffin for chemical weapons.",
+  carried: "Ten 10.5 cm guns, two 45 cm torpedo tubes.",
+  log: [
+    { d: "1914-08-14", k: "s", t: "Recommissioned for coast defense in the North Sea." },
+    { d: "1915-05-18", k: "s", t: "Tows the mined Danzig from the Dogger Bank.", one: true },
+    { d: "1916-10-19", k: "b", t: "The submarine E38 attacks her and misses, then hits München.", one: true },
+    { d: "1917-02-11", k: "s", t: "Paid off at Danzig." },
+    { d: "1922-07-02", k: "s", t: "Back in service as a cadet training ship after a rebuild, with voyages as far as East Asia.", one: true },
+    { d: "1929-03-27", k: "s", t: "Paid off for the last time. A barracks ship at Kiel from 1935 to 1945." }
+  ],
+  captains: [
+    { name: "Friedrich von Bülow", from: "1914-08-17", to: "1915-12-31" },
+    { name: "Walter Hildebrand", from: "1916-01-01", to: "1917-02-11" }
+  ],
+  doubt: ["German Naval History puts the scuttling in 1947.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-berlin.jpg", credit: "US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:SMS_Berlin_NH_64262.jpg", alt: "Photograph of the ship Berlin", caption: "Berlin." },
+  sources: [
+    { title: "SMS Berlin", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Berlin" },
+    { title: "Berlin", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/berlin/index.html" },
+    { title: "Berlin (Schiff, 1905)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Berlin_(Schiff,_1905)" }
+  ]
+},
+{
+  id: "de-stettin",
+  name: "Stettin",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-konigsberg-1905",
+  war: ["ww1"],
+  builder: "AG Vulcan, Stettin",
+  laid: "1906",
+  launched: "1907-03-07",
+  commissioned: "1907-10-29",
+  fate: "scrapped",
+  fateText: "Handed to Britain in September 1920, broken up by 1923",
+  text: "She came through the first and the greatest battles of the North Sea war, under the officer who later commanded the raider Wolf.",
+  carried: "Ten 10.5 cm guns, eight 5.2 cm guns, two 45 cm torpedo tubes.",
+  log: [
+    { d: "1914-08-28", k: "b", t: "Battle of Heligoland Bight. Hit while covering the torpedo boats.", one: true },
+    { d: "1914-12-15", to: "1914-12-16", k: "s", t: "In the screen of the fleet during the raid on Scarborough, Hartlepool and Whitby.", one: true },
+    { d: "1915-05-07", k: "b", t: "Bombardment of Libau in the Baltic.", one: true },
+    { d: "1916-05-31", to: "1916-06-01", k: "b", t: "Battle of Jutland. Flagship of the IV Scouting Group in the night fight with the British 2nd Light Cruiser Squadron.", one: true },
+    { d: "1917", k: "s", t: "A training ship for the U-boat school.", one: true },
+    { d: "1920-09-17", k: "f", t: "Handed over at Rosyth as the war prize T.", one: true }
+  ],
+  losses: [
+    { d: "1914-08-28", t: "Battle of Heligoland Bight", killed: "2", wounded: "9", one: true },
+    { d: "1916-05-31", to: "1916-06-01", t: "Battle of Jutland", killed: "8", wounded: "28", one: true }
+  ],
+  captains: [
+    { name: "Karl August Nerger", from: "1914-07", to: "1916-03" },
+    { name: "Fritz Rebensburg", from: "1916-03", to: "1916-11" },
+    { name: "Hermann Bendemann", from: "1916-11", to: "1918-04" },
+    { name: "Eduard Bartels", from: "1918-07", to: "1918-12" }
+  ],
+  doubt: ["Wikipedia dates her commissioning 29 October 1907, German Naval History 29 July.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-stettin.jpg", credit: "Harris & Ewing, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:SMS_Stettin_1912_LOC_hec_01151.jpg", alt: "Photograph of the ship Stettin", caption: "Stettin on her visit to the United States in 1912." },
+  sources: [
+    { title: "SMS Stettin", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Stettin" },
+    { title: "Stettin", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/stettin/index.html" },
+    { title: "Stettin (Schiff, 1907)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Stettin_(Schiff,_1907)" }
+  ]
+},
+{
+  id: "de-stuttgart",
+  name: "Stuttgart",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-konigsberg-1905",
+  war: ["ww1"],
+  builder: "Imperial Dockyard, Danzig",
+  laid: "1905-11-01",
+  launched: "1906-09-22",
+  commissioned: "1908-02-01",
+  fate: "scrapped",
+  fateText: "Handed to Britain in July 1920, broken up at Teignmouth by 1922",
+  text: "A gunnery school ship turned scout, and in 1918 Germany's only seaplane cruiser.",
+  carried: "Ten 10.5 cm guns, eight 5.2 cm guns, two 45 cm torpedo tubes; in 1918 four 15 cm guns and three seaplanes.",
+  log: [
+    { d: "1914-08-25", to: "1914-08-26", k: "s", t: "Covers the minelayer Albatross in the North Sea.", one: true },
+    { d: "1914-12-15", to: "1914-12-16", k: "s", t: "In the screen of the fleet during the raid on Scarborough, Hartlepool and Whitby.", one: true },
+    { d: "1915-05-07", k: "b", t: "Bombardment of Libau in the Baltic.", one: true },
+    { d: "1916-05-31", to: "1916-06-01", k: "b", t: "Battle of Jutland. In action at night with HMS Dublin, and not damaged.", one: true },
+    { d: "1918-05", k: "r", t: "Back in service after conversion to a seaplane tender.", one: true },
+    { d: "1918-12-17", k: "s", t: "Paid off at Kiel.", one: true }
+  ],
+  losses: [
+    { d: "1916-05-31", to: "1916-06-01", t: "Battle of Jutland", killed: "0", wounded: "0", note: "Not hit.", one: true }
+  ],
+  captains: [
+    { name: "Friedrich Richter", from: "1913-10-01", to: "1915-08-03" },
+    { name: "Lothar von Gohren", from: "1915-08", to: "1916-02" },
+    { name: "Max Hagedorn", from: "1916-02", to: "1916-12" },
+    { name: "Otto von Alvensleben", from: "1918-05", to: "1918-11" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  sources: [
+    { title: "SMS Stuttgart", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Stuttgart" },
+    { title: "Stuttgart", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/stuttgart/index.html" },
+    { title: "Stuttgart (Schiff, 1908)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Stuttgart_(Schiff,_1908)" }
+  ]
+},
+{
+  id: "de-kolberg",
+  name: "Kolberg",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-kolberg",
+  war: ["ww1"],
+  builder: "Schichau, Danzig",
+  laid: "1908",
+  launched: "1908-11-14",
+  commissioned: "1910-06-21",
+  fate: "scrapped",
+  fateText: "Handed to France in 1920 as Colmar; stricken in 1927 and broken up in 1929",
+  text: "Laid the minefield off the Yorkshire coast that did more harm than the shells of December 1914.",
+  carried: "Twelve 10.5 cm guns, two 45 cm torpedo tubes, 100 mines.",
+  log: [
+    { d: "1914-11-02", to: "1914-11-03", k: "s", t: "Raid on Yarmouth.", one: true },
+    { d: "1914-12-16", k: "b", t: "Raid on Scarborough. She lays 100 mines off Filey Brigg while the battlecruisers shell the towns.", one: true },
+    { d: "1915-01-24", k: "b", t: "Battle of the Dogger Bank. She opens the action against HMS Aurora and is hit twice.", one: true },
+    { d: "1915-08", k: "b", t: "Battle of the Gulf of Riga.", one: true },
+    { d: "1917-10", k: "b", t: "Operation Albion, the landing on the islands of the Gulf of Riga.", one: true },
+    { d: "1920-04-28", k: "f", t: "Transferred to France and renamed Colmar. She serves in Indochina from 1922.", one: true }
+  ],
+  losses: [
+    { d: "1915-01-24", t: "Battle of the Dogger Bank", killed: "2", wounded: "2", one: true }
+  ],
+  captains: [
+    { name: "Wilhelm Widenmann", from: "1912-09", to: "1915-02" },
+    { name: "Ernst Ewers", from: "1915-03", to: "1915-05" },
+    { name: "Max Kühne", from: "1915-05-15", to: "1916-02-06" },
+    { name: "Kurt Franck", from: "1916-02", to: "1918-12" }
+  ],
+  doubt: ["Launched on 14 November 1908 by Wikipedia, 24 November by German Naval History.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-kolberg.jpg", credit: "Ernst Winter", url: "https://commons.wikimedia.org/wiki/File:S.M.S.Kolberg.jpg", alt: "Photograph of the ship Kolberg", caption: "Kolberg passing the Rendsburg high bridge, 1912." },
+  sources: [
+    { title: "SMS Kolberg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Kolberg" },
+    { title: "Kolberg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/kolberg/index.html" },
+    { title: "Kolberg (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Kolberg_(Schiff)" }
+  ]
+},
+{
+  id: "de-augsburg",
+  name: "Augsburg",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-kolberg",
+  war: ["ww1"],
+  builder: "Imperial Dockyard, Kiel",
+  laid: "1908-08-22",
+  launched: "1909-07-10",
+  commissioned: "1910-10-01",
+  fate: "scrapped",
+  fateText: "Handed to Japan in 1920 and broken up at Dordrecht in 1922",
+  text: "The busiest German cruiser of the Baltic war, and one of the two that fired its first shells.",
+  carried: "Twelve 10.5 cm guns, two 45 cm torpedo tubes, 100 mines; six 15 cm guns from 1916.",
+  log: [
+    { d: "1914-08-02", k: "b", t: "With Magdeburg, mines and shells the Russian port of Libau on the first day of the war." },
+    { d: "1914-09-01", k: "b", t: "The Russian destroyer Novik attacks her at night and misses." },
+    { d: "1914-09-07", k: "b", t: "Sinks the Russian steamer Uleåborg off Rauma." },
+    { d: "1914-11-17", k: "s", t: "Rescues the crew of the armored cruiser Friedrich Carl, sunk by mines off Memel.", one: true },
+    { d: "1915-01-24", to: "1915-01-25", k: "d", t: "Runs into a Russian minefield off Bornholm. She reaches Stettin under her own power." },
+    { d: "1915-04-21", k: "r", t: "Back in service after repairs." },
+    { d: "1915-05-07", k: "b", t: "Bombardment of Libau." },
+    { d: "1915-06-28", k: "b", t: "Bombardment of Windau. That night the submarine Okun fires two torpedoes at her and misses." },
+    { d: "1915-07-02", k: "b", t: "Battle off Gotland. She escapes from the Russian cruisers; the minelayer Albatross does not." },
+    { d: "1917-10", k: "b", t: "Operation Albion, the landing on the islands of the Gulf of Riga.", one: true },
+    { d: "1918-12-17", k: "s", t: "Paid off at Cuxhaven.", one: true }
+  ],
+  losses: [
+    { d: "1915-01-25", t: "Struck a mine off Bornholm", killed: "8", wounded: "not found", one: true }
+  ],
+  captains: [
+    { name: "Andreas Fischer", from: "1912-10", to: "1914-10" },
+    { name: "Johannes Horn", from: "1914-10", to: "1917-01" },
+    { name: "Siegfried Westerkamp", from: "1917-01", to: "1917-07" },
+    { name: "Max Lutter", from: "1917-07", to: "1918-03" },
+    { name: "Fritz Müller-Palm", from: "1918-03", to: "1918-05" },
+    { name: "Eduard Bartels", from: "1918-05", to: "1918-07" },
+    { name: "Bernhard Bobsien", from: "1918-09", to: "1918-12" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-augsburg.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMSAugsburg.jpg", alt: "Photograph of the ship Augsburg", caption: "Augsburg in August 1914, back from the bombardment of Libau." },
+  sources: [
+    { title: "SMS Augsburg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Augsburg" },
+    { title: "Augsburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/augsburg/index.html" },
+    { title: "Augsburg (Schiff, 1910)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Augsburg_(Schiff,_1910)" }
+  ]
+},
+{
+  id: "de-stralsund",
+  name: "Stralsund",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-magdeburg",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1910",
+  launched: "1911-11-04",
+  commissioned: "1912-12-10",
+  fate: "scrapped",
+  fateText: "Handed to France in 1920 as Mulhouse, broken up at Brest by 1935",
+  text: "The scout that led Hipper's battlecruisers through most of their raids.",
+  carried: "Twelve 10.5 cm guns, 120 mines, two 50 cm torpedo tubes; seven 15 cm guns from 1916.",
+  log: [
+    { d: "1914-08-28", k: "b", t: "Battle of Heligoland Bight. Hit once, she helps to rescue the men of Ariadne.", one: true },
+    { d: "1914-11-02", to: "1914-11-03", k: "s", t: "Raid on Yarmouth.", one: true },
+    { d: "1914-12-15", to: "1914-12-16", k: "b", t: "Raid on Scarborough. Leading the way home, she meets British cruisers in the mist and slips past them.", one: true },
+    { d: "1915-01-14", to: "1915-01-15", k: "s", t: "With Strassburg, lays mines off the Humber.", one: true },
+    { d: "1915-01-24", k: "b", t: "Battle of the Dogger Bank.", one: true },
+    { d: "1915-08", k: "b", t: "Battle of the Gulf of Riga.", one: true },
+    { d: "1918-02-02", k: "d", t: "Strikes a British mine in the North Sea. Two compartments flood.", one: true },
+    { d: "1918-12-17", k: "s", t: "Paid off at Kiel.", one: true },
+    { d: "1920-08-03", k: "f", t: "Arrives at Cherbourg to be handed to France.", one: true }
+  ],
+  losses: [
+    { d: "1914-08-28", t: "Battle of Heligoland Bight", killed: "0", wounded: "0", note: "Wikipedia says both that splinters injured several men and that nobody was wounded.", one: true },
+    { d: "1918-02-02", t: "Struck a mine in the North Sea", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Victor Harder", from: "1913-01", to: "1915-07" },
+    { name: "Carl Wilhelm Weniger", from: "1915-07", to: "1916-06" },
+    { name: "Hans Gygas", from: "1916-06-03", to: "1916-09-02" },
+    { name: "Otto Hillebrand", from: "1916-09", to: "1918-04" },
+    { name: "Hermann Bendemann", from: "1918-04", to: "1918-12" }
+  ],
+  doubt: ["German Naval History dates her commissioning 9 October 1912, Wikipedia 10 December. It appears to have swapped the date with that of Strassburg.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  sources: [
+    { title: "SMS Stralsund", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Stralsund" },
+    { title: "Stralsund", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/stralsund/index.html" },
+    { title: "Stralsund (Schiff, 1912)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Stralsund_(Schiff,_1912)" }
+  ]
+},
+{
+  id: "de-strassburg",
+  name: "Strassburg",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-magdeburg",
+  war: ["ww1", "ww2"],
+  builder: "Imperial Dockyard, Wilhelmshaven",
+  laid: "1910-10",
+  launched: "1911-08-24",
+  commissioned: "1912-10-01",
+  fate: "sunk",
+  fateText: "Italian cruiser Taranto from 1920; scuttled in September 1943, later sunk twice by Allied bombers at La Spezia, and broken up in 1946 and 1947",
+  text: "Served two navies in two world wars.",
+  carried: "Twelve 10.5 cm guns, 120 mines, two 50 cm torpedo tubes; seven 15 cm guns from 1915.",
+  log: [
+    { d: "1914-08-28", k: "b", t: "Battle of Heligoland Bight. She fights HMS Arethusa and the British destroyers.", one: true },
+    { d: "1914-12-15", to: "1914-12-16", k: "s", t: "Raid on Scarborough.", one: true },
+    { d: "1915-01-14", to: "1915-01-15", k: "s", t: "With Stralsund, lays mines off the Humber.", one: true },
+    { d: "1917-10", k: "b", t: "Operation Albion, the landing on the islands of the Gulf of Riga.", one: true },
+    { d: "1920", k: "s", t: "Handed to Italy and renamed Taranto." },
+    { d: "1943-09-09", k: "f", t: "Scuttled at La Spezia when Italy surrenders." },
+    { d: "1943-10-23", k: "d", t: "Refloated by the Germans, she is sunk by Allied bombers.", one: true },
+    { d: "1944-09-23", k: "f", t: "Sunk by bombers again in the La Spezia roads.", one: true }
+  ],
+  losses: [
+    { d: "1943-10-23", t: "Refloated by the Germans, she is sunk by Allied bombers", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Heinrich Retzmann", from: "1913-11-26", to: "1915-12-14" },
+    { name: "Hans-Carl von Schlick", from: "1915-12", to: "1917-09" },
+    { name: "Hans Quaet-Faslem", from: "1917-09", to: "1917-11" },
+    { name: "Paul Reichardt", from: "1917-11", to: "1918-05" },
+    { name: "Fritz Müller-Palm", from: "1918-05", to: "1918-12" }
+  ],
+  doubt: ["German Naval History dates her commissioning 10 December 1912, Wikipedia 1 October. It appears to have swapped the date with that of Stralsund.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-strassburg.jpg", credit: "US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:SMS_Strassburg_NH_92716.jpg", alt: "Photograph of the ship Strassburg", caption: "Strassburg." },
+  sources: [
+    { title: "SMS Strassburg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Strassburg" },
+    { title: "Strassburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/strassburg/index.html" },
+    { title: "Straßburg (Schiff, 1912)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Stra%C3%9Fburg_(Schiff,_1912)" }
+  ]
+},
+{
+  id: "de-graudenz",
+  name: "Graudenz",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-graudenz",
+  war: ["ww1"],
+  builder: "Imperial Dockyard, Kiel",
+  laid: "1912-10-23",
+  launched: "1913-10-25",
+  commissioned: "1914-08-10",
+  fate: "scrapped",
+  fateText: "Handed to Italy in 1920 as Ancona, broken up in 1938",
+  text: "Rushed into service in the first days of the war. A mine kept her out of Jutland.",
+  carried: "Twelve 10.5 cm guns, two 50 cm torpedo tubes; seven 15 cm guns after refit.",
+  log: [
+    { d: "1914-11-02", to: "1914-11-03", k: "b", t: "Raid on Yarmouth, with a short fight against the gunboat HMS Halcyon." },
+    { d: "1914-12-15", to: "1914-12-16", k: "s", t: "Raid on Scarborough." },
+    { d: "1914-12-25", k: "b", t: "British seaplanes raiding the airship sheds at Cuxhaven bomb her and miss by some 200 meters." },
+    { d: "1915-01-24", k: "s", t: "Battle of the Dogger Bank. She does not come into action." },
+    { d: "1915-03-17", to: "1915-03-28", k: "b", t: "In the Baltic she shells Russian positions at Polangen." },
+    { d: "1915-08", k: "b", t: "Battle of the Gulf of Riga." },
+    { d: "1916-04-22", k: "d", t: "Strikes a mine near the Amrum Bank on the way back from a sweep. Under repair during the Battle of Jutland.", one: true },
+    { d: "1918-11-09", k: "s", t: "Sent out with Cöln on a false alarm two days before the armistice.", one: true }
+  ],
+  losses: [
+    { d: "1916-04-22", t: "Struck a mine near the Amrum Bank", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Karl von Restorff", from: "1914-08-10", to: "1914-09-08" },
+    { name: "Theodor Püllen", from: "1914-09-08", to: "1916-04" },
+    { name: "Rudolf Madlung", from: "1916-07", to: "1918-01" },
+    { name: "Friedrich Bessel", from: "1918-01", to: "1919-06" }
+  ],
+  doubt: ["Broken up in 1937 by German Naval History, 1938 by Wikipedia.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  sources: [
+    { title: "SMS Graudenz", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Graudenz" },
+    { title: "Graudenz", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/graudenz/index.html" },
+    { title: "Graudenz (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Graudenz_(Schiff)" }
+  ]
+},
+{
+  id: "de-regensburg",
+  name: "Regensburg",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-graudenz",
+  war: ["ww1", "ww2"],
+  builder: "AG Weser, Bremen",
+  laid: "1912-11-14",
+  launched: "1914-04-25",
+  commissioned: "1915-01-03",
+  fate: "scuttled",
+  fateText: "Handed to France in 1920 as Strasbourg; a hulk, scuttled at Lorient in 1944 to shield the U-boat pens",
+  text: "Leader of the battlecruisers' torpedo boats at Jutland.",
+  carried: "Twelve 10.5 cm guns, two 50 cm torpedo tubes; seven 15 cm guns after refit.",
+  log: [
+    { d: "1915-08-25", k: "b", t: "With Pillau, shells Russian positions on the island of Dagö.", one: true },
+    { d: "1916-04-24", to: "1916-04-25", k: "b", t: "Raid on Yarmouth and Lowestoft.", one: true },
+    { d: "1916-05-31", to: "1916-06-01", k: "b", t: "Battle of Jutland. She leads the torpedo boat attacks that cover the battlecruisers, and is not damaged.", one: true },
+    { d: "1920-03-10", k: "s", t: "Struck from the list and handed to France, where she becomes Strasbourg.", one: true },
+    { d: "1936-06-14", k: "s", t: "Struck from the French list. A depot hulk at Lorient.", one: true }
+  ],
+  captains: [
+    { name: "Ernst Ewers", from: "1915-01-03", to: "1915-03" },
+    { name: "Wilhelm Widenmann", from: "1915-03", to: "1915-08" },
+    { name: "Bruno Heuberer", from: "1915-08", to: "1917-02" },
+    { name: "Otto Seidensticker", from: "1917-02", to: "1917-09" },
+    { name: "Wolfgang Wegener", from: "1917-09", to: "1918-08" },
+    { name: "Karl Keller", from: "1918-08", to: "1918-11-07" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-regensburg.jpg", credit: "Library of Congress", url: "https://commons.wikimedia.org/wiki/File:REGENSBURG_LCCN2014709611.jpg", alt: "Drawing of the ship Regensburg", caption: "Regensburg.", label: "Drawing" },
+  sources: [
+    { title: "SMS Regensburg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Regensburg" },
+    { title: "Regensburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/regensburg/index.html" },
+    { title: "Regensburg (Schiff, 1915)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Regensburg_(Schiff,_1915)" }
+  ]
+},
+{
+  id: "de-rostock",
+  name: "Rostock",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-karlsruhe-1912",
+  war: ["ww1"],
+  builder: "Howaldtswerke, Kiel",
+  laid: "1911",
+  launched: "1912-11-12",
+  commissioned: "1914-02-04",
+  fate: "scuttled",
+  fateText: "Torpedoed in the Battle of Jutland and scuttled, 1 June 1916",
+  text: "Flagship of the fleet's torpedo boats, brought down by a British destroyer's torpedo.",
+  carried: "Twelve 10.5 cm guns, 120 mines, two 50 cm torpedo tubes.",
+  log: [
+    { d: "1914-08-09", k: "s", t: "Leads a torpedo boat flotilla into the southern North Sea to find the British patrol line.", one: true },
+    { d: "1914-12-15", to: "1914-12-16", k: "s", t: "With the fleet covering the raid on Scarborough, Hartlepool and Whitby.", one: true },
+    { d: "1915-01-24", k: "b", t: "Battle of the Dogger Bank.", one: true },
+    { d: "1916-04-24", to: "1916-04-25", k: "b", t: "Raid on Yarmouth and Lowestoft.", one: true },
+    { d: "1916-06-01", k: "f", t: "Battle of Jutland. A torpedo from a British destroyer stops her in the night fighting. Towed until morning, she is scuttled when HMS Dublin comes near." }
+  ],
+  losses: [
+    { d: "1916-05-31", to: "1916-06-01", t: "Battle of Jutland", killed: "14", wounded: "6", one: true }
+  ],
+  captains: [
+    { name: "Thilo von Trotha", from: "1914-02", to: "1915-08" },
+    { name: "Otto Feldmann", from: "1915-08", to: "1916-06-01" }
+  ],
+  doubt: ["The yard is Howaldtswerke by Wikipedia and Germaniawerft by German Naval History, both at Kiel.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-rostock.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Rostock.jpg", alt: "Photograph of the ship Rostock", caption: "Rostock." },
+  sources: [
+    { title: "SMS Rostock", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Rostock" },
+    { title: "Rostock", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/rostock/index.html" },
+    { title: "Rostock (Schiff, 1914)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Rostock_(Schiff,_1914)" }
+  ]
+},
+{
+  id: "de-pillau",
+  name: "Pillau",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-pillau",
+  war: ["ww1", "ww2"],
+  builder: "Schichau, Danzig",
+  laid: "1913-04-12",
+  launched: "1914-04-11",
+  commissioned: "1914-12-14",
+  fate: "sunk",
+  fateText: "Italian cruiser Bari from 1920; bombed at Livorno on 28 June 1943 and sank two days later",
+  text: "Ordered by the tsar, commissioned by the kaiser, and lost under the Italian flag.",
+  carried: "Eight 15 cm guns, two 8.8 cm guns, two 50 cm torpedo tubes, 120 mines.",
+  log: [
+    { d: "1915-08-12", k: "b", t: "Battle of the Gulf of Riga. She shells Zerel, and the next day a Russian submarine attacks her and misses." },
+    { d: "1915-08-25", k: "b", t: "Shells Dagerort on the island of Dagö." },
+    { d: "1916-04-24", to: "1916-04-25", k: "b", t: "Raid on Yarmouth and Lowestoft.", one: true },
+    { d: "1916-05-31", to: "1916-06-01", k: "b", t: "Battle of Jutland. A heavy shell knocks out her oil-fired boilers. In the morning she guides the crippled Seydlitz home." },
+    { d: "1917-11-17", k: "b", t: "Second Battle of Heligoland Bight.", one: true },
+    { d: "1920-07-20", k: "s", t: "Handed to Italy and renamed Bari.", one: true },
+    { d: "1943-06-28", k: "d", t: "Badly damaged by American bombers at Livorno. She settles in shallow water two days later.", one: true }
+  ],
+  losses: [
+    { d: "1916-05-31", to: "1916-06-01", t: "Battle of Jutland", killed: "4", wounded: "23", one: true },
+    { d: "1917-11-17", t: "Second Battle of Heligoland Bight", killed: "3", wounded: "5", one: true },
+    { d: "1943-06-28", t: "Bombed at Livorno, as the Italian Bari", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Leberecht von Klitzing", from: "1914-12", to: "1915-01" },
+    { name: "Konrad Mommsen", from: "1915-01", to: "1917-04" },
+    { name: "Gerhard von Gaudecker", from: "1917-04", to: "1918-06" },
+    { name: "Ludwig Kaulhausen", from: "1918-08", to: "1918-09" }
+  ],
+  doubt: ["German Naval History dates her loss 9 September 1943, when the wreck was damaged further at the Italian surrender.", "Laid down on 12 April 1913 by Wikipedia, 10 September by German Naval History.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-pillau.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_PILLAU_(cropped).jpg", alt: "Photograph of the ship Pillau", caption: "Pillau, between 1914 and 1916." },
+  sources: [
+    { title: "SMS Pillau", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Pillau" },
+    { title: "Pillau", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/pillau/index.html" },
+    { title: "Pillau (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Pillau_(Schiff)" }
+  ]
+},
+{
+  id: "de-elbing",
+  name: "Elbing",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-pillau",
+  war: ["ww1"],
+  builder: "Schichau, Danzig",
+  laid: "1913-05-21",
+  launched: "1914-11-21",
+  commissioned: "1915-09-04",
+  fate: "scuttled",
+  fateText: "Rammed by the battleship Posen in the Battle of Jutland and scuttled, 1 June 1916",
+  text: "The first ship hit in the Battle of Jutland, and lost there to one of her own side.",
+  carried: "Eight 15 cm guns, two 8.8 cm guns, two 50 cm torpedo tubes, 120 mines.",
+  log: [
+    { d: "1915-11-04", k: "d", t: "Rammed by a torpedo boat while still training.", one: true },
+    { d: "1916-04-24", to: "1916-04-25", k: "b", t: "Raid on Yarmouth and Lowestoft.", one: true },
+    { d: "1916-05-31", k: "b", t: "Battle of Jutland. She sights the first British ships and is hit once, which wrecks her wireless room." },
+    { d: "1916-06-01", k: "f", t: "Rammed at half past midnight by the battleship Posen while passing through the German line, she floods and loses all power. The torpedo boat S53 takes off 477 men and her captain sinks her with charges." }
+  ],
+  losses: [
+    { d: "1915-11-04", t: "Rammed by a torpedo boat while still training", killed: "not found", wounded: "not found" },
+    { d: "1916-05-31", to: "1916-06-01", t: "Battle of Jutland", killed: "4", wounded: "12", note: "The torpedo boat S53 took off 477 men." }
+  ],
+  captains: [
+    { name: "Friedrich Richter", from: "1915-09", to: "1915-10" },
+    { name: "Rudolf Madlung", from: "1915-10", to: "1916-06-01" }
+  ],
+  doubt: ["Commissioned on 4 September 1915 by Wikipedia, 1 September by German Naval History. Laid down 21 May or 23 September 1913.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  sources: [
+    { title: "SMS Elbing", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Elbing" },
+    { title: "Elbing", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/elbing/index.html" },
+    { title: "Elbing (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Elbing_(Schiff)" }
+  ]
+},
+{
+  id: "de-konigsberg-1915",
+  name: "Königsberg (1915)",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-konigsberg-1915",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1914-08-22",
+  launched: "1915-12-18",
+  commissioned: "1916-08-12",
+  fate: "scrapped",
+  fateText: "Handed to France in 1920 as Metz, broken up from 1934",
+  text: "She carried Admiral Meurer to Scotland in November 1918 to settle the surrender of the fleet.",
+  carried: "Eight 15 cm guns, two 8.8 cm guns, four 50 cm torpedo tubes, 200 mines.",
+  log: [
+    { d: "1917-10", k: "b", t: "Operation Albion. Flagship of a transport group in the landing on Ösel.", one: true },
+    { d: "1917-11-17", k: "b", t: "Second Battle of Heligoland Bight. Flagship of Rear Admiral Reuter, she takes a 15-inch shell from HMS Repulse, which starts a large fire.", one: true },
+    { d: "1918-04-23", to: "1918-04-25", k: "s", t: "The last sortie of the High Seas Fleet, as far as Norway.", one: true },
+    { d: "1920-07-14", k: "s", t: "Leaves Germany for France, where she becomes Metz.", one: true }
+  ],
+  losses: [
+    { d: "1917-11-17", t: "Second Battle of Heligoland Bight", killed: "8", wounded: "15", note: "23 casualties in all.", one: true }
+  ],
+  captains: [
+    { name: "Carl Wilhelm Weniger", from: "1916-08-12", to: "1917-05-21" },
+    { name: "Karl Feldmann", from: "1917-05-22", to: "1918-07-09" },
+    { name: "Walther Franz", from: "1918-09-03", to: "1919-03-05" }
+  ],
+  doubt: ["Broken up in 1936 by German Naval History; Wikipedia has her sold in 1934.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-konigsberg-1915.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Königsberg-class_cruiser_en_route_to_Scapa_Flow.jpg", alt: "Photograph of the ship Königsberg (1915)", caption: "A cruiser of the Königsberg class on the way to Scapa Flow, November 1918." },
+  sources: [
+    { title: "SMS Königsberg (1915)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_K%C3%B6nigsberg_(1915)" },
+    { title: "Königsberg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/konigsberg2/index.html" },
+    { title: "Königsberg (Schiff, 1916)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Schiff,_1916)" }
+  ]
+},
+{
+  id: "de-karlsruhe-1916",
+  name: "Karlsruhe (1916)",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-konigsberg-1915",
+  war: ["ww1"],
+  builder: "Imperial Dockyard, Kiel",
+  laid: "1915-05",
+  launched: "1916-01-31",
+  commissioned: "1916-11-15",
+  fate: "scuttled",
+  fateText: "Scuttled at Scapa Flow, 21 June 1919; the wreck is still there",
+  text: "One of the four German cruisers that divers can still visit at Scapa Flow.",
+  carried: "Eight 15 cm guns, two 8.8 cm guns, four 50 cm torpedo tubes, 200 mines.",
+  log: [
+    { d: "1917-04-06", k: "s", t: "Sent out to bring in the damaged submarine U-22.", one: true },
+    { d: "1917-10", k: "b", t: "Operation Albion, the landing on the islands of the Gulf of Riga.", one: true },
+    { d: "1918-04-23", to: "1918-04-25", k: "s", t: "The last sortie of the High Seas Fleet, as far as Norway.", one: true },
+    { d: "1918-11", k: "s", t: "Interned at Scapa Flow with the fleet.", one: true },
+    { d: "1919-06-21", k: "f", t: "Scuttled by her crew. She sinks at 15:50, one of the last to go." }
+  ],
+  captains: [
+    { name: "Johannes Tietgens", from: "1916-11", to: "1918-11" },
+    { name: "Egon von Ruville", from: "1918-11", to: "1919-06-21" }
+  ],
+  doubt: ["The yard is Wilhelmshaven by Wikipedia and Kiel by German Naval History. Commissioned in November or December 1916.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-karlsruhe-1916.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Karlsruhe_in_Scapa_Flow_1919.jpg", alt: "Photograph of the ship Karlsruhe (1916)", caption: "Karlsruhe at Scapa Flow, 1919." },
+  sources: [
+    { title: "SMS Karlsruhe (1916)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Karlsruhe_(1916)" },
+    { title: "Karlsruhe", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/karlsruhe2/index.html" },
+    { title: "Karlsruhe (Schiff, 1916)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Karlsruhe_(Schiff,_1916)" }
+  ]
+},
+{
+  id: "de-emden-1916",
+  name: "Emden (1916)",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-konigsberg-1915",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1914-12",
+  launched: "1916-02-01",
+  commissioned: "1916-12-16",
+  fate: "scrapped",
+  fateText: "Beached at Scapa Flow on 21 June 1919, given to France and broken up in 1926",
+  text: "Reuter's flagship at Scapa Flow. From her deck he gave the order to scuttle the fleet.",
+  carried: "Eight 15 cm guns, two 8.8 cm guns, four 50 cm torpedo tubes, 200 mines.",
+  log: [
+    { d: "1917-10-12", k: "b", t: "Operation Albion. She shells the Russian battery at Pamerort and covers the landing there.", one: true },
+    { d: "1917-10-14", k: "b", t: "Fights Russian destroyers in the Kassar Wiek and disables Grom.", one: true },
+    { d: "1918-11", k: "s", t: "Interned at Scapa Flow with the fleet." },
+    { d: "1919-06-21", k: "f", t: "Scuttled, but British sailors get her ashore before she sinks." },
+    { d: "1920-03-11", k: "s", t: "Given to France and used for explosive trials." }
+  ],
+  captains: [
+    { name: "Max Hagedorn", from: "1916-12", to: "1917-08" },
+    { name: "Ernst von Gagern", from: "1917-08", to: "1918-08" },
+    { name: "Maximilian Becker", from: "1918-08", to: "1918-11" },
+    { name: "Gustav Ehlers", from: "1919-02", to: "1919-06-21" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-emden-1916.jpg", credit: "Imperial War Museums", url: "https://commons.wikimedia.org/wiki/File:SMS_Emden_Scapa_Flow_1919_IWM_SP_001864.jpg", alt: "Photograph of the ship Emden (1916)", caption: "Emden at Scapa Flow, 1919." },
+  sources: [
+    { title: "SMS Emden (1916)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Emden_(1916)" },
+    { title: "Emden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/emden2/index.html" },
+    { title: "Emden (Schiff, 1917)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Emden_(Schiff,_1917)" }
+  ]
+},
+{
+  id: "de-nurnberg-1916",
+  name: "Nürnberg (1916)",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-konigsberg-1915",
+  war: ["ww1"],
+  builder: "Howaldtswerke, Kiel",
+  laid: "1915",
+  launched: "1916-04-14",
+  commissioned: "1917-02-15",
+  fate: "sunk",
+  fateText: "Beached at Scapa Flow in 1919 and sunk as a British target off the Isle of Wight, 7 July 1922",
+  text: "The British beached her at Scapa Flow, then used her for gunnery practice.",
+  carried: "Eight 15 cm guns, two 8.8 cm guns, four 50 cm torpedo tubes, 200 mines.",
+  log: [
+    { d: "1917-10", k: "b", t: "Operation Albion, the landing on the islands of the Gulf of Riga.", one: true },
+    { d: "1917-11-17", k: "b", t: "Second Battle of Heligoland Bight. Splinters from near misses sweep her deck.", one: true },
+    { d: "1918-11", k: "s", t: "Interned at Scapa Flow with the fleet.", one: true },
+    { d: "1919-06-21", k: "d", t: "Scuttled, but beached by the British and refloated." }
+  ],
+  losses: [
+    { d: "1917-11-17", t: "Second Battle of Heligoland Bight", killed: "1 or 2", wounded: "4 to 9", note: "Two histories differ.", one: true }
+  ],
+  captains: [
+    { name: "Walter Hildebrand", from: "1917-02", to: "1918-01" },
+    { name: "Hans Quaet-Faslem", from: "1918-01", to: "1918-07" },
+    { name: "Wolfgang Wegener", from: "1918-07", to: "1918-12" }
+  ],
+  doubt: ["German Naval History prints the date of the target shoot as 7 February 1922, Wikipedia as 7 July.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  sources: [
+    { title: "SMS Nürnberg (1916)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_N%C3%BCrnberg_(1916)" },
+    { title: "Nürnberg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/nurnberg2/index.html" },
+    { title: "Nürnberg (Schiff, 1917)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/N%C3%BCrnberg_(Schiff,_1917)" }
+  ]
+},
+{
+  id: "de-coln-1916",
+  name: "Cöln (1916)",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-coln-1916",
+  war: ["ww1"],
+  builder: "Blohm & Voss, Hamburg",
+  laid: "1915",
+  launched: "1916-10-05",
+  commissioned: "1918-01-17",
+  fate: "scuttled",
+  fateText: "Scuttled at Scapa Flow, 21 June 1919; the wreck is still there",
+  text: "Her first captain was Erich Raeder, later Hitler's grand admiral.",
+  carried: "Eight 15 cm guns, three 8.8 cm guns, four 60 cm torpedo tubes, 200 mines.",
+  log: [
+    { d: "1918-08", k: "s", t: "Covers minelaying off Texel." },
+    { d: "1918-09-19", to: "1918-10-11", k: "r", t: "In dock for work on her propellers." },
+    { d: "1918-11-09", k: "s", t: "Sent out with Graudenz against British ships that were not there." },
+    { d: "1918-11-19", k: "s", t: "Sails for internment at Scapa Flow." },
+    { d: "1919-06-21", k: "f", t: "Scuttled by her crew." }
+  ],
+  captains: [
+    { name: "Erich Raeder", from: "1918-01", to: "1918-10" },
+    { name: "Ludwig Kaulhausen", from: "1918-10", to: "1918-11" },
+    { name: "Johann Heinemann", from: "1918-11", to: "1919-06-21" }
+  ],
+  doubt: ["Commissioned on 17 January 1918 by Wikipedia, 10 January by German Naval History.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-coln-1916.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Cöln_(1916).jpg", alt: "Photograph of the ship Cöln (1916)", caption: "Cöln at Scapa Flow." },
+  sources: [
+    { title: "SMS Cöln (1916)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_C%C3%B6ln_(1916)" },
+    { title: "Cöln", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/coln2/index.html" },
+    { title: "Cöln (Schiff, 1918)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/C%C3%B6ln_(Schiff,_1918)" }
+  ]
+},
+{
+  id: "de-dresden-1917",
+  name: "Dresden (1917)",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-coln-1916",
+  war: ["ww1"],
+  builder: "Howaldtswerke, Kiel",
+  laid: "1916",
+  launched: "1917-04-25",
+  commissioned: "1918-03-28",
+  fate: "scuttled",
+  fateText: "Scuttled at Scapa Flow, 21 June 1919; the wreck is still there",
+  text: "The last cruiser the Imperial Navy put into service.",
+  carried: "Eight 15 cm guns, three 8.8 cm guns, four 60 cm torpedo tubes, 200 mines.",
+  log: [
+    { d: "1918-08", k: "d", t: "Torpedoed while covering minelayers in the North Sea. She gets home." },
+    { d: "1918-12-13", k: "s", t: "Reaches Scapa Flow after the rest of the fleet, too leaky to sail with it.", one: true },
+    { d: "1919-06-21", k: "f", t: "Scuttled by her crew." }
+  ],
+  losses: [
+    { d: "1918-08", t: "Torpedoed in the North Sea", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Prinz Adalbert von Preußen", from: "1918-03", to: "1918-11" },
+    { name: "Johann Bernhard Mann", from: "1918-11", to: "1918-12" },
+    { name: "Ludwig Fabricius", from: "1918-12", to: "1919-06-21" }
+  ],
+  doubt: ["The yard is Blohm & Voss by Wikipedia and Howaldtswerke by German Naval History.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-dresden-1917.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Dresden_(Light_Cruiser)_scuttled_17_June_1919.jpg", alt: "Photograph of the ship Dresden (1917)", caption: "Dresden at Scapa Flow, 1919." },
+  sources: [
+    { title: "SMS Dresden (1917)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Dresden_(1917)" },
+    { title: "Dresden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/dresden2/index.html" },
+    { title: "Dresden (Schiff, 1918)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Dresden_(Schiff,_1918)" }
+  ]
+},
+{
+  id: "de-brummer",
+  name: "Brummer",
+  navy: "de",
+  type: "minelayer",
+  cls: "de-brummer",
+  war: ["ww1"],
+  builder: "AG Vulcan, Stettin",
+  laid: "1915-04-24",
+  launched: "1915-12-11",
+  commissioned: "1916-04-02",
+  fate: "scuttled",
+  fateText: "Scuttled at Scapa Flow, 21 June 1919; the wreck is still there",
+  text: "With her sister Bremse she wiped out a convoy on the Norway run.",
+  carried: "Four 15 cm guns, two 8.8 cm guns, two 50 cm torpedo tubes, 400 mines.",
+  log: [
+    { d: "1917-10-17", k: "b", t: "Action off Lerwick. She and Bremse surprise a westbound convoy at dawn, sink the destroyers HMS Mary Rose and HMS Strongbow and then nine merchant ships, and get home unhurt." },
+    { d: "1918-06", k: "s", t: "Lays a minefield in the German Bight." },
+    { d: "1918-11", k: "s", t: "Interned at Scapa Flow with the fleet." },
+    { d: "1919-06-21", k: "f", t: "Scuttled by her crew. She sinks at 13:05." }
+  ],
+  losses: [
+    { d: "1917-10-17", t: "Action off Lerwick", killed: "0", wounded: "0", one: true }
+  ],
+  captains: [
+    { name: "Wilhelm Schulz", from: "1916-04", to: "1917-03" },
+    { name: "Max Leonhardi", from: "1917-03", to: "1917-11" },
+    { name: "Hans Quaet-Faslem", from: "1917-11", to: "1917-12" },
+    { name: "Edmund Schulz", from: "1917-12", to: "1918-08" },
+    { name: "Theodor von Gorrisen", from: "1918-08", to: "1918-11" },
+    { name: "Walter Prahl", from: "1918-11", to: "1919-06-21" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-brummer.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Brummer.jpg", alt: "Photograph of the ship Brummer", caption: "Brummer." },
+  sources: [
+    { title: "SMS Brummer", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Brummer" },
+    { title: "Brummer", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/brummer/index.html" },
+    { title: "Brummer (Schiff, 1916)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Brummer_(Schiff,_1916)" }
+  ]
+},
+{
+  id: "de-bremse",
+  name: "Bremse",
+  navy: "de",
+  type: "minelayer",
+  cls: "de-brummer",
+  war: ["ww1"],
+  builder: "AG Vulcan, Stettin",
+  laid: "1915-04-27",
+  launched: "1916-03-11",
+  commissioned: "1916-07-01",
+  fate: "scuttled",
+  fateText: "Scuttled at Scapa Flow, 21 June 1919; raised in 1929 and broken up",
+  text: "Brummer's partner. The navy thought of sending the pair into the Atlantic, but could not refuel them there.",
+  carried: "Four 15 cm guns, two 8.8 cm guns, two 50 cm torpedo tubes, 400 mines.",
+  log: [
+    { d: "1917-10-17", k: "b", t: "Action off Lerwick. With Brummer, sinks two British destroyers and nine merchant ships of a convoy from Norway." },
+    { d: "1918-04-02", k: "s", t: "Lays 304 mines in the North Sea, and 150 more on 11 April.", one: true },
+    { d: "1918-05-11", k: "s", t: "Lays 400 mines in the North Sea.", one: true },
+    { d: "1918-11", k: "s", t: "Interned at Scapa Flow with the fleet." },
+    { d: "1919-06-21", k: "f", t: "Scuttled by her crew. She sinks at 14:30." },
+    { d: "1929", k: "f", t: "Raised and broken up." }
+  ],
+  losses: [
+    { d: "1917-10-17", t: "Action off Lerwick", killed: "0", wounded: "0", one: true }
+  ],
+  captains: [
+    { name: "Otto von Bülow", from: "1916-07", to: "1917-08" },
+    { name: "Siegfried Westerkamp", from: "1917-08", to: "1918-08" },
+    { name: "Wilhelm Prentzel", from: "1918-09-04", to: "1918-12-18" },
+    { name: "Fritz Schacke", from: "1918-12-18", to: "1919-06-21" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-bremse.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Brummer-class_cruiser.jpg", alt: "Photograph of the ship Bremse", caption: "A minelaying cruiser of the Brummer class." },
+  sources: [
+    { title: "SMS Bremse", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Bremse" },
+    { title: "Bremse", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/bremse/index.html" },
+    { title: "Bremse (Schiff, 1916)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Bremse_(Schiff,_1916)" }
+  ]
+},
+{
+  id: "de-nautilus-1906",
+  name: "Nautilus",
+  navy: "de",
+  type: "minelayer",
+  cls: "de-nautilus",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1905-12-19",
+  launched: "1906-08-28",
+  commissioned: "1907-03-19",
+  fate: "scrapped",
+  fateText: "Struck from the list in 1919, a hulk until she was broken up in 1928",
+  text: "The first ship the German navy built as a minelayer.",
+  carried: "Eight 8.8 cm guns, up to 205 mines.",
+  log: [
+    { d: "1914-08-25", to: "1914-08-26", k: "s", t: "Lays a minefield off the English coast.", one: true },
+    { d: "1914-10-16", to: "1914-10-18", k: "s", t: "Sails with Kolberg to mine the Firth of Forth and turns back when British warships are found on the Dogger Bank.", one: true },
+    { d: "1917-10", k: "b", t: "Operation Albion, with the ships that covered the landing on the islands of the Gulf of Riga.", one: true },
+    { d: "1918-12-10", k: "s", t: "Paid off after a last year in the northern Baltic.", one: true }
+  ],
+  captains: [
+    { name: "Wilhelm Schultz", from: "1914-06-05", to: "1916-04" },
+    { name: "Ludwig Kaulhausen", from: "1916-04", to: "1917-03" },
+    { name: "Franz Pfeiffer", from: "1917-03", to: "1918-12-10" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-nautilus-1906.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Nautilus_under_the_Levensau_Bridge.jpg", alt: "Photograph of the ship Nautilus", caption: "Nautilus under the Levensau bridge." },
+  sources: [
+    { title: "SMS Nautilus (1906)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Nautilus_(1906)" },
+    { title: "Nautilus", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/minelayers/nautilus/index.html" },
+    { title: "Nautilus (Schiff, 1907)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Nautilus_(Schiff,_1907)" }
+  ]
+},
+{
+  id: "de-albatross",
+  name: "Albatross",
+  navy: "de",
+  type: "minelayer",
+  cls: "de-nautilus",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1907-05-24",
+  launched: "1907-10-23",
+  commissioned: "1908-05-19",
+  fate: "scrapped",
+  fateText: "Driven ashore on Gotland on 2 July 1915 and interned in Sweden; returned in 1919 and broken up in 1921",
+  text: "Run ashore burning on neutral Gotland rather than fall to four Russian cruisers.",
+  carried: "Eight 8.8 cm guns, 288 mines.",
+  log: [
+    { d: "1914-08-25", to: "1914-08-26", k: "s", t: "Lays a minefield off the Tyne, escorted by Stuttgart.", one: true },
+    { d: "1915-07-02", k: "d", t: "Battle off Gotland. Coming home from laying mines off Åland, she is caught by the Russian cruisers and beached at Östergarn with fires aboard.", one: true },
+    { d: "1915-07-23", k: "s", t: "Refloated by a Swedish salvage company and interned at Oskarshamn.", one: true },
+    { d: "1919-01-23", k: "f", t: "Back in Kiel with her crew, she is paid off.", one: true }
+  ],
+  losses: [
+    { d: "1915-07-02", t: "Battle off Gotland", killed: "27", wounded: "not found", note: "One officer and 26 men.", one: true }
+  ],
+  captains: [
+    { name: "Georg West", from: "1913-09", to: "1915-07-02" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-albatross.jpg", credit: "Bundesarchiv, Bild 183-S61670", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S61670,_Gestrandeter_Minenkreuzer_SMS_Albatros.jpg", alt: "Photograph of the ship Albatross", caption: "Albatross stranded on the coast of Gotland, July 1915.", license: "CC BY-SA 3.0 DE" },
+  sources: [
+    { title: "SMS Albatross (1907)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Albatross_(1907)" },
+    { title: "Albatross", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/minelayers/albatross/index.html" }
+  ]
+},
+{
+  id: "de-konigin-luise",
+  name: "Königin Luise",
+  navy: "de",
+  type: "minelayer",
+  war: ["ww1"],
+  builder: "AG Vulcan, Stettin",
+  laid: "1913",
+  launched: "1913-05-08",
+  commissioned: "1914-08-03",
+  fate: "sunk",
+  fateText: "Scuttled under fire off the English coast, 5 August 1914",
+  text: "A seaside ferry that became the first German warship lost in the First World War, and sank the first British one a day later.",
+  carried: "Two small guns and 200 mines.",
+  log: [
+    { d: "1914-08-03", k: "s", t: "The Heligoland ferry is taken over as a minelayer and painted like an English railway steamer.", one: true },
+    { d: "1914-08-05", k: "f", t: "HMS Lance fires the first British shot of the war at her, joined by HMS Landrail and the cruiser HMS Amphion. Hit and burning, she is scuttled by her crew.", one: true },
+    { d: "1914-08-06", k: "b", t: "Amphion runs onto her mines and sinks with 132 of her own men and most of the German prisoners aboard.", one: true }
+  ],
+  losses: [
+    { d: "1914-08-05", t: "Scuttled under British fire", killed: "54", wounded: "not found", note: "46 of about 100 men were rescued.", one: true },
+    { d: "1914-08-06", t: "German prisoners lost in HMS Amphion", killed: "19", wounded: "not found", note: "One more was killed aboard HMS Lark by a shell from Amphion.", one: true }
+  ],
+  captains: [
+    { name: "Biermann", from: "1914-08", to: "1914-08-05" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-konigin-luise.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Königin_Luise_ww1.jpg", alt: "Photograph of the ship Königin Luise", caption: "Königin Luise as a seaside steamer." },
+  sources: [
+    { title: "SMS Königin Luise (1913)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_K%C3%B6nigin_Luise_(1913)" },
+    { title: "Königin Luise", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/minelayers/koniginlouise/index.html" }
+  ]
+},
+{
+  id: "de-geier",
+  name: "Geier",
+  navy: "de",
+  type: "light-cruiser",
+  cls: "de-bussard",
+  war: ["ww1"],
+  builder: "Imperial Dockyard, Wilhelmshaven",
+  laid: "1893",
+  launched: "1894-10-18",
+  commissioned: "1895-10-24",
+  fate: "seized",
+  fateText: "Interned at Honolulu in 1914 and seized by the United States on 6 April 1917; sunk in a collision as USS Schurz, 21 June 1918",
+  text: "A worn-out colonial cruiser that hid in the islands of the Pacific, then changed sides.",
+  carried: "Eight 10.5 cm guns, two 45 cm torpedo tubes.",
+  log: [
+    { d: "1914-08", to: "1914-10", k: "s", t: "Caught in the East Indies by the war, she tries to join Admiral Spee and slips from island to island with failing boilers.", one: true },
+    { d: "1914-10-15", k: "s", t: "Reaches Honolulu.", one: true },
+    { d: "1914-11-07", k: "s", t: "Interned by the United States.", one: true },
+    { d: "1917-04-06", k: "f", t: "Seized when the United States enters the war. She becomes the gunboat USS Schurz.", one: true },
+    { d: "1918-06-21", k: "f", t: "As USS Schurz, rammed and sunk by the steamer Florida off Cape Lookout.", one: true }
+  ],
+  losses: [
+    { d: "1918-06-21", t: "Sunk in a collision, as USS Schurz", killed: "1", wounded: "12", note: "American sailors.", one: true }
+  ],
+  captains: [
+    { name: "Carl Grasshoff", from: "1913-05", to: "1917-03" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  photo: { src: "ships/de-geier.jpg", credit: "Bundesarchiv, Bild 134-C0105", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_134-C0105,_SMS_%22Geier%22,_Kleiner_Kreuzer.jpg", alt: "Photograph of the ship Geier", caption: "Geier, about 1894.", license: "CC BY-SA 3.0 DE" },
+  sources: [
+    { title: "SMS Geier", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Geier" },
+    { title: "Geier", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/geier/index.html" },
+    { title: "Geier (Schiff, 1895)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Geier_(Schiff,_1895)" }
+  ]
+},
+{
+  id: "de-kaiser-wilhelm-der-grosse",
+  name: "Kaiser Wilhelm der Grosse (liner)",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "AG Vulcan, Stettin",
+  laid: "1896",
+  launched: "1897-05-04",
+  commissioned: "1914-08-02",
+  fate: "scuttled",
+  fateText: "Fought HMS Highflyer off Río de Oro and was scuttled, 26 August 1914",
+  text: "Once the fastest liner on the Atlantic, and the first German raider lost, after three weeks.",
+  carried: "Six 10.5 cm guns, two 3.7 cm guns.",
+  log: [
+    { d: "1914-08", k: "b", t: "Sinks three British ships and lets two liners go because they carry women and children.", one: true },
+    { d: "1914-08-26", k: "f", t: "Caught coaling off Río de Oro in the Spanish Sahara by HMS Highflyer. She fights until her ammunition is gone and her crew blow her up." }
+  ],
+  losses: [
+    { d: "1914-08-26", t: "Battle with HMS Highflyer", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Max Reymann", from: "1914-08-02", to: "1914-08-26" }
+  ],
+  doubt: ["The British maintained that their gunfire sank her; the Germans that they scuttled her.", "The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-kaiser-wilhelm-der-grosse.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Kaiser_wilhelm_der_grosse_01.jpg", alt: "Photograph of the ship Kaiser Wilhelm der Grosse (liner)", caption: "Kaiser Wilhelm der Grosse as a liner." },
+  sources: [
+    { title: "SS Kaiser Wilhelm der Grosse", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SS_Kaiser_Wilhelm_der_Grosse" },
+    { title: "Kaiser Wilhelm der Grosse", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/kaiserwilhelmdergrosse/index.html" }
+  ]
+},
+{
+  id: "de-cap-trafalgar",
+  name: "Cap Trafalgar",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "AG Vulcan, Hamburg",
+  launched: "1913-07-31",
+  commissioned: "1914-08-31",
+  fate: "sunk",
+  fateText: "Sunk by HMS Carmania off Trindade, 14 September 1914",
+  text: "Sunk by another liner in the first battle between two of them. She had been altered to look like a British Cunarder.",
+  carried: "Two 10.5 cm guns, six 3.7 cm guns.",
+  log: [
+    { d: "1914-08-31", k: "s", t: "Armed at sea off Trindade with the guns of the gunboat Eber." },
+    { d: "1914-09-14", k: "f", t: "Surprised while coaling, she fights the British auxiliary cruiser Carmania for almost two hours and capsizes. Carmania is hit 79 times and burning, with nine dead." }
+  ],
+  losses: [
+    { d: "1914-09-14", t: "Battle with HMS Carmania", killed: "51, or 16 to 17", wounded: "not found", note: "Reports differ. Her captain was among the dead.", one: true }
+  ],
+  captains: [
+    { name: "Julius Wirth", from: "1914-08-31", to: "1914-09-14", killed: true }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-cap-trafalgar.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Cap_Trafalgar_mit_SMS_Eber.jpg", alt: "Photograph of the ship Cap Trafalgar", caption: "Cap Trafalgar with the gunboat Eber, 1914." },
+  sources: [
+    { title: "SMS Cap Trafalgar", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Cap_Trafalgar" },
+    { title: "Cap Trafalgar", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/captrafalgar/index.html" }
+  ]
+},
+{
+  id: "de-kronprinz-wilhelm",
+  name: "Kronprinz Wilhelm",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "AG Vulcan, Stettin",
+  launched: "1901-03-30",
+  commissioned: "1914-08-06",
+  fate: "seized",
+  fateText: "Interned at Newport News in April 1915; seized in 1917 as USS Von Steuben and broken up after 1923",
+  text: "She raided for eight months without entering a port, until her crew fell sick for want of fresh food.",
+  carried: "Two 12 cm guns, two 8.8 cm guns.",
+  log: [
+    { d: "1914-08-06", k: "s", t: "Meets the cruiser Karlsruhe at sea and takes over two guns and a naval captain.", one: true },
+    { d: "1914-09-04", to: "1915-03-28", k: "b", t: "Captures 15 ships off the coast of South America, ten of them British.", one: true },
+    { d: "1915-04-11", k: "f", t: "Runs into Newport News with many of her men sick, after more than 37,000 miles. The United States interns her.", one: true },
+    { d: "1917-04", k: "f", t: "Seized. As USS Von Steuben she carries American troops to France.", one: true }
+  ],
+  losses: [
+    { d: "1914-08", to: "1915-04", t: "Raiding cruise", killed: "not found", wounded: "not found", note: "Many of the crew were sick by the end." }
+  ],
+  captains: [
+    { name: "Paul Thierfelder", from: "1914-08-06", to: "1917-04" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-kronprinz-wilhelm.jpg", credit: "National Museum of the US Navy", url: "https://commons.wikimedia.org/wiki/File:Kronprinz-Wilhelm-Cropped-Retouched-Lot-11264-2_(41446760175).jpg", alt: "Photograph of the ship Kronprinz Wilhelm", caption: "Kronprinz Wilhelm." },
+  sources: [
+    { title: "SS Kronprinz Wilhelm", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SS_Kronprinz_Wilhelm" },
+    { title: "Kronprinz Wilhelm", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/kronprinzwilhlem/index.html" }
+  ]
+},
+{
+  id: "de-prinz-eitel-friedrich",
+  name: "Prinz Eitel Friedrich",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "AG Vulcan, Stettin",
+  laid: "1904",
+  launched: "1904-06-18",
+  commissioned: "1914-08-05",
+  fate: "seized",
+  fateText: "Interned at Newport News in April 1915; seized in 1917 as USS DeKalb and broken up in 1934",
+  text: "Armed at Tsingtao with guns from old gunboats, she came home by way of Cape Horn. She sank the first American ship lost in the war.",
+  carried: "Four 10.5 cm guns, six 8.8 cm guns.",
+  log: [
+    { d: "1914-08-13", k: "s", t: "Detached by Admiral Spee to raid on her own.", one: true },
+    { d: "1914-08", to: "1915-03", k: "b", t: "Sinks 11 ships of 33,423 tons in the Pacific and the South Atlantic, most of them sailing ships.", one: true },
+    { d: "1915-01-28", k: "b", t: "Sinks the American sailing ship William P. Frye, laden with wheat.", one: true },
+    { d: "1915-04-09", k: "f", t: "Interned by the United States.", one: true },
+    { d: "1917-04", k: "f", t: "Seized. As USS DeKalb she carries American troops to France.", one: true }
+  ],
+  captains: [
+    { name: "Max Thierichens", from: "1914-08-05", to: "1917-04" }
+  ],
+  doubt: ["Broken up in 1934 by Wikipedia, 1935 by German Naval History.", "The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-prinz-eitel-friedrich.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SS_Prinz_Eitel_Friedrich_liner_port_aft.jpg", alt: "Photograph of the ship Prinz Eitel Friedrich", caption: "Prinz Eitel Friedrich." },
+  sources: [
+    { title: "SS Prinz Eitel Friedrich (1904)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SS_Prinz_Eitel_Friedrich_(1904)" },
+    { title: "Prinz Eitel Friedrich", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/prinzeitelfriedrich/index.html" }
+  ]
+},
+{
+  id: "de-cormoran",
+  name: "Cormoran",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "Schichau, Elbing",
+  laid: "1909",
+  launched: "1909",
+  commissioned: "1914-08-10",
+  fate: "scuttled",
+  fateText: "Scuttled in Apra Harbor, Guam, 7 April 1917",
+  text: "A Russian steamer captured by the cruiser Emden. Her end brought the first shots between the United States and Germany.",
+  carried: "Eight 10.5 cm guns.",
+  log: [
+    { d: "1914-08-04", k: "s", t: "Taken by Emden as the Russian Ryazan and armed at Tsingtao.", one: true },
+    { d: "1914-12-14", k: "s", t: "Out of coal, she enters Apra in Guam and is interned for more than two years.", one: true },
+    { d: "1917-04-07", k: "f", t: "The United States has entered the war and demands her surrender. Her captain blows her up, and seven of her men are lost." }
+  ],
+  losses: [
+    { d: "1917-04-07", t: "Scuttled at Guam", killed: "7", wounded: "not found", one: true }
+  ],
+  captains: [
+    { name: "Adalbert Zuckschwerdt", from: "1914-08-10", to: "1917-04-07" }
+  ],
+  doubt: ["Commissioned as a raider on 7 or 10 August 1914.", "The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-cormoran.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Cormoran_(1909).jpg", alt: "Photograph of the ship Cormoran", caption: "The raider Cormoran." },
+  sources: [
+    { title: "SMS Cormoran (1914)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Cormoran_(1914)" },
+    { title: "Cormoran", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/cormoran/index.html" }
+  ]
+},
+{
+  id: "de-berlin-1908",
+  name: "Berlin (liner)",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "AG Weser, Bremen",
+  laid: "1908",
+  launched: "1908",
+  commissioned: "1914-09-18",
+  fate: "scrapped",
+  fateText: "Interned in Norway in November 1914; later the White Star liner Arabic, broken up in 1931",
+  text: "One minefield laid by this liner sank HMS Audacious, the first British battleship lost in the war.",
+  carried: "Guns and 200 mines.",
+  log: [
+    { d: "1914-10-23", k: "b", t: "Lays her mines north of Ireland, off Tory Island.", one: true },
+    { d: "1914-10-27", k: "b", t: "HMS Audacious, a new dreadnought, strikes one of them and sinks. The British keep the loss secret.", one: true },
+    { d: "1914-11-18", k: "f", t: "Damaged by storms, she puts in at Trondheim and is interned.", one: true }
+  ],
+  captains: [
+    { name: "Hans Pfundheller", from: "1914-09-18", to: "1914-11-18" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-berlin-1908.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Hilfskreuzer_BERLIN.jpg", alt: "Photograph of the ship Berlin (liner)", caption: "The liner Berlin." },
+  sources: [
+    { title: "SS Arabic (1920)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SS_Arabic_(1920)" },
+    { title: "Berlin", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/berlin/index.html" }
+  ]
+},
+{
+  id: "de-meteor",
+  name: "Meteor",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "Ramage & Ferguson, Leith",
+  launched: "1903",
+  commissioned: "1915-05-06",
+  fate: "scuttled",
+  fateText: "Scuttled in the North Sea to avoid capture, 9 August 1915",
+  text: "A small British freighter, taken at Hamburg and sent back to mine British and Russian waters.",
+  carried: "Two 8.8 cm guns, two 50 cm torpedo tubes, 374 mines.",
+  log: [
+    { d: "1915-05-29", k: "s", t: "Sails to mine the White Sea, and is home in June.", one: true },
+    { d: "1915-08-08", k: "b", t: "On her way back from mining the Moray Firth, she sinks the boarding steamer HMS Ramsey at close range and picks up the survivors.", one: true },
+    { d: "1915-08-09", k: "f", t: "Warned by an airship that British cruisers are closing in, her captain sinks her. The crew get home in a neutral ship." }
+  ],
+  losses: [
+    { d: "1915-08-09", t: "Scuttled in the North Sea", killed: "not found", wounded: "not found", note: "The crew were taken off by a neutral ship." }
+  ],
+  captains: [
+    { name: "Wolfram von Knorr", from: "1915-05-06", to: "1915-08-09" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-meteor.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Hilfskreuzer_METEOR.jpg", alt: "Photograph of the ship Meteor", caption: "Meteor." },
+  sources: [
+    { title: "SMS Meteor (1914)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Meteor_(1914)" },
+    { title: "Meteor", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/meteor/index.html" }
+  ]
+},
+{
+  id: "de-mowe",
+  name: "Möwe",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1", "ww2"],
+  builder: "Joh. C. Tecklenborg, Geestemünde",
+  laid: "1914",
+  launched: "1914-05-09",
+  commissioned: "1915-11-01",
+  fate: "sunk",
+  fateText: "Sunk as the freighter Oldenburg by British and Commonwealth aircraft off Vadheim, Norway, 7 April 1945",
+  text: "The most successful raider of either war by ships sunk. A former banana boat, she broke the blockade twice and came home both times.",
+  carried: "Four 15 cm guns, one 10.5 cm gun, two torpedo tubes, 500 mines.",
+  log: [
+    { d: "1915-12-29", k: "s", t: "Leaves on her first voyage and lays mines off Scotland.", one: true },
+    { d: "1916-01-06", k: "b", t: "The battleship HMS King Edward VII sinks on one of her mines.", one: true },
+    { d: "1916-01-16", k: "b", t: "Fights the armed steamer Clan Mactavish, which loses 18 men.", one: true },
+    { d: "1916-03-04", k: "s", t: "Home again.", one: true },
+    { d: "1916-11-23", k: "s", t: "Sails again. In four months she takes 25 more ships of 123,265 tons.", one: true },
+    { d: "1917-03-10", k: "b", t: "The New Zealand steamer Otaki, with one gun, sets her on fire before sinking.", one: true },
+    { d: "1945-04-07", k: "f", t: "As the freighter Oldenburg, set on fire and sunk at her moorings by Beaufighters." }
+  ],
+  losses: [
+    { d: "1916-01-16", t: "Fight with the steamer Clan Mactavish", killed: "0", wounded: "0", note: "18 men of Clan Mactavish were killed.", one: true },
+    { d: "1917-03-10", t: "Fight with the steamer Otaki", killed: "5", wounded: "10", one: true }
+  ],
+  captains: [
+    { name: "Nikolaus zu Dohna-Schlodien", from: "1915-11-01", to: "1917-03" }
+  ],
+  doubt: ["The date on which King Edward VII was mined and the return in March 1916 come from the Wikipedia article alone.", "The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-mowe.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:SMS_Möve.jpg", alt: "Photograph of the ship Möwe", caption: "Möwe." },
+  sources: [
+    { title: "SMS Möwe (1914)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_M%C3%B6we_(1914)" },
+    { title: "Möwe", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/mowe/index.html" }
+  ]
+},
+{
+  id: "de-wolf",
+  name: "Wolf",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "Flensburger Schiffbau, Flensburg",
+  launched: "1913-03-08",
+  commissioned: "1916-05-16",
+  fate: "scrapped",
+  fateText: "Home in February 1918 after 451 days at sea; handed to France and broken up in 1931",
+  text: "The longest cruise of any warship in the First World War. She lived on what she captured, and carried her own seaplane.",
+  carried: "Eight 15 cm guns, three 5.2 cm guns, four 50 cm torpedo tubes, 465 mines, one seaplane.",
+  log: [
+    { d: "1916-11-30", k: "s", t: "Leaves Kiel and mines the waters off South Africa, India, Australia and New Zealand.", one: true },
+    { d: "1917", k: "b", t: "Captures and sinks 14 ships; her mines sink 13 more. Her seaplane Wölfchen finds many of her victims.", one: true },
+    { d: "1918-02-24", k: "s", t: "Back at Kiel with hundreds of prisoners aboard.", one: true }
+  ],
+  losses: [
+    { d: "1916-11", to: "1918-02", t: "Raiding cruise of 451 days", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Karl August Nerger", from: "1916-05-16", to: "1918-02" }
+  ],
+  doubt: ["Counts of her success differ: 27 ships captured or mined, or 35 ships and about 110,000 tons.", "The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-wolf.jpg", credit: "Australian War Memorial, P05338.173", url: "https://commons.wikimedia.org/wiki/File:SMS_Wolf_starboard_view_WWI_AWM_P05338.173.jpg", alt: "Photograph of the ship Wolf", caption: "Wolf, starboard view." },
+  sources: [
+    { title: "SMS Wolf (1916)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Wolf_(1916)" },
+    { title: "Wolf", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/wolf2/index.html" }
+  ]
+},
+{
+  id: "de-seeadler",
+  name: "Seeadler",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "Robert Duncan, Port Glasgow",
+  laid: "1887",
+  launched: "1888-08-09",
+  commissioned: "1916-12-02",
+  fate: "wrecked",
+  fateText: "Wrecked on the reef of Mopelia in the Pacific, 2 August 1917",
+  text: "A sailing ship, the last ever to fight as a raider. Count Luckner took 15 ships and killed one man, by accident.",
+  carried: "Two 10.5 cm guns, two machine guns.",
+  log: [
+    { d: "1916-12-21", k: "s", t: "Slips through the blockade disguised as a Norwegian timber ship.", one: true },
+    { d: "1917", k: "b", t: "In 225 days she captures 15 ships of about 30,000 tons in the Atlantic and the Pacific.", one: true },
+    { d: "1917-08-02", k: "f", t: "Driven onto the reef at Mopelia in the Society Islands." },
+    { d: "1917-08-23", k: "s", t: "Luckner and five men set out for Fiji in an open boat and are captured there.", one: true }
+  ],
+  losses: [
+    { d: "1917-08-02", t: "Wrecked at Mopelia", killed: "0", wounded: "not found", one: true }
+  ],
+  captains: [
+    { name: "Felix von Luckner", from: "1916-12-02", to: "1917-08-02" }
+  ],
+  doubt: ["German Naval History prints 1878 for the start of building; the ship was launched in 1888.", "The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-seeadler.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Pass_of_Balmaha_later_SMS_Seeadler.png", alt: "Photograph of the ship Seeadler", caption: "Seeadler as the American ship Pass of Balmaha, before her capture." },
+  sources: [
+    { title: "SMS Seeadler (1915)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Seeadler_(1915)" },
+    { title: "Seeadler", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/seeadler/index.html" }
+  ]
+},
+{
+  id: "de-greif",
+  name: "Greif",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "Neptun Werft, Rostock",
+  laid: "1914",
+  launched: "1914-07-29",
+  commissioned: "1916-01-23",
+  fate: "sunk",
+  fateText: "Sunk in the North Sea by British warships, 29 February 1916",
+  text: "Lost two days out of port, and took her opponent with her.",
+  carried: "Four 15 cm guns, one 10.5 cm gun, two torpedo tubes.",
+  log: [
+    { d: "1916-02-27", k: "s", t: "Sails from Cuxhaven disguised as the Norwegian Rena.", one: true },
+    { d: "1916-02-29", k: "f", t: "Stopped by the auxiliary cruiser HMS Alcantara, she opens fire at close range. Both ships sink. HMS Comus and HMS Munster finish her and pick up 120 survivors." }
+  ],
+  losses: [
+    { d: "1916-02-29", t: "Battle with HMS Alcantara", killed: "about 187", wounded: "not found", note: "120 men survived. 72 British sailors died.", one: true }
+  ],
+  captains: [
+    { name: "Rudolf Tietze", from: "1916-01-23", to: "1916-02-29", killed: true }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  sources: [
+    { title: "SMS Greif (1914)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Greif_(1914)" },
+    { title: "Greif", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/greif/index.html" }
+  ]
+},
+{
+  id: "de-leopard",
+  name: "Leopard",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "William Dobson, Newcastle",
+  launched: "1912-05-03",
+  commissioned: "1917-01-09",
+  fate: "sunk",
+  fateText: "Sunk with all hands by HMS Achilles and HMS Dundee, 16 March 1917",
+  text: "The British steamer Yarrowdale, a prize of the raider Möwe. Not a man of her crew survived.",
+  carried: "Five 15 cm guns, four 8.8 cm guns, two torpedo tubes.",
+  log: [
+    { d: "1917-03-16", k: "f", t: "Stopped north of the Shetlands while posing as the Norwegian Rena, she fights the cruiser HMS Achilles and the boarding steamer HMS Dundee and sinks with everyone aboard, a British boarding party of six among them." }
+  ],
+  losses: [
+    { d: "1917-03-16", t: "Battle with HMS Achilles and HMS Dundee", killed: "319, all hands", wounded: "none", note: "Six men of a British boarding party died with them.", one: true }
+  ],
+  captains: [
+    { name: "Hans von Laffert", from: "1917-01-09", to: "1917-03-16", killed: true }
+  ],
+  doubt: ["Commissioned on 9 January 1917 by Wikipedia, 19 January by German Naval History.", "The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-leopard.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Hilfskreuzer_LEOPARD.jpg", alt: "Photograph of the ship Leopard", caption: "Leopard." },
+  sources: [
+    { title: "SMS Leopard (1917)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Leopard_(1917)" },
+    { title: "Leopard", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/leopard/index.html" }
+  ]
+},
+{
+  id: "de-vineta",
+  name: "Vineta",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww1",
+  war: ["ww1"],
+  builder: "Blohm & Voss, Hamburg",
+  laid: "1913",
+  launched: "1914-03-25",
+  commissioned: "1915-02-08",
+  fate: "scrapped",
+  fateText: "Given up as a raider in 1915; the liner Cap Polonio until 1931, broken up in 1935",
+  text: "A great liner turned cruiser and turned back again, because she was too slow and burned 250 tons of coal a day.",
+  carried: "Four 15 cm guns, four 8.8 cm guns.",
+  log: [
+    { d: "1915-02", k: "s", t: "Her trials fail, and she never goes raiding.", one: true },
+    { d: "1919", k: "s", t: "Taken by the Allies, then bought back by her old owners in 1921.", one: true }
+  ],
+  doubt: ["Commissioned on 6 or 8 February 1915."],
+  photo: { src: "ships/de-vineta.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Cap_Polonio_PK_009508.jpg", alt: "Photograph of the ship Vineta", caption: "The liner Cap Polonio at Hamburg, about 1930. She was Vineta for a few weeks in 1915." },
+  sources: [
+    { title: "SMS Vineta (1915)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Vineta_(1915)" },
+    { title: "Vineta", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/auxcruiser/vineta/index.html" }
+  ]
+},
+{
+  id: "de-atlantis",
+  name: "Atlantis",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Bremer Vulkan, Vegesack",
+  laid: "1937",
+  launched: "1937-12-16",
+  commissioned: "1939-12-19",
+  fate: "sunk",
+  fateText: "Sunk by HMS Devonshire in the South Atlantic, 22 November 1941",
+  text: "She was at sea for 602 days, longer than any other raider, and took 22 ships.",
+  carried: "Six 15 cm guns, one 7.5 cm gun, four 53.3 cm torpedo tubes, mines, seaplanes.",
+  log: [
+    { d: "1940-03-31", k: "s", t: "Sails for the South Atlantic and the Indian Ocean.", one: true },
+    { d: "1940-05-03", k: "b", t: "Captures her first victim, the British freighter Scientist.", one: true },
+    { d: "1940-11-11", k: "b", t: "Captures the steamer Automedon with secret papers on the weakness of Singapore, which are given to Japan.", one: true },
+    { d: "1941-04-17", k: "b", t: "Sinks the Egyptian liner Zamzam, with many Americans aboard. All are saved.", one: true },
+    { d: "1941-11-22", k: "f", t: "Surprised by the cruiser HMS Devonshire while refueling U-126, and scuttled under fire. U-boats and supply ships bring the crew home over 1,000 miles and more." }
+  ],
+  losses: [
+    { d: "1941-11-22", t: "Sunk by HMS Devonshire", killed: "9", wounded: "not found", note: "Seven at once and two later of wounds. About 300 were rescued.", one: true }
+  ],
+  captains: [
+    { name: "Bernhard Rogge", from: "1939-12-19", to: "1941-11-22" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-atlantis.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Hilfskreuzer_Atlantis.jpg", alt: "Photograph of the ship Atlantis", caption: "Atlantis." },
+  sources: [
+    { title: "German auxiliary cruiser Atlantis", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Atlantis" },
+    { title: "Atlantis", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/auxcruiser/atlantis/index.html" }
+  ]
+},
+{
+  id: "de-orion",
+  name: "Orion",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Blohm & Voss, Hamburg",
+  laid: "1930",
+  launched: "1930",
+  commissioned: "1939-12-09",
+  fate: "sunk",
+  fateText: "Bombed by Soviet aircraft off Swinemünde while carrying refugees, 4 May 1945",
+  text: "The first raider to sail in 1940. Her worst loss came five years later, with refugees aboard.",
+  carried: "Six 15 cm guns, one 7.5 cm gun, six 53.3 cm torpedo tubes, 228 mines.",
+  log: [
+    { d: "1940-04-06", k: "s", t: "Leaves Germany.", one: true },
+    { d: "1940-06-13", to: "1940-06-14", k: "b", t: "Lays mines off Auckland. The liner Niagara sinks on them five days later.", one: true },
+    { d: "1940-12", k: "b", t: "With Komet, sinks the liner Rangitane and five ships off Nauru.", one: true },
+    { d: "1941-08-23", k: "s", t: "Reaches Bordeaux after 510 days, with ten ships of 62,915 tons sunk and two more shared.", one: true },
+    { d: "1945-05-04", k: "f", t: "On the way to Copenhagen with refugees and the crew of the battleship Schlesien, she is hit by two bombs and beached, burning." }
+  ],
+  losses: [
+    { d: "1945-05-04", t: "Bombed off Swinemünde", killed: "more than 150", wounded: "not found", note: "Refugees and crew together.", one: true }
+  ],
+  captains: [
+    { name: "Kurt Weyher", from: "1939-12-09", to: "1941-08" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  sources: [
+    { title: "German auxiliary cruiser Orion", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Orion" },
+    { title: "Orion", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/auxcruiser/orion/index.html" }
+  ]
+},
+{
+  id: "de-widder",
+  name: "Widder",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Howaldtswerke, Kiel",
+  laid: "1929",
+  launched: "1929-12-21",
+  commissioned: "1939-12-09",
+  fate: "wrecked",
+  fateText: "Survived the war; wrecked off Bergen as a freighter in October 1955 and scrapped",
+  text: "Her captain fired on ships by night without warning, and was convicted as a war criminal in 1947.",
+  carried: "Six 15 cm guns, one 7.5 cm gun, four 53.3 cm torpedo tubes, seaplanes.",
+  log: [
+    { d: "1940-05", k: "s", t: "Sails for the Atlantic.", one: true },
+    { d: "1940-08-21", k: "b", t: "Sinks the steamer Anglo Saxon west of the Canaries. Two of her crew reach the Bahamas in an open boat after 70 days.", one: true },
+    { d: "1940-10-31", k: "s", t: "Reaches Brest after five and a half months, with ten ships of 58,644 tons.", one: true }
+  ],
+  captains: [
+    { name: "Hellmuth von Ruckteschell", from: "1939-12-09", to: "1940-11" }
+  ],
+  doubt: ["Commissioned as a raider on 30 November or 9 December 1939.", "The names and dates of her commanding officers come from one source, Wikipedia."],
+  sources: [
+    { title: "German auxiliary cruiser Widder", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Widder" },
+    { title: "Widder", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/auxcruiser/widder/index.html" }
+  ]
+},
+{
+  id: "de-thor",
+  name: "Thor",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Deutsche Werft, Hamburg",
+  laid: "1938",
+  launched: "1938-03-16",
+  commissioned: "1940-03-15",
+  fate: "sunk",
+  fateText: "Destroyed by fire at Yokohama when the tanker Uckermark blew up, 30 November 1942",
+  text: "The only raider to fight three British auxiliary cruisers. She beat off two and sank the third.",
+  carried: "Six 15 cm guns, four 53.3 cm torpedo tubes, one seaplane.",
+  log: [
+    { d: "1940-06-06", k: "s", t: "Sails on her first voyage.", one: true },
+    { d: "1940-07-28", k: "b", t: "Drives off HMS Alcantara, hit on both sides.", one: true },
+    { d: "1940-12-05", k: "b", t: "Hits HMS Carnarvon Castle eight times and is not hit herself.", one: true },
+    { d: "1941-04-04", k: "b", t: "Sinks the auxiliary cruiser HMS Voltaire in the Atlantic.", one: true },
+    { d: "1941-04-23", k: "s", t: "Home after 329 days, with 12 ships of 96,547 tons.", one: true },
+    { d: "1941-11-30", k: "s", t: "Sails on her second voyage and takes ten ships of 55,587 tons.", one: true },
+    { d: "1942-11-30", k: "f", t: "The tanker Uckermark explodes alongside in Yokohama harbor. Thor burns out." }
+  ],
+  losses: [
+    { d: "1942-11-30", t: "Explosion of the tanker Uckermark", killed: "not found", wounded: "not found" }
+  ],
+  captains: [
+    { name: "Otto Kähler", from: "1940-03-15", to: "1941" },
+    { name: "Günther Gumprich", from: "1941", to: "1942-11-30" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-thor.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Santa_Cruz_(1938)_River_Scheldt_AS.1968.001.1545.jpg", alt: "Photograph of the ship Thor", caption: "The cargo ship Santa Cruz, which became Thor." },
+  sources: [
+    { title: "German auxiliary cruiser Thor", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Thor" },
+    { title: "Thor", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/auxcruiser/thor/index.html" }
+  ]
+},
+{
+  id: "de-pinguin",
+  name: "Pinguin",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "AG Weser, Bremen",
+  laid: "1936",
+  launched: "1936-11-12",
+  commissioned: "1940-02-06",
+  fate: "sunk",
+  fateText: "Sunk by HMS Cornwall in the Indian Ocean, 8 May 1941",
+  text: "The most successful German raider of the Second World War by tonnage, and the first to be sunk.",
+  carried: "Six 15 cm guns, one 7.5 cm gun, two 53.3 cm torpedo tubes, mines, seaplanes.",
+  log: [
+    { d: "1940-06", k: "s", t: "Sails for the South Atlantic and the Indian Ocean.", one: true },
+    { d: "1940-07-31", k: "b", t: "Sinks her first ship, Domingo de Larrinaga.", one: true },
+    { d: "1940-10", to: "1940-11", k: "s", t: "Lays mines off Australia with the captured tanker Passat.", one: true },
+    { d: "1941-01", k: "b", t: "Captures most of the Norwegian whaling fleet in the Antarctic without a shot.", one: true },
+    { d: "1941-05-08", k: "f", t: "Caught by the cruiser HMS Cornwall off the Seychelles. A shell sets off the mines in her hold and she blows up, with most of her crew and some 200 prisoners." }
+  ],
+  losses: [
+    { d: "1941-05-08", t: "Sunk by HMS Cornwall", killed: "323 to 332", wounded: "not found", note: "About 200 Allied prisoners also died. 60 of the crew and 22 prisoners were saved.", one: true }
+  ],
+  captains: [
+    { name: "Ernst-Felix Krüder", from: "1940-02-06", to: "1941-05-08", killed: true }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-pinguin.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Pinguin_(Indian_Ocean_1941).jpg", alt: "Photograph of the ship Pinguin", caption: "Pinguin in the Indian Ocean, 1941." },
+  sources: [
+    { title: "German auxiliary cruiser Pinguin", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Pinguin" },
+    { title: "Pinguin", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/auxcruiser/pinguin/index.html" }
+  ]
+},
+{
+  id: "de-komet",
+  name: "Komet",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Deschimag, Bremen",
+  laid: "1937",
+  launched: "1937-01-16",
+  commissioned: "1940-06-02",
+  fate: "sunk",
+  fateText: "Torpedoed by the British boat MTB 236 off Cap de la Hague, 14 October 1942; no survivors",
+  text: "She reached the Pacific by sailing north of Siberia, with the help of Soviet icebreakers.",
+  carried: "Six 15 cm guns, one 7.5 cm gun, six 53.3 cm torpedo tubes, 30 mines, a small motor torpedo boat.",
+  log: [
+    { d: "1940-07", to: "1940-09", k: "s", t: "Passes along the Arctic coast of the Soviet Union into the Pacific.", one: true },
+    { d: "1940-11-27", k: "b", t: "With Orion, sinks the liner Rangitane east of New Zealand.", one: true },
+    { d: "1940-12-27", k: "b", t: "Shells the phosphate works on Nauru.", one: true },
+    { d: "1941-08-14", k: "b", t: "Sinks the freighter Australind near the Galápagos.", one: true },
+    { d: "1941-11-30", k: "s", t: "Home at Hamburg.", one: true },
+    { d: "1942-10-14", k: "f", t: "Breaking out down the Channel for a second voyage, she is hit by two torpedoes from MTB 236 and blows up." }
+  ],
+  losses: [
+    { d: "1942-10-14", t: "Sunk by MTB 236", killed: "all hands", wounded: "none", note: "The number aboard was not found in the sources used; her usual crew was 274.", one: true }
+  ],
+  captains: [
+    { name: "Robert Eyssen", from: "1940-06-02", to: "1942" },
+    { name: "Ulrich Brocksien", from: "1942", to: "1942-10-14", killed: true }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-komet.jpg", credit: "Commons, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Komet_(auxiliary_cruiser).jpg", alt: "Photograph of the ship Komet", caption: "Komet." },
+  sources: [
+    { title: "German auxiliary cruiser Komet", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Komet" },
+    { title: "Komet", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/auxcruiser/komet/index.html" }
+  ]
+},
+{
+  id: "de-kormoran",
+  name: "Kormoran",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Germaniawerft, Kiel",
+  laid: "1938",
+  launched: "1938-09-15",
+  commissioned: "1940-10-09",
+  fate: "scuttled",
+  fateText: "Scuttled after sinking HMAS Sydney off Western Australia, 19 to 20 November 1941",
+  text: "The largest German raider. In half an hour she destroyed a light cruiser, and was destroyed herself.",
+  carried: "Six 15 cm guns, two 3.7 cm guns, five 2 cm guns, six 53.3 cm torpedo tubes, mines, two seaplanes, a small motor torpedo boat.",
+  log: [
+    { d: "1940-12-03", k: "s", t: "Sails for the Atlantic.", one: true },
+    { d: "1941-01-06", k: "b", t: "Sinks her first ship, the Greek freighter Antonis.", one: true },
+    { d: "1941-11-19", k: "b", t: "Meets the Australian cruiser Sydney and opens fire at close range. Sydney is lost with all 645 men. Kormoran, on fire with a hold full of mines, is abandoned." },
+    { d: "1941-11-20", k: "f", t: "Blows up shortly after midnight. Her survivors are prisoners in Australia until 1947." },
+    { d: "2008-03", k: "s", t: "Both wrecks are found.", one: true }
+  ],
+  losses: [
+    { d: "1941-11-19", t: "Battle with HMAS Sydney", killed: "81", wounded: "not found", note: "318 of 399 men survived. All 645 aboard Sydney died.", one: true }
+  ],
+  captains: [
+    { name: "Theodor Detmers", from: "1940-10-09", to: "1941-11-20" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-kormoran.jpg", credit: "Bundesarchiv, Bild 146-1985-074-27", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1985-074-27,_Hilfskreuzer_Kormoran.jpg", alt: "Photograph of the ship Kormoran", caption: "Kormoran, 1940.", license: "CC BY-SA 3.0 DE" },
+  sources: [
+    { title: "German auxiliary cruiser Kormoran", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Kormoran" },
+    { title: "Kormoran", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/auxcruiser/kormoran/index.html" }
+  ]
+},
+{
+  id: "de-michel",
+  name: "Michel",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Danziger Werft, Danzig",
+  laid: "1939",
+  launched: "1939-04",
+  commissioned: "1941-09-07",
+  fate: "sunk",
+  fateText: "Torpedoed by USS Tarpon off Japan, 17 October 1943",
+  text: "The last German raider at sea. An American submarine sank her almost within sight of Yokohama.",
+  carried: "Six 15 cm guns, one 10.5 cm gun, six 53.3 cm torpedo tubes, two seaplanes, a small motor torpedo boat.",
+  log: [
+    { d: "1942-03-13", to: "1942-03-15", k: "b", t: "Fights her way down the Channel past British destroyers and motor boats.", one: true },
+    { d: "1942-04-19", k: "b", t: "Sinks her first ship, the tanker Patella.", one: true },
+    { d: "1943-03-02", k: "s", t: "Reaches Kobe in Japan.", one: true },
+    { d: "1943-05", k: "s", t: "Sails again under Gumprich, with men from the burned-out Thor.", one: true },
+    { d: "1943-10-17", k: "f", t: "Hit by four torpedoes from USS Tarpon. The survivors row to Japan in three days." }
+  ],
+  losses: [
+    { d: "1943-10-17", t: "Torpedoed by USS Tarpon", killed: "263 or 290", wounded: "not found", note: "116 men reached Japan.", one: true }
+  ],
+  captains: [
+    { name: "Hellmuth von Ruckteschell", from: "1941-09-07", to: "1943-03" },
+    { name: "Günther Gumprich", from: "1943-05", to: "1943-10-17", killed: true }
+  ],
+  doubt: ["Wikipedia gives two figures for the dead: the captain and 262 men, and 290. The number of survivors is given as 116.", "The names and dates of her commanding officers come from one source, Wikipedia."],
+  photo: { src: "ships/de-michel.jpg", credit: "Taken by a sailor of the raider Stier", url: "https://commons.wikimedia.org/wiki/File:Военный_крейсер_«Михель».jpg", alt: "Photograph of the ship Michel", caption: "Michel at sea, June 1942." },
+  sources: [
+    { title: "German auxiliary cruiser Michel", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Michel" },
+    { title: "Michel", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/auxcruiser/michel/index.html" }
+  ]
+},
+{
+  id: "de-stier",
+  name: "Stier",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Germaniawerft, Kiel",
+  laid: "1936",
+  launched: "1936-10-07",
+  commissioned: "1941-11-09",
+  fate: "scuttled",
+  fateText: "Scuttled after her fight with the American Liberty ship Stephen Hopkins, 27 September 1942",
+  text: "A raider finished off by a merchant ship with one 4-inch gun.",
+  carried: "Six 15 cm guns, two 3.7 cm guns, two 53.3 cm torpedo tubes.",
+  log: [
+    { d: "1942-05", k: "b", t: "Breaks out through the Channel. Two of her escorting torpedo boats, Iltis and Seeadler, are sunk.", one: true },
+    { d: "1942-09-27", k: "f", t: "Battle with Stephen Hopkins in the South Atlantic. The American ship sinks and Stier, burning and without power, is scuttled." }
+  ],
+  losses: [
+    { d: "1942-09-27", t: "Battle with the steamer Stephen Hopkins", killed: "not found", wounded: "not found", note: "45 of the 60 aboard Stephen Hopkins died." }
+  ],
+  captains: [
+    { name: "Horst Gerlach", from: "1941-11-09", to: "1942-09-27" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  sources: [
+    { title: "German auxiliary cruiser Stier", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Stier" },
+    { title: "Stier", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/auxcruiser/stier/index.html" }
+  ]
+},
+{
+  id: "de-togo",
+  name: "Togo (Coronel)",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Bremer Vulkan, Vegesack",
+  laid: "1938",
+  launched: "1938-08-13",
+  commissioned: "1942-12",
+  fate: "seized",
+  fateText: "Survived the war as a night fighter control ship; later Norwegian, wrecked off Mexico on 21 November 1984",
+  text: "The last raider Germany sent out. She never got past the Channel.",
+  carried: "Six 15 cm guns as a raider; three 10.5 cm anti-aircraft guns as a fighter control ship.",
+  log: [
+    { d: "1940-04-21", k: "d", t: "Damaged in a British minefield in the Kattegat as a transport for the invasion of Norway.", one: true },
+    { d: "1943-02", k: "b", t: "As Coronel, tries to break out through the Channel. Coastal guns and aircraft stop her, and she turns back damaged.", one: true },
+    { d: "1943-03-02", k: "s", t: "Reaches Kiel. She is rebuilt with radar to direct night fighters.", one: true },
+    { d: "1943-10", k: "s", t: "Begins to direct night fighters in the Baltic.", one: true }
+  ],
+  losses: [
+    { d: "1940-04-21", t: "Struck a mine in the Kattegat", killed: "not found", wounded: "not found" },
+    { d: "1943-02", t: "Attacked in the Channel", killed: "not found", wounded: "not found" }
+  ],
+  photo: { src: "ships/de-togo.jpg", credit: "Bahudhara, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:1948_Svalbard_-_bow.jpg", alt: "Photograph of the ship Togo (Coronel)", caption: "Togo after the war as the refugee ship Svalbard, 1948.", license: "CC BY-SA 3.0" },
+  sources: [
+    { title: "German night fighter direction vessel Togo", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_night_fighter_direction_vessel_Togo" },
+    { title: "Togo", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/minelayer/togo/index.html" }
+  ]
+},
+{
+  id: "de-hansa",
+  name: "Hansa",
+  navy: "de",
+  type: "auxiliary-cruiser",
+  cls: "de-raider-ww2",
+  war: ["ww2"],
+  builder: "Burmeister & Wain, Copenhagen",
+  launched: "1939-11-06",
+  commissioned: "1944-02-12",
+  fate: "seized",
+  fateText: "Survived the war; a British freighter until she was scrapped in 1971",
+  text: "Seized on a Danish slipway, armed as a raider and never sent out.",
+  carried: "Eight 15 cm guns, one 10.5 cm gun, 36 light anti-aircraft guns.",
+  log: [
+    { d: "1944-02-12", k: "s", t: "In service as a cadet training ship.", one: true },
+    { d: "1944-09", to: "1945-05", k: "s", t: "Carries soldiers and refugees from the eastern Baltic, more than 12,000 on a voyage.", one: true }
+  ],
+  captains: [
+    { name: "Hans Henigst", from: "1943-04", to: "1943-08" },
+    { name: "Fritz Schwoerer", from: "1944-02", to: "1945-05" }
+  ],
+  doubt: ["The names and dates of her commanding officers come from one source, Wikipedia."],
+  sources: [
+    { title: "German auxiliary cruiser Hansa", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Hansa" },
+    { title: "Hansa (Schiff, 1940)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Hansa_(Schiff,_1940)" }
+  ]
 }
 ]);
 /* The German part of the combined timeline, shown on fleet-timeline.html. */
 WWH.fleet([
 { d: "1914-08-02", navies: ["de"], title: "Magdeburg shells Libau", text: "The light cruiser opens the war at sea against Russia.", ships: ["de-magdeburg"] },
 { d: "1914-08-04", to: "1914-08-10", navies: ["de"], title: "Goeben and Breslau escape to Constantinople", text: "After shelling two French ports in Algeria, the two ships outrun the British Mediterranean Fleet and enter the Dardanelles. On 16 August they join the Ottoman Navy.", ships: ["de-goeben", "de-breslau"] },
+{ d: "1914-08-05", navies: ["de"], title: "The first shot at sea", text: "HMS Lance opens fire on the minelayer Königin Luise off the English coast. The next day the cruiser HMS Amphion sinks on her mines.", ships: ["de-konigin-luise"] },
 { d: "1914-08-26", navies: ["de"], title: "Magdeburg is lost and her code books with her", text: "She runs aground off Estonia. The Russians recover the German naval codes and share them with Britain.", ships: ["de-magdeburg"] },
+{ d: "1914-08-26", navies: ["de"], title: "Kaiser Wilhelm der Grosse is caught", text: "HMS Highflyer finds the first of the liner raiders coaling off the Spanish Sahara. Her crew blow her up.", ships: ["de-kaiser-wilhelm-der-grosse"] },
 { d: "1914-08-28", navies: ["de"], title: "Battle of Heligoland Bight", text: "British battlecruisers surprise the German patrols. Three light cruisers are sunk, Mainz and Cöln among them.", ships: ["de-mainz", "de-coln-1909"] },
+{ d: "1914-09-13", navies: ["de"], title: "Hela is torpedoed", text: "The British submarine E9 sinks the old patrol cruiser south of Heligoland. Almost all her crew are saved.", ships: ["de-old-small-cruisers"] },
+{ d: "1914-09-14", navies: ["de"], title: "Two liners fight a battle", text: "Cap Trafalgar and HMS Carmania shell each other off Trindade for almost two hours. Cap Trafalgar capsizes.", ships: ["de-cap-trafalgar"] },
 { d: "1914-09-20", navies: ["de"], title: "Königsberg sinks HMS Pegasus", text: "A surprise attack in Zanzibar harbor. The German cruiser then hides in the Rufiji delta.", ships: ["de-konigsberg-1905"] },
 { d: "1914-09-22", to: "1914-10-28", navies: ["de"], title: "Emden raids Madras and Penang", text: "She shells the oil tanks of Madras, then sinks a Russian cruiser and a French destroyer at Penang.", ships: ["de-emden-1908"] },
+{ d: "1914-10-17", navies: ["de"], title: "Battle off Texel", text: "Four old torpedo boats on the way to mine the Thames are sunk by a British cruiser and four destroyers. A codebook reaches the British.", ships: ["de-tb-s90"] },
+{ d: "1914-10-17", navies: ["de"], title: "S90 sinks Takachiho", text: "A single torpedo boat breaks out of besieged Tsingtao and sinks a Japanese cruiser. Her crew blow her up on the Chinese coast.", ships: ["de-tb-s90"] },
+{ d: "1914-10-27", navies: ["de"], title: "HMS Audacious sinks on a mine", text: "The liner Berlin has mined the waters north of Ireland. The British keep the loss of their new battleship secret.", ships: ["de-berlin-1908"] },
 { d: "1914-10-29", navies: ["de"], title: "The Black Sea raid", text: "Under the Ottoman flag, with German crews, the two ships attack Russian ports and draw the Ottoman Empire into the war.", ships: ["de-goeben", "de-breslau"] },
 { d: "1914-11-01", navies: ["de"], title: "Battle of Coronel", text: "Spee's squadron sinks the British cruisers Good Hope and Monmouth off Chile. No one from either ship survives.", ships: ["de-scharnhorst-1906", "de-gneisenau-1906", "de-nurnberg-1906", "de-leipzig-1905", "de-dresden"], event: "coronel-falklands" },
 { d: "1914-11-02", to: "1914-11-03", navies: ["de"], title: "Bombardment of Yarmouth", text: "The first attack by German battlecruisers on the English coast. On the way home Yorck is lost on German mines.", ships: ["de-seydlitz", "de-moltke", "de-von-der-tann", "de-blucher-1908", "de-yorck"] },
 { d: "1914-11-04", navies: ["de"], title: "Karlsruhe blows up", text: "The raider is destroyed by an explosion of her own off Barbados, after sinking sixteen ships.", ships: ["de-karlsruhe-1912"] },
+{ d: "1914-11-07", navies: ["de"], title: "The gunboats of Tsingtao", text: "Jaguar, the last German ship there, is scuttled as the port surrenders to the Japanese.", ships: ["de-gunboats"] },
 { d: "1914-11-09", navies: ["de"], title: "The end of Emden", text: "HMAS Sydney catches the raider at the Cocos Islands.", ships: ["de-emden-1908"] },
 { d: "1914-11-17", navies: ["de"], title: "Friedrich Carl is mined", text: "Russian mines sink the armored cruiser off Memel.", ships: ["de-friedrich-carl"] },
 { d: "1914-12-08", navies: ["de"], title: "Battle of the Falkland Islands", text: "Two British battlecruisers destroy Spee's squadron. Only Dresden escapes.", ships: ["de-scharnhorst-1906", "de-gneisenau-1906", "de-nurnberg-1906", "de-leipzig-1905", "de-dresden"], event: "coronel-falklands" },
 { d: "1914-12-15", to: "1914-12-16", navies: ["de"], title: "Raid on Scarborough, Hartlepool and Whitby", text: "Hipper's ships shell three English towns while the High Seas Fleet waits in support.", ships: ["de-seydlitz", "de-moltke", "de-von-der-tann", "de-derfflinger", "de-blucher-1908"] },
 { d: "1915-01-24", navies: ["de"], title: "Battle of the Dogger Bank", text: "Beatty's battlecruisers catch Hipper. Blücher is sunk, and Seydlitz loses both after turrets to fire.", ships: ["de-blucher-1908", "de-seydlitz", "de-derfflinger", "de-moltke"] },
 { d: "1915-03-14", navies: ["de"], title: "Dresden is scuttled", text: "British cruisers find her in Chilean waters, the last of Spee's squadron.", ships: ["de-dresden"] },
+{ d: "1915-07-02", navies: ["de"], title: "Battle off Gotland", text: "Russian cruisers surprise a German minelaying force. Albatross is driven ashore on neutral Gotland with 28 dead.", ships: ["de-albatross", "de-augsburg", "de-lubeck"] },
 { d: "1915-07-11", navies: ["de"], title: "Königsberg is destroyed", text: "Two British monitors finish her in the Rufiji delta after a blockade of eight months.", ships: ["de-konigsberg-1905"] },
 { d: "1915-08", navies: ["de"], title: "Battle of the Gulf of Riga", text: "A German fleet breaks into the gulf, then withdraws. A British submarine torpedoes Moltke.", ships: ["de-nassau", "de-posen", "de-moltke", "de-von-der-tann", "de-seydlitz"] },
 { d: "1915-10-23", navies: ["de"], title: "Prinz Adalbert is sunk", text: "The British submarine E8 hits her off Libau. Three men survive.", ships: ["de-prinz-adalbert"] },
+{ d: "1915-12-17", navies: ["de"], title: "Bremen and V191 are mined", text: "Russian mines off Windau sink the torpedo boat and the cruiser that comes to help her.", ships: ["de-bremen", "de-tb-s138"] },
+{ d: "1916-02-29", navies: ["de"], title: "Greif and Alcantara sink each other", text: "The raider opens fire on the British auxiliary cruiser at close range north of Scotland. Both go down.", ships: ["de-greif"] },
 { d: "1916-04-24", to: "1916-04-25", navies: ["de"], title: "Bombardment of Yarmouth and Lowestoft", text: "Seydlitz hits a mine on the way. The other battlecruisers shell the towns.", ships: ["de-derfflinger", "de-lutzow-1913", "de-moltke", "de-von-der-tann", "de-seydlitz"] },
 { d: "1916-05-31", to: "1916-06-01", navies: ["de"], title: "Battle of Jutland", text: "The only great battle between the two fleets. The Germans sink more ships and lose fewer men, but the British still control the North Sea. Lützow, Pommern and Wiesbaden are among the German losses.", ships: ["de-friedrich-der-grosse", "de-konig", "de-lutzow-1913", "de-derfflinger", "de-seydlitz", "de-von-der-tann", "de-moltke", "de-pommern", "de-wiesbaden"], event: "jutland" },
 { d: "1916-08-18", to: "1916-08-19", navies: ["de"], title: "The fleet goes out again", text: "The two fleets miss each other. A British submarine torpedoes Westfalen.", ships: ["de-westfalen", "de-friedrich-der-grosse", "de-moltke", "de-von-der-tann"] },
 { d: "1916-11-05", navies: ["de"], title: "One submarine, two battleships", text: "The British submarine J1 torpedoes Grosser Kurfürst and Kronprinz off Denmark. Both get home.", ships: ["de-grosser-kurfurst", "de-kronprinz"] },
+{ d: "1916-11-10", to: "1916-11-11", navies: ["de"], title: "Seven boats in one night", text: "A raid into the Gulf of Finland runs into Russian minefields.", ships: ["de-tb-v25"] },
 { d: "1917-03-14", navies: ["de"], title: "Baden becomes flagship", text: "The last battleship finished for the Imperial Navy takes over from Friedrich der Grosse.", ships: ["de-baden"] },
+{ d: "1917-03-16", navies: ["de"], title: "Leopard is lost with all hands", text: "HMS Achilles and HMS Dundee stop the raider north of the Shetlands. Nobody survives the fight.", ships: ["de-leopard"] },
+{ d: "1917-04-21", navies: ["de"], title: "Night battle in the Dover Strait", text: "HMS Broke and HMS Swift sink G42 and G85.", ships: ["de-tb-v25"] },
+{ d: "1917-08-02", navies: ["de"], title: "Seeadler is wrecked", text: "The last sailing ship to go raiding is driven onto a reef in the Pacific after taking 15 ships.", ships: ["de-seeadler"] },
 { d: "1917-10-12", to: "1917-10-20", navies: ["de"], title: "Operation Albion", text: "Ten battleships and Moltke cover the landing on the islands of the Gulf of Riga. König cripples the Russian battleship Slava. Mines damage Bayern, Grosser Kurfürst and later Markgraf.", ships: ["de-konig", "de-kronprinz", "de-bayern", "de-grosser-kurfurst", "de-moltke"] },
+{ d: "1917-10-17", navies: ["de"], title: "Action off Lerwick", text: "Two fast minelayers surprise a convoy from Norway and sink two British destroyers and nine merchant ships.", ships: ["de-brummer", "de-bremse"] },
 { d: "1917-11-17", navies: ["de"], title: "Second Battle of Heligoland Bight", text: "British light forces attack German minesweepers. Kaiser and Kaiserin come out in support.", ships: ["de-frankfurt", "de-kaiser", "de-kaiserin"] },
 { d: "1918-01-20", navies: ["de"], title: "Battle of Imbros", text: "The two ships break out of the Dardanelles and sink two British monitors, then run into mines. Breslau sinks and Goeben goes aground.", ships: ["de-goeben", "de-breslau"] },
+{ d: "1918-02", navies: ["de"], title: "Wolf comes home", text: "The raider returns after 451 days at sea without entering a port. Her guns and mines sank 27 ships.", ships: ["de-wolf"] },
 { d: "1918-04-11", navies: ["de"], title: "Rheinland runs aground", text: "On the way to Finland she strikes rocks in the Åland Sea and never fights again.", ships: ["de-rheinland"] },
 { d: "1918-04-23", to: "1918-04-25", navies: ["de"], title: "The last sortie", text: "The High Seas Fleet hunts a convoy off Norway and finds nothing. Moltke breaks down and is torpedoed on the way home.", ships: ["de-moltke", "de-friedrich-der-grosse", "de-oldenburg"] },
 { d: "1918-10-29", to: "1918-10-31", navies: ["de"], title: "Mutiny in the fleet", text: "Crews refuse to sail for a last battle. From the ships the revolt spreads to Kiel and across Germany.", ships: ["de-thuringen"], event: "kiel-mutiny" },
@@ -2735,22 +4802,45 @@ WWH.fleet([
 { d: "1921-07-18", to: "1921-07-21", navies: ["de"], title: "Bombed for science", text: "American aircraft sink the prizes Frankfurt and Ostfriesland in tests off Virginia.", ships: ["de-ostfriesland", "de-frankfurt"] },
 { d: "1937-05-29", to: "1937-05-31", navies: ["de"], title: "Ibiza and Almería", text: "Aircraft of the Spanish Republic bomb Deutschland and kill 31 men. Admiral Scheer shells Almería in revenge.", ships: ["de-deutschland", "de-admiral-scheer"] },
 { d: "1938-12-08", navies: ["de"], title: "A carrier is launched", text: "Graf Zeppelin enters the water at Kiel. She is never finished.", ships: ["de-graf-zeppelin"] },
+{ d: "1939-08-27", navies: ["de"], title: "A collision in the dark", text: "The destroyer Max Schultz rams and sinks the torpedo boat Tiger days before the war.", ships: ["de-t1923", "de-z1934"] },
 { d: "1939-09-01", navies: ["de"], title: "Schleswig-Holstein opens fire", text: "The old battleship shells the Polish depot on the Westerplatte at Danzig.", ships: ["de-schleswig-holstein"], event: "invasion-of-poland" },
 { d: "1939-11-23", navies: ["de"], title: "Rawalpindi is sunk", text: "The two battleships destroy a British armed merchant cruiser southeast of Iceland.", ships: ["de-scharnhorst", "de-gneisenau"] },
 { d: "1939-12-13", navies: ["de"], title: "Battle of the River Plate", text: "Three British cruisers force Graf Spee into Montevideo. On 17 December her captain scuttles her.", ships: ["de-graf-spee"] },
 { d: "1939-12-13", navies: ["de"], title: "Two cruisers torpedoed", text: "The British submarine Salmon hits Leipzig and Nürnberg in the North Sea with one salvo.", ships: ["de-leipzig", "de-nurnberg"] },
+{ d: "1940-02-22", navies: ["de"], title: "Operation Wikinger", text: "A German bomber attacks German destroyers by mistake. Two are lost with nearly 600 men.", ships: ["de-z1934"] },
 { d: "1940-04-08", to: "1940-04-11", navies: ["de"], title: "The invasion of Norway", text: "Nearly the whole surface fleet sails. Blücher, Königsberg and Karlsruhe are lost, and a submarine cripples Lützow.", ships: ["de-blucher", "de-admiral-hipper", "de-konigsberg", "de-karlsruhe", "de-deutschland", "de-scharnhorst", "de-gneisenau"], event: "denmark-norway" },
+{ d: "1940-04-10", to: "1940-04-13", navies: ["de"], title: "The battles of Narvik", text: "Ten destroyers land mountain troops in Narvik. The Royal Navy destroys all ten.", ships: ["de-z1936", "de-z1934a", "de-z1934"], event: "denmark-norway" },
 { d: "1940-06-08", navies: ["de"], title: "HMS Glorious is sunk", text: "The battleships catch the British carrier and two destroyers off Norway. The destroyer Acasta torpedoes Scharnhorst before she sinks.", ships: ["de-scharnhorst", "de-gneisenau"] },
 { d: "1940-11-05", navies: ["de"], title: "Convoy HX 84", text: "HMS Jervis Bay sacrifices herself against Admiral Scheer, and most of the convoy escapes. The raider stays at sea until April 1941.", ships: ["de-admiral-scheer"] },
+{ d: "1940-11-11", navies: ["de"], title: "The Automedon papers", text: "The raider Atlantis captures a British steamer with secret papers about Singapore. Germany gives them to Japan.", ships: ["de-atlantis"] },
+{ d: "1941-01", navies: ["de"], title: "The whaling fleet is captured", text: "Pinguin takes most of the Norwegian whaling fleet in the Antarctic without a shot.", ships: ["de-pinguin"] },
 { d: "1941-01-22", to: "1941-03-22", navies: ["de"], title: "Operation Berlin", text: "Two months in the Atlantic cost the Allies 22 merchant ships.", ships: ["de-scharnhorst", "de-gneisenau"] },
+{ d: "1941-04-04", navies: ["de"], title: "Thor sinks HMS Voltaire", text: "The raider beats a British auxiliary cruiser in the Atlantic, her third such fight.", ships: ["de-thor"] },
+{ d: "1941-05-08", navies: ["de"], title: "Pinguin blows up", text: "HMS Cornwall catches her off the Seychelles. Most of her crew and some 200 prisoners die.", ships: ["de-pinguin"] },
 { d: "1941-05-19", to: "1941-05-27", navies: ["de"], title: "The chase of the Bismarck", text: "Bismarck sinks HMS Hood on 24 May. A torpedo jams her rudders on 26 May, and the British Home Fleet sinks her the next morning.", ships: ["de-bismarck", "de-prinz-eugen"] },
+{ d: "1941-09-07", navies: ["de"], title: "Bremse saves her convoy", text: "Two British cruisers sink the training ship off the Arctic coast. The troopships escape.", ships: ["de-ml-ww2"] },
+{ d: "1941-11-19", to: "1941-11-20", navies: ["de"], title: "Kormoran and HMAS Sydney", text: "The raider surprises the Australian cruiser at close range. Sydney is lost with all 645 men, and Kormoran is scuttled.", ships: ["de-kormoran"] },
+{ d: "1941-11-22", navies: ["de"], title: "Atlantis is sunk", text: "HMS Devonshire surprises the most successful raider of the war while she refuels a submarine.", ships: ["de-atlantis"] },
 { d: "1942-02-11", to: "1942-02-13", navies: ["de"], title: "The Channel Dash", text: "Three big ships run from Brest to Germany through the English Channel in daylight.", ships: ["de-scharnhorst", "de-gneisenau", "de-prinz-eugen"] },
 { d: "1942-02-23", to: "1942-02-27", navies: ["de"], title: "Two heavy blows in one week", text: "A submarine wrecks the stern of Prinz Eugen off Norway, and a bomb at Kiel ends the career of Gneisenau.", ships: ["de-prinz-eugen", "de-gneisenau"] },
 { d: "1942-07-05", navies: ["de"], title: "Convoy PQ 17", text: "Fear of Tirpitz makes the British scatter the convoy. Aircraft and submarines sink 24 of its ships.", ships: ["de-tirpitz"] },
+{ d: "1942-09-27", navies: ["de"], title: "Stier and Stephen Hopkins", text: "An American Liberty ship with one large gun fights the raider in the South Atlantic. Both ships sink.", ships: ["de-stier"] },
+{ d: "1942-10-14", navies: ["de"], title: "Komet blows up", text: "A British motor torpedo boat hits the raider off Cap de la Hague. There are no survivors.", ships: ["de-komet"] },
+{ d: "1942-11-30", navies: ["de"], title: "Fire at Yokohama", text: "The tanker Uckermark explodes in the harbor and destroys the raider Thor beside her.", ships: ["de-thor"] },
 { d: "1942-12-31", navies: ["de"], title: "Battle of the Barents Sea", text: "Two heavy cruisers fail to destroy an Arctic convoy. Hitler orders the big ships scrapped; Raeder resigns and Dönitz saves most of them.", ships: ["de-admiral-hipper", "de-deutschland"] },
 { d: "1943-09-22", navies: ["de"], title: "Midget submarines attack Tirpitz", text: "Charges laid under her in a Norwegian fjord put her out of action for six months.", ships: ["de-tirpitz"] },
+{ d: "1943-10-17", navies: ["de"], title: "The last raider", text: "USS Tarpon torpedoes Michel off Japan. Germany has no raider left at sea.", ships: ["de-michel"] },
+{ d: "1943-10-23", navies: ["de"], title: "HMS Charybdis is sunk", text: "German torpedo boats surprise a British force off the coast of Brittany and sink a cruiser and a destroyer without loss.", ships: ["de-t1939"] },
 { d: "1943-12-26", navies: ["de"], title: "Battle of the North Cape", text: "HMS Duke of York and her escorts sink Scharnhorst. Of 1,968 men, 36 are saved.", ships: ["de-scharnhorst"] },
+{ d: "1943-12-28", navies: ["de"], title: "Battle of the Bay of Biscay", text: "Two British cruisers sink the destroyer Z27 and the torpedo boats T25 and T26.", ships: ["de-z1936a", "de-t1939"] },
+{ d: "1944-04-28", navies: ["de"], title: "Slapton Sands", text: "Nine S-boats attack a rehearsal for D-Day in Lyme Bay. Two American landing ships sink and 749 men die.", ships: ["de-s-boats"] },
+{ d: "1944-06-09", navies: ["de"], title: "Battle off Ushant", text: "The last big destroyers in the west try to reach the invasion coast. Z32 and ZH1 are lost.", ships: ["de-z1936a", "de-z1936b"] },
+{ d: "1944-06-14", navies: ["de"], title: "The raid on Le Havre", text: "British bombers destroy most of the S-boats and the last boats of the Möwe type in the harbor.", ships: ["de-s-boats", "de-t1923"] },
+{ d: "1944-08-18", navies: ["de"], title: "Three boats on their own mines", text: "T22, T30 and T32 are lost in Narva Bay with more than 400 men.", ships: ["de-t1939"] },
 { d: "1944-11-12", navies: ["de"], title: "Tirpitz capsizes", text: "British Lancasters hit her with Tallboy bombs near Tromsø. About a thousand men die.", ships: ["de-tirpitz"] },
+{ d: "1944-12-12", navies: ["de"], title: "Z35 and Z36 are mined", text: "Two destroyers run into a German minefield off Estonia. No one from Z36 survives.", ships: ["de-z1936b"] },
 { d: "1945-03", to: "1945-05", navies: ["de"], title: "The last ships", text: "Bombing and scuttling destroy what is left in the Baltic and at Kiel and Wilhelmshaven. Only Prinz Eugen, Nürnberg and Leipzig are still afloat at the surrender.", ships: ["de-admiral-scheer", "de-admiral-hipper", "de-koln", "de-emden", "de-deutschland", "de-schlesien", "de-gneisenau"] },
+{ d: "1945-03-14", navies: ["de"], title: "T3 and T5 are lost with refugees", text: "Soviet mines off Hela sink both torpedo boats.", ships: ["de-t1935"] },
+{ d: "1945-03-18", navies: ["de"], title: "Battle of the Ligurian Sea", text: "Two British destroyers sink TA24 and TA29 in the last surface battle of the German navy.", ships: ["de-ta-boats"] },
 { d: "1946-07", navies: ["de"], title: "Prinz Eugen at Bikini", text: "The cruiser survives two atomic explosions and capsizes at Kwajalein in December.", ships: ["de-prinz-eugen"] }
 ]);
