@@ -767,5 +767,11 @@ WWH.log([
   title: "Each portrait once per backstory on phones",
   note: "On a phone, a person's small portrait now appears only beside the first paragraph that names them. On a computer it still stands beside every paragraph.",
   changed: { stories: ["why-1914", "rothschilds-and-war", "russo-japanese-war-account", "america-enters-ww1-account", "maryland-117th-trench-mortar", "russian-revolution-account", "last-tsar-account", "birth-of-the-nazi-party", "versailles-to-hitler", "invasion-of-poland-account", "operation-sea-lion-account", "siege-of-leningrad-account", "wannsee-conference-account", "mussolini-downfall-account", "making-of-nuremberg", "shirer-third-reich", "gilbert-second-world-war", "world-at-war-1914-1918", "peace-that-nearly-held", "secret-war", "paying-for-war", "home-fronts", "admiral-canaris"] }
+},
+{
+  at: "2026-12-28T10:17-06:00",
+  title: "A portrait of Evelyn de Rothschild",
+  note: "His biography now has a portrait in uniform, from a memorial book that Harrow School had printed in 1920. It is in the public domain in the United States; its status in the United Kingdom is not confirmed.",
+  changed: { people: ["evelyn-rothschild"] }
 }
 ]);
