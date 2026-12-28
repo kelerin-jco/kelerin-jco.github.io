@@ -645,5 +645,11 @@ WWH.log([
   title: "The German submarines of both World Wars",
   note: "31 records, one for each type of U-boat, from U-1 of 1906 to the electric boats of 1945. Each has a list of every boat with her builder, her commissioning date, what became of her and the men lost: 1,535 boats in all. Dates of loss were compared between uboat.net and Wikipedia, and where they differ both are shown. The new page Submarine timeline shows the patrols, sinkings and losses of a navy year by year; other navies will follow.",
   added: { ships: ["de-u1-u18", "de-u19", "de-u43", "de-u81", "de-ua", "de-ub1", "de-ub2", "de-ub3", "de-uc1", "de-uc2", "de-uc3", "de-ue1", "de-ue2", "de-u151", "de-u139", "de-type1", "de-type2", "de-type7a", "de-type7b", "de-type7c", "de-type7d", "de-type9a", "de-type9b", "de-type9c", "de-type9d", "de-type10", "de-type14", "de-type17", "de-type21", "de-type23", "de-midgets"] }
+},
+{
+  at: "2026-12-27T21:57-06:00",
+  title: "The US submarines of both World Wars",
+  note: "29 records, one for each class, from USS Holland to the Tench class, with a list of all 436 boats: builder, commissioning date, what became of her and the men lost. The men lost come from On Eternal Patrol; loss dates were compared between Wikipedia and uboat.net.",
+  added: { ships: ["us-a", "us-b", "us-c", "us-d", "us-e", "us-f", "us-g", "us-h", "us-k", "us-l", "us-t", "us-m", "us-n", "us-o", "us-r", "us-s", "us-barracuda", "us-argonaut", "us-narwhal", "us-dolphin", "us-cachalot", "us-porpoise", "us-salmon", "us-sargo", "us-tambor", "us-mackerel", "us-gato", "us-balao", "us-tench"] }
 }
 ]);
