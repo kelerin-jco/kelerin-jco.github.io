@@ -11,6 +11,8 @@ for (const p of pages) { const html = fs.readFileSync(path.join(root, p), "utf8"
 for (const f of data.filter(f => f.startsWith("ships-"))) if (!WWH.shipFiles.some(x => x.startsWith(f + "?v="))) problems.push(`shipFiles in assets/core.js does not name ${f}`);
 const ids = new Set(); for (const s of WWH.sh) { if (ids.has(s.id)) problems.push(`two ships have the id ${s.id}`); ids.add(s.id); if (!WWH.navies[s.navy] || !WWH.shipTypes[s.type] || (s.fate && !WWH.fates[s.fate])) problems.push(`${s.id} has a navy, type or fate that is not in assets/core.js`); if (s.photo && !fs.existsSync(path.join(root, "assets/photos", s.photo.src))) problems.push(`${s.id} has no photo file`); for (const c of s.captains || []) if (c.person && !WWH.pe.some(p => p.id === c.person)) problems.push(`${s.id} names an unknown person, ${c.person}`); }
 for (const f of WWH.fl) for (const i of f.ships || []) if (!ids.has(i)) problems.push(`the fleet timeline names an unknown ship, ${i}`);
+for (const e of WWH.ev) for (const k of ["who", "summary", "why", "result"]) if (!e[k]) console.log(`Not yet researched: ${k} of the event ${e.id}`);
+for (const s of WWH.st) for (const k of ["who", "when", "what", "why", "after"]) if (!s.five?.[k]) console.log(`Not yet researched: ${k} of the backstory ${s.id}`);
 for (const p of WWH.pe) if (!p.roles?.length || p.roles.some(r => !WWH.roles[r])) problems.push(`${p.id} in data/people.js needs "roles", with keys from assets/core.js`);
 for (const m of WWH.mp) { if (!WWH.shapes[m.id]) problems.push(`the map ${m.id} has no coasts: run tools/build-map-shapes.js`); for (const e of m.places.flatMap(p => p.events || [])) if (!WWH.ev.some(x => x.id === e)) problems.push(`the map ${m.id} names an unknown event, ${e}`); }
 

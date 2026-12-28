@@ -62,8 +62,8 @@ const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
 const mentions = (p, texts) => texts.some(t => [...String(t ?? "").matchAll(nameRe)].some(m => byName[m[0]] === p));
 /* The texts in one part of a backstory's "body" or an event's "more". */
 const partTexts = x => typeof x === "string" ? [x] : x.h ? [x.h] : x.list || x.gallery?.map(p => p.caption) || (x.table || []).flat();
-const evTexts = e => [e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts)];
-const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(partTexts)];
+const evTexts = e => [e.title, e.who, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts)];
+const stTexts = s => [s.title, s.intro, ...Object.values(s.five || {}), s.uncertain, s.note, ...s.body.flatMap(partTexts)];
 
 /* Small portraits beside the paragraphs of a backstory: everyone named there who has a photo, each a link to the biography.
    The story's "faces" adds names that count in that story only, such as { "Nicholas": "nicholas-ii" }. "" means no portrait for those words. */
@@ -85,7 +85,7 @@ const withFaces = (t, extra, first) => {
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-28T12:06-06:00";
+const REVISED = "2026-12-28T12:16-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -144,7 +144,7 @@ if (page === "timeline") {
   const photos = [...WWH.st.map(s => s.photo), ...WWH.ev.flatMap(e => (e.more || []).flatMap(m => m.gallery || [])), ...WWH.ev.flatMap(e => e.gallery || [])].filter(Boolean);
   $("#quick-credits").innerHTML = "<summary>Photo credits</summary><ul>" + QUICK.map(([, n, , src]) => [n, photos.find(p => p.src === src + ".jpg")]).filter(([, p]) => p).map(([n, p]) => `<li>${n}: ${esc(p.caption || p.alt)} ${esc(p.credit)}. ${rights(p)}</li>`).join("") + "</ul>";
   $("#quick").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { F.topic.value = b.dataset.topic; draw(); } });
-  const text = new Map(WWH.ev.map(e => [e, norm([e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts), e.place, range(e), ...(e.topics || [])].join(" "))]));
+  const text = new Map(WWH.ev.map(e => [e, norm([e.title, e.who, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts), e.place, range(e), ...(e.topics || [])].join(" "))]));
   const draw = () => {
     const words = norm(F.q.value).split(/\s+/).filter(Boolean);
     const l = WWH.ev.filter(e => (!F.era.value || e.era === F.era.value) && (!F.topic.value || (e.topics || []).includes(F.topic.value)) && (!F.check.value || check(e) === F.check.value) && words.every(w => text.get(e).includes(w)));
@@ -217,18 +217,23 @@ const videoFig = v => `<figure class="video">${v.link ? "" : `<iframe src="https
 /* One part of a backstory's "body" or an event's "more", other than a heading. */
 const part = x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? gallery(x.gallery, x.wide) : x.video ? videoFig(x.video) : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
 
+/* Every event and backstory answers the same five questions: Who, When, What, Why and Aftermath. A part without a text says so. */
+const answer = x => x ? `<p>${rich(x)}</p>` : `<p class="meta">Not yet researched.</p>`;
+const FIVE = [["who", "Who"], ["when", "When"], ["what", "What"], ["why", "Why"], ["after", "Aftermath"]];
+const inShort = (f = {}) => `<section aria-label="In short"><dl class="life wide five">${FIVE.map(([k, t]) => `<div><dt>${t}</dt><dd>${answer(f[k])}</dd></div>`).join("")}</dl></section>`;
+
 if (page === "event") {
   const e = byId[q.get("id")];
   if (!e) missing("event"); else {
     const years = [...new Set([e.date, e.end || e.date].map(d => parts(d)[0]))].join(" to ");
     describe({ title: /\b1[89]\d\d\b/.test(e.title) ? e.title : `${e.title} (${years})`, text: `${range(e)}: ${e.summary}`, file: evUrl(e), image: WWH.st.find(s => s.photo && s.body.some(x => x.events?.includes(e.id)))?.photo.src.replace(/^/, "photos/"), data: { "@type": "Article", headline: e.title, about: { "@type": "Event", name: e.title, startDate: e.date, endDate: e.end || e.date, location: e.place } } });
-    const i = WWH.ev.indexOf(e), a = WWH.ev[i - 1], b = WWH.ev[i + 1], sec = (t, x) => x ? `<section><h2>${t}</h2><p>${rich(x)}</p></section>` : "";
+    const i = WWH.ev.indexOf(e), a = WWH.ev[i - 1], b = WWH.ev[i + 1], sec = (t, x, extra = "") => `<section><h2>${t}</h2>${answer(x)}${extra}</section>`;
     const inSt = WWH.st.filter(s => s.body.some(x => x.events?.includes(e.id)));
     /* A long event page gets a list of its headings, with links. */
     const hs = (e.more || []).filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap"><p class="ui"><a href="timeline.html?era=${esc(e.era)}">${esc(era(e.era).name)}</a></p><h1>${esc(e.title)}</h1><p class="ui lead"><b>${range(e)}</b>${e.place ? ", " + esc(e.place) : ""}</p></div></div>
     <div class="band"><div class="wrap"><div class="art"><div>
-      <p class="lead">${rich(e.summary)}</p>${e.gallery ? gallery(e.gallery) : ""}${sec("Why it happened", e.why)}${sec("What came of it", e.result)}${(e.more || []).map(x => x.h ? `<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.map ? mapFig(WWH.mp.find(m => m.id === x.map), 3) : part(x)).join("")}
+      ${sec("Who", e.who)}${sec("When", range(e) + (e.place ? ", " + e.place : ""))}${sec("What", e.summary, e.gallery ? gallery(e.gallery) : "")}${sec("Why", e.why)}${sec("Aftermath", e.result)}${(e.more || []).map(x => x.h ? `<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : x.map ? mapFig(WWH.mp.find(m => m.id === x.map), 3) : part(x)).join("")}
       ${e.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(e.uncertain)}</p></section>` : ""}
       ${(e.related || []).length ? `<section><h2>Connected events</h2>${evList(e.related)}</section>` : ""}</div>
       <aside>${hs.length > 7 ? `<section aria-label="On this page"><h2>On this page</h2><ul class="src">${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}</ul></section>` : ""}<section><h2>Sources</h2>${srcList(e.sources)}<p style="margin-top:12px">${tag(e)}</p></section>
@@ -260,7 +265,7 @@ if (page === "story") {
     const maps = WWH.mp.filter(m => m.story === s.id).map(m => mapFig(m)).join("");
     const hs = s.body.filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="backstories.html">Backstories</a></p><h1>${esc(s.title)}</h1><p class="lead">${esc(s.intro)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>
-    <div class="band"><div class="wrap read-on"><aside><div class="side">${hs.length ? `<nav aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}<li><a href="#sources">Sources (${s.sources.length})</a></li></ol></nav>` : ""}</div></aside><div class="text art-text">${hs.length ? "" : maps}${s.body.map(x => x.h ? `${x === hs[0] ? maps : ""}<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : typeof x === "string" ? withFaces(x, s.faces, x === s.body.find(y => typeof y === "string")) : part(x)).join("")}
+    <div class="band"><div class="wrap read-on"><aside><div class="side">${hs.length ? `<nav aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}<li><a href="#sources">Sources (${s.sources.length})</a></li></ol></nav>` : ""}</div></aside><div class="text art-text">${inShort(s.five)}${hs.length ? "" : maps}${s.body.map(x => x.h ? `${x === hs[0] ? maps : ""}<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : typeof x === "string" ? withFaces(x, s.faces, x === s.body.find(y => typeof y === "string")) : part(x)).join("")}
     ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${rich(s.note)}</p></section>` : ""}</div></div></div>
     <div class="band panel" id="sources"><div class="wrap"><h2>Sources</h2>${srcList(s.sources).replace('class="src"', 'class="src srcs"')}</div></div>`;
     if (/^#s\d+$/.test(location.hash)) $(location.hash)?.scrollIntoView();
@@ -510,9 +515,9 @@ const ERAWORDS = { ww1: "world war one 1 i ww1 wwi great war", ww2: "world war t
 let index;
 const makeIndex = () => {
   const item = (type, title, url, meta, strong, passages) => ({ type, title, url, meta, passages, t: plainText(title), s: plainText([...strong, ...(title.match(/\p{L}+-\p{L}+/gu) || []).map(w => w.replace("-", ""))].join(" ")), b: plainText(passages.map(p => p.text).join(" ")) });
-  const sections = s => { let n = 0, hash = "", name = ""; const out = [{ text: s.intro }]; for (const x of s.body) { if (x.h) { hash = "#s" + ++n; name = x.h; out.push({ text: x.h, hash, name }); } else for (const t of typeof x === "string" ? [x] : x.list || x.gallery?.map(p => p.caption) || x.table?.map(r => r.join(". ")) || []) out.push({ text: t, hash, name }); } return [...out, ...[s.uncertain, s.note].filter(Boolean).map(text => ({ text }))]; };
+  const sections = s => { let n = 0, hash = "", name = ""; const out = [s.intro, ...Object.values(s.five || {})].map(text => ({ text })); for (const x of s.body) { if (x.h) { hash = "#s" + ++n; name = x.h; out.push({ text: x.h, hash, name }); } else for (const t of typeof x === "string" ? [x] : x.list || x.gallery?.map(p => p.caption) || x.table?.map(r => r.join(". ")) || []) out.push({ text: t, hash, name }); } return [...out, ...[s.uncertain, s.note].filter(Boolean).map(text => ({ text }))]; };
   return index = [
-    ...WWH.ev.map(e => item("Events", e.title, evUrl(e), [range(e), e.place].filter(Boolean).join(", "), [range(e), e.place, ...(e.topics || []), era(e.era).name, ERAWORDS[e.era] || ""], [e.summary, e.why, e.result, ...(e.more || []).flatMap(x => x.table ? x.table.map(r => r.join(". ")) : partTexts(x)), e.uncertain].filter(Boolean).map(text => ({ text })))),
+    ...WWH.ev.map(e => item("Events", e.title, evUrl(e), [range(e), e.place].filter(Boolean).join(", "), [range(e), e.place, ...(e.topics || []), era(e.era).name, ERAWORDS[e.era] || ""], [e.who, e.summary, e.why, e.result, ...(e.more || []).flatMap(x => x.table ? x.table.map(r => r.join(". ")) : partTexts(x)), e.uncertain].filter(Boolean).map(text => ({ text })))),
     ...WWH.st.map(s => item("Backstories", s.title, stUrl(s), era(s.era).name, [s.topic, s.intro, ERAWORDS[s.era] || ""], sections(s))),
     ...WWH.pe.map(p => item("Biographies", p.name, peUrl(p), p.role, [p.sort, p.role, ...p.names, ...flagsOf(p).map(country), ...branchesOf(p).map(b => b.name)], [...p.bio, p.uncertain, p.flagNote, p.branchNote].filter(Boolean).map(text => ({ text })))).map((x, i) => ({ ...x, names: WWH.pe[i].names.map(plainText) })),
     ...WWH.mp.map(m => item("Maps", m.title, "maps.html#" + m.id, "Map", [...m.places.map(p => p.name), ...m.towns.map(t => t[0]), "map"], [m.intro, ...m.places.map(p => `${p.name}, ${p.date}: ${p.text}`)].map(text => ({ text })))),

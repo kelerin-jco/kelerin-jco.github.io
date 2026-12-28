@@ -1,5 +1,6 @@
 /* BACKSTORIES: longer pieces that connect several events.
    "topic" is the short name on its photo card on the home page. Leave it out to keep the backstory off the home page.
+   "five" holds the short answers at the top: who, when, what, why and after (shown as Aftermath). Leave out a part that is not researched yet.
    "body" is a list. Plain text is a paragraph. { h: "..." } is a heading.
    { events: ["id", "id"] } shows links to events. { table: [[...],[...]] } shows a table, first row = headings. { list: ["...", "..."] } shows bullet points.
    { gallery: [{ src, alt, caption, credit, url }] } shows several photos, with the same fields as "photo".
@@ -12,6 +13,12 @@ WWH.stories([
 {
   id: "why-1914", title: "Why did the First World War start?", era: "road", topic: "What caused the First World War",
   intro: "An assassination lit the fuse. The explosives had been piling up for forty years.",
+  five: {
+    who: "The leaders of Austria-Hungary, Serbia, Germany, Russia, France and Britain. The assassin was a Bosnian Serb teenager.",
+    when: "The build-up ran from 1871. The crisis itself lasted from 28 June to 4 August 1914.",
+    what: "An assassination in Sarajevo grew within five weeks into a war between five great powers.",
+    why: "Rival alliances, an arms race, rigid war plans and quarrels in the Balkans made a local crisis hard to contain. At each step leaders decided that backing down was the greater risk.",
+    after: "Europe was at war. Who was most to blame is still argued over, though most accounts give Berlin and Vienna the largest share." },
   photo: { src: "sarajevo-1914.jpg", alt: "Archduke Franz Ferdinand and Sophie sit in an open car outside the city hall in Sarajevo as officials salute from the steps",
     caption: "Franz Ferdinand and Sophie leave the city hall in Sarajevo on 28 June 1914, shortly before they were shot.",
     credit: "unknown photographer, Imperial War Museums Q 91848", url: "https://commons.wikimedia.org/wiki/File:Archduke_Franz_Ferdinand_in_Sarajevo,_June_1914_Q91848.jpg" },
@@ -37,6 +44,12 @@ WWH.stories([
 {
   id: "rothschilds-and-war", title: "The Rothschilds and the wars of the 1800s and 1900s", era: "road", topic: "The Rothschilds and war",
   intro: "One family of bankers moved gold for Wellington, helped France pay off Bismarck, and was later robbed and hunted by the Nazis. What they did is on record. So is the long history of lies told about them.",
+  five: {
+    who: "The Rothschild family of bankers, with linked houses in Frankfurt, London, Paris, Vienna and Naples.",
+    when: "From 1811, when they moved gold for Wellington, to 1945.",
+    what: "They moved money for governments, sold war loans and arranged payments after a peace. They served on both sides in 1914, and the Nazis robbed and imprisoned them.",
+    why: "Governments needed money moved quickly across borders, and the family's network could do it. There is no good evidence that they started or steered any war.",
+    after: "After 1874 the family's capital largely stopped growing, as other banks caught up and governments learned to borrow from their own people. False stories about the family lived on, and the Nazis used them to stir hatred of Jews." },
   photo: { src: "lord-rothschild.jpg", alt: "Head and shoulders portrait of a bearded, balding man in a dark suit with a large flower in his buttonhole",
     caption: "Nathaniel, the first Lord Rothschild, known as Natty. He led the London bank from 1879 until his death in 1915.",
     credit: "Bain News Service, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:Lord_Rothschild_LCCN2014696592.jpg" },
@@ -120,6 +133,12 @@ WWH.stories([
 {
   id: "russo-japanese-war-account", title: "The Russo-Japanese War, 1904 to 1905", era: "road", topic: "The Russo-Japanese War",
   intro: "Ten years before Sarajevo, two empires fought over Manchuria and Korea with trenches, machine guns and huge siege guns. The loser went on to revolution, and the winner to a wider empire.",
+  five: {
+    who: "Japan under leaders such as Katsura Tarō, Nogi Maresuke and Tōgō Heihachirō, against the Russia of Tsar Nicholas II. Theodore Roosevelt brought them together for peace.",
+    when: "February 1904 to 5 September 1905.",
+    what: "Japan attacked Port Arthur, took it after a long siege, won at Mukden and destroyed Russia's Baltic Fleet at Tsushima.",
+    why: "Both empires wanted Manchuria and Korea. Talks failed, and Russia did not believe that Japan would dare to attack.",
+    after: "Russia faced revolution and turned back to Europe. Japan became a great power, annexed Korea in 1910 and set out on the road into Manchuria." },
   photo: { src: "port-arthur-howitzer-1904.jpg", alt: "A very large Japanese siege howitzer in an earth emplacement, with soldiers beside it and tents on the hills behind",
     caption: "A Japanese 28 cm howitzer at the siege of Port Arthur, 1904.",
     credit: "P. F. Collier & Son", url: "https://commons.wikimedia.org/wiki/File:Japanese_28_cm_Howitzer_during_the_Siege_of_Port_Arthur.jpg" },
@@ -201,6 +220,12 @@ WWH.stories([
 {
   id: "america-enters-ww1-account", title: "America enters the First World War: a detailed account", era: "ww1", topic: "America enters the war",
   intro: "The United States stayed out for 32 months, then sent two million men to France in the next 19. This is why it went, where it fought, and what became of the commanders.",
+  five: {
+    who: "President Woodrow Wilson, John J. Pershing and more than 4.7 million Americans who served, against Germany.",
+    when: "War was declared on 6 April 1917. The fighting ended on 11 November 1918.",
+    what: "The United States gave up its neutrality, built an army from almost nothing and sent about two million men to France.",
+    why: "German submarines were sinking ships without warning, and Germany had offered Mexico an alliance. Trade and loans already tied the country to the Allies.",
+    after: "Fresh American troops helped to stop Germany's last offensives. 116,516 Americans died. The Senate rejected the Treaty of Versailles, and many of the younger officers led armies in the next war." },
   photo: { src: "wilson-congress-1917.jpg", alt: "President Wilson stands at the rostrum of a crowded House of Representatives, with a large American flag hanging behind him",
     caption: "Woodrow Wilson asks Congress to declare war on Germany, 2 April 1917.",
     credit: "unknown photographer, Library of Congress; a color print, shown here in black and white", url: "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_asking_Congress_to_declare_war_on_Germany,_2_April_1917_original.jpg" },
@@ -348,6 +373,12 @@ WWH.stories([
 {
   id: "maryland-117th-trench-mortar", title: "Maryland's 117th Trench Mortar Battery", era: "ww1", topic: "Maryland's 117th Trench Mortar Battery",
   intro: "Fewer than two hundred coast artillerymen from Maryland went to France with the Rainbow Division and fought from the front trenches with short, heavy mortars. Their first captain later helped to run the American prosecution at Nuremberg.",
+  five: {
+    who: "Fewer than two hundred National Guardsmen from Maryland, first led by Captain Robert J. Gill, in the 42nd or Rainbow Division.",
+    when: "August 1917 to April 1919. They were in the line from February 1918 until the Armistice.",
+    what: "Coast artillerymen became a trench mortar battery and fought at Badonviller, in Champagne and on to the edge of Sedan.",
+    why: "The army was building a division from the National Guard of 26 states, so that no single state would go first. The mortar battery was Maryland's share.",
+    after: "Six men named in the Maryland Historical Magazine did not come home. Gill later served as executive officer to the chief American prosecutor at Nuremberg." },
   photo: { src: "maryland-117th-mortar-1918.jpg", alt: "In a sandbagged pit, a soldier in a steel helmet lowers a large finned bomb onto the short barrel of a trench mortar while another soldier stands behind him",
     caption: "Men of Maryland's 117th Trench Mortar Battery load a French 58 mm trench mortar at Badonviller, France, March 1918.",
     credit: "US Army Signal Corps", url: "https://www.slideshare.net/guimera/first-world-war-centenary-ww-i-in-photos-1", rights: "Public domain in the United States, as a work of the US Army" },
@@ -411,6 +442,12 @@ WWH.stories([
 {
   id: "russian-revolution-account", title: "The Russian Revolution: a detailed account", era: "ww1", topic: "The Russian Revolution",
   intro: "In eight months of 1917 Russia went from an emperor to a republic to a communist state. The war made it possible.",
+  five: {
+    who: "Tsar Nicholas II, Alexander Kerensky's Provisional Government, and the Bolsheviks of Vladimir Lenin and Leon Trotsky.",
+    when: "March to November 1917. The civil war that followed ended in 1922.",
+    what: "One revolution brought down the tsar. A second, eight months later, brought the Bolsheviks to power.",
+    why: "War losses, hunger and distrust of the tsar destroyed his rule. The Provisional Government then stayed in the war and told the peasants to wait for land.",
+    after: "Russia left the war and fell into a civil war with between 7 and 12 million casualties. Fear of communism later helped Mussolini and Hitler to win support." },
   faces: { "Nicholas": "nicholas-ii", "Alexei": "alexei" },
   body: [
     "Russia had two revolutions in 1917. The first, in March, brought down the tsar. The second, in November, brought the Bolsheviks to power. A civil war followed that killed far more people than either revolution.",
@@ -480,6 +517,12 @@ WWH.stories([
 {
   id: "last-tsar-account", title: "The last tsar and his family: captivity, murder and burial", era: "ww1", topic: "The murder of the Romanovs",
   intro: "Nicholas II, his wife and their five children were prisoners for 16 months. It took nearly 90 years to find them all, and two of them are still not buried.",
+  five: {
+    who: "Nicholas II, Empress Alexandra, their five children and four people who stayed with them. Yakov Yurovsky led the killers.",
+    when: "Arrested in March 1917 and shot in the early hours of 17 July 1918.",
+    what: "The family was held at Tsarskoye Selo, in Tobolsk and in Yekaterinburg, and was then murdered in a cellar.",
+    why: "White and Czechoslovak troops were closing in, and the Ural Bolsheviks feared that the tsar would be freed. Whether Moscow gave the order is still argued over.",
+    after: "The Bolsheviks hid the bodies and lied about the deaths. The graves were found in 1979 and 2007. Two of the children are still not buried with the others." },
   faces: { "Nicholas": "nicholas-ii", "Alexandra": "alexandra", "Alexei": "alexei", "Maria": "maria", "Maria Feodorovna": "maria-feodorovna", "Anastasia": "anastasia" },
   body: [
     "In the early hours of 17 July 1918, in a cellar in the Ural city of Yekaterinburg, Tsar Nicholas II, his wife, their five children and four people who had stayed with them were shot. The Bolsheviks admitted one death out of eleven and hid the bodies. This page follows the family from the throne to the grave, and the long search that came after.",
@@ -592,6 +635,12 @@ WWH.stories([
 {
   id: "birth-of-the-nazi-party", title: "The birth of the Nazi Party", era: "peace", topic: "The birth of the Nazi Party",
   intro: "It began in January 1919 with a locksmith, a journalist and a few dozen members. Less than five years later it had 55,000 members and tried to overthrow the government.",
+  five: {
+    who: "Anton Drexler and Karl Harrer, who founded the party, and Hitler, who took it over.",
+    when: "5 January 1919 to November 1923.",
+    what: "A group of 20 to 40 people in Munich became the Nazi Party, with one leader and about 55,000 members.",
+    why: "Germany had just lost a war, and Munich had been through revolution and bloodshed. The far right blamed Jews for it all, falsely, and found a ready audience.",
+    after: "Hitler tried to seize power in November 1923 and failed. He founded the party again in 1925, and it stayed on the fringe until the Depression." },
   photo: { src: "hofbrauhaus-hall.jpg", alt: "A large beer hall with a painted barrel vault and long rows of wooden tables and chairs, empty of people",
     caption: "The festival hall of the Hofbräuhaus in Munich, on a postcard from about 1900. The party announced its programme here on 24 February 1920.",
     credit: "Postcard by K. Sanguinetti, Munich, Zeno.org", url: "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen,_Bayern_-_Hofbr%C3%A4uhaus,_Festsaal_(Zeno_Ansichtskarten).jpg" },
@@ -671,6 +720,12 @@ WWH.stories([
 {
   id: "versailles-to-hitler", title: "Did Versailles cause the Second World War?", era: "peace", topic: "From Versailles to Hitler",
   intro: "The treaty left a grievance. It took the Depression, and a series of choices, to turn that into a dictatorship.",
+  five: {
+    who: "The Allies who wrote the treaty, the Germans who resented it, and the circle around President Hindenburg who gave Hitler power.",
+    when: "From the treaty of 1919 to the eve of war in 1939.",
+    what: "A peace treaty left a grievance, and the Nazis later built on it.",
+    why: "Germany lost land and money and was not allowed to negotiate. But it took the Depression, and a series of choices, to turn resentment into a dictatorship.",
+    after: "Aggressors found that nobody would stop them, in Manchuria, Ethiopia, the Rhineland, Austria and Czechoslovakia. The Imperial War Museums' view is that the treaties did not make a second war inevitable." },
   photo: { src: "council-of-four-1919.jpg", alt: "Four men in dark suits stand talking on the steps of a building",
     caption: "David Lloyd George, Vittorio Orlando, Georges Clemenceau and Woodrow Wilson at the Paris peace conference, 27 May 1919.",
     credit: "Edward N. Jackson, US Army Signal Corps", url: "https://commons.wikimedia.org/wiki/File:Big_four.jpg" },
@@ -694,6 +749,12 @@ WWH.stories([
 {
   id: "road-to-pearl-harbor", title: "Japan's road to Pearl Harbor", era: "ww2", topic: "Japan and Pearl Harbor",
   intro: "The war in the Pacific began in China, ten years before the bombs fell on Hawaii.",
+  five: {
+    who: "Japan's army and government, China, and the United States, Britain and the Netherlands.",
+    when: "September 1931 to December 1941.",
+    what: "Japan seized Manchuria, fought a full-scale war in China, turned south and attacked the American fleet.",
+    why: "The war in China used up oil, steel and rubber that Japan did not have. When its oil was cut off, it chose to seize the oilfields of Southeast Asia rather than leave China.",
+    after: "Japan expected a short war and a negotiated peace, and got neither." },
   photo: { src: "uss-arizona-1941.jpg", alt: "The wrecked battleship USS Arizona leans over in thick black smoke",
     caption: "The USS Arizona burns after the Japanese attack on Pearl Harbor, 7 December 1941.",
     credit: "US National Archives, 195617", url: "https://commons.wikimedia.org/wiki/File:The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg" },
@@ -714,6 +775,12 @@ WWH.stories([
 {
   id: "invasion-of-poland-account", title: "The invasion of Poland: a detailed account", era: "ww2", topic: "The invasion of Poland",
   intro: "Two dictators destroyed Poland in five weeks. Its allies declared war for it but did not save it, and the terror that followed was planned as part of the conquest.",
+  five: {
+    who: "Hitler's Germany and Stalin's Soviet Union, against Poland. Britain and France declared war on Germany but did not save its victim.",
+    when: "1 September to 6 October 1939.",
+    what: "Germany attacked from three sides, and the Soviet Union came in from the east on 17 September. Warsaw surrendered on 28 September.",
+    why: "Hitler wanted living space and food supplies in the east. Danzig was only the pretext. A secret pact had already divided Poland between the two dictators.",
+    after: "The conquerors split the country and began a planned terror against its people. A run of bloodless German gains had become a European war." },
   photo: { src: "warsaw-1939.jpg", alt: "German soldiers march in ranks through a street in Warsaw",
     caption: "German troops parade through Warsaw after the city surrendered, 1939.",
     credit: "US National Archives, 559369", url: "https://commons.wikimedia.org/wiki/File:German_troops_parade_through_Warsaw,_Poland,_09-1939_-_NARA_-_559369.jpg" },
@@ -830,6 +897,12 @@ WWH.stories([
 {
   id: "operation-sea-lion-account", title: "Operation Sea Lion: the invasion that never came", era: "ww2", topic: "Operation Sea Lion",
   intro: "In the summer of 1940 Germany gathered barges, tugs and troops on the Channel coast to invade England. Its navy never believed in the plan, and it was never tried.",
+  five: {
+    who: "Hitler, his army under Walther von Brauchitsch, his navy under Erich Raeder and his air force under Hermann Göring, against Britain.",
+    when: "Ordered on 16 July 1940, postponed on 17 September and called off until the spring on 12 October.",
+    what: "Germany gathered about 2,400 barges to land an army on the south coast of England. The invasion was never tried.",
+    why: "France was beaten and Britain would not make peace. Hitler hoped that a landing, or the threat of one, would force it to.",
+    after: "Germany had won control of neither the air nor the sea. Hitler turned to the Soviet Union, and the remaining preparations stopped in September 1941." },
   body: [
     "Operation Sea Lion, or Unternehmen Seelöwe, was the German plan to land an army on the south coast of England in September 1940. Thousands of vessels were collected and the troops practised for it. Hitler put it off again and again, and then turned to the Soviet Union.",
     { h: "Why Germany considered it" },
@@ -906,6 +979,12 @@ WWH.stories([
 {
   id: "siege-of-leningrad-account", title: "The siege of Leningrad: a detailed account", era: "ww2", topic: "The siege of Leningrad",
   intro: "For 872 days a city of more than two million people was cut off, shelled and starved on purpose. It did not surrender.",
+  five: {
+    who: "The German army, with Finland's to the north, against the Red Army and about 2.5 million civilians in the city.",
+    when: "8 September 1941 to 27 January 1944, 872 days.",
+    what: "The city was cut off, shelled and starved. Its only supply line ran across Lake Ladoga.",
+    why: "Leningrad had arms factories, the Baltic Fleet and a great name in the history of the revolution. Hitler chose to let hunger do the work, and German leaders did not want to feed its people.",
+    after: "The city did not surrender. About 800,000 to a million civilians died, most of them from hunger. Starving civilians as a method of war was banned in 1977." },
   photo: { src: "leningrad-1941.jpg", alt: "Anti-aircraft guns fire at night, with the dome of a cathedral behind them",
     caption: "Anti-aircraft guns fire near St. Isaac's Cathedral in Leningrad, 24 November 1941.",
     credit: "Boris Kudoyarov", url: "https://commons.wikimedia.org/wiki/File:Anti_aircraft_Leningrad_1941.JPG" },
@@ -996,6 +1075,12 @@ WWH.stories([
 {
   id: "the-holocaust", title: "How persecution became genocide", era: "ww2", topic: "The Holocaust",
   intro: "The murder of six million Jews was reached by stages, and thousands of people had to take part in each one.",
+  five: {
+    who: "Nazi Germany and its allies and collaborators, against the Jews of Europe. Roma, people with disabilities, Polish civilians and Soviet prisoners of war were also murdered.",
+    when: "1933 to 1945.",
+    what: "Persecution grew by stages into the murder of six million Jews, by hunger, by shooting and by gas.",
+    why: "Hatred of Jews was at the core of Nazi belief. Conquest put millions more Jews under German control, and thousands of people took part in each stage.",
+    after: "What the soldiers found in the camps became central evidence at Nuremberg." },
   photo: { src: "warsaw-ghetto-1943.jpg", alt: "A frightened boy with his hands raised stands among women and children as German soldiers point guns at them",
     caption: "Jews forced out of hiding during the Warsaw ghetto uprising, spring 1943. The SS took this photograph for its own report.",
     credit: "From the Stroop Report, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg" },
@@ -1022,6 +1107,12 @@ WWH.stories([
 {
   id: "wannsee-conference-account", title: "The Wannsee Conference: who was there and what became of them", era: "ww2", topic: "The Wannsee Conference",
   intro: "Fifteen officials met for about ninety minutes in a lakeside villa to organize the murder of Europe's Jews. Three of them were hanged. Three others lived into the 1980s.",
+  five: {
+    who: "Reinhard Heydrich, Adolf Eichmann and 13 other officials of the SS, the Nazi Party and the ministries.",
+    when: "20 January 1942, from about noon to two o'clock.",
+    what: "They met in a villa at Wannsee in Berlin to organize the murder of Europe's Jews. The killing had already begun.",
+    why: "Heydrich wanted the ministries to work with the SS, and to accept that the SS was in charge.",
+    after: "Three of the fifteen were hanged, and others served short sentences or none. One copy of the minutes survived and was used in a later trial at Nuremberg." },
   photo: { src: "wannsee-villa-1916.jpg", alt: "A long white villa of three floors seen across a lawn, with a curved path leading up to it between bare tree trunks",
     caption: "The villa in 1916, when it was a private house. The SS owned it by the time of the conference.",
     credit: "unknown photographer, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Villa_Marlier_und_Garten_1916.jpg" },
@@ -1080,6 +1171,12 @@ WWH.stories([
     caption: "Mussolini and Hitler in Munich, about June 1940, days after Italy entered the war. Three years later his own party voted against him.",
     credit: "Eva Braun's albums, U.S. National Archives", url: "https://commons.wikimedia.org/wiki/File:Hitler_and_Mussolini_June_1940.jpg" },
   intro: "His own party voted against him, his king had him arrested, and Hitler brought him back as a puppet. Partisans shot him two days before Hitler died.",
+  five: {
+    who: "Benito Mussolini, Dino Grandi and the Grand Council, King Victor Emmanuel III, Hitler, and the Italian partisans.",
+    when: "July 1943 to 29 April 1945.",
+    what: "Mussolini was voted down, dismissed and arrested. Hitler freed him to lead a puppet state, and partisans shot him in the last days of the war.",
+    why: "Italy was losing the war, and both his own party and the king wanted him gone. In 1945 the resistance chose to kill him rather than let the Allies take him.",
+    after: "Italians voted to end the monarchy in June 1946. Neo-Fascists still hold rallies at his grave in Predappio." },
   body: [
     "Benito Mussolini had governed Italy since October 1922. He fell twice. The first time, in July 1943, he lost his office in a single day and hardly anyone defended him. The second time, in April 1945, he lost his life.",
     { events: ["march-on-rome", "ethiopia"] },
@@ -1138,6 +1235,12 @@ WWH.stories([
 {
   id: "making-of-nuremberg", title: "The Nuremberg trials: a detailed account", era: "trials", topic: "The Nuremberg trials",
   intro: "How the victors of 1945 chose a courtroom over a firing squad, what they proved there, and what happened to each of the accused.",
+  five: {
+    who: "Judges and prosecutors from the United States, Britain, France and the Soviet Union, and 22 accused leaders of Nazi Germany.",
+    when: "20 November 1945 to 1 October 1946. Twelve more trials followed until April 1949.",
+    what: "An international court tried them for planning a war, for the way it was fought and for the murder of civilians.",
+    why: "The Allies had promised in 1943 to punish atrocities. Robert H. Jackson wanted a real trial with a public record, rather than executions without one.",
+    after: "Twelve were sentenced to death, seven to prison, and three were acquitted. The idea that a leader can answer for mass murder now stands behind the International Criminal Court." },
   photo: { src: "nuremberg-dock.jpg", alt: "The accused sit in two rows in the dock, with military police standing behind them",
     caption: "The accused in the dock at Nuremberg, 1945 or 1946.",
     credit: "Ray D'Addario, US National Archives, 540127", url: "https://commons.wikimedia.org/wiki/File:Nuremberg_Trials._Looking_down_on_defendants_dock,_circa_1945-1946._-_NARA_-_540127.jpg" },
@@ -1287,6 +1390,12 @@ WWH.stories([
 {
   id: "shirer-third-reich", title: "The Rise and Fall of the Third Reich: what the press said", era: "trials",
   intro: "In 1960 a former radio correspondent published a history of Nazi Germany that sold more than a million copies. Newspapers praised it, many historians did not, and West Germany's chancellor attacked it.",
+  five: {
+    who: "William L. Shirer, a former radio correspondent in Berlin, and the reviewers and historians who judged his book.",
+    when: "Published in New York on 17 October 1960. The German edition followed in the autumn of 1961.",
+    what: "The Rise and Fall of the Third Reich, a history of Nazi Germany, sold more than a million copies in the United States in its first year.",
+    why: "The capture of the German government's secret files in 1945 persuaded Shirer to write it. Critics objected above all to his claim that Nazism was a logical continuation of German history.",
+    after: "It won the National Book Award and angered West Germany's chancellor. It is still widely read, though historians have mostly rejected its main thesis." },
   photo: { src: "shirer-1940.jpg", alt: "William Shirer sits outdoors at a typewriter beside another reporter",
     caption: "William Shirer, left, reports on the French surrender at Compiègne, 22 June 1940. William Kerker of NBC is beside him.",
     credit: "Attributed to a German army photographer named Jäger", url: "https://commons.wikimedia.org/wiki/File:William_Shirer_at_Compi%C3%A8gne_France_1940_06_22.jpg" },
@@ -1350,6 +1459,12 @@ WWH.stories([
 {
   id: "gilbert-second-world-war", title: "Martin Gilbert's The Second World War: what the press said", era: "ww2",
   intro: "In 1989 Winston Churchill's biographer told the story of the war in date order, with its victims at the centre. Reviewers were moved by it. They disagreed about whether dates alone can explain a war.",
+  five: {
+    who: "Martin Gilbert, the official biographer of Winston Churchill, and the reviewers of his book.",
+    when: "Published in Britain in August 1989 and in the United States that November.",
+    what: "The Second World War tells the story of the war in date order, on every front, with its victims at the centre.",
+    why: "Gilbert saw himself as \"a narrative chronicler, a slave of the facts\". Reviewers disagreed about whether dates alone can explain a war.",
+    after: "The book is still in print and has been translated into at least eight languages. This site uses it as a guide to events from September 1939 on." },
   photo: { src: "coventry-1941.jpg", alt: "Winston Churchill walks with two men through the roofless ruins of Coventry Cathedral",
     caption: "Winston Churchill in the ruins of Coventry Cathedral, 28 September 1941. Gilbert was his official biographer.",
     credit: "William George Horton, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:Winston_Churchill_at_Coventry_Cathedral_cph.3a18421.jpg" },
@@ -1391,6 +1506,12 @@ WWH.stories([
 {
   id: "flashpoints-before-1914", title: "Flashpoints: the crises that nearly started the war", era: "road", topic: "Flashpoints before 1914",
   intro: "Between 1898 and early 1914 the great powers came close to war again and again. Each time they stepped back, and each time it became harder.",
+  five: {
+    who: "The great powers of Europe, the Ottoman Empire and the Balkan states.",
+    when: "1898 to early 1914.",
+    what: "Seven crises, from Fashoda to the Liman von Sanders affair, brought the powers close to war or set off smaller wars.",
+    why: "They were rivals for colonies in Africa, for shares of the weakening Ottoman Empire and for influence in the Balkans.",
+    after: "Each settlement left someone less willing to give way. Alliances hardened, and in 1914 the next crisis was not contained." },
   photo: { src: "panther-1902.jpg", alt: "A small white warship with two funnels and two masts lies at anchor", caption: "The German gunboat Panther. Its arrival at Agadir in July 1911 set off a European crisis.", credit: "Arthur Renard, 1902", url: "https://commons.wikimedia.org/wiki/File:SMS_Panther_(1901).jpg" },
   body: [
     "The war of 1914 is often told as a sudden fall from a peaceful summer. People at the time knew better. For sixteen years Europe had lived through one alarm after another, in Africa, in the Balkans and at the Turkish Straits.",
@@ -1431,6 +1552,12 @@ WWH.stories([
 {
   id: "world-at-war-1914-1918", title: "A world at war: the fronts beyond the trenches, 1914 to 1918", era: "ww1", topic: "The war beyond the trenches",
   intro: "The war in France and Belgium is the one people remember. Millions also fought in Poland, Serbia, Iraq, Palestine, East Africa and China, and the map of today owes more to them.",
+  five: {
+    who: "The powers of Europe and their empires, the Ottomans, Japan and Serbia, with soldiers and porters from Africa and Asia.",
+    when: "1914 to 1918.",
+    what: "The war was also fought in Poland, Serbia, Iraq, Palestine, East Africa and China, at sea and in the air.",
+    why: "The powers ruled most of Africa and much of Asia, and they drew their empires in with them.",
+    after: "Four empires were gone, new states appeared, and Britain and France ruled more of the Middle East than ever." },
   photo: { src: "allenby-jerusalem-1917.jpg", alt: "Officers walk through a crowd of soldiers and townspeople towards an old city gate with a clock tower", caption: "Edmund Allenby enters Jerusalem on foot through the Jaffa Gate, 11 December 1917.", credit: "Underwood & Underwood", url: "https://commons.wikimedia.org/wiki/File:Allenby_enters_Jerusalem_1917.jpg" },
   body: [
     "It was called the Great War, and later the World War, for good reason. The powers of Europe ruled most of Africa and much of Asia, and they drew their empires in with them.",
@@ -1468,6 +1595,12 @@ WWH.stories([
 {
   id: "peace-that-nearly-held", title: "Washington, Rapallo and Locarno: the peace that nearly held", era: "peace", topic: "The peace that nearly held",
   intro: "The 1920s were more than a pause between two wars. For a few years diplomats cut navies, settled borders and won Nobel Prizes. Then the money ran out.",
+  five: {
+    who: "Diplomats such as Charles Evans Hughes, Gustav Stresemann, Aristide Briand and Austen Chamberlain.",
+    when: "1921 to 1929.",
+    what: "Treaties at Washington, Rapallo, Lausanne and Locarno cut navies, settled borders and brought Germany back among the powers.",
+    why: "Nobody had been satisfied in 1919. A naval race was unaffordable, and after the Ruhr both France and Germany had had enough.",
+    after: "The crash of 1929 ended the loans that held it together. Japan kept its grievance, the eastern borders stayed open, and nobody acted when Hitler broke the Locarno treaty in 1936." },
   photo: { src: "locarno-1925.jpg", alt: "A group of men in dark coats, some holding top hats, stands on steps in a garden", caption: "The signers of the Locarno Treaties at Downing Street in London, 1 December 1925.", credit: "Agence Rol, Bibliothèque nationale de France", url: "https://commons.wikimedia.org/wiki/File:1-12-25,_Londres,_les_signataires_de_l%27accord_de_Locarno_%C3%A0_Downing_Street_(CNews)_-_btv1b53155725g.jpg" },
   body: [
     "In 1919 nobody was satisfied. Germany hated the peace, France did not trust it, Italy and Japan wanted more, Russia had not been invited, and the United States refused to join the League of Nations it had proposed.",
@@ -1500,6 +1633,12 @@ WWH.stories([
 {
   id: "secret-war", title: "The secret war: codebreakers, deceivers and spies", era: "ww2", topic: "The secret war",
   intro: "Some of the war's most important work was done with pencils, radio sets and lies. Much of it stayed secret for thirty years or more.",
+  five: {
+    who: "Codebreakers such as Marian Rejewski and Alan Turing, the double agent Joan Pujol, and Soviet spies such as Richard Sorge and Klaus Fuchs.",
+    when: "From 1914 to 1945. Much of it stayed secret for thirty years or more.",
+    what: "They read enemy messages, spread false plans and stole secrets, those of the atomic bomb among them.",
+    why: "Intelligence let the Allies use their strength in the right place, and showed them whether their lies were believed.",
+    after: "It did not win the war by itself, but it helped convoys to escape, and it helped at Midway and in Normandy. The Soviet Union gained secrets of the bomb." },
   photo: { src: "colossus-1943.jpg", alt: "Two women work at a wall-sized machine covered in switches, plugs and valves, with paper tape running over wheels", caption: "The Colossus computer in use at Bletchley Park, with Dorothy Du Boisson and Elsie Booker.", credit: "British government photograph, The National Archives", url: "https://commons.wikimedia.org/wiki/File:Colossus.jpg" },
   body: [
     "Intelligence did not win the war by itself. Soldiers and workers did that. But it let the Allies use their strength in the right place, and it cost their enemies a great deal of theirs.",
@@ -1540,6 +1679,12 @@ WWH.stories([
 {
   id: "paying-for-war", title: "Paying for war: bonds, rations, Lend-Lease and the Marshall Plan", era: "ww2", topic: "Paying for war",
   intro: "Both world wars were contests of factories, farms and credit as much as of armies. How each war was paid for shaped the peace that came after it.",
+  five: {
+    who: "The governments of the warring countries, and the people who paid taxes, bought bonds and lived on rations.",
+    when: "1914 to 1951.",
+    what: "They paid by taxing, borrowing, printing money or taking from others. The United States lent and gave the most to its allies.",
+    why: "Both world wars were contests of factories, farms and credit as much as of armies.",
+    after: "Debts and reparations troubled the peace after 1918. After 1945 the Marshall Plan helped Western Europe to recover, and helped to draw the line of the Cold War." },
   photo: { src: "ration-book-1943.jpg", alt: "A small boy in a hat hands over a paper across a counter beside a tin can marked with a V", caption: "A schoolboy uses War Ration Book Two in February 1943. The V on the tin stands for victory.", credit: "Office of War Information, US National Archives 535567", url: "https://commons.wikimedia.org/wiki/File:%22An_eager_school_boy_gets_his_first_experience_in_using_War_Ration_Book_Two._With_many_parents_engaged_in_war_work,_chil_-_NARA_-_535567.jpg" },
   body: [
     "A government at war has four ways to pay. It can tax, borrow, print money or take from others. Every country in both wars used some of each.",
@@ -1578,6 +1723,12 @@ WWH.stories([
 {
   id: "home-fronts", title: "Home fronts: women, propaganda and people behind wire", era: "ww2", topic: "The home fronts",
   intro: "In both world wars the people at home were part of the fight. They built the weapons, sat through the bombs and were told what to think. Some were locked up by their own government.",
+  five: {
+    who: "Women war workers, propagandists, bombed civilians, and about 122,000 people of Japanese descent in the United States.",
+    when: "1914 to 1918 and 1939 to 1945.",
+    what: "The people at home built the weapons, lived with bombs and rations, and were told what to think. Some were locked up by their own government.",
+    why: "This new kind of war used up shells, food and people faster than any before.",
+    after: "Many women lost their jobs when the men came home, but the idea of what they could do had changed. The American government apologized for the camps in 1988." },
   photo: { src: "women-chippers-1942.jpg", alt: "Three women in overalls and helmets stand and sit on scaffolding against a ship under construction", caption: "Women war workers called chippers, who smoothed welded seams, at the Marinship yard in Sausalito, California, in 1942.", credit: "US National Archives 522889", url: "https://commons.wikimedia.org/wiki/File:%22Chippers.%22_Women_war_workers_of_Marinship_Corp,_1942_-_NARA_-_522889.jpg" },
   body: [
     "The phrase home front dates from the First World War. It took a new kind of war to need it, one that used up shells, food and people faster than any before.",
@@ -1612,6 +1763,12 @@ WWH.stories([
 {
   id: "admiral-canaris", title: "Admiral Canaris, Hitler's spy chief", era: "ww2", topic: "Admiral Canaris",
   intro: "Wilhelm Canaris ran German military intelligence for nine years. He helped Hitler prepare for war, protested against the crimes that followed, shielded men who were plotting against the regime, and died on its gallows.",
+  five: {
+    who: "Wilhelm Canaris, head of the Abwehr, with Hans Oster, Erwin Lahousen and Hitler.",
+    when: "Born on 1 January 1887. He led the Abwehr from January 1935 to February 1944 and was hanged on 9 April 1945.",
+    what: "He ran German military intelligence and helped Hitler to prepare for war. He also protested against crimes and shielded men who plotted against the regime.",
+    why: "His motives remain disputed, because his diary is lost. Many accounts date his break with the Nazis to early 1938.",
+    after: "Lahousen's testimony helped the prosecution at Nuremberg. In 2002 the president of Germany's highest criminal court called its 1956 ruling, which had cleared the SS judge, shameful." },
   photo: { src: "canaris-naval-officer.jpg", alt: "Portrait of a grey-haired officer in a dark double-breasted naval uniform with an Iron Cross and a submarine badge",
     caption: "Wilhelm Canaris as a naval officer, between 1924 and 1931, before he took over the Abwehr.", credit: "unknown photographer, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Wilhelm_Canaris.jpg" },
   faces: { "Undertaking Himmler": "" },

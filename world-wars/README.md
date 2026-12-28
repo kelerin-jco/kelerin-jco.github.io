@@ -34,9 +34,10 @@ Copy an existing entry in the file for its period and change it.
   era: "ww1",                    // road, ww1, peace, ww2 or trials
   place: "Western Front",
   topics: ["Battle"],
-  summary: "What happened.",
-  why: "Why it happened.",
-  result: "What came of it.",
+  who: "The people, armies or countries involved.",  // shown under Who
+  summary: "What happened.",     // What
+  why: "Why it happened.",       // Why
+  result: "What came of it.",    // Aftermath
   more: [{ h: "Optional heading" }, "Optional extra paragraph."],  // also { list }, { table }, { gallery } as in backstories, { map: "map-id" } and { video: { id, title, note } }
   sources: ["iwm-somme", { title: "A book", publisher: "Its author", url: "https://..." }],
   check: "open",                 // checked, partly or open
@@ -45,11 +46,15 @@ Copy an existing entry in the file for its period and change it.
 }
 ```
 
+Every event page answers five questions in the same order: Who, When, What, Why and Aftermath. When comes from `date`, `end` and `place`. Leave out a part that has no source yet: the page then says "Not yet researched", and the sitemap tool lists it.
+
 Put a comma between entries. If a page loses all the events of one period after an edit, that period's file probably has a missing comma or quotation mark.
 
 ## Add a backstory
 
 Copy an entry in `data/backstories.js`. The comment at the top explains the parts. Each one needs a `photo`: put a public domain black and white picture in `assets/photos/` and give its alt text, caption, credit and the address of the page that shows its rights.
+
+Give it `five`, short answers to the same five questions as on the event pages: `{ who, when, what, why, after }`. They stand at the top, above the full account, and say only what the account says. A part left out shows as "Not yet researched".
 
 Small portraits of the people named in a paragraph appear beside it, linked to their biographies. On a phone each person is shown once per backstory, at the first mention. That needs no step: it uses `names` and `photo` in `data/people.js`. If a paragraph uses only a first name, or a surname that is not in `names`, add it to the backstory's `faces`.
 
