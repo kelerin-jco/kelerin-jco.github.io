@@ -4,6 +4,8 @@
    { events: ["id", "id"] } shows links to events. { table: [[...],[...]] } shows a table, first row = headings. { list: ["...", "..."] } shows bullet points.
    { gallery: [{ src, alt, caption, credit, url }] } shows several photos, with the same fields as "photo".
    For a painting or drawing add label: "Picture". If the linked page names the source but not the rights, add rights: "Public domain in ...".
+   Small portraits of the people named in a paragraph appear beside it by themselves. "faces" adds names that count in this backstory only: { "Nicholas": "nicholas-ii" }.
+   Use it when a paragraph has only a first name or a surname that is not in the person's "names". An empty id ("") keeps a portrait away from those words.
    "photo" is required: a black and white, public domain photo from the time, in assets/photos/ (at most 960 pixels a side).
    { src: "file.jpg", alt: "what it shows", caption: "Who, where and when.", credit: "photographer, archive", url: "page that states the rights" } */
 WWH.stories([
@@ -202,6 +204,7 @@ WWH.stories([
   photo: { src: "wilson-congress-1917.jpg", alt: "President Wilson stands at the rostrum of a crowded House of Representatives, with a large American flag hanging behind him",
     caption: "Woodrow Wilson asks Congress to declare war on Germany, 2 April 1917.",
     credit: "unknown photographer, Library of Congress; a color print, shown here in black and white", url: "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_asking_Congress_to_declare_war_on_Germany,_2_April_1917_original.jpg" },
+  faces: { "Zimmermann himself": "zimmermann-arthur", "Baker": "newton-baker", "Sims": "sims", "Banker": "grace-banker", "Truman Library Institute": "" },
   body: [
     "When Europe went to war in August 1914, President Woodrow Wilson declared the United States neutral, and most Americans agreed with him. On 6 April 1917 it joined the Allies against Germany. By the Armistice more than 4.7 million Americans had served, about two million of them in France, and 116,516 had died.",
     "The country came in for one immediate reason, German submarines, and for several that had been building for years. It fought its great battles in a small part of northern France, in less than six months of 1918. Many of the younger officers there commanded armies in the next war.",
@@ -408,6 +411,7 @@ WWH.stories([
 {
   id: "russian-revolution-account", title: "The Russian Revolution: a detailed account", era: "ww1", topic: "The Russian Revolution",
   intro: "In eight months of 1917 Russia went from an emperor to a republic to a communist state. The war made it possible.",
+  faces: { "Nicholas": "nicholas-ii", "Alexei": "alexei" },
   body: [
     "Russia had two revolutions in 1917. The first, in March, brought down the tsar. The second, in November, brought the Bolsheviks to power. A civil war followed that killed far more people than either revolution.",
     "Russia still used the old Julian calendar, which ran 13 days behind the rest of Europe. That is why the March revolution is called the February Revolution, and the November one the October Revolution. The dates here are in the modern calendar.",
@@ -476,6 +480,7 @@ WWH.stories([
 {
   id: "last-tsar-account", title: "The last tsar and his family: captivity, murder and burial", era: "ww1", topic: "The murder of the Romanovs",
   intro: "Nicholas II, his wife and their five children were prisoners for 16 months. It took nearly 90 years to find them all, and two of them are still not buried.",
+  faces: { "Nicholas": "nicholas-ii", "Alexandra": "alexandra", "Alexei": "alexei", "Maria": "maria", "Maria Feodorovna": "maria-feodorovna", "Anastasia": "anastasia" },
   body: [
     "In the early hours of 17 July 1918, in a cellar in the Ural city of Yekaterinburg, Tsar Nicholas II, his wife, their five children and four people who had stayed with them were shot. The Bolsheviks admitted one death out of eleven and hid the bodies. This page follows the family from the throne to the grave, and the long search that came after.",
     { h: "The family" },
@@ -1020,6 +1025,7 @@ WWH.stories([
   photo: { src: "wannsee-villa-1916.jpg", alt: "A long white villa of three floors seen across a lawn, with a curved path leading up to it between bare tree trunks",
     caption: "The villa in 1916, when it was a private house. The SS owned it by the time of the conference.",
     credit: "unknown photographer, Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Villa_Marlier_und_Garten_1916.jpg" },
+  faces: { "Müller": "heinrich-muller", "Hofmann": "otto-hofmann" },
   body: [
     "The meeting took place on 20 January 1942. It began at about noon and was probably over by two o'clock. Reinhard Heydrich, head of the Reich Security Main Office of the SS, had called it and led it.",
     "It did not decide on the genocide. Mass shootings had been going on in the occupied Soviet Union since the summer of 1941. Heydrich wanted the ministries to work with the SS, and to accept that the SS was in charge.",
@@ -1135,6 +1141,7 @@ WWH.stories([
   photo: { src: "nuremberg-dock.jpg", alt: "The accused sit in two rows in the dock, with military police standing behind them",
     caption: "The accused in the dock at Nuremberg, 1945 or 1946.",
     credit: "Ray D'Addario, US National Archives, 540127", url: "https://commons.wikimedia.org/wiki/File:Nuremberg_Trials._Looking_down_on_defendants_dock,_circa_1945-1946._-_NARA_-_540127.jpg" },
+  faces: { "Robert Ley": "" },
   body: [
     "On 20 November 1945, in a repaired courthouse in a ruined German city, 21 men sat down in the dock. They had run the foreign policy, armies, police, economy and propaganda of Nazi Germany. Over the next ten months they were tried for planning a war, for the way it was fought, and for the murder of civilians on a scale that had no legal name when it began.",
     "Hitler, Himmler and Goebbels were not there. All three had killed themselves in the last weeks of the war or just after it.",
@@ -1607,6 +1614,7 @@ WWH.stories([
   intro: "Wilhelm Canaris ran German military intelligence for nine years. He helped Hitler prepare for war, protested against the crimes that followed, shielded men who were plotting against the regime, and died on its gallows.",
   photo: { src: "canaris-naval-officer.jpg", alt: "Portrait of a grey-haired officer in a dark double-breasted naval uniform with an Iron Cross and a submarine badge",
     caption: "Wilhelm Canaris as a naval officer, between 1924 and 1931, before he took over the Abwehr.", credit: "unknown photographer, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Wilhelm_Canaris.jpg" },
+  faces: { "Undertaking Himmler": "" },
   body: [
     "Wilhelm Canaris led the Abwehr, Germany's military intelligence service, from January 1935 until February 1944. The SS hanged him at Flossenbürg concentration camp on 9 April 1945, less than a month before Germany surrendered.",
     "He has been called a hero, a traitor and a Nazi who changed his mind too late. His own diary is lost, so his motives remain disputed. This page sets out what the records show and marks the points where they disagree.",
