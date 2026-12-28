@@ -808,5 +808,11 @@ WWH.log([
   title: "Clearer wording in the Rothschild account",
   note: "The account now keeps the documented record and the antisemitic myths further apart. Two points are corrected: Japan had four wartime loans, not three, and Walter Rothschild sent in his 1917 draft at Balfour's request. The account stays under Backstories and no longer has a card on the home page.",
   changed: { stories: ["rothschilds-and-war"], people: ["walter-rothschild"] }
+},
+{
+  at: "2026-12-28T12:41-06:00",
+  title: "Recordings and film of Pearl Harbor added as sources",
+  note: "Five public sources are now linked on the Pearl Harbor page: interviews recorded after the attack, survivors' voices, Roosevelt's speech, a 1942 newsreel and a National Archives release about the ships' deck logs. The text of the page is unchanged.",
+  changed: { events: ["pearl-harbor"] }
 }
 ]);
