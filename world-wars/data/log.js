@@ -651,5 +651,10 @@ WWH.log([
   title: "The US submarines of both World Wars",
   note: "29 records, one for each class, from USS Holland to the Tench class, with a list of all 436 boats: builder, commissioning date, what became of her and the men lost. The men lost come from On Eternal Patrol; loss dates were compared between Wikipedia and uboat.net.",
   added: { ships: ["us-a", "us-b", "us-c", "us-d", "us-e", "us-f", "us-g", "us-h", "us-k", "us-l", "us-t", "us-m", "us-n", "us-o", "us-r", "us-s", "us-barracuda", "us-argonaut", "us-narwhal", "us-dolphin", "us-cachalot", "us-porpoise", "us-salmon", "us-sargo", "us-tambor", "us-mackerel", "us-gato", "us-balao", "us-tench"] }
+},
+{
+  at: "2026-12-27T21:59-06:00", title: "The Russian and Soviet Navy in both World Wars",
+  note: "48 pages for the battleships, battlecruisers and cruisers of the Tsar's fleet and of the Soviet Navy, 46 of them with a photo. Each has her history, damage and repairs, the men lost, her wartime commanders and her fate, and there is a timeline of the navy from 1914 to 1944. Dates that only one source confirms are marked. Submarines and destroyers are not included.",
+  added: { ships: ["ru-gangut", "ru-petropavlovsk-1911", "ru-sevastopol-1911", "ru-poltava-1911", "ru-imperatritsa-mariya", "ru-ekaterina-velikaya", "ru-aleksandr-iii", "ru-nikolai-i", "ru-izmail", "ru-slava", "ru-tsesarevich", "ru-andrei-pervozvanny", "ru-pavel-i", "ru-evstafi", "ru-ioann-zlatoust", "ru-potemkin", "ru-rostislav", "ru-tri-sviatitelia", "ru-peresvet", "ru-chesma", "ru-rurik", "ru-pallada", "ru-bayan", "ru-admiral-makarov", "ru-gromoboi", "ru-rossia", "ru-aurora", "ru-diana", "ru-askold", "ru-zhemchug", "ru-oleg", "ru-bogatyr", "ru-pamiat-merkuria", "ru-kagul", "ru-kirov", "ru-voroshilov", "ru-maxim-gorky", "ru-molotov", "ru-kalinin", "ru-kaganovich", "ru-krasny-kavkaz", "ru-krasny-krym", "ru-chervona-ukraina", "ru-arkhangelsk", "ru-murmansk", "ru-tallinn", "ru-sovetsky-soyuz", "ru-kronshtadt"] }
 }
 ]);
