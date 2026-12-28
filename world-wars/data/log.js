@@ -594,5 +594,10 @@ WWH.log([
   at: "2026-12-27T20:16-06:00", title: "Ludwig Gehre, a fuller biography",
   note: "Expanded from the German Resistance Memorial Center's page. It no longer says as a fact that he shot his wife, because sources disagree.",
   changed: { people: ["gehre"] }
+},
+{
+  at: "2026-12-27T20:29-06:00", title: "Georg Hansen, a fuller biography",
+  note: "His career, his part in the plot of 20 July 1944 and what happened to his family, with a photo of his memorial stone in Coburg.",
+  changed: { people: ["hansen"] }
 }
 ]);
