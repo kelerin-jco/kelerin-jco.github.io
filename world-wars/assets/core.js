@@ -15,7 +15,7 @@ const WWH = {
   /* The ship records are large, so only the pages that show them have them in their script list.
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
   rosterVersion: 2, // raise when a file in data/rosters/ changes
-  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=1", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=2", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=1", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1"],
+  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=1", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=2", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=2", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1", "ships-fr-classes.js?v=1"],
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
     us: { name: "US Navy", flag: "us" },

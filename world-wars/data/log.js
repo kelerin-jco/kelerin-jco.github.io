@@ -724,5 +724,12 @@ WWH.log([
   title: "19 submarine officers lost with their boats",
   note: "Biographies of captains and commanders from both wars, German, American, British, Japanese, Italian, Soviet and French. Compared with uboat.net and other ship histories. No free portrait was found for Schepke, Hartenstein, Longobardo and Morillot.",
   added: { people: ["weddigen", "schwieger", "prien", "schepke", "lemp", "hartenstein", "mush-morton", "dealey", "gilmore", "cromwell", "wanklyn", "linton", "geoffrey-white", "kinashi", "gazzana", "longobardo", "gadzhiyev", "fisanovich", "morillot"] }
+},
+{
+  at: "2026-12-28T02:51-06:00", from: "2026-12-28T02:35-06:00",
+  title: "French destroyers, escorts and all other small warships",
+  note: "54 classes with a list of 506 ships: destroyers, torpedo boats, sloops, gunboats, minesweepers, corvettes, frigates, auxiliary cruisers and armed trawlers. Men lost were compared with uboat.net for ships hit by submarines in the First World War and, for how ships were lost, in the Second. Where no count was found, the list says so. 11 large French ships also have a photo now.",
+  added: { ships: ["fr-durandal", "fr-framee", "fr-pertuisane", "fr-arquebuse", "fr-claymore", "fr-branlebas", "fr-spahi", "fr-voltigeur", "fr-chasseur", "fr-bouclier", "fr-bisson", "fr-enseigne-roux", "fr-aventurier", "fr-arabe", "fr-gabolde", "fr-chacal", "fr-guepard", "fr-aigle", "fr-vauquelin", "fr-le-fantasque", "fr-mogador", "fr-bourrasque", "fr-ladroit", "fr-le-hardi", "fr-la-combattante", "fr-melpomene", "fr-le-fier", "fr-numbered", "fr-wattignies", "fr-diberville", "fr-dunois", "fr-surprise", "fr-river", "fr-albatre", "fr-ardent", "fr-friponne", "fr-altair", "fr-marne", "fr-ailette", "fr-arras", "fr-dubourdieu", "fr-bougainville", "fr-elan", "fr-chamois", "fr-flower", "fr-river-class", "fr-cannon", "fr-pc", "fr-navarin", "fr-bouvines", "fr-castor", "fr-jules-verne", "fr-auxiliary", "fr-trawlers"] },
+  changed: { ships: ["fr-suffren", "fr-carnot", "fr-marceau", "fr-dupleix-1900", "fr-gloire-1900", "fr-du-chayla", "fr-destrees", "fr-cosmao", "fr-pluton", "fr-dentrecasteaux", "fr-alger"] }
 }
 ]);

@@ -66,7 +66,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-28T02:41-06:00";
+const REVISED = "2026-12-28T02:51-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -418,9 +418,9 @@ if (page === "fleet") {
     us: ["The American carriers, 1941 to 1945", "The aircraft carriers of the United States, from Pearl Harbor to the surrender in Tokyo Bay."],
     jp: ["The Japanese carriers, 1941 to 1945", "The aircraft carriers of Japan, from Pearl Harbor to the surrender in Tokyo Bay."],
     de: ["The German Navy at war, 1914 to 1946", "Battleships, cruisers and one carrier: from the first shots in the Baltic to Scapa Flow, and from the Westerplatte to the last wrecks at Kiel."],
-    it: ["The Italian Navy at war, 1915 to 1945", "Battleships, cruisers and carriers: from the Adriatic in the First World War to Taranto, Cape Matapan and the armistice of 1943."],
+    it: ["The Italian Navy at war, 1915 to 1945", "From the Adriatic in the First World War to Taranto, Cape Matapan and the armistice of 1943."],
     ru: ["The Russian and Soviet Navy at war, 1914 to 1945", "Battleships and cruisers of the Tsar and of Stalin: from the code books of Magdeburg and the Black Sea to the Ice Voyage, besieged Leningrad and Sevastopol."],
-    fr: ["The French Navy at war, 1914 to 1945", "Battleships, cruisers and carriers: from the Adriatic and the Dardanelles to Mers-el-Kébir, Dakar, the scuttling at Toulon and the return to France in 1944."]
+    fr: ["The French Navy at war, 1914 to 1945", "From the Adriatic and the Dardanelles to Mers-el-Kébir, Dakar, the scuttling at Toulon and the return to France in 1944."]
   }, ALL = [$("h1").textContent, $("#fleetlead").textContent];
   const draw = () => {
     [$("h1").textContent, $("#fleetlead").textContent] = HEADS[on] || ALL;
