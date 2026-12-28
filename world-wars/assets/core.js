@@ -15,7 +15,7 @@ const WWH = {
   /* The ship records are large, so only the pages that show them have them in their script list.
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
   rosterVersion: 2, // raise when a file in data/rosters/ changes
-  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=2", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=2", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=2", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1", "ships-fr-classes.js?v=1", "ships-it-classes.js?v=1", "ships-gb.js?v=1"],
+  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=2", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=3", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=2", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1", "ships-fr-classes.js?v=1", "ships-it-classes.js?v=1", "ships-gb.js?v=1", "ships-ru-classes.js?v=1"],
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
     us: { name: "US Navy", flag: "us" },
@@ -28,7 +28,7 @@ const WWH = {
   },
   /* The national flag a ship flew in each war. A ship that changed flags gives its own "flags" instead. */
   shipFlags: { us: "us", jp: "japan", gb: "uk", fr: "france", it: "italy", de: { ww1: "german-empire", ww2: "nazi" }, ru: { ww1: "russia", ww2: "ussr" } },
-  shipTypes: { "carrier": "Aircraft carriers", "battleship": "Battleships", "old-battleship": "Older battleships", "battlecruiser": "Battlecruisers", "armored-cruiser": "Armored cruisers", "heavy-cruiser": "Heavy cruisers", "light-cruiser": "Light cruisers", "coast-defense": "Coast defense ships", "auxiliary-cruiser": "Auxiliary cruisers", "destroyer": "Destroyers", "torpedo-boat": "Torpedo boats", "motor-torpedo-boat": "Motor torpedo boats", "escort": "Escort ships", "gunboat": "Gunboats", "minelayer": "Minelayers", "minesweeper": "Minesweepers", "submarine": "Submarines" },
+  shipTypes: { "carrier": "Aircraft carriers", "battleship": "Battleships", "old-battleship": "Older battleships", "battlecruiser": "Battlecruisers", "armored-cruiser": "Armored cruisers", "heavy-cruiser": "Heavy cruisers", "light-cruiser": "Light cruisers", "coast-defense": "Coast defense ships", "auxiliary-cruiser": "Auxiliary cruisers", "destroyer": "Destroyers", "torpedo-boat": "Torpedo boats", "motor-torpedo-boat": "Motor torpedo boats", "escort": "Escort ships", "gunboat": "Gunboats", "minelayer": "Minelayers", "minesweeper": "Minesweepers", "landing-craft": "Landing craft", "submarine": "Submarines" },
   fates: { sunk: "Sunk", scuttled: "Scuttled by her crew", seized: "Handed over or seized", wrecked: "Wrecked", scrapped: "Scrapped", unfinished: "Never finished", surviving: "Still exists" },
   /* Mercator projection for one map, 1000 units wide. The result has the size as w and h. */
   project(m) {
