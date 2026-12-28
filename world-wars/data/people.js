@@ -1369,7 +1369,7 @@ WWH.people([
   flags: ["uk"], roles: ["politics", "other"],
   photo: { src: "people/walter-rothschild.jpg", credit: "Bain News Service, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:Hon._L.W._Rothschild_LCCN2014685660.jpg" },
   role: "Zoologist who received the Balfour Declaration", names: ["Walter Rothschild"], wiki: "Walter_Rothschild,_2nd_Baron_Rothschild", sources: ["roth-balfour"],
-  bio: ["He worked at the family bank from 1889 to 1908, but his passion was animals. He opened his own natural history museum at Tring in 1892 and left it to the British Museum. He was a member of Parliament from 1899 to 1910.", "An active Zionist and a friend of Chaim Weizmann, he sent the government a draft in July 1917. The Balfour Declaration was addressed to him on 2 November."] },
+  bio: ["He worked at the family bank from 1889 to 1908, but his passion was animals. He opened his own natural history museum at Tring in 1892 and left it to the British Museum. He was a member of Parliament from 1899 to 1910.", "An active Zionist and a friend of Chaim Weizmann, he sent the government a draft in July 1917, at Balfour's request. The Balfour Declaration was addressed to him on 2 November."] },
 { id: "evelyn-rothschild", name: "Evelyn de Rothschild", sort: "Rothschild, Evelyn de", born: "1886-01-06", died: "1917-11-17", diedAt: "Cairo, of wounds",
   flags: ["uk"], roles: ["military"], branch: ["uk-army"],
   photo: { src: "people/evelyn-rothschild.jpg", credit: "Wakefield, Brentford, in Harrow Memorials of the Great War, volume V, 1920", url: "https://archive.org/details/harrowmemorialso05warn/page/n74/mode/1up", rights: "Public domain in the United States (published before 1931); status in the United Kingdom not confirmed" },

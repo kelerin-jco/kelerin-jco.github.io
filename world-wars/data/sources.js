@@ -40,6 +40,7 @@ WWH.sources({
   "wiki-rhodes": { title: "Cecil Rhodes", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Cecil_Rhodes" },
   "wiki-balfour-declaration": { title: "Balfour Declaration", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Balfour_Declaration" },
   "wiki-die-rothschilds": { title: "The Rothschilds (film)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Rothschilds_(film)" },
+  "wiki-palais-albert": { title: "Palais Albert Rothschild", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Palais_Albert_Rothschild" },
   "wiki-elisabeth-rothschild": { title: "Élisabeth de Rothschild", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Élisabeth_de_Rothschild" },
   "na-hello-photo": { title: "American telephone girls on arrival for \"hello\" duty in France (111-SC-8445)", publisher: "U.S. National Archives Catalog", url: "https://catalog.archives.gov/id/530718" },
   "na-hello": { title: "Hello Girls: Women Telephone Operators during WWI", publisher: "U.S. National Archives, The Unwritten Record blog, 2021", url: "https://unwritten-record.blogs.archives.gov/2021/03/30/hello-girls-women-telephone-operators-during-wwi/" },
