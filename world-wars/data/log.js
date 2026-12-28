@@ -530,5 +530,10 @@ WWH.log([
 {
   at: "2026-12-27T18:45-06:00", title: "Service emblems in the biographies",
   note: "220 biographies now show the service each person was in at the time: army, navy, marines, air force, naval aviation or intelligence. The emblems are drawings made for this site, not official insignia. The search box on the Biographies page finds services too."
+},
+{
+  at: "2026-12-27T18:47-06:00", title: "Only public domain photos",
+  note: "The site uses only public domain photos, so 18 portraits under Creative Commons licenses were taken out.",
+  changed: { people: ["himmler", "brauchitsch", "bock", "bormann", "trevor-roper", "alfred-meyer", "klopfer", "elisabeth-rothschild", "lettow-vorbeck", "stresemann", "austen-chamberlain", "rejewski", "dewitt", "korematsu", "oster", "bonhoeffer", "beck", "schneersohn"] }
 }
 ]);
