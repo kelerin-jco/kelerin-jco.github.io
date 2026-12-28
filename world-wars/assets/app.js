@@ -49,7 +49,7 @@ const byName = Object.fromEntries(WWH.pe.flatMap(p => p.names.map(n => [n, p])))
 const nameRe = new RegExp("(?<![\\p{L}\\p{N}-]|Graf )(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:naval dockyard|Line|Offensive|Plan|Telegram|Islands|Sea|and Marshall)\\b)", "gu");
 const linked = new Set();
 /* On the ship pages these names mean ships (Bismarck, Hindenburg, Armando Diaz) or another man (the U-boat captain Helmut Patzig), so they are not linked to the person. */
-if (["ship", "fleet", "subs"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz", "patzig"]) linked.add(i);
+if (["ship", "fleet", "subs"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz", "patzig", "frank", "schiff"]) linked.add(i);
 if (page === "subs" || q.get("id") === "jp-type-b1") linked.add("fujita"); // Nobuo Fujita of I-25 is not Iyozo Fujita
 /* Escapes text and links names. "again" links a name even if the page has linked it before, for tables. */
 const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
@@ -66,7 +66,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-28T03:01-06:00";
+const REVISED = "2026-12-28T03:28-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -420,7 +420,8 @@ if (page === "fleet") {
     de: ["The German Navy at war, 1914 to 1946", "Battleships, cruisers and one carrier: from the first shots in the Baltic to Scapa Flow, and from the Westerplatte to the last wrecks at Kiel."],
     it: ["The Italian Navy at war, 1915 to 1945", "From the Adriatic in the First World War to Taranto, Cape Matapan and the armistice of 1943."],
     ru: ["The Russian and Soviet Navy at war, 1914 to 1945", "Battleships and cruisers of the Tsar and of Stalin: from the code books of Magdeburg and the Black Sea to the Ice Voyage, besieged Leningrad and Sevastopol."],
-    fr: ["The French Navy at war, 1914 to 1945", "From the Adriatic and the Dardanelles to Mers-el-Kébir, Dakar, the scuttling at Toulon and the return to France in 1944."]
+    fr: ["The French Navy at war, 1914 to 1945", "From the Adriatic and the Dardanelles to Mers-el-Kébir, Dakar, the scuttling at Toulon and the return to France in 1944."],
+    gb: ["The Royal Navy at war, 1914 to 1945", "Battleships, cruisers and carriers: from Heligoland, the Falklands, Gallipoli and Jutland to Taranto, the hunt for Bismarck, Crete, the Malta convoys, the Arctic, Normandy and the coast of Japan."]
   }, ALL = [$("h1").textContent, $("#fleetlead").textContent];
   const draw = () => {
     [$("h1").textContent, $("#fleetlead").textContent] = HEADS[on] || ALL;
