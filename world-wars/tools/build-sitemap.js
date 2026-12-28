@@ -6,7 +6,7 @@ const data = fs.readdirSync(path.join(root, "data")).filter(f => f.endsWith(".js
 const WWH = vm.runInNewContext(["assets/core.js", ...data.map(f => "data/" + f)].map(f => fs.readFileSync(path.join(root, f), "utf8")).join("\n;") + "\n;WWH");
 const SITE = "https://kelerin-jco.github.io/world-wars/", problems = [];
 const SHIP_PAGES = ["ships.html", "ship.html", "fleet-timeline.html", "submarine-timeline.html", "search.html", "log.html"];
-const pages = fs.readdirSync(root).filter(f => f.endsWith(".html"));
+const pages = fs.readdirSync(root).filter(f => f.endsWith(".html") && !/^google[0-9a-f]+\.html$/.test(f)); // not the Search Console verification file
 for (const p of pages) { const html = fs.readFileSync(path.join(root, p), "utf8"); for (const f of data) if (!["gilbert.js", "map-shapes.js", "fleet-timeline.js"].includes(f) && (!f.startsWith("ships-") || SHIP_PAGES.includes(p)) && !html.includes("data/" + f)) problems.push(`${p} does not load data/${f}`); }
 for (const f of data.filter(f => f.startsWith("ships-"))) if (!WWH.shipFiles.some(x => x.startsWith(f + "?v="))) problems.push(`shipFiles in assets/core.js does not name ${f}`);
 const ids = new Set(); for (const s of WWH.sh) { if (ids.has(s.id)) problems.push(`two ships have the id ${s.id}`); ids.add(s.id); if (!WWH.navies[s.navy] || !WWH.shipTypes[s.type] || (s.fate && !WWH.fates[s.fate])) problems.push(`${s.id} has a navy, type or fate that is not in assets/core.js`); if (s.photo && !fs.existsSync(path.join(root, "assets/photos", s.photo.src))) problems.push(`${s.id} has no photo file`); for (const c of s.captains || []) if (c.person && !WWH.pe.some(p => p.id === c.person)) problems.push(`${s.id} names an unknown person, ${c.person}`); }

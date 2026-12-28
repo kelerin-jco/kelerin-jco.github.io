@@ -783,5 +783,10 @@ WWH.log([
   at: "2026-12-28T10:43-06:00",
   title: "A visitor counter on every page",
   note: "Every page now counts its visits with GoatCounter, a privacy-friendly counter. The search page counts visits without listing the words people search for."
+},
+{
+  at: "2026-12-28T11:39-06:00", from: "2026-12-28T11:39-06:00",
+  title: "Google Search Console verification file",
+  note: "A small file that lets Google confirm who owns the site. No page of the site changed."
 }
 ]);
