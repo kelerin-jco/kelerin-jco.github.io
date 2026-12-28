@@ -62,7 +62,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T18:19-06:00";
+const REVISED = "2026-12-27T18:21-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -186,8 +186,8 @@ const mapFig = (m, level = 2) => {
     <ol class="places">${m.places.map((p, i) => `<li id="${id}-${i + 1}"><span class="num" aria-hidden="true">${i + 1}</span><div><h${level + 1}>${esc(p.name)}</h${level + 1}><span class="date">${esc(p.date)}</span><p>${esc(p.text)}</p>${(p.events || []).map(k => byId[k]).filter(e => e && !(page === "event" && e.id === q.get("id"))).map(e => `<a class="ui more" href="${evUrl(e)}">${esc(e.title)}</a>`).join("")}</div></li>`).join("")}</ol></div></section>`;
 };
 
-/* A YouTube video: { video: { id, title, note } }. It plays from YouTube, and the link below it works where the player does not. */
-const videoFig = v => `<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption class="ui">${esc(v.title)}. <span>${esc(v.note)} <a href="https://www.youtube.com/watch?v=${esc(v.id)}" rel="noopener">Watch on YouTube</a></span></figcaption></figure>`;
+/* A YouTube video: { video: { id, title, note } }. It plays from YouTube. Add "link: true" when the owner does not allow embedding: only the link is shown. */
+const videoFig = v => `<figure class="video">${v.link ? "" : `<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`}<figcaption class="ui">${esc(v.title)}. <span>${esc(v.note)} <a href="https://www.youtube.com/watch?v=${esc(v.id)}" rel="noopener">Watch on YouTube</a></span></figcaption></figure>`;
 
 /* One part of a backstory's "body" or an event's "more", other than a heading. */
 const part = x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? gallery(x.gallery, x.wide) : x.video ? videoFig(x.video) : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";

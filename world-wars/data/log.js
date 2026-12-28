@@ -504,5 +504,10 @@ WWH.log([
   note: "The Pearl Harbor page now lists the battleships and their fate, the killed and wounded on each, their commanders, the civilians and the Japanese aircraft lost. It has a Navy map of the harbor, photos and a video that plays from YouTube.",
   added: { people: ["van-valkenburgh", "kidd", "bennion", "bode", "bunkley", "scanland", "cooke", "godwin", "steele", "george-welch", "kenneth-taylor"] },
   changed: { events: ["pearl-harbor"] }
+},
+{
+  at: "2026-12-27T18:21-06:00", title: "Pearl Harbor videos",
+  note: "The Pearl Harbor page plays an animated account by The Operations Room. The Minute By Minute documentary is now a link, because YouTube does not let other sites play it.",
+  changed: { events: ["pearl-harbor"] }
 }
 ]);
