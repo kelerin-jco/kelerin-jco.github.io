@@ -1,6 +1,6 @@
 /* Loads first. Data files call WWH.sources, WWH.events, WWH.stories, WWH.people, WWH.maps, WWH.ships, WWH.fleet and WWH.log. */
 const WWH = {
-  src: {}, ev: [], st: [], pe: [], lg: [], mp: [], sh: [], fl: [], shapes: {}, cls: {},
+  src: {}, ev: [], st: [], pe: [], lg: [], mp: [], sh: [], fl: [], shapes: {}, cls: {}, ro: {},
   sources(o) { Object.assign(this.src, o); },
   events(a) { this.ev.push(...a); },
   eventPhotos(m) { for (const e of this.ev) if (m[e.id] && !e.gallery) e.gallery = [m[e.id]]; },
@@ -11,9 +11,11 @@ const WWH = {
   ships(a) { this.sh.push(...a); },
   shipClasses(o) { Object.assign(this.cls, o); },
   fleet(a) { this.fl.push(...a); },
+  rosters(o) { Object.assign(this.ro, o); }, /* data/rosters/, loaded by ship.html for a class with "roster" */
   /* The ship records are large, so only the pages that show them have them in their script list.
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
-  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=1", "ships-it.js?v=1"],
+  rosterVersion: 1, // raise when a file in data/rosters/ changes
+  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=1", "ships-it.js?v=1", "ships-de-submarines.js?v=1"],
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
     us: { name: "US Navy", flag: "us" },

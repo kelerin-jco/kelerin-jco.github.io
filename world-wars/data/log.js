@@ -639,5 +639,11 @@ WWH.log([
   at: "2026-12-27T21:46-06:00", title: "The Italian Navy in both World Wars",
   note: "51 battleships, cruisers and carriers that Italy had in service or under construction, each with a photo, her history, damage and repairs, the men lost, her wartime commanders and her fate, and a timeline of the navy from 1915 to 1945. Dates that only one source confirms are marked. Submarines, destroyers and a few smaller cruisers are not included.",
   added: { ships: ["it-dante-alighieri", "it-conte-di-cavour", "it-giulio-cesare", "it-leonardo-da-vinci", "it-andrea-doria", "it-duilio", "it-regina-elena", "it-vittorio-emanuele", "it-roma-1907", "it-napoli", "it-regina-margherita", "it-benedetto-brin", "it-garibaldi-1899", "it-varese", "it-ferruccio", "it-amalfi", "it-pisa", "it-san-giorgio", "it-san-marco", "it-quarto", "it-littorio", "it-vittorio-veneto", "it-roma-1940", "it-impero", "it-aquila", "it-sparviero", "it-miraglia", "it-trento", "it-trieste", "it-bolzano", "it-zara", "it-fiume", "it-pola", "it-gorizia", "it-da-barbiano", "it-di-giussano", "it-colleoni", "it-bande-nere", "it-diaz", "it-cadorna", "it-montecuccoli", "it-attendolo", "it-duca-daosta", "it-eugenio-di-savoia", "it-duca-degli-abruzzi", "it-garibaldi-1936", "it-attilio-regolo", "it-scipione-africano", "it-pompeo-magno", "it-bari", "it-taranto"] }
+},
+{
+  at: "2026-12-27T21:50-06:00", from: "2026-12-27T21:11-06:00",
+  title: "The German submarines of both World Wars",
+  note: "31 records, one for each type of U-boat, from U-1 of 1906 to the electric boats of 1945. Each has a list of every boat with her builder, her commissioning date, what became of her and the men lost: 1,535 boats in all. Dates of loss were compared between uboat.net and Wikipedia, and where they differ both are shown. The new page Submarine timeline shows the patrols, sinkings and losses of a navy year by year; other navies will follow.",
+  added: { ships: ["de-u1-u18", "de-u19", "de-u43", "de-u81", "de-ua", "de-ub1", "de-ub2", "de-ub3", "de-uc1", "de-uc2", "de-uc3", "de-ue1", "de-ue2", "de-u151", "de-u139", "de-type1", "de-type2", "de-type7a", "de-type7b", "de-type7c", "de-type7d", "de-type9a", "de-type9b", "de-type9c", "de-type9d", "de-type10", "de-type14", "de-type17", "de-type21", "de-type23", "de-midgets"] }
 }
 ]);
