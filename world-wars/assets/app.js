@@ -50,6 +50,7 @@ const nameRe = new RegExp("(?<![\\p{L}\\p{N}-])(" + Object.keys(byName).sort((a,
 const linked = new Set();
 /* On the ship pages these names mean ships (Bismarck, Hindenburg, Armando Diaz) or another man (the U-boat captain Helmut Patzig), so they are not linked to the person. */
 if (["ship", "fleet", "subs"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz", "patzig"]) linked.add(i);
+if (page === "subs" || q.get("id") === "jp-type-b1") linked.add("fujita"); // Nobuo Fujita of I-25 is not Iyozo Fujita
 /* Escapes text and links names. "again" links a name even if the page has linked it before, for tables. */
 const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
   const p = i % 2 && byName[x];
@@ -65,7 +66,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T22:05-06:00";
+const REVISED = "2026-12-27T22:08-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -349,7 +350,7 @@ if (page === "ship") {
       return `<li>${ph ? photoImg(ph, "Portrait of " + k.name) : `<span class="blank" aria-hidden="true">${esc(k.name[0])}</span>`}<div><b>${p ? `<a href="${peUrl(p)}">${esc(k.name)}</a>` : esc(k.name)}</b><small class="ui">${esc(term)}${k.acting ? ", acting" : ""}${k.killed ? ". Lost with the ship" : ""}</small></div></li>`;
     };
     const credits = (s.captains || []).filter(k => k.photo).map(k => `<li>${esc(k.name)}: ${esc(k.photo.credit || "Wikimedia Commons")}. ${rights(k.photo)}</li>`).join("");
-    main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="ships.html?navy=${esc(s.navy)}">Ships: ${esc(navy.name)}</a></p><h1>${esc(s.name)}</h1><p class="ui lead"><b>${esc(shipKind(s))}${s.hull ? ", " + esc(s.hull) : ""}</b></p><p class="lead">${esc(s.text)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>
+    main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="ships.html?navy=${esc(s.navy)}">Ships: ${esc(navy.name)}</a></p><h1>${esc(s.name.replace(/-(?=\d|\/)/g, "\u2011"))}</h1><p class="ui lead"><b>${esc(shipKind(s))}${s.hull ? ", " + esc(s.hull) : ""}</b></p><p class="lead">${esc(s.text)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>
     <div class="band"><div class="wrap art"><div>
       <dl class="life wide">${fact("Class", c && esc(c.name))}${fact("Builder", esc(s.builder))}${fact("Laid down", day(s.laid))}${fact("Launched", day(s.launched))}${s.roster ? fact(s.last ? "First and last commissioned" : "Commissioned", day(s.commissioned) + (s.last ? " and " + day(s.last) : "")) : fact("Commissioned", day(s.commissioned))}${s.service && s.service !== s.commissioned ? fact("As a carrier", "from " + day(s.service)) : ""}${fact("Fate", `<b class="${s.fate === "sunk" ? "lost" : ""}">${esc(WWH.fates[s.fate] || "")}</b>${s.fateText ? (WWH.fates[s.fate] ? ". " : "") + esc(s.fateText) : ""}`)}</dl>
       ${s.carried || c?.aircraft ? `<section><h2>${s.type === "carrier" ? "Aircraft carried" : "Main weapons"}</h2><p>${rich([s.carried, c?.aircraft && !s.carried?.includes(c.aircraft) ? "Typical of the class: " + c.aircraft.replace(/^./, x => x.toLowerCase()) : ""].filter(Boolean).join(" "))}</p></section>` : ""}
