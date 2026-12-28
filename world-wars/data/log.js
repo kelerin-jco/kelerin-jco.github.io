@@ -584,5 +584,10 @@ WWH.log([
   at: "2026-12-27T20:07-06:00", title: "A fuller life of Alan Bullock",
   note: "His schooling, wartime work at the BBC, books, Oxford posts and public inquiries, from the BBC's obituary checked against the British Academy's memoir.",
   changed: { people: ["bullock"] }
+},
+{
+  at: "2026-12-27T20:12-06:00", title: "Bruno Gaido's damaged plane",
+  note: "A public domain Navy photo of the aircraft he fired from on the Enterprise now stands on his page. No free portrait of him was found.",
+  changed: { people: ["gaido"] }
 }
 ]);
