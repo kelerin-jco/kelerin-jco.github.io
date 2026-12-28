@@ -51,6 +51,7 @@ const linked = new Set();
 /* On the ship pages these names mean ships (Bismarck, Hindenburg, Armando Diaz) or another man (the U-boat captain Helmut Patzig), so they are not linked to the person. */
 if (["ship", "fleet", "subs"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz", "patzig", "frank", "schiff"]) linked.add(i);
 if (["ru-orfey", "ru-leytenant-ilin", "ru-shkval-amur"].includes(q.get("id"))) for (const i of ["stalin", "lenin"]) linked.add(i); // ships named after them
+if (/^gb-hired-trawlers/.test(q.get("id"))) for (const i of ["wilson", "nogi"]) linked.add(i); // fishing boats of these names
 if (page === "subs" || q.get("id") === "jp-type-b1") linked.add("fujita"); // Nobuo Fujita of I-25 is not Iyozo Fujita
 /* Escapes text and links names. "again" links a name even if the page has linked it before, for tables. */
 const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
@@ -67,7 +68,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-28T07:16-06:00";
+const REVISED = "2026-12-28T07:33-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });

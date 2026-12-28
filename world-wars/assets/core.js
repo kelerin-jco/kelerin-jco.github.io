@@ -15,7 +15,7 @@ const WWH = {
   /* The ship records are large, so only the pages that show them have them in their script list.
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
   rosterVersion: 2, // raise when a file in data/rosters/ changes
-  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=2", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=3", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=2", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1", "ships-fr-classes.js?v=1", "ships-it-classes.js?v=1", "ships-gb.js?v=1", "ships-ru-classes.js?v=1"],
+  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=2", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=3", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=3", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1", "ships-fr-classes.js?v=1", "ships-it-classes.js?v=1", "ships-gb.js?v=2", "ships-ru-classes.js?v=1", "ships-gb-classes.js?v=1"],
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
     us: { name: "US Navy", flag: "us" },
@@ -92,6 +92,8 @@ const WWH = {
     "switzerland": { name: "Switzerland", file: "switzerland" },
     "russian-federation": { name: "Russian Federation", file: "russia", country: "Russia and the Soviet Union" },
     "australia": { name: "Australia", file: "australia" },
+    "new-zealand": { name: "New Zealand", file: "new-zealand" },
+    "canada": { name: "Canada, Red Ensign, plain version", file: "canada-red-ensign", country: "Canada" },
     "ottoman": { name: "Ottoman Empire", file: "turkey", country: "Ottoman Empire and Turkey" },
     "turkey": { name: "Turkey", file: "turkey", country: "Ottoman Empire and Turkey" },
     "irish-republic": { name: "Irish Republic, tricolour", file: "ireland", country: "Ireland" },
@@ -137,7 +139,10 @@ const WWH = {
     "red-army": { name: "Red Army", file: "army" },
     "gru": { name: "Soviet military intelligence", file: "intelligence" },
     "french-army": { name: "French Army", file: "army" },
+    "australian-navy": { name: "Royal Australian Navy", file: "navy" },
+    "canadian-navy": { name: "Royal Canadian Navy", file: "navy" },
     "french-navy": { name: "French Navy", file: "navy" },
+    "free-french-navy": { name: "Free French Naval Forces", file: "navy" },
     "free-french": { name: "Free French Forces", file: "army" },
     "italian-navy": { name: "Royal Italian Navy", file: "navy" },
     "italian-army": { name: "Royal Italian Army", file: "army" },
