@@ -574,5 +574,10 @@ WWH.log([
   at: "2026-12-27T19:41-06:00", title: "A drawing of Alexander Avdonin",
   note: "Joseph O'Malley's drawing, traced from a photograph, is now the portrait of the geologist who found the Romanov grave.",
   changed: { people: ["avdonin"] }
+},
+{
+  at: "2026-12-27T19:52-06:00", title: "A portrait of Howard Bode",
+  note: "The captain of the Oklahoma now has a portrait, from his Naval Academy yearbook. The date of his death is corrected to 20 April 1943, as the Navy gives it.",
+  changed: { people: ["bode"] }
 }
 ]);

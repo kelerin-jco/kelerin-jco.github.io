@@ -701,5 +701,6 @@ WWH.sources({
   "wiki-sakamaki": { title: "Kazuo Sakamaki", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Kazuo_Sakamaki" },
   "usaf-rasmussen": { title: "Lt. Philip Rasmussen and His P-36A", publisher: "National Museum of the US Air Force", url: "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195995/lt-philip-rasmussen-and-his-p-36a" },
   "wiki-war-japan": { title: "United States declaration of war on Japan", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/United_States_declaration_of_war_on_Japan" },
-  "usni-second-wave": { title: "Second-Wave Attack on Battleship Row", publisher: "Naval History, US Naval Institute, December 2021", url: "https://www.usni.org/magazines/naval-history/2021/december/second-wave-attack-battleship-row" }
+  "usni-second-wave": { title: "Second-Wave Attack on Battleship Row", publisher: "Naval History, US Naval Institute, December 2021", url: "https://www.usni.org/magazines/naval-history/2021/december/second-wave-attack-battleship-row" },
+  "nhhc-bode": { title: "Bode, Howard Douglas", publisher: "Naval History and Heritage Command, biographical files", url: "https://www.history.navy.mil/research/library/biographical-files/modern-biographical-files-ndl/modern-bios-b/bode-howard-douglas.html" }
 });
