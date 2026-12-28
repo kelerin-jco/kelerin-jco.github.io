@@ -773,5 +773,10 @@ WWH.log([
   title: "A portrait of Evelyn de Rothschild",
   note: "His biography now has a portrait in uniform, from a memorial book that Harrow School had printed in 1920. It is in the public domain in the United States; its status in the United Kingdom is not confirmed.",
   changed: { people: ["evelyn-rothschild"] }
+},
+{
+  at: "2026-12-28T10:23-06:00",
+  title: "Copyright line at the foot of every page",
+  note: "Every page now ends with a copyright line under the credit: © 2026 Joseph O'Malley. All rights reserved."
 }
 ]);
