@@ -844,6 +844,7 @@ WWH.people([
   bio: ["Philip served in the Royal Navy through the Second World War. He was mentioned in dispatches for the Battle of Cape Matapan, and was in Tokyo Bay when Japan surrendered.", "His grandmother was a sister of Empress Alexandra. In 1993 scientists compared his DNA with bones from Yekaterinburg and identified the empress and her daughters."] },
 { id: "avdonin", name: "Alexander Avdonin", sort: "Avdonin, Alexander", born: "1932-06-10", bornAt: "Sverdlovsk, Soviet Union", died: "2026-02-20",
   flags: ["ussr", "russian-federation"], roles: ["other"],
+  photo: { src: "people/avdonin.jpg", alt: "A pencil-style drawing of Alexander Avdonin in large glasses and a denim jacket", caption: "A drawing of Avdonin, traced from a photograph.", label: "Drawing", credit: "Joseph O'Malley", rights: "The drawing has been released to the public domain. The photograph it was traced from has not been identified." },
   role: "Geologist who found the Romanov grave", names: ["Alexander Avdonin", "Avdonin"], wiki: "Alexander_Avdonin", sources: ["smith-czar"],
   bio: ["Avdonin grew up in the city where the Romanovs were killed. In 1979 he and Geli Ryabov found the main grave on the old Koptyaki road. They put the bones back and told nobody, because it was too dangerous.", "He asked the authorities to open the grave, which they did in 1991."] },
 { id: "ryabov", name: "Geli Ryabov", sort: "Ryabov, Geli", born: "1932", bornAt: "Soviet Union", died: "2015-10-16",

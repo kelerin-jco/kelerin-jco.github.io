@@ -569,5 +569,10 @@ WWH.log([
   at: "2026-12-27T19:29-06:00", title: "A drawing of Takashige Egusa",
   note: "A drawing traced from the 1930 photograph now stands beside it on the Pearl Harbor page. The drawing is in the public domain.",
   changed: { events: ["pearl-harbor"] }
+},
+{
+  at: "2026-12-27T19:41-06:00", title: "A drawing of Alexander Avdonin",
+  note: "Joseph O'Malley's drawing, traced from a photograph, is now the portrait of the geologist who found the Romanov grave.",
+  changed: { people: ["avdonin"] }
 }
 ]);
