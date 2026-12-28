@@ -13,7 +13,7 @@ const WWH = {
   fleet(a) { this.fl.push(...a); },
   /* The ship records are large, so only the pages that show them have them in their script list.
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
-  shipFiles: ["ships-us-carriers.js?v=1", "ships-jp-carriers.js?v=1"],
+  shipFiles: ["ships-us-carriers.js?v=1", "ships-jp-carriers.js?v=1", "ships-de.js?v=1"],
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
     us: { name: "US Navy", flag: "us" },

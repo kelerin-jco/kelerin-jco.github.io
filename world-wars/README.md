@@ -72,9 +72,12 @@ WWH.ships([{
   log: [{ d: "1942-10-26", to: "1942-10-27", k: "b", t: "What happened.", one: true, big: true }],
   captains: [{ name: "A name", from: "1941-09-25", to: "1942-06-05", killed: true, person: "biography-id", photo: { src, url } }],
   boats: [{ name: "U-35", text: "What it did.", fate: "What became of it." }],  // for a record of a whole class
+  losses: [{ d: "1942-10-26", t: "Where the men were lost", killed: "148", wounded: "not found", note: "Optional.", one: true }],
   doubt: ["What is uncertain."], photo: { src, credit, url, alt, caption }, sources: ["key", { title, publisher, url }]
 }]);
 ```
+
+Every ship that was sunk, destroyed or damaged gets `losses`: the men killed and wounded each time. Both are text, so "about 600", "none" and "not found" work.
 
 In `log`, `k` is b (battle), d (damage), r (repair), s (service) or f (fate). `one: true` marks an entry that only one source confirms. `big: true` puts it on the combined timeline.
 

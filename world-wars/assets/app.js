@@ -48,6 +48,10 @@ const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const byName = Object.fromEntries(WWH.pe.flatMap(p => p.names.map(n => [n, p])));
 const nameRe = new RegExp("(?<![\\p{L}\\p{N}-])(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:Line|Offensive|Plan|Telegram|Islands|Sea|and Marshall)\\b)", "gu");
 const linked = new Set();
+/* On the ship pages these names mean ships (Bismarck, Hindenburg, King George V), so they are not linked to the person. */
+if (["ship", "fleet"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii"]) linked.add(i);
+/* On the ship pages these names mean ships (Bismarck, Hindenburg, King George V), so they are not linked to the person. */
+if (["ship", "fleet"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii"]) linked.add(i);
 /* Escapes text and links names. "again" links a name even if the page has linked it before, for tables. */
 const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
   const p = i % 2 && byName[x];
@@ -63,7 +67,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T21:26-06:00";
+const REVISED = "2026-12-27T21:33-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -323,7 +327,7 @@ if (page === "ships") {
     const l = all.filter(s => (!F.navy.value || s.navy === F.navy.value) && (!t || s.type === t) && (!r || s.role === r) && (!F.fate.value || s.fate === F.fate.value) && (!F.war.value || s.war?.includes(F.war.value)) && words.every(w => text.get(s).includes(w)));
     const g = new Map();
     for (const s of l) { const k = `${s.navy}|${s.type}|${s.role || ""}`; g.set(k, [...(g.get(k) || []), s]); }
-    const navies = Object.keys(WWH.navies), roles = ["", "Fleet carrier", "Light carrier", "Escort carrier", "Training carrier", "Army carrier"], rank = ([k]) => { const [navy, , role] = k.split("|"), i = roles.indexOf(role); return navies.indexOf(navy) * 10 + (i < 0 ? 9 : i); };
+    const navies = Object.keys(WWH.navies), roles = ["", "Fleet carrier", "Light carrier", "Escort carrier", "Training carrier", "Army carrier"], kinds = Object.keys(WWH.shipTypes), rank = ([k]) => { const [navy, type, role] = k.split("|"), i = roles.indexOf(role); return navies.indexOf(navy) * 1000 + kinds.indexOf(type) * 10 + (i < 0 ? 9 : i); };
     $("#list").innerHTML = l.length ? [...g].sort((x, y) => rank(x) - rank(y)).map(([k, a]) => { const [navy, type, role] = k.split("|"); return `<section class="fleet"><div class="erahead"><h2>${esc(WWH.navies[navy]?.name || navy)}: ${esc((role ? role + (a.length > 1 ? "s" : "") : WWH.shipTypes[type] || "Ships").replace(/^(?!Army)./, c => c.toLowerCase()))}</h2><span class="ui meta">${a.length} ${a.length === 1 ? "record" : "records"}</span></div><ul>${a.sort((x, y) => sortDate(x.commissioned || "1999") - sortDate(y.commissioned || "1999")).map(card).join("")}</ul></section>`; }).join("") : "<p>No ship matches. Clear a filter or try part of a name.</p>";
     $("#count").textContent = `${l.length} of ${all.length} records`;
     const p = new URLSearchParams(); for (const k in F) if (F[k].value) p.set(k, F[k].value);
@@ -351,8 +355,10 @@ if (page === "ship") {
     <div class="band"><div class="wrap art"><div>
       <dl class="life wide">${fact("Class", c && esc(c.name))}${fact("Builder", esc(s.builder))}${fact("Laid down", day(s.laid))}${fact("Launched", day(s.launched))}${fact("Commissioned", day(s.commissioned))}${s.service && s.service !== s.commissioned ? fact("As a carrier", "from " + day(s.service)) : ""}${fact("Fate", `<b class="${s.fate === "sunk" ? "lost" : ""}">${esc(WWH.fates[s.fate] || "")}</b>${s.fateText ? ". " + esc(s.fateText) : ""}`)}</dl>
       ${s.carried || c?.aircraft ? `<section><h2>${s.type === "carrier" ? "Aircraft carried" : "Main weapons"}</h2><p>${rich([s.carried, c?.aircraft && !s.carried?.includes(c.aircraft) ? "Typical of the class: " + c.aircraft.replace(/^./, x => x.toLowerCase()) : ""].filter(Boolean).join(" "))}</p></section>` : ""}
+      ${c?.text ? `<section><h2>The class</h2><p>${rich(c.text)}</p></section>` : ""}
       ${s.boats?.length ? `<section><h2>Notable boats</h2><ul class="log">${s.boats.map(b => `<li>${b.photo ? photoImg(b.photo, b.name) : ""}<div><h3>${esc(b.name)}</h3><p>${rich(b.text)}</p>${b.fate ? `<p class="ui meta">${esc(b.fate)}</p>` : ""}${b.photo ? `<p class="ui meta">Photo: ${esc(b.photo.credit)}. ${rights(b.photo)}</p>` : ""}</div></li>`).join("")}</ul></section>` : ""}
       ${s.log?.length ? `<section><h2>Service</h2><ol class="log">${s.log.map(l => `<li class="${esc(l.k)}"><span class="date">${shipDate(l)}</span><div><span class="ui kind">${LOGKIND[l.k] || ""}</span><p>${rich(l.t)}${l.one ? ` <span class="ui one">One source</span>` : ""}</p></div></li>`).join("")}</ol>${s.log.some(l => l.one) ? `<p class="meta">“One source” marks an entry whose day or figure was found in only one of the histories compared, or in neither ship history.</p>` : ""}</section>` : ""}
+      ${s.losses?.length ? `<section><h2>Men lost</h2><div class="scroll"><table class="losses"><thead><tr><th scope="col">When and where</th><th scope="col">Killed</th><th scope="col">Wounded</th></tr></thead><tbody>${s.losses.map(l => `<tr><th scope="row"><span class="date">${shipDate(l)}</span>${rich(l.t)}${l.one ? ` <span class="ui one">One source</span>` : ""}${l.note ? `<small>${rich(l.note)}</small>` : ""}</th>${[l.killed, l.wounded].map(n => `<td${/^\D*$/.test(n || "") ? ' class="none"' : ""}>${esc(n || "not found")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${s.losses.some(l => /not found/.test([l.killed || "not found", l.wounded || "not found"].join())) ? `<p class="meta">“Not found” means that the ship histories compared give no figure.</p>` : ""}</section>` : ""}
       ${s.captains?.length ? `<section><h2>Commanding officers</h2><ul class="captains">${s.captains.map(cap).join("")}</ul>${credits ? `<details class="credits page"><summary class="ui">Portrait credits</summary><ul>${credits}</ul></details>` : ""}</section>` : ""}
       ${s.doubt?.length ? `<section class="doubt"><h2>Uncertain or disputed</h2>${s.doubt.map(d => `<p>${rich(d)}</p>`).join("")}</section>` : ""}</div>
       <aside>${sisters.length ? `<section><h2>Same class</h2><ul class="src">${(sisters.length > 12 ? sisters.slice(0, 11) : sisters).map(x => `<li>${shipLink(x)}</li>`).join("")}${sisters.length > 12 ? `<li><a href="ships.html?navy=${s.navy}&amp;type=${encodeURIComponent(s.type + (s.role ? "/" + s.role : ""))}">All ${sisters.length + 1} ships</a></li>` : ""}</ul></section>` : ""}
@@ -367,7 +373,15 @@ if (page === "fleet") {
   const all = [...WWH.fl, ...WWH.sh.flatMap(s => (s.log || []).filter(l => l.big).map(l => ({ d: l.d, to: l.to, navies: [s.navy], title: s.name, text: l.t, ships: [s.id] })))].sort((a, b) => sortDate(a.d) - sortDate(b.d));
   const has = Object.keys(WWH.navies).filter(k => all.some(f => f.navies.includes(k)));
   let on = has.includes(q.get("navy")) ? q.get("navy") : "";
+  /* The heading for all navies stands in the page. The carrier count belongs to the American and Japanese timelines. */
+  const HEADS = {
+    us: ["The American carriers, 1941 to 1945", "The aircraft carriers of the United States, from Pearl Harbor to the surrender in Tokyo Bay."],
+    jp: ["The Japanese carriers, 1941 to 1945", "The aircraft carriers of Japan, from Pearl Harbor to the surrender in Tokyo Bay."],
+    de: ["The German Navy at war, 1914 to 1946", "Battleships, cruisers and one carrier: from the first shots in the Baltic to Scapa Flow, and from the Westerplatte to the last wrecks at Kiel."]
+  }, ALL = [$("h1").textContent, $("#fleetlead").textContent];
   const draw = () => {
+    [$("h1").textContent, $("#fleetlead").textContent] = HEADS[on] || ALL;
+    $("#counted").hidden = !["", "us", "jp"].includes(on);
     const l = all.filter(f => !on || f.navies.includes(on)), years = [...new Set(l.map(f => parts(f.d)[0]))];
     $("#navies").innerHTML = [["", "All navies"], ...has.map(k => [k, WWH.navies[k].name])].map(([k, t]) => `<button type="button" data-navy="${k}" aria-pressed="${k === on}">${esc(t)}</button>`).join("");
     $("#list").innerHTML = years.map(y => `<div class="yr" id="y${y}"><h2>${y}</h2><div>${l.filter(f => parts(f.d)[0] === y).map(f => {
