@@ -51,7 +51,7 @@ Put a comma between entries. If a page loses all the events of one period after 
 
 Copy an entry in `data/backstories.js`. The comment at the top explains the parts. Each one needs a `photo`: put a public domain black and white picture in `assets/photos/` and give its alt text, caption, credit and the address of the page that shows its rights.
 
-Small portraits of the people named in a paragraph appear beside it, linked to their biographies. That needs no step: it uses `names` and `photo` in `data/people.js`. If a paragraph uses only a first name, or a surname that is not in `names`, add it to the backstory's `faces`.
+Small portraits of the people named in a paragraph appear beside it, linked to their biographies. On a phone each person is shown once per backstory, at the first mention. That needs no step: it uses `names` and `photo` in `data/people.js`. If a paragraph uses only a first name, or a surname that is not in `names`, add it to the backstory's `faces`.
 
 Give it a `topic`, a short name, to put it among the photo cards on the home page. `era` decides its group there and on the Backstories page.
 

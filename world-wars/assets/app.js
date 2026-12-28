@@ -74,15 +74,18 @@ const facesIn = (t, extra = {}) => {
   const found = [...own.map(m => [m.index, WWH.pe.find(p => p.id === extra[m[0]])]), ...[...t.matchAll(nameRe)].filter(m => !inside(m)).map(m => [m.index, byName[m[0]]])];
   return [...new Set(found.sort((a, b) => a[0] - b[0]).map(x => x[1]))].filter(p => p?.photo);
 };
+/* On a phone each person is shown once, beside the first paragraph that names them: "again" marks the later ones, which style.css hides there. */
+const shown = new Set();
 const withFaces = (t, extra, first) => {
-  const l = facesIn(t, extra);
-  return `<div class="para${first ? " first" : ""}">${l.length ? `<ul class="who ui${l.length > 2 ? " many" : ""}" aria-label="People in this paragraph">${l.map(p => `<li><a href="${peUrl(p)}" title="${esc(p.name)}"><img src="assets/photos/${esc(p.photo.src)}" alt="" loading="lazy" width="72" height="90"><span>${esc(surname(p))}</span></a></li>`).join("")}</ul>` : ""}<p>${rich(t)}</p></div>`;
+  const l = facesIn(t, extra), fresh = l.filter(p => !shown.has(p.id));
+  fresh.forEach(p => shown.add(p.id));
+  return `<div class="para${first ? " first" : ""}">${l.length ? `<ul class="who ui${l.length > 2 ? " many" : ""}${!fresh.length ? " again" : fresh.length < 3 ? " few" : ""}" aria-label="People in this paragraph">${l.map(p => `<li${fresh.includes(p) ? "" : ' class="again"'}><a href="${peUrl(p)}" title="${esc(p.name)}"><img src="assets/photos/${esc(p.photo.src)}" alt="" loading="lazy" width="72" height="90"><span>${esc(surname(p))}</span></a></li>`).join("")}</ul>` : ""}<p>${rich(t)}</p></div>`;
 };
 
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-28T09:47-06:00";
+const REVISED = "2026-12-28T10:13-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });

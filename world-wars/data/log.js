@@ -761,5 +761,11 @@ WWH.log([
   title: "Small portraits beside the text of the backstories",
   note: "Each paragraph of a backstory that names a person now shows that person's portrait beside it, linked to the biography: 188 people in 264 paragraphs. People without a portrait in the biographies are left out.",
   changed: { stories: ["why-1914", "rothschilds-and-war", "russo-japanese-war-account", "america-enters-ww1-account", "maryland-117th-trench-mortar", "russian-revolution-account", "last-tsar-account", "birth-of-the-nazi-party", "versailles-to-hitler", "invasion-of-poland-account", "operation-sea-lion-account", "siege-of-leningrad-account", "wannsee-conference-account", "mussolini-downfall-account", "making-of-nuremberg", "shirer-third-reich", "gilbert-second-world-war", "world-at-war-1914-1918", "peace-that-nearly-held", "secret-war", "paying-for-war", "home-fronts", "admiral-canaris"] }
+},
+{
+  at: "2026-12-28T10:13-06:00", from: "2026-12-28T10:12-06:00",
+  title: "Each portrait once per backstory on phones",
+  note: "On a phone, a person's small portrait now appears only beside the first paragraph that names them. On a computer it still stands beside every paragraph.",
+  changed: { stories: ["why-1914", "rothschilds-and-war", "russo-japanese-war-account", "america-enters-ww1-account", "maryland-117th-trench-mortar", "russian-revolution-account", "last-tsar-account", "birth-of-the-nazi-party", "versailles-to-hitler", "invasion-of-poland-account", "operation-sea-lion-account", "siege-of-leningrad-account", "wannsee-conference-account", "mussolini-downfall-account", "making-of-nuremberg", "shirer-third-reich", "gilbert-second-world-war", "world-at-war-1914-1918", "peace-that-nearly-held", "secret-war", "paying-for-war", "home-fronts", "admiral-canaris"] }
 }
 ]);
