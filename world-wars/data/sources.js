@@ -684,5 +684,21 @@ WWH.sources({
   "wiki-short": { title: "Walter Short", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Walter_Short" },
   "wiki-kimmel": { title: "Husband E. Kimmel", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Husband_E._Kimmel" },
   "ops-room-pearl": { title: "Pearl Harbor (1/3) - Tora! Tora! Tora! (video, used as a lead and checked against other sources)", publisher: "The Operations Room", url: "https://www.youtube.com/watch?v=DgoKIknmiGI" },
-  "war-stories-pearl": { title: "Minute By Minute: Uncensored Footage From The Attack On Pearl Harbor (video, used as a lead and checked against other sources)", publisher: "War Stories", url: "https://www.youtube.com/watch?v=rKqTnHGKpGc" }
+  "war-stories-pearl": { title: "Minute By Minute: Uncensored Footage From The Attack On Pearl Harbor (video, used as a lead and checked against other sources)", publisher: "War Stories", url: "https://www.youtube.com/watch?v=rKqTnHGKpGc" },
+  "yamamoto-planning": { title: "Yamamoto and the Planning for Pearl Harbor", publisher: "The History Reader", url: "https://www.thehistoryreader.com/military-history/yamamoto-planning-pearl-harbor/" },
+  "usni-taranto": { title: "The Taranto-Pearl Harbor Connection", publisher: "Naval History, US Naval Institute, December 2016", url: "https://www.usni.org/magazines/naval-history-magazine/2016/december/taranto-pearl-harbor-connection" },
+  "nww2m-fleet-bluff": { title: "Solely a Bluff: Relocating the US Fleet to Pearl Harbor", publisher: "National WWII Museum", url: "https://www.nationalww2museum.org/war/articles/fdr-bluff-relocating-us-fleet-to-pearl-harbor" },
+  "wiki-yoshikawa": { title: "Takeo Yoshikawa", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Takeo_Yoshikawa" },
+  "mt-yoshikawa": { title: "In plain sight: the Pearl Harbor spy", publisher: "Military Times", url: "https://www.militarytimes.com/veterans/military-history/2025/12/07/in-plain-sight-the-pearl-harbor-spy/" },
+  "navy-carriers-1941": { title: "On the Edge of Infamy", publisher: "US Navy history site", url: "https://usnhistory.navylive.dodlive.mil/Recent/Article/2686531/on-the-edge-of-infamy-misinformation-worked-in-us-favor" },
+  "wiki-enterprise-air": { title: "Enterprise Air Group", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Enterprise_Air_Group" },
+  "usmc-infamous-day": { title: "Infamous Day: Marines at Pearl Harbor", publisher: "US Marine Corps, on HyperWar", url: "https://ibiblio.org/hyperwar/USMC/USMC-C-Pearl.html" },
+  "cincpac-damage": { title: "Pacific Fleet report on the raid: damage to ships", publisher: "Naval History and Heritage Command", url: "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/c/cincpac-report/damage-report.html" },
+  "nhhc-salvage": { title: "Post-attack ship salvage", publisher: "Naval History and Heritage Command", url: "https://www.history.navy.mil/our-collections/photography/wars-and-events/world-war-ii/pearl-harbor-raid/post-attack-ship-salvage.html" },
+  "wiki-ph-ships": { title: "US Navy ships present at Pearl Harbor", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Ships_of_Pearl_Harbor_attack" },
+  "danfs-aylwin": { title: "Aylwin III (DD-355)", publisher: "Naval History and Heritage Command", url: "https://history.navy.mil/research/histories/ship-histories/danfs/a/aylwin-iii.html" },
+  "wiki-taussig": { title: "Joseph K. Taussig Jr.", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Joseph_K._Taussig_Jr." },
+  "wiki-sakamaki": { title: "Kazuo Sakamaki", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Kazuo_Sakamaki" },
+  "usaf-rasmussen": { title: "Lt. Philip Rasmussen and His P-36A", publisher: "National Museum of the US Air Force", url: "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195995/lt-philip-rasmussen-and-his-p-36a" },
+  "wiki-war-japan": { title: "United States declaration of war on Japan", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/United_States_declaration_of_war_on_Japan" }
 });

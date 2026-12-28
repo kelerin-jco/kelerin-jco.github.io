@@ -515,5 +515,11 @@ WWH.log([
   note: "Two video accounts were compared with other sources. What those confirm is now on the page: the missed warnings, the morning minute by minute, the airfields, and what the Japanese left standing.",
   added: { people: ["kimmel", "walter-short", "outerbridge", "john-finn", "cornelia-fort"] },
   changed: { events: ["pearl-harbor"] }
+},
+{
+  at: "2026-12-27T18:40-06:00", from: "2026-12-27T18:35-06:00", title: "Pearl Harbor: the plan, the carriers and the other ships",
+  note: "The Pearl Harbor page now covers how the attack was planned, the spy in Honolulu, where the American carriers were, the smaller ships that were hit, the midget submarines and the vote for war.",
+  added: { people: ["yoshikawa", "sakamaki", "rasmussen", "taussig"] },
+  changed: { events: ["pearl-harbor"] }
 }
 ]);
