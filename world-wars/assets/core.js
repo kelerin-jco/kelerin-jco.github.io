@@ -28,7 +28,7 @@ const WWH = {
   },
   /* The national flag a ship flew in each war. A ship that changed flags gives its own "flags" instead. */
   shipFlags: { us: "us", jp: "japan", gb: "uk", fr: "france", it: "italy", de: { ww1: "german-empire", ww2: "nazi" }, ru: { ww1: "russia", ww2: "ussr" } },
-  shipTypes: { "carrier": "Aircraft carriers", "battleship": "Battleships", "old-battleship": "Older battleships", "battlecruiser": "Battlecruisers", "armored-cruiser": "Armored cruisers", "heavy-cruiser": "Heavy cruisers", "light-cruiser": "Light cruisers", "destroyer": "Destroyers", "submarine": "Submarines" },
+  shipTypes: { "carrier": "Aircraft carriers", "battleship": "Battleships", "old-battleship": "Older battleships", "battlecruiser": "Battlecruisers", "armored-cruiser": "Armored cruisers", "heavy-cruiser": "Heavy cruisers", "light-cruiser": "Light cruisers", "coast-defense": "Coast defense ships", "auxiliary-cruiser": "Auxiliary cruisers", "destroyer": "Destroyers", "torpedo-boat": "Torpedo boats", "motor-torpedo-boat": "Motor torpedo boats", "escort": "Escort ships", "gunboat": "Gunboats", "minelayer": "Minelayers", "minesweeper": "Minesweepers", "submarine": "Submarines" },
   fates: { sunk: "Sunk", scuttled: "Scuttled by her crew", seized: "Handed over or seized", wrecked: "Wrecked", scrapped: "Scrapped", unfinished: "Never finished", surviving: "Still exists" },
   /* Mercator projection for one map, 1000 units wide. The result has the size as w and h. */
   project(m) {

@@ -82,6 +82,8 @@ Every ship that was sunk, destroyed or damaged gets `losses`: the men killed and
 
 In `log`, `k` is b (battle), d (damage), r (repair), s (service) or f (fate). `one: true` marks an entry that only one source confirms. `big: true` puts it on the combined timeline.
 
+A large class (destroyers, torpedo boats, submarines) gets one record with `roster`, and its ships go in a list that only ship.html loads. `roster: "destroyers"` reads `data/rosters/<navy>-destroyers.js`; `roster: true` reads `<navy>-submarines.js`. The file calls `WWH.rosters({ "record-id": [["Name", "Type or number", "Builder", "Commissioned", "What became of her", "Men lost", "Where sources differ"]] })`. `last` is the date of the last ship commissioned, and `rosterNote` a sentence above the list. Raise `rosterVersion` in `assets/core.js` when a list changes.
+
 For a new file, add it to `shipFiles` in `assets/core.js` and to the script list of ships.html, ship.html, fleet-timeline.html, search.html and log.html. The sitemap tool checks this. Photos go in `assets/photos/ships/`.
 
 ## Add a map
