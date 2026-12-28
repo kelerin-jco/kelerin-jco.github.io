@@ -64,10 +64,10 @@ const partTexts = x => typeof x === "string" ? [x] : x.h ? [x.h] : x.list || x.g
 const evTexts = e => [e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts)];
 const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(partTexts)];
 
-const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
+const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T21:33-06:00";
+const REVISED = "2026-12-27T21:36-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -84,7 +84,7 @@ const worked = (() => {
 })();
 const span = m => { const h = Math.floor(m / 60), r = Math.round(m % 60), s = (n, w) => n ? `${n} ${w}${n === 1 ? "" : "s"}` : ""; return [s(h, "hour"), s(r, "minute")].filter(Boolean).join(" ") || "0 minutes"; };
 $("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><form class="find" action="search.html" role="search"><input type="search" name="q" id="find" placeholder="Search the index" aria-label="Search events, backstories, biographies, ships and maps" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><button aria-label="Search"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8.5 2.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12ZM13 13l5 5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><ul id="hits" role="listbox" aria-label="Suggestions" hidden></ul></form><p class="revised ui">Revised Date: ${stamp(REVISED)}<br><a href="log.html#working-time">Working time so far</a>:&nbsp; about ${span(worked.all)}</p></div>`;
-$("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories, ${WWH.pe.length} biographies and ${WWH.mp.length} maps so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p><p class="credit ui">Conceived and produced by Joseph O'Malley</p></div>`;
+$("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories, ${WWH.pe.length} biographies and ${WWH.mp.length} maps so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a> · <a href="log.html">Log of additions</a></p><p class="credit ui">Conceived and produced by Joseph O'Malley</p></div>`;
 
 const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
 const LICENSES = { "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/" };

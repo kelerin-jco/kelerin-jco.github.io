@@ -624,5 +624,9 @@ WWH.log([
   at: "2026-12-27T21:33-06:00", from: "2026-12-27T21:09-06:00", title: "The German Navy in both world wars",
   note: "67 German battleships, battlecruisers and cruisers, and the unfinished carrier Graf Zeppelin, each with its builder, dates, weapons, battles, damage and repairs, commanders, men lost and fate. Ship pages have a new table of the men lost. The war at sea timeline now has a German part, from 1914 to 1946.",
   added: { ships: ["de-nassau", "de-westfalen", "de-rheinland", "de-posen", "de-helgoland", "de-ostfriesland", "de-thuringen", "de-oldenburg", "de-kaiser", "de-friedrich-der-grosse", "de-kaiserin", "de-prinzregent-luitpold", "de-konig-albert", "de-konig", "de-grosser-kurfurst", "de-markgraf", "de-kronprinz", "de-bayern", "de-baden", "de-von-der-tann", "de-moltke", "de-goeben", "de-seydlitz", "de-derfflinger", "de-lutzow-1913", "de-hindenburg", "de-pommern", "de-hannover", "de-deutschland-1904", "de-schlesien", "de-schleswig-holstein", "de-blucher-1908", "de-scharnhorst-1906", "de-gneisenau-1906", "de-prinz-adalbert", "de-friedrich-carl", "de-yorck", "de-roon", "de-emden-1908", "de-dresden", "de-karlsruhe-1912", "de-konigsberg-1905", "de-leipzig-1905", "de-nurnberg-1906", "de-breslau", "de-magdeburg", "de-mainz", "de-coln-1909", "de-wiesbaden", "de-frankfurt", "de-bismarck", "de-tirpitz", "de-scharnhorst", "de-gneisenau", "de-deutschland", "de-admiral-scheer", "de-graf-spee", "de-admiral-hipper", "de-blucher", "de-prinz-eugen", "de-emden", "de-konigsberg", "de-karlsruhe", "de-koln", "de-leipzig", "de-nurnberg", "de-graf-zeppelin"] }
+},
+{
+  at: "2026-12-27T21:36-06:00", title: "Log moved out of the menu",
+  note: "The link to this log is now at the foot of every page, to leave more room in the menu."
 }
 ]);
