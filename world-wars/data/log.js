@@ -544,5 +544,10 @@ WWH.log([
 {
   at: "2026-12-27T18:57-06:00", title: "Wider space in the working time line",
   note: "The line under the menu now has two spaces between the colon and \"about\"."
+},
+{
+  at: "2026-12-27T19:03-06:00", title: "Karl Sack's memorial plaque",
+  note: "A photo of the plaque in Berlin, under a Creative Commons license. No free portrait of him was found.",
+  changed: { people: ["karl-sack"] }
 }
 ]);
