@@ -106,6 +106,10 @@ Run `node tools/build-sitemap.js` in every update. It rewrites `sitemap.xml` and
 
 Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app.js`. It holds the date, the time and the offset from UTC, and is shown in US Central time. Change it each time you update the site, and raise the `app.js?v=` number in every HTML page.
 
+## Visitor counter
+
+Every HTML page ends with a GoatCounter script tag, after `app.js`. Copy it to any new page. The part before `.goatcounter.com` is the site code. The tag on `search.html` also sets a fixed path and title, so that the words visitors search for do not show in the statistics.
+
 ## Log every update
 The working time under the menu adds itself up from `data/log.js`. If the last entry is more than 30 minutes old when a new piece of work begins, give the new entry a `from`: the time the request came in.
 
