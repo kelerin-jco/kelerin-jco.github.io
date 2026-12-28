@@ -238,7 +238,7 @@ WWH.rosters({
 ["Sailfish", "", "Portsmouth Navy Yard, Kittery, Maine", "1939-03-01", "Sank 23 May 1939 as Squalus; raised, and served again as Sailfish; scrapped in 1948", "26, as Squalus", ""],
 ["Sargo", "", "Electric Boat, Groton, Connecticut", "1939-02-07", "Sold for scrap, 19 May 1947", "", ""],
 ["Saury", "", "Electric Boat, Groton, Connecticut", "1939-04-03", "Sold for scrap 19 May 1947", "", ""],
-["Sculpin", "", "Portsmouth Navy Yard, Kittery, Maine", "1939-01-16", "Lost 19 November 1943: scuttled off Truk Lagoon after being damaged by Japanese destroyers ()", "31, 20 more were lost as prisoners", ""],
+["Sculpin", "", "Portsmouth Navy Yard, Kittery, Maine", "1939-01-16", "Lost 19 November 1943: scuttled off Truk Lagoon after being damaged by Japanese destroyers", "31, 20 more were lost as prisoners", ""],
 ["Seadragon", "", "Electric Boat, Groton, Connecticut", "1939-10-23", "Sold for scrap, 2 July 1948", "", ""],
 ["Sealion (SS-195)", "", "Electric Boat, Groton, Connecticut", "1939-11-27", "Lost 10 December 1941: scuttled at Cavite after being damaged by Japanese aircraft", "4, 2 more died as prisoners", "uboat.net gives 25 December 1941"],
 ["Searaven", "", "Portsmouth Navy Yard, Kittery, Maine", "1939-10-02", "Target for Operation Crossroads atomic bomb test, then sunk as a target off southern California on 11 September 1948", "", ""],

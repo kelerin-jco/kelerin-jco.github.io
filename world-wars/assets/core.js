@@ -14,7 +14,7 @@ const WWH = {
   rosters(o) { Object.assign(this.ro, o); }, /* data/rosters/, loaded by ship.html for a class with "roster" */
   /* The ship records are large, so only the pages that show them have them in their script list.
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
-  rosterVersion: 1, // raise when a file in data/rosters/ changes
+  rosterVersion: 2, // raise when a file in data/rosters/ changes
   shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=1", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=2", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=1", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1"],
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
@@ -132,10 +132,12 @@ const WWH = {
     "japan-navy-intelligence": { name: "Japanese naval intelligence", file: "intelligence" },
     "russian-army": { name: "Imperial Russian Army", file: "army" },
     "russian-navy": { name: "Imperial Russian Navy", file: "navy" },
+    "soviet-navy": { name: "Soviet Navy", file: "navy" },
     "white-army": { name: "White forces, Russian Civil War", file: "army" },
     "red-army": { name: "Red Army", file: "army" },
     "gru": { name: "Soviet military intelligence", file: "intelligence" },
     "french-army": { name: "French Army", file: "army" },
+    "french-navy": { name: "French Navy", file: "navy" },
     "free-french": { name: "Free French Forces", file: "army" },
     "italian-navy": { name: "Royal Italian Navy", file: "navy" },
     "italian-army": { name: "Royal Italian Army", file: "army" },
