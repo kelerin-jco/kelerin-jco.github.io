@@ -540,5 +540,9 @@ WWH.log([
   at: "2026-12-27T18:53-06:00", title: "18 portraits put back",
   note: "The Creative Commons portraits taken out earlier this evening are back, each with its credit and license.",
   changed: { people: ["himmler", "brauchitsch", "bock", "bormann", "trevor-roper", "alfred-meyer", "klopfer", "elisabeth-rothschild", "lettow-vorbeck", "stresemann", "austen-chamberlain", "rejewski", "dewitt", "korematsu", "oster", "bonhoeffer", "beck", "schneersohn"] }
+},
+{
+  at: "2026-12-27T18:57-06:00", title: "Wider space in the working time line",
+  note: "The line under the menu now has two spaces between the colon and \"about\"."
 }
 ]);
