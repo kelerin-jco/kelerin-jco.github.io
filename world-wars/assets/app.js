@@ -163,7 +163,7 @@ const onMap = e => {
   return l.length ? `<section><h2>On the map</h2><ul class="src">${l.map(m => `<li><a href="maps.html#${esc(m.id)}">${esc(m.title)}</a></li>`).join("")}</ul></section>` : "";
 };
 
-/* Photos are in the public domain unless they carry a "license". Creative Commons photos must name the license and link to it. */
+/* Only public domain photos and videos are used on this site. */
 const gallery = (a, wide) => `<div class="gallery${wide ? " one wide" : a.length === 1 ? " one" : a.length === 2 ? " pair" : ""}">${a.map(photoFig).join("")}</div>`;
 
 /* Maps, from data/maps.js. The coasts and rivers are in data/map-shapes.js, which only the pages that show maps load. */

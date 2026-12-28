@@ -8,7 +8,7 @@
    branch: the service the person was in at the time of the action, one or more keys from "branches" in assets/core.js. Leave it out for civilians, and for SS men, whose flag shows it.
    branchNote: optional line that explains the choice.
    photo: optional portrait: src (in assets/photos/), credit, url of the page that states the rights.
-          Public domain first. If there is none, a Creative Commons photo will do: add license, one of the keys in LICENSES in assets/app.js.
+          Public domain only: no Creative Commons or fair use photos. If there is none, leave the field out.
    photos: optional list of further public domain photos, shown under the text, with src, alt, caption, credit and url.
    role: one line for the list.   bio: paragraphs.
    names: how the text refers to them. The first time one appears on a page, it becomes a link.
