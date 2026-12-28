@@ -49,11 +49,15 @@ WWH.ships([
     { d: "1945-10", to: "1946-08", k: "s", t: "Brings some 40,000 Japanese home from overseas." },
     { d: "1946-09-02", k: "f", t: "Scrapping begins." }
   ],
+  losses: [
+    { d: "1945-03-19", t: "American raid on Kure", killed: "6", wounded: "not found" },
+    { d: "1945-07-24", t: "American raid on Kure", killed: "not found", wounded: "not found" }
+  ],
   captains: [
     { name: "Kaoru Umetani", from: "1941-09-05", to: "1942-08-01" },
     { name: "Bunjiro Yamaguchi", from: "1942-08-01", to: "1942-11-15" },
     { name: "Katsuji Hattori", from: "1942-11-15", to: "1943-07-05" },
-    { name: "Takeo Kaizuka", from: "1943-07-05", to: "1943-12-18", photo: { src: "ships/captains/kaizuka.jpg", url: "https://commons.wikimedia.org/wiki/File:Kaizuka_Takeo.jpg" } },
+    { name: "Takeo Kaizuka", from: "1943-07-05", to: "1943-12-18", person: "kaizuka" },
     { name: "Yoshi Matsuura", from: "1943-12-18", to: "1944-03-01" },
     { name: "Kiyoshi Kofuda", from: "1944-03-01", to: "1944-07-06" },
     { name: "Yujiro Murota", from: "1944-07-06", to: "1945-03-05" },
@@ -94,8 +98,11 @@ WWH.ships([
     { d: "2019-10-20", k: "s", t: "The research vessel Petrel finds her wreck." }
   ],
   lost: "1942-06-05",
+  losses: [
+    { d: "1942-06-04", to: "1942-06-05", t: "Battle of Midway", killed: "263 to 267", wounded: "not found", note: "Combined Fleet counts 263. Most books give 267." }
+  ],
   doubt: [
-    "The figure of 267 dead is widely given. Neither history consulted here adds it up."
+    "The figure of 267 dead is widely given. Combined Fleet counts 263 men lost."
   ],
   captains: [
     { name: "Kiichi Hasegawa", from: "1941-03-25", to: "1942-04-25", photo: { src: "ships/captains/hasegawa.jpg", url: "https://commons.wikimedia.org/wiki/File:%E9%95%B7%E8%B0%B7%E5%B7%9D%E5%96%9C%E4%B8%80.png" } },
@@ -134,6 +141,10 @@ WWH.ships([
     { d: "2019-10", k: "s", t: "The research vessel Petrel finds her wreck." }
   ],
   lost: "1942-06-04",
+  losses: [
+    { d: "1942-02-09", t: "Hit a reef at Palau", killed: "not found", wounded: "not found" },
+    { d: "1942-06-04", t: "Battle of Midway", killed: "811", wounded: "not found", one: true }
+  ],
   captains: [
     { name: "Sadayoshi Yamada", to: "1941-09-15" },
     { name: "Jisaku Okada", from: "1941-09-15", to: "1942-06-04", killed: true, person: "okada-jisaku" }
@@ -170,6 +181,9 @@ WWH.ships([
     { d: "1942-08-24", k: "f", t: "Battle of the Eastern Solomons. After her aircraft attack Guadalcanal, Saratoga's aircraft sink her with bombs and a torpedo. About 120 men are killed.", one: true }
   ],
   lost: "1942-08-24",
+  losses: [
+    { d: "1942-08-24", t: "Battle of the Eastern Solomons", killed: "120", wounded: "not found", note: "Seven officers and 113 men." }
+  ],
   captains: [
     { name: "Ushie Sugimoto", from: "1940-06-21", to: "1942-04-25" },
     { name: "Tadao Kato", from: "1942-04-25", to: "1942-08-24" }
@@ -205,6 +219,9 @@ WWH.ships([
     { d: "1942-06-04", k: "f", t: "Battle of Midway. Three bombs from Yorktown's dive bombers set her on fire within minutes. 711 of her 1,103 men are killed, among them Captain Yanagimoto.", one: true }
   ],
   lost: "1942-06-04",
+  losses: [
+    { d: "1942-06-04", t: "Battle of Midway", killed: "711 to 713", wounded: "not found" }
+  ],
   captains: [
     { name: "Kanae Kosaka", to: "1941-09-12" },
     { name: "Kiichi Hasegawa", acting: true, from: "1941-09-12", to: "1941-10-06", photo: { src: "ships/captains/hasegawa.jpg", url: "https://commons.wikimedia.org/wiki/File:%E9%95%B7%E8%B0%B7%E5%B7%9D%E5%96%9C%E4%B8%80.png" } },
@@ -243,6 +260,9 @@ WWH.ships([
     { d: "1942-06-05", k: "f", t: "Scuttled by torpedoes and sinks after 09:00. About 390 men are killed, among them Rear Admiral Yamaguchi and Captain Kaku." }
   ],
   lost: "1942-06-05",
+  losses: [
+    { d: "1942-06-04", to: "1942-06-05", t: "Battle of Midway", killed: "383 to 392", wounded: "not found", note: "35 men left on board were later picked up by the US Navy." }
+  ],
   doubt: [
     "Counts of her dead run from 383, on Combined Fleet, to 392 in later books."
   ],
@@ -285,6 +305,11 @@ WWH.ships([
     { d: "1944-06-19", k: "f", t: "Battle of the Philippine Sea. Three or four torpedoes from the submarine Cavalla hit her at about 11:22. She sinks with 1,272 men lost." }
   ],
   lost: "1944-06-19",
+  losses: [
+    { d: "1942-05-08", t: "Battle of the Coral Sea", killed: "108", wounded: "40" },
+    { d: "1942-10-26", t: "Battle of the Santa Cruz Islands", killed: "more than 130", wounded: "not found", note: "Added up from the losses at the guns and in the hangars, as Combined Fleet gives them.", one: true },
+    { d: "1944-06-19", t: "Battle of the Philippine Sea", killed: "1,272", wounded: "not found", note: "570 men were saved." }
+  ],
   captains: [
     { name: "Takatsugu Jojima", from: "1941-08-08", to: "1942-05-25", photo: { src: "ships/captains/jojima.jpg", url: "https://commons.wikimedia.org/wiki/File:Takatsugu_Jojima.jpg" } },
     { name: "Masafumi Arima", from: "1942-05-25", to: "1943-02-16", photo: { src: "ships/captains/arima.jpg", url: "https://commons.wikimedia.org/wiki/File:Arima_Masafumi_(cropped).jpg" } },
@@ -326,11 +351,15 @@ WWH.ships([
     { d: "1944-10-25", k: "f", t: "Flagship of Ozawa's decoy fleet at Leyte Gulf. Seven torpedoes and nine bombs hit her. 842 men are lost, among them Captain Kaizuka.", one: true }
   ],
   lost: "1944-10-25",
+  losses: [
+    { d: "1944-06-20", t: "Battle of the Philippine Sea", killed: "not found", wounded: "not found" },
+    { d: "1944-10-25", t: "Battle of Leyte Gulf", killed: "843", wounded: "not found", note: "Captain Kaizuka and 842 men. 862 were saved." }
+  ],
   captains: [
     { name: "Ichibei Yokokawa", from: "1941-09-25", to: "1942-06-05", photo: { src: "ships/captains/yokokawa.jpg", url: "https://commons.wikimedia.org/wiki/File:Yokokawa_Ichihei.jpg" } },
     { name: "Tameki Nomoto", from: "1942-06-05", to: "1943-06-20", photo: { src: "ships/captains/nomoto.jpg", url: "https://commons.wikimedia.org/wiki/File:Tameki_Nomoto.jpg" } },
     { name: "Tomozo Kikuchi", from: "1943-06-20", to: "1943-12-18", photo: { src: "ships/captains/kikuchi.jpg", url: "https://commons.wikimedia.org/wiki/File:Tomoz%C5%8D_Kikuchi.jpg" } },
-    { name: "Takeo Kaizuka", from: "1943-12-18", to: "1944-10-25", killed: true, photo: { src: "ships/captains/kaizuka.jpg", url: "https://commons.wikimedia.org/wiki/File:Kaizuka_Takeo.jpg" } }
+    { name: "Takeo Kaizuka", from: "1943-12-18", to: "1944-10-25", killed: true, person: "kaizuka" }
   ],
   photo: { src: "ships/zuikaku.jpg", credit: "Photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Japanese.aircraft.carrier.zuikaku.jpg", alt: "Photograph of the ship Zuikaku", caption: "Zuikaku. The date is not recorded." },
   sources: [
@@ -366,6 +395,10 @@ WWH.ships([
     { d: "1944-10-25", k: "f", t: "Part of Ozawa's decoy fleet. She sinks in mid-afternoon after bombs, a torpedo and dozens of near misses." }
   ],
   lost: "1944-10-25",
+  losses: [
+    { d: "1942-10-26", t: "Battle of the Santa Cruz Islands", killed: "not found", wounded: "not found" },
+    { d: "1944-10-25", t: "Battle of Leyte Gulf", killed: "215", wounded: "not found", one: true }
+  ],
   captains: [
     { name: "Tameki Nomoto", to: "1941-09-20", photo: { src: "ships/captains/nomoto.jpg", url: "https://commons.wikimedia.org/wiki/File:Tameki_Nomoto.jpg" } },
     { name: "Sueo Obayashi", from: "1941-09-20", to: "1942-12-05" },
@@ -401,6 +434,9 @@ WWH.ships([
     { d: "1942-05-07", k: "f", t: "Escorting the invasion force for Port Moresby, she is hit by up to 13 bombs and 7 torpedoes from Lexington's and Yorktown's aircraft. 203 of some 834 men are saved.", one: true }
   ],
   lost: "1942-05-07",
+  losses: [
+    { d: "1942-05-07", t: "Battle of the Coral Sea", killed: "about 631", wounded: "72", note: "Only 203 of some 834 men were saved. The wounded are those among them." }
+  ],
   doubt: [
     "Dates for the finish of her conversion range from 30 November 1941 to 26 January 1942. The number of hits is an estimate."
   ],
@@ -438,6 +474,12 @@ WWH.ships([
     { d: "1944-06-19", to: "1944-06-20", k: "b", t: "Battle of the Philippine Sea. Near misses cause slight damage." },
     { d: "1945-03-19", k: "d", t: "Bombs and rockets badly damage her at Kure. About 20 men are killed, and she never sails again." }
   ],
+  losses: [
+    { d: "1942-04-18", t: "The Doolittle Raid, Yokosuka", killed: "not found", wounded: "7 killed or wounded" },
+    { d: "1942-12-12", t: "Torpedoed by USS Drum", killed: "113", wounded: "31", note: "64 of the crew and 49 passengers killed.", one: true },
+    { d: "1944-06-20", t: "Battle of the Philippine Sea", killed: "not found", wounded: "not found" },
+    { d: "1945-03-19", t: "American raid on Kure", killed: "20", wounded: "30" }
+  ],
   doubt: [
     "She was commissioned as Taigei on 31 March 1934. The date given here is the end of her conversion, which other lists put on 28 November."
   ],
@@ -451,7 +493,8 @@ WWH.ships([
   sources: [
     { title: "Ryuho, record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/Ryuho.htm" },
     { title: "Japanese aircraft carrier Ryūhō", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Ry%C5%ABh%C5%8D" },
-    { title: "Commanding officers of Ryuho", publisher: "Japanese Wikipedia and Combined Fleet" }
+    { title: "Commanding officers of Ryuho", publisher: "Japanese Wikipedia and Combined Fleet" },
+    { title: "Attack on Kure (March 1945)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Attack_on_Kure_(March_1945)" }
   ]
 },
 {
@@ -479,6 +522,11 @@ WWH.ships([
     { d: "1944-06-20", k: "f", t: "Battle of the Philippine Sea. One torpedo from Belleau Wood's Avengers starts fires, and gasoline vapor explodes two hours later. 247 men are lost.", one: true }
   ],
   lost: "1944-06-20",
+  losses: [
+    { d: "1942-10-21", t: "Fire in the generator room", killed: "not found", wounded: "not found" },
+    { d: "1943-06-10", t: "Torpedoed by USS Trigger", killed: "not found", wounded: "not found" },
+    { d: "1944-06-20", t: "Battle of the Philippine Sea", killed: "247", wounded: "not found", note: "35 officers and 212 men." }
+  ],
   captains: [
     { name: "Akitomo Beppu", from: "1942-07-31", to: "1942-11" },
     { name: "Michio Sumikawa", from: "1942-11", to: "1943-08", photo: { src: "ships/captains/sumikawa.jpg", url: "https://commons.wikimedia.org/wiki/File:Sumikawamitio01.jpg", license: "CC BY-SA 4.0", credit: "Mousechan0108" } },
@@ -518,6 +566,11 @@ WWH.ships([
     { d: "1944-12-09", k: "d", t: "Torpedoed by the submarines Sea Devil and Redfish near Nagasaki. She reaches Sasebo with 19 dead." },
     { d: "1945-03", k: "r", t: "Repairs stop for want of material." },
     { d: "1946-06-01", k: "f", t: "Scrapping begins." }
+  ],
+  losses: [
+    { d: "1943-11-05", t: "Torpedoed by USS Halibut", killed: "4", wounded: "not found" },
+    { d: "1944-06-20", t: "Battle of the Philippine Sea", killed: "53", wounded: "not found", one: true },
+    { d: "1944-12-09", t: "Torpedoed near Nagasaki", killed: "19", wounded: "not found" }
   ],
   captains: [
     { name: "Shizue Ishii", from: "1942-05-03", to: "1942-07-20" },
@@ -560,6 +613,10 @@ WWH.ships([
     { d: "1944-10-25", k: "f", t: "Part of Ozawa's decoy fleet. The first American strike sinks her at 09:37 with 903 men, among them Captain Kishi.", one: true }
   ],
   lost: "1944-10-25",
+  losses: [
+    { d: "1942-08-24", t: "Battle of the Eastern Solomons", killed: "not found", wounded: "not found" },
+    { d: "1944-10-25", t: "Battle of Leyte Gulf", killed: "904", wounded: "not found", note: "Captain Kishi and 903 men. 601 were saved." }
+  ],
   doubt: [
     "Her conversion was finished on 1 November 1943 or 1 January 1944, depending on the source."
   ],
@@ -569,7 +626,7 @@ WWH.ships([
     { name: "Tsutau Araki", from: "1943-04-14", to: "1943-07-01" },
     { name: "Yoshio Kobara", from: "1943-07-01", to: "1943-08-04" },
     { name: "Kanzo Miura", from: "1943-08-04", to: "1944-04-07" },
-    { name: "Yoshiyuki Kishi", from: "1944-04-07", to: "1944-10-25", killed: true }
+    { name: "Yoshiyuki Kishi", from: "1944-04-07", to: "1944-10-25", killed: true, person: "kishi" }
   ],
   photo: { src: "ships/chitose.jpg", credit: "Photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Japanese_seaplane_carrier_Chitose.jpg", alt: "Photograph of the ship Chitose", caption: "Chitose as a seaplane carrier, 18 July 1938, before her rebuilding." },
   sources: [
@@ -603,10 +660,14 @@ WWH.ships([
     { d: "1944-10-25", k: "f", t: "Part of Ozawa's decoy fleet. Aircraft leave her dead in the water, and American cruisers sink her in the afternoon. No one of about 1,470 men survives." }
   ],
   lost: "1944-10-25",
+  losses: [
+    { d: "1944-06-20", t: "Battle of the Philippine Sea", killed: "20", wounded: "30" },
+    { d: "1944-10-25", t: "Battle of Leyte Gulf", killed: "about 1,470", wounded: "none", note: "No one was saved." }
+  ],
   captains: [
     { name: "Kaku Harada", from: "1940-08-20", to: "1943-01-09" },
     { name: "Akitomo Beppu", from: "1943-01-09", to: "1944-02-15" },
-    { name: "Eiichiro Jo", from: "1944-02-15", to: "1944-10-25", killed: true, photo: { src: "ships/captains/jo-eiichiro.jpg", url: "https://commons.wikimedia.org/wiki/File:Eiitirou_Jyou.jpg" } }
+    { name: "Eiichiro Jo", from: "1944-02-15", to: "1944-10-25", killed: true, person: "jo-eiichiro" }
   ],
   photo: { src: "ships/chiyoda.jpg", credit: "Photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Chiyoda.jpg", alt: "Photograph of the ship Chiyoda", caption: "Chiyoda on trials as a carrier in Tokyo Bay, 1 December 1943." },
   sources: [
@@ -636,6 +697,9 @@ WWH.ships([
     { d: "1944-06-19", k: "f", t: "One torpedo from the submarine Albacore hits her in the morning. Gasoline vapor spreads through the ship and explodes at about 14:30. She sinks with 1,650 of her 2,150 men.", one: true }
   ],
   lost: "1944-06-19",
+  losses: [
+    { d: "1944-06-19", t: "Battle of the Philippine Sea", killed: "660 to 1,650", wounded: "not found", note: "Combined Fleet counts 28 officers and 632 men. Wikipedia gives 1,650." }
+  ],
   doubt: [
     "Counts of the dead range from about 660 to 1,650."
   ],
@@ -670,6 +734,9 @@ WWH.ships([
     { d: "1944-12-19", k: "f", t: "Two torpedoes from the submarine Redfish hit her in the East China Sea, and her cargo explodes. She sinks within minutes. 1,238 crewmen are lost, besides passengers." }
   ],
   lost: "1944-12-19",
+  losses: [
+    { d: "1944-12-19", t: "Torpedoed by USS Redfish", killed: "1,238 or more", wounded: "not found", note: "It is not certain how many passengers are counted. About 146 people were saved." }
+  ],
   captains: [
     { name: "Kaname Konishi", from: "1944-08-06", to: "1944-12-19", killed: true }
   ],
@@ -702,6 +769,10 @@ WWH.ships([
     { d: "1945-07-29", k: "f", t: "She rolls over in shallow water after a further raid on 28 July." }
   ],
   lost: "1945-07-29",
+  losses: [
+    { d: "1945-03-19", t: "American raid on Kure", killed: "not found", wounded: "not found" },
+    { d: "1945-07-24", to: "1945-07-28", t: "American raids on Kure", killed: "not found", wounded: "not found", note: "Combined Fleet says only that the losses were light." }
+  ],
   captains: [
     { name: "Kamenosuke Yamamori", from: "1944-08-10", to: "1944-10-23" },
     { name: "Toshio Miyazaki", from: "1944-10-23", to: "1945-04-20", photo: { src: "ships/captains/miyazaki.jpg", url: "https://commons.wikimedia.org/wiki/File:Miyazaki_Toshio.jpg" } },
@@ -737,6 +808,11 @@ WWH.ships([
     { d: "1945-10-13", to: "1946", k: "s", t: "Repaired and used to bring Japanese soldiers and civilians home.", one: true },
     { d: "1946-12-22", k: "f", t: "Scrapping begins." }
   ],
+  losses: [
+    { d: "1945-03-19", t: "American raid on Kure", killed: "1", wounded: "3" },
+    { d: "1945-07-24", t: "American raid on Kure", killed: "13", wounded: "5", one: true },
+    { d: "1945-07-28", t: "American raid on Kure", killed: "13", wounded: "12", one: true }
+  ],
   captains: [
     { name: "Masaharu Kawabata", from: "1944-10-15", to: "1945-04-01" },
     { name: "Shiro Hiratsuka", from: "1945-04-01", to: "1945-04-20" },
@@ -771,8 +847,11 @@ WWH.ships([
     { d: "1944-11-29", k: "f", t: "Four torpedoes from the submarine Archerfish hit her at 03:17. Water spreads through unfinished bulkheads, and she sinks before 11:00. 1,435 men are lost, among them Captain Abe." }
   ],
   lost: "1944-11-29",
+  losses: [
+    { d: "1944-11-29", t: "Torpedoed by USS Archerfish", killed: "1,435", wounded: "not found", note: "1,080 people were saved." }
+  ],
   captains: [
-    { name: "Toshio Abe", to: "1944-11-29", killed: true, photo: { src: "ships/captains/abe-toshio.jpg", url: "https://commons.wikimedia.org/wiki/File:Abe_Toshio.jpg", license: "CC BY-SA 4.0", credit: "Toshihide A" } }
+    { name: "Toshio Abe", to: "1944-11-29", killed: true, person: "abe-toshio" }
   ],
   photo: { src: "ships/shinano.jpg", credit: "Hiroshi Arakawa", url: "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Shinano.jpg", alt: "Photograph of the ship Shinano", caption: "Shinano on trials, 11 November 1944." },
   sources: [
@@ -806,6 +885,11 @@ WWH.ships([
     { d: "1944-08-18", k: "f", t: "A torpedo from the submarine Rasher sets off her gasoline off Luzon, and she sinks in 26 minutes with most of the men on board." }
   ],
   lost: "1944-08-18",
+  losses: [
+    { d: "1942-09-28", t: "Torpedoed by USS Trout", killed: "13", wounded: "not found" },
+    { d: "1943-09-24", t: "Torpedoed by USS Cabrilla", killed: "not found", wounded: "not found" },
+    { d: "1944-08-18", t: "Torpedoed by USS Rasher", killed: "747", wounded: "not found", note: "From Combined Fleet, with passengers. Wikipedia estimates about 390 of the crew. 417 people were saved.", one: true }
+  ],
   doubt: [
     "Dates of 2, 5 and 15 September 1941 are given for the end of her conversion."
   ],
@@ -848,6 +932,10 @@ WWH.ships([
     { d: "1944-09-17", k: "f", t: "Two torpedoes from the submarine Barb hit her near Hong Kong. She sinks the next morning, about seven hours later. 761 people are rescued." }
   ],
   lost: "1944-09-17",
+  losses: [
+    { d: "1944-01-19", t: "Torpedoed by USS Haddock", killed: "not found", wounded: "not found" },
+    { d: "1944-09-17", t: "Torpedoed by USS Barb", killed: "about 200 to more than 800", wounded: "not found", note: "The number of passengers is not known. 761 people were saved." }
+  ],
   doubt: [
     "About 200 dead if some 1,000 people were on board, or more than 800 by accounts that count more passengers."
   ],
@@ -887,6 +975,9 @@ WWH.ships([
     { d: "1943-12-04", k: "f", t: "In a storm the submarine Sailfish attacks her three times within ten hours. Of some 1,280 people on board 161 are saved, and only one of 21 American prisoners from the submarine Sculpin.", one: true }
   ],
   lost: "1943-12-04",
+  losses: [
+    { d: "1943-12-04", t: "Torpedoed by USS Sailfish", killed: "about 1,250", wounded: "not found", note: "513 of the crew and 737 passengers, by the usual count. About 160 people were saved." }
+  ],
   doubt: [
     "Combined Fleet counts 514 dead of the crew and reports that nearly 3,000 people may have been on board. The Japanese Wikipedia names Yoshiro Kato as captain until 27 September 1943. Combined Fleet names only Tomesaburo Okura."
   ],
@@ -927,6 +1018,10 @@ WWH.ships([
     { d: "1946-09-01", k: "f", t: "Scrapping begins." }
   ],
   lost: "1945-07-28",
+  losses: [
+    { d: "1945-03-19", t: "American raid on Kure", killed: "3", wounded: "not found", one: true },
+    { d: "1945-07-24", to: "1945-07-28", t: "British and American raids, and a mine", killed: "20", wounded: "not found" }
+  ],
   doubt: [
     "Her keel was laid down in early 1938. The exact day differs between sources."
   ],
@@ -964,6 +1059,9 @@ WWH.ships([
     { d: "1944-11-17", k: "f", t: "The submarine Spadefish hits her with four torpedoes in the Yellow Sea, and her gasoline explodes. She sinks with nearly all of her crew.", one: true }
   ],
   lost: "1944-11-17",
+  losses: [
+    { d: "1944-11-17", t: "Torpedoed by USS Spadefish", killed: "about 1,130", wounded: "not found", note: "About 70 of some 1,200 men survived.", one: true }
+  ],
   doubt: [
     "Commissioned on 15 November or 15 December 1943, depending on the source. About 1,130 dead and some 60 to 70 survivors are usually given."
   ],
@@ -998,6 +1096,9 @@ WWH.ships([
     { d: "1944-11-15", k: "f", t: "Torpedoes from the submarine Queenfish set off her depth charges west of Kyushu. 2,046 men are lost, most of them soldiers of the 64th Infantry Regiment.", one: true }
   ],
   lost: "1944-11-15",
+  losses: [
+    { d: "1944-11-15", t: "Torpedoed by USS Queenfish", killed: "2,046 to 2,300", wounded: "not found", note: "Wikipedia gives 2,046. Combined Fleet counts 2,093 soldiers, 140 gunners and 67 crewmen." }
+  ],
   doubt: [
     "The day of her completion rests on a single source."
   ],
@@ -1026,6 +1127,9 @@ WWH.ships([
     { d: "1944-01-12", k: "f", t: "Two torpedoes from the submarine Hake sink her in eight minutes. 456 soldiers, 83 gunners and 35 crewmen are killed." }
   ],
   lost: "1944-01-12",
+  losses: [
+    { d: "1944-01-12", t: "Torpedoed by USS Hake", killed: "574", wounded: "not found", note: "456 soldiers, 83 gunners and 35 crewmen." }
+  ],
   doubt: [
     "Included because many lists count her as a carrier. Her building dates are uncertain, and no photograph of her could be found."
   ],
@@ -1081,6 +1185,9 @@ WWH.ships([
     { d: "1945-07-24", k: "f", t: "Aircraft of the British carrier Victorious break her in two at her anchorage in the Inland Sea." }
   ],
   lost: "1945-07-24",
+  losses: [
+    { d: "1945-07-24", t: "British carrier raid", killed: "6", wounded: "not found", one: true }
+  ],
   doubt: [
     "Combined Fleet prints her completion date as 29 February 1944, which is before her keel was laid. A sister, Otakisan Maru, was launched but never finished."
   ],
@@ -1109,6 +1216,9 @@ WWH.ships([
     { d: "1945-02-17", k: "f", t: "Bombed at Yokohama before she could be used." }
   ],
   lost: "1945-02-17",
+  losses: [
+    { d: "1945-02-17", t: "Bombed at Yokohama", killed: "not found", wounded: "not found" }
+  ],
   doubt: [
     "A sister, Chigusa Maru, was not finished. The building dates could not be confirmed."
   ],

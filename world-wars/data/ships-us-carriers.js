@@ -41,6 +41,9 @@ WWH.ships([
     { d: "1942-02-27", k: "f", t: "Her escorts sink her so that she cannot be captured. Many of the men rescued are lost when the oiler Pecos is sunk on 1 March." }
   ],
   lost: "1942-02-27",
+  losses: [
+    { d: "1942-02-27", t: "Bombed south of Java", killed: "16", wounded: "not found", note: "Many of the men rescued died when the oiler Pecos was sunk on 1 March. In 1945 the Navy counted 319 dead from both ships, 288 of Langley's crew and 31 Army pilots." }
+  ],
   doubt: [
     "Commissioned as the collier Jupiter on 7 April 1913. The date given here is her commissioning as a carrier."
   ],
@@ -80,6 +83,9 @@ WWH.ships([
     { d: "2018-03-04", k: "s", t: "The research vessel Petrel finds her wreck in the Coral Sea.", one: true }
   ],
   lost: "1942-05-08",
+  losses: [
+    { d: "1942-05-08", t: "Battle of the Coral Sea", killed: "216", wounded: "not found", note: "The figure is on Wikipedia. The Navy's ship history gives none.", one: true }
+  ],
   captains: [
     { name: "Frederick Carl Sherman", from: "1940-06-13", to: "1942-05-08", photo: { src: "ships/captains/frederick-sherman.jpg", url: "https://commons.wikimedia.org/wiki/File:Admiral_Frederick_C._Sherman,_USN.jpg" } }
   ],
@@ -124,6 +130,11 @@ WWH.ships([
     { d: "1946-07-25", k: "f", t: "Sunk by the second atomic test at Bikini Atoll." }
   ],
   lost: "1946-07-25",
+  losses: [
+    { d: "1942-01-11", t: "Torpedoed southwest of Oahu", killed: "6", wounded: "not found" },
+    { d: "1942-08-31", t: "Torpedoed by I-26", killed: "none", wounded: "12" },
+    { d: "1945-02-21", t: "Off Iwo Jima", killed: "123", wounded: "192", note: "The killed include the missing." }
+  ],
   doubt: [
     "The Navy's ship history names I-16 as the submarine of 11 January 1942. Newer research, followed by Wikipedia, names I-6. The Navy counts seven battle stars, Wikipedia eight."
   ],
@@ -132,7 +143,7 @@ WWH.ships([
     { name: "DeWitt Clinton Ramsey", from: "1942-05-12", to: "1942-09-27", photo: { src: "ships/captains/dewitt-ramsey.jpg", url: "https://commons.wikimedia.org/wiki/File:CINCPAC_ADM_Ramsey.jpg" } },
     { name: "Gerald Francis Bogan", from: "1942-09-27", to: "1943-03-29", photo: { src: "ships/captains/bogan.jpg", url: "https://commons.wikimedia.org/wiki/File:Vice_Admiral_Gerald_F._Bogan.jpg" } },
     { name: "Edgar Allen Cruise", from: "1943-03-29", to: "1943-04-07" },
-    { name: "Henry Maston Mullinnix", from: "1943-04-07", to: "1943-08-22", photo: { src: "ships/captains/mullinnix.jpg", url: "https://commons.wikimedia.org/wiki/File:Henry_M_Mullinnix.jpg" } },
+    { name: "Henry Maston Mullinnix", from: "1943-04-07", to: "1943-08-22", person: "mullinnix" },
     { name: "John Howard Cassady", from: "1943-08-22", to: "1944-06-22", photo: { src: "ships/captains/cassady.jpg", url: "https://commons.wikimedia.org/wiki/File:L38-13.08.01_Admiral_John_H._Cassady.jpg" } },
     { name: "Thomas Upton Sisson", from: "1944-06-22", to: "1944-07-31" },
     { name: "Lucian Ancel Moebus", from: "1944-07-31", to: "1945-04-27" },
@@ -212,10 +223,14 @@ WWH.ships([
     { d: "1942-06-04", k: "b", t: "Battle of Midway. Her dive bombers sink Soryu." },
     { d: "1942-06-04", k: "d", t: "Hiryu's aircraft hit her with three bombs and later two torpedoes. The crew abandons ship." },
     { d: "1942-06-06", k: "d", t: "While a salvage party works on board, the submarine I-168 torpedoes her and sinks the destroyer Hammann alongside.", one: true },
-    { d: "1942-06-07", k: "f", t: "She rolls over and sinks early in the morning.", one: true },
+    { d: "1942-06-07", k: "f", t: "She rolls over and sinks early in the morning. 141 of her men are killed in the battle.", one: true },
     { d: "1998-05-19", k: "s", t: "Her wreck is found by an expedition led by Robert Ballard.", one: true }
   ],
   lost: "1942-06-07",
+  losses: [
+    { d: "1942-05-08", t: "Battle of the Coral Sea", killed: "66 killed or badly wounded", wounded: "counted with the killed" },
+    { d: "1942-06-04", to: "1942-06-07", t: "Battle of Midway", killed: "141", wounded: "not found", note: "The total is on Wikipedia. The Navy's ship history gives none.", one: true }
+  ],
   captains: [
     { name: "Elliott Buckmaster", from: "1941-02-05", to: "1942-06-07", person: "buckmaster" }
   ],
@@ -268,6 +283,16 @@ WWH.ships([
     { d: "1945-09", k: "s", t: "Brings troops home from the Pacific and from Europe in Operation Magic Carpet." },
     { d: "1947-02-17", k: "f", t: "Decommissioned. Efforts to save her as a memorial fail, and she is sold in 1958." }
   ],
+  losses: [
+    { d: "1941-12-07", t: "Her aircraft over Pearl Harbor", killed: "at least 8", wounded: "2", note: "Airmen of the Dauntlesses. Some of her fighter pilots were killed that evening by American guns." },
+    { d: "1942-08-24", t: "Battle of the Eastern Solomons", killed: "74", wounded: "95", note: "Four of the wounded died later." },
+    { d: "1942-10-26", t: "Battle of the Santa Cruz Islands", killed: "44", wounded: "75" },
+    { d: "1944-06-15", t: "Off Saipan, hit by shells from other American ships", killed: "1", wounded: "26", one: true },
+    { d: "1945-03-18", t: "Off Kyushu, hit by a bomb that did not explode", killed: "1", wounded: "2", one: true },
+    { d: "1945-03-20", t: "Off Japan, hit by American anti-aircraft shells", killed: "2", wounded: "not found", one: true },
+    { d: "1945-04-11", t: "Off Okinawa", killed: "none", wounded: "5", one: true },
+    { d: "1945-05-14", t: "Off Okinawa", killed: "14", wounded: "68", note: "One list gives 34 wounded." }
+  ],
   captains: [
     { name: "George Dominic Murray", from: "1941-03-21", to: "1942-06-30", person: "murray" },
     { name: "Arthur Cayley Davis", from: "1942-06-30", to: "1942-10-21", photo: { src: "ships/captains/arthur-davis.jpg", url: "https://commons.wikimedia.org/wiki/File:Vice_Adm._Arthur_C._Davis,_USN_(cropped).jpg" } },
@@ -283,7 +308,8 @@ WWH.ships([
   sources: [
     { title: "USS Enterprise, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/e/enterprise-cv-6-vii.html" },
     { title: "USS Enterprise (CV-6)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Enterprise_(CV-6)" },
-    { title: "USS Enterprise, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/5509.html" }
+    { title: "USS Enterprise, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/5509.html" },
+    { title: "US fleet carriers, kamikaze damage", publisher: "NavWeaps", url: "http://www.navweaps.com/index_tech/tech-042.php" }
   ]
 },
 {
@@ -313,6 +339,9 @@ WWH.ships([
     { d: "2019-01-14", k: "s", t: "The research vessel Petrel finds her wreck." }
   ],
   lost: "1942-09-15",
+  losses: [
+    { d: "1942-09-15", t: "Torpedoed by I-19", killed: "193", wounded: "366", note: "The Navy's ship history counts 175 officers and men, and the reporter Jack Singer." }
+  ],
   doubt: [
     "Accounts differ on whether two or three torpedoes hit her."
   ],
@@ -354,6 +383,10 @@ WWH.ships([
     { d: "2019-01", k: "s", t: "The research vessel Petrel finds her wreck." }
   ],
   lost: "1942-10-27",
+  losses: [
+    { d: "1942-06-04", t: "Battle of Midway, a damaged fighter's guns fired on landing", killed: "5", wounded: "20", note: "The airmen lost in the battle are not included.", one: true },
+    { d: "1942-10-26", to: "1942-10-27", t: "Battle of the Santa Cruz Islands", killed: "118", wounded: "not found", note: "The Navy's ship history counts 76 officers and men of the crew, 15 Marines and 27 airmen.", one: true }
+  ],
   doubt: [
     "uboat.net gives 25 October 1941 for her commissioning. The Navy and Wikipedia give 20 October."
   ],
@@ -398,6 +431,9 @@ WWH.ships([
     { d: "1945-03-23", to: "1945-05-28", k: "b", t: "Off Okinawa for most of the campaign." },
     { d: "1945-07-10", to: "1945-08-15", k: "b", t: "Final strikes on Japan." },
     { d: "1973-06-01", k: "f", t: "Struck from the Navy list and later scrapped, after service in the Korean War and as an anti-submarine carrier.", one: true }
+  ],
+  losses: [
+    { d: "1944-11-25", t: "Off Luzon", killed: "15", wounded: "44" }
   ],
   doubt: [
     "The year of scrapping is given as 1973 on Wikipedia, which is the year she was struck from the Navy list. The Navy gives her sale as 1 June 1975."
@@ -445,6 +481,9 @@ WWH.ships([
     { d: "1945-07-10", to: "1945-08-15", k: "b", t: "Final strikes on Japan." },
     { d: "1975-10-13", k: "s", t: "Opened as a museum ship after service in the Vietnam War." }
   ],
+  losses: [
+    { d: "1945-03-18", t: "Off Kyushu", killed: "5", wounded: "26" }
+  ],
   captains: [
     { name: "Joseph James Clark", from: "1943-04-15", to: "1944-02-10", photo: { src: "ships/captains/jj-clark.jpg", url: "https://commons.wikimedia.org/wiki/File:Admiral_Joseph_J._Clark_(cropped).jpg" } },
     { name: "Ralph Edward Jennings", from: "1944-02-10", to: "1944-09-29" },
@@ -455,7 +494,8 @@ WWH.ships([
   sources: [
     { title: "USS Yorktown, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/y/yorktown-cv-10-iv.html" },
     { title: "USS Yorktown (CV-10)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Yorktown_(CV-10)" },
-    { title: "USS Yorktown, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2400.html" }
+    { title: "USS Yorktown, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2400.html" },
+    { title: "H-043-1: The Ship That Wouldn't Die, USS Franklin, 19 March 1945", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-043/h-043-1.html" }
   ]
 },
 {
@@ -488,6 +528,13 @@ WWH.ships([
     { d: "1945-04-16", k: "d", t: "A suicide aircraft goes through the flight deck off Okinawa. Eight men are killed and 21 wounded, and she returns to San Francisco for repair." },
     { d: "1982-08", k: "s", t: "Opened as a museum on the Hudson River." }
   ],
+  losses: [
+    { d: "1944-02-17", t: "Torpedoed off Truk", killed: "11", wounded: "not found", one: true },
+    { d: "1944-10-29", t: "Off Luzon", killed: "10", wounded: "6", note: "The Navy's ship history dates the hit 30 October." },
+    { d: "1944-11-25", t: "Off Luzon", killed: "65 to 69", wounded: "not found", note: "The Navy counts 65 killed, Wikipedia 69." },
+    { d: "1945-03-18", t: "Off Kyushu", killed: "2", wounded: "43", one: true },
+    { d: "1945-04-16", t: "Off Okinawa", killed: "8", wounded: "21" }
+  ],
   captains: [
     { name: "Thomas Lamison Sprague", from: "1943-08-16", to: "1944-03-28", photo: { src: "ships/captains/thomas-sprague.jpg", url: "https://commons.wikimedia.org/wiki/File:Thomas_L._Sprague_(cropped).jpg" } },
     { name: "Richard Kenna Gaines", from: "1944-03-28", to: "1944-05-19" },
@@ -499,7 +546,8 @@ WWH.ships([
   sources: [
     { title: "USS Intrepid, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/i/intrepid-iv.html" },
     { title: "USS Intrepid (CV-11)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Intrepid_(CV-11)" },
-    { title: "USS Intrepid, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2401.html" }
+    { title: "USS Intrepid, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2401.html" },
+    { title: "H-043-1: The Ship That Wouldn't Die, USS Franklin, 19 March 1945", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-043/h-043-1.html" }
   ]
 },
 {
@@ -527,6 +575,9 @@ WWH.ships([
     { d: "1945-04-07", k: "b", t: "Her aircraft score the first hits on the battleship Yamato." },
     { d: "1945-06-05", k: "d", t: "A typhoon collapses about 25 feet of the forward flight deck. She returns to San Francisco for repair." },
     { d: "1998-10-17", k: "s", t: "Opens as a museum, after recovering the crews of Apollo 11 and Apollo 12 in 1969.", one: true }
+  ],
+  losses: [
+    { d: "1945-06-05", t: "Typhoon", killed: "not found", wounded: "not found" }
   ],
   captains: [
     { name: "Miles Rutherford Browning", from: "1943-11-29", to: "1944-05-29", person: "browning" },
@@ -569,6 +620,12 @@ WWH.ships([
     { d: "1945-04-28", k: "r", t: "Reaches New York under her own power and is repaired, but never goes back to sea as a fleet carrier." },
     { d: "1966-07-27", k: "f", t: "Sold for scrap." }
   ],
+  losses: [
+    { d: "1944-10-13", t: "Off Formosa", killed: "1", wounded: "10", one: true },
+    { d: "1944-10-15", t: "Off Luzon", killed: "3", wounded: "22 to 32", note: "The Navy counts 32 wounded, Wikipedia 22." },
+    { d: "1944-10-30", t: "Off Samar", killed: "56", wounded: "60" },
+    { d: "1945-03-19", t: "Off Japan", killed: "about 800", wounded: "265 to 487", note: "The Navy's ship history counts 796 killed, newer research 807. Older books give 724." }
+  ],
   doubt: [
     "Deaths on 19 March 1945 are given as 724 in older books, 798 or 807 in newer counts. Wikipedia counts 924 killed in the ship's whole war. Wikipedia gives 15 September 1944 for the bomb hit of 15 October."
   ],
@@ -581,7 +638,8 @@ WWH.ships([
   sources: [
     { title: "USS Franklin, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/f/franklin-v.html" },
     { title: "USS Franklin (CV-13)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Franklin_(CV-13)" },
-    { title: "USS Franklin, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2403.html" }
+    { title: "USS Franklin, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2403.html" },
+    { title: "H-043-1: The Ship That Wouldn't Die, USS Franklin, 19 March 1945", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-043/h-043-1.html" }
   ]
 },
 {
@@ -611,6 +669,9 @@ WWH.ships([
     { d: "1945-07-24", to: "1945-07-28", k: "b", t: "Strikes on the Japanese fleet at Kure." },
     { d: "1973-09-01", k: "f", t: "Decommissioned after service in the Vietnam War, and then sold for scrap." }
   ],
+  losses: [
+    { d: "1945-01-21", t: "Off Formosa", killed: "143", wounded: "202", note: "The Navy's ship history gives no total. These figures are from a published list of carrier damage.", one: true }
+  ],
   doubt: [
     "The casualties of 21 January 1945 are counted differently: later lists give 143 killed and 202 wounded. The Navy's ship history says only that the second hit killed or injured another 100 men."
   ],
@@ -624,7 +685,8 @@ WWH.ships([
   sources: [
     { title: "USS Ticonderoga, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/t/ticonderoga-cv-14-iv.html" },
     { title: "USS Ticonderoga (CV-14)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Ticonderoga_(CV-14)" },
-    { title: "USS Ticonderoga, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2404.html" }
+    { title: "USS Ticonderoga, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2404.html" },
+    { title: "US fleet carriers, kamikaze damage", publisher: "NavWeaps", url: "http://www.navweaps.com/index_tech/tech-042.php" }
   ]
 },
 {
@@ -651,6 +713,10 @@ WWH.ships([
     { d: "1945-07-10", to: "1945-08-15", k: "b", t: "Final strikes on Japan." },
     { d: "1945-09", k: "s", t: "Brings troops home from the Mediterranean." },
     { d: "1969-02-13", k: "f", t: "Decommissioned, and later scrapped." }
+  ],
+  losses: [
+    { d: "1945-03-11", t: "At anchor, Ulithi", killed: "25 to 27", wounded: "105 or 106" },
+    { d: "1945-06-07", t: "Leyte, an American fighter crashed on deck", killed: "13", wounded: "not found", one: true }
   ],
   doubt: [
     "The Navy counts 25 killed and 106 wounded at Ulithi, Wikipedia 27 and 105. The Navy's ship history gives 29 June 1944 for her launch, one day later than Wikipedia."
@@ -686,7 +752,7 @@ WWH.ships([
   log: [
     { d: "1943-09-18", k: "b", t: "First combat, a raid on Tarawa." },
     { d: "1943-11-23", to: "1943-11-24", k: "b", t: "Her fighters claim 29 aircraft over the Gilberts for one Hellcat lost." },
-    { d: "1943-12-04", k: "d", t: "During the raid on Kwajalein a torpedo hits on the starboard side and jams her rudder. Nine men are killed." },
+    { d: "1943-12-04", k: "d", t: "During the raid on Kwajalein a torpedo hits on the starboard side and jams her rudder. Nine men are killed and 35 wounded." },
     { d: "1943-12-22", to: "1944-02-20", k: "r", t: "Repaired at Bremerton, Washington." },
     { d: "1944-06-19", to: "1944-06-20", k: "b", t: "Battle of the Philippine Sea, as flagship of Marc Mitscher." },
     { d: "1944-10-24", to: "1944-10-25", k: "b", t: "Battle of Leyte Gulf. Her aircraft help to sink Musashi, then take part in sinking Zuikaku, Chitose and Zuiho." },
@@ -694,6 +760,10 @@ WWH.ships([
     { d: "1945-02-16", k: "b", t: "Raids on Tokyo, then support for Iwo Jima." },
     { d: "1945-07-10", to: "1945-08-15", k: "b", t: "Final strikes on Japan." },
     { d: "1991-11-08", k: "s", t: "Decommissioned for the last time after many years as the Navy's training carrier, and preserved.", one: true }
+  ],
+  losses: [
+    { d: "1943-12-04", t: "Torpedoed off Kwajalein", killed: "9", wounded: "35" },
+    { d: "1944-11-05", t: "Off Luzon", killed: "50", wounded: "132", one: true }
   ],
   doubt: [
     "The Navy's ship history gives 26 September 1942 for her launch. Wikipedia and uboat.net give 23 September."
@@ -707,7 +777,8 @@ WWH.ships([
   sources: [
     { title: "USS Lexington, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/l/lexington-cv-16-v.html" },
     { title: "USS Lexington (CV-16)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Lexington_(CV-16)" },
-    { title: "USS Lexington, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2406.html" }
+    { title: "USS Lexington, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2406.html" },
+    { title: "USS Enterprise, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/e/enterprise-cv-6-vii.html" }
   ]
 },
 {
@@ -738,6 +809,10 @@ WWH.ships([
     { d: "1945-05-11", k: "d", t: "Flagship of Marc Mitscher off Okinawa. Two suicide aircraft and their bombs set her on fire. 396 men are killed or missing and 264 wounded.", one: true },
     { d: "1945-06", k: "r", t: "Reaches Bremerton. She is repaired but never again sails as a combat carrier." },
     { d: "1973", k: "f", t: "Sold for scrap." }
+  ],
+  losses: [
+    { d: "1944-06-19", t: "Battle of the Philippine Sea", killed: "2", wounded: "about 80", note: "The Navy's ship history counts 83 wounded." },
+    { d: "1945-05-11", t: "Off Okinawa", killed: "396", wounded: "264", note: "The killed include 43 missing. The Navy's ship history gives 393 of the crew." }
   ],
   doubt: [
     "Commissioned on 25 May 1943 according to Wikipedia, 24 May according to uboat.net and other lists. Counts of the dead on 11 May 1945 range from 346 killed and 43 missing to 396 in all."
@@ -777,14 +852,15 @@ WWH.ships([
     { d: "1944-06-19", to: "1944-06-20", k: "b", t: "Battle of the Philippine Sea." },
     { d: "1944-10-25", k: "b", t: "Battle of Leyte Gulf. Flies long-range strikes against Kurita's force off Samar." },
     { d: "1945-02-16", k: "b", t: "Raids on Tokyo, then support for Iwo Jima." },
-    { d: "1945-03-19", k: "d", t: "Off Shikoku a 500-pound bomb goes through several decks. About 100 men are killed. She recovers aircraft within the hour." },
+    { d: "1945-03-19", k: "d", t: "Off Shikoku a 500-pound bomb goes through several decks. 101 men are killed and 269 wounded. She recovers aircraft within the hour." },
     { d: "1945-04", to: "1945-06", k: "r", t: "Repaired at Puget Sound." },
     { d: "1945-08-09", k: "b", t: "A suicide aircraft just misses her." },
     { d: "1945-08-25", k: "d", t: "A typhoon damages the forward flight deck." },
     { d: "1972-07-01", k: "f", t: "Decommissioned, and then sold for scrap." }
   ],
-  doubt: [
-    "The dead of 19 March 1945 are usually given as 101, with 269 wounded. Neither the Navy's ship history nor Wikipedia states the figure."
+  losses: [
+    { d: "1945-03-19", t: "Off Shikoku", killed: "101", wounded: "269", one: true },
+    { d: "1945-08-25", t: "Typhoon", killed: "not found", wounded: "not found" }
   ],
   captains: [
     { name: "Clifton Albert Frederick Sprague", from: "1943-11-24", to: "1944-07-22", photo: { src: "ships/captains/clifton-sprague.jpg", url: "https://commons.wikimedia.org/wiki/File:Clifton_Sprague.jpg" } },
@@ -795,7 +871,8 @@ WWH.ships([
   sources: [
     { title: "USS Wasp, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/w/wasp-ix.html" },
     { title: "USS Wasp (CV-18)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Wasp_(CV-18)" },
-    { title: "USS Wasp, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/5690.html" }
+    { title: "USS Wasp, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/5690.html" },
+    { title: "Attack on Kure (March 1945)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Attack_on_Kure_(March_1945)" }
   ]
 },
 {
@@ -826,6 +903,11 @@ WWH.ships([
     { d: "1945-07-10", to: "1945-08-15", k: "b", t: "Final strikes on Japan." },
     { d: "1976-01-30", k: "f", t: "Decommissioned after service in the Vietnam War, and scrapped.", one: true }
   ],
+  losses: [
+    { d: "1944-11-25", t: "Off Luzon", killed: "not found", wounded: "not found", note: "One list gives 15 killed. The Navy's ship history mentions no dead." },
+    { d: "1945-01-21", t: "Off Formosa, one of her own aircraft exploded", killed: "50", wounded: "75" },
+    { d: "1945-04-07", t: "Off Okinawa", killed: "62", wounded: "71" }
+  ],
   captains: [
     { name: "Frederick Clinton Dickey", from: "1944-04-15", to: "1944-11-30" },
     { name: "Robert Ferdinand Hickey", from: "1944-11-30", to: "1945-09-07" },
@@ -835,7 +917,8 @@ WWH.ships([
   sources: [
     { title: "USS Hancock, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/h/hancock-iv.html" },
     { title: "USS Hancock (CV-19)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Hancock_(CV-19)" },
-    { title: "USS Hancock, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2409.html" }
+    { title: "USS Hancock, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2409.html" },
+    { title: "US fleet carriers, kamikaze damage", publisher: "NavWeaps", url: "http://www.navweaps.com/index_tech/tech-042.php" }
   ]
 },
 {
@@ -862,6 +945,10 @@ WWH.ships([
     { d: "1945-06-05", k: "d", t: "A typhoon damages her forward flight deck. She is repaired at Leyte." },
     { d: "1945-07-10", to: "1945-08-15", k: "b", t: "Final strikes on Japan." },
     { d: "1970-01-15", k: "f", t: "Decommissioned, and scrapped in the 1990s." }
+  ],
+  losses: [
+    { d: "1945-06-05", t: "Typhoon", killed: "not found", wounded: "not found" },
+    { d: "1954-05-26", t: "After the war, an explosion off Rhode Island", killed: "103", wounded: "more than 200" }
   ],
   doubt: [
     "The Navy's ship history gives 26 February 1944 for her launch. Wikipedia gives 28 February."
@@ -1059,7 +1146,7 @@ WWH.ships([
   log: [
     { d: "1943-08-31", k: "b", t: "Raid on Marcus Island, and on Wake Island on 5 October." },
     { d: "1943-11-11", k: "b", t: "Raid on Rabaul." },
-    { d: "1943-11-20", k: "d", t: "Off Tarawa a torpedo from a Japanese aircraft hits the starboard quarter and does serious damage." },
+    { d: "1943-11-20", k: "d", t: "Off Tarawa a torpedo from a Japanese aircraft hits the starboard quarter and does serious damage. 17 men are killed and 43 wounded." },
     { d: "1944-01-02", to: "1944-07", k: "r", t: "Repaired at San Francisco." },
     { d: "1944-10-24", to: "1944-10-25", k: "b", t: "Battle of Leyte Gulf. Her night aircraft shadow the Japanese fleets." },
     { d: "1945-03-30", to: "1945-06-10", k: "b", t: "Off Okinawa." },
@@ -1068,8 +1155,12 @@ WWH.ships([
     { d: "1951-01-29", k: "f", t: "Sunk near the Farallon Islands. The wreck was surveyed in 2015 and 2016." }
   ],
   lost: "1951-01-29",
+  losses: [
+    { d: "1943-11-20", t: "Torpedoed off Tarawa", killed: "17", wounded: "43" },
+    { d: "1944-12-18", t: "Typhoon", killed: "1", wounded: "none", one: true }
+  ],
   doubt: [
-    "Later lists give 17 killed and 43 injured on 20 November 1943. Neither the Navy's ship history nor Wikipedia states the figure. The Navy's history dates the Marcus Island raid 1 September, other ships' histories 31 August."
+    "The Navy's history dates the Marcus Island raid 1 September, other ships' histories 31 August."
   ],
   captains: [
     { name: "George Richardson Fairlamb, Jr.", from: "1943-01-14", to: "1943-09-27" },
@@ -1081,7 +1172,9 @@ WWH.ships([
   sources: [
     { title: "USS Independence, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/i/independence-iv.html" },
     { title: "USS Independence (CVL-22)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Independence_(CVL-22)" },
-    { title: "USS Independence, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2530.html" }
+    { title: "USS Independence, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2530.html" },
+    { title: "Personnel Casualties Suffered by Third Fleet, 17-18 December 1944", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/pacific-typhoon-18-december-1944/personnel-casualties-suffered-by-third-fleet-17-18-december-1944-compiled-from-official-sources.html" },
+    { title: "USS Bunker Hill, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/b/bunker-hill-i.html" }
   ]
 },
 {
@@ -1107,9 +1200,12 @@ WWH.ships([
     { d: "1944-02", k: "b", t: "Supports the Marshall Islands landings at Eniwetok." },
     { d: "1944-06-19", to: "1944-06-20", k: "b", t: "Battle of the Philippine Sea." },
     { d: "1944-10-24", k: "d", t: "One bomb from a dive bomber goes through the flight deck and starts fires among armed torpedo bombers. After more than five hours her after magazine explodes, and debris kills hundreds of men on the cruiser Birmingham alongside.", one: true },
-    { d: "1944-10-24", k: "f", t: "Sunk by torpedoes from the cruiser Reno. 108 of her crew are lost and 1,361 rescued.", one: true }
+    { d: "1944-10-24", k: "f", t: "Sunk by torpedoes from the cruiser Reno. 108 of her crew are lost, among them Commander Harwood, who led the firefighters. 1,361 are rescued.", one: true }
   ],
   lost: "1944-10-24",
+  losses: [
+    { d: "1944-10-24", t: "Battle of Leyte Gulf", killed: "108", wounded: "not found", note: "On the cruiser Birmingham alongside, 233 men were killed by the Navy's count." }
+  ],
   doubt: [
     "The dead on Birmingham are given as 241 on Wikipedia, and as 229 or 233 in other accounts."
   ],
@@ -1153,6 +1249,9 @@ WWH.ships([
     { d: "1945-07-10", to: "1945-08-15", k: "b", t: "Final strikes on Japan." },
     { d: "1953", k: "s", t: "Lent to France, where she serves as Bois Belleau until 1960." }
   ],
+  losses: [
+    { d: "1944-10-30", t: "Off Samar", killed: "92", wounded: "97", note: "One list gives 54 wounded." }
+  ],
   doubt: [
     "Wikipedia and most lists count 92 dead on 30 October 1944. The number of wounded is given as 54 or 97."
   ],
@@ -1165,7 +1264,8 @@ WWH.ships([
   sources: [
     { title: "USS Belleau Wood, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/b/belleau-wood-cv-24-i.html" },
     { title: "USS Belleau Wood (CVL-24)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Belleau_Wood_(CVL-24)" },
-    { title: "USS Belleau Wood, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2532.html" }
+    { title: "USS Belleau Wood, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2532.html" },
+    { title: "US fleet carriers, kamikaze damage", publisher: "NavWeaps", url: "http://www.navweaps.com/index_tech/tech-042.php" }
   ]
 },
 {
@@ -1196,6 +1296,9 @@ WWH.ships([
     { d: "1945-08-30", k: "s", t: "Enters Tokyo Bay with the occupation forces." },
     { d: "1947-01-13", k: "f", t: "Decommissioned, and sold for scrap in 1960." }
   ],
+  losses: [
+    { d: "1944-12-18", t: "Typhoon", killed: "1", wounded: "none" }
+  ],
   captains: [
     { name: "Robert Perche McConnell", from: "1943-05-28", to: "1944-05-15" },
     { name: "Herbert Watson Taylor, Jr.", from: "1944-05-15", to: "1944-11-24" },
@@ -1206,7 +1309,8 @@ WWH.ships([
   sources: [
     { title: "USS Cowpens, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/c/cowpens.html" },
     { title: "USS Cowpens (CVL-25)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Cowpens_(CVL-25)" },
-    { title: "USS Cowpens, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2533.html" }
+    { title: "USS Cowpens, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2533.html" },
+    { title: "Personnel Casualties Suffered by Third Fleet, 17-18 December 1944", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/pacific-typhoon-18-december-1944/personnel-casualties-suffered-by-third-fleet-17-18-december-1944-compiled-from-official-sources.html" }
   ]
 },
 {
@@ -1236,6 +1340,9 @@ WWH.ships([
     { d: "1945-07-01", to: "1945-08-15", k: "b", t: "Final strikes on Japan." },
     { d: "1956-01-16", k: "f", t: "Decommissioned after years as a training ship, and sold in 1971." }
   ],
+  losses: [
+    { d: "1944-12-18", t: "Typhoon and hangar fire", killed: "3", wounded: "34", one: true }
+  ],
   captains: [
     { name: "Lester Thomas Hundt", from: "1943-06-17", to: "1944-04-10" },
     { name: "Stuart Howe Ingersoll", from: "1944-04-10", to: "1945-01-28", photo: { src: "ships/captains/ingersoll.jpg", url: "https://commons.wikimedia.org/wiki/File:80-G-1029988_Vice_Admiral_Stuart_Howe_Ingersoll,_USN_(cropped).jpg" } },
@@ -1246,7 +1353,8 @@ WWH.ships([
   sources: [
     { title: "USS Monterey, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/m/monterey-iii.html" },
     { title: "USS Monterey (CVL-26)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Monterey_(CVL-26)" },
-    { title: "USS Monterey, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2534.html" }
+    { title: "USS Monterey, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2534.html" },
+    { title: "Personnel Casualties Suffered by Third Fleet, 17-18 December 1944", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/pacific-typhoon-18-december-1944/personnel-casualties-suffered-by-third-fleet-17-18-december-1944-compiled-from-official-sources.html" }
   ]
 },
 {
@@ -1275,6 +1383,9 @@ WWH.ships([
     { d: "1945-02-10", to: "1945-03-18", k: "b", t: "Raids on Tokyo and support for Iwo Jima." },
     { d: "1945-04", to: "1945-05-11", k: "b", t: "Off Okinawa and Kyushu." },
     { d: "1951", k: "s", t: "Lent to France, where she serves as La Fayette until 1963." }
+  ],
+  losses: [
+    { d: "1945-01-21", t: "Off Formosa", killed: "3", wounded: "not found", one: true }
   ],
   captains: [
     { name: "Wallace Myron Dillon", from: "1943-08-31", to: "1944-09-27" },
@@ -1316,6 +1427,9 @@ WWH.ships([
     { d: "1945-04-07", k: "b", t: "Her aircraft join the attack on Yamato." },
     { d: "1967-08-30", k: "s", t: "Lent to Spain as Dedalo, and sold to Spain in 1972." },
     { d: "2002", k: "f", t: "Broken up after attempts to make her a museum fail." }
+  ],
+  losses: [
+    { d: "1944-11-25", t: "Off Luzon", killed: "62 killed or wounded", wounded: "counted with the killed" }
   ],
   doubt: [
     "The dead of 25 November 1944 are often given as 36. The Navy gives 62 killed and wounded together."
@@ -1400,6 +1514,10 @@ WWH.ships([
     { d: "1945-07-10", to: "1945-08-15", k: "b", t: "Final strikes on Japan." },
     { d: "1947-03-01", k: "f", t: "Decommissioned, and sold in 1971." }
   ],
+  losses: [
+    { d: "1944-10-17", t: "A fighter's guns fired into the island on landing", killed: "2", wounded: "24" },
+    { d: "1944-12-18", t: "Typhoon", killed: "none", wounded: "none", note: "Not named in the fleet's official list of men lost in the storm.", one: true }
+  ],
   doubt: [
     "uboat.net gives 29 September 1943 for her launch and 15 December 1943 for her commissioning. The Navy and Wikipedia give 26 September and 15 November."
   ],
@@ -1412,7 +1530,8 @@ WWH.ships([
   sources: [
     { title: "USS San Jacinto, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/s/san-jacinto-ii.html" },
     { title: "USS San Jacinto (CVL-30)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_San_Jacinto_(CVL-30)" },
-    { title: "USS San Jacinto, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2538.html" }
+    { title: "USS San Jacinto, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2538.html" },
+    { title: "Personnel Casualties Suffered by Third Fleet, 17-18 December 1944", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/pacific-typhoon-18-december-1944/personnel-casualties-suffered-by-third-fleet-17-18-december-1944-compiled-from-official-sources.html" }
   ]
 },
 {
@@ -1676,6 +1795,9 @@ WWH.ships([
     { d: "1944-12-18", k: "d", t: "Damaged in the typhoon while with the replenishment group.", one: true },
     { d: "1945-03", k: "r", t: "Repaired at Hunters Point, San Francisco." }
   ],
+  losses: [
+    { d: "1944-12-18", t: "Typhoon", killed: "none", wounded: "none" }
+  ],
   doubt: [
     "The Navy's ship history names Composite Squadron 6 for March 1944. Other lists name VC-66."
   ],
@@ -1756,6 +1878,9 @@ WWH.ships([
     { d: "1944-05-29", k: "f", t: "U-549 slips through the screen near the Canary Islands and torpedoes her. Six men on board are killed. Her escorts sink U-549 the same night." }
   ],
   lost: "1944-05-29",
+  losses: [
+    { d: "1944-05-29", t: "Torpedoed by U-549", killed: "6 or 7", wounded: "not found", note: "Four of her fighter pilots in the air that evening were also lost." }
+  ],
   doubt: [
     "Her launch is given as 1 May 1942 on Wikipedia and 6 June 1942 in the Navy's ship history."
   ],
@@ -1876,6 +2001,11 @@ WWH.ships([
     { d: "1945-06-12", k: "r", t: "Reaches Norfolk for repair. The work stops when the war ends.", one: true },
     { d: "1945-10-24", k: "f", t: "Decommissioned." }
   ],
+  losses: [
+    { d: "1944-01-25", t: "Fire on deck", killed: "7", wounded: "7", note: "Two more men went over the side and were not found." },
+    { d: "1944-10-25", t: "Battle of Leyte Gulf", killed: "1", wounded: "not found", note: "Several men were wounded." },
+    { d: "1945-05-04", t: "Off Okinawa", killed: "36", wounded: "21", note: "The killed include 25 missing. The wounded are the serious cases only." }
+  ],
   doubt: [
     "She had been commissioned as an oiler on 23 October 1940. The date given here is her commissioning as a carrier."
   ],
@@ -1922,6 +2052,9 @@ WWH.ships([
     { d: "1945-04-01", to: "1945-06", k: "b", t: "Off Okinawa, and against the airfields of Sakishima." },
     { d: "1945-07-01", k: "b", t: "Supports the Australian landing at Balikpapan, Borneo." }
   ],
+  losses: [
+    { d: "1944-10-25", to: "1944-10-26", t: "Battle of Leyte Gulf", killed: "107", wounded: "160", note: "The Navy's ship history counts 93 killed, 58 missing, some of them later found, and 102 wounded." }
+  ],
   doubt: [
     "She had been commissioned as an oiler on 16 July 1941. Counts of her dead on 25 and 26 October 1944 differ. The figure of 107 is from Wikipedia."
   ],
@@ -1966,6 +2099,9 @@ WWH.ships([
     { d: "1945-04-09", k: "d", t: "Off Okinawa a fighter crash-lands and sets loaded aircraft on fire. The crew saves the ship." },
     { d: "1945-09", k: "s", t: "Takes some 1,900 Allied prisoners of war and 1,500 civilians out of Japan." }
   ],
+  losses: [
+    { d: "1945-04-09", t: "Fire on deck off Okinawa", killed: "not found", wounded: "not found" }
+  ],
   doubt: [
     "She had been commissioned as an oiler on 20 June 1941. The date given here is her commissioning as a carrier."
   ],
@@ -2008,6 +2144,9 @@ WWH.ships([
     { d: "1944-12", to: "1945-01", k: "r", t: "Repaired at Los Angeles." },
     { d: "1945-04-01", to: "1945-06", k: "b", t: "Off Okinawa and Sakishima, with strikes on 42 successive days." }
   ],
+  losses: [
+    { d: "1944-10-25", t: "Battle of Leyte Gulf", killed: "16", wounded: "not found", note: "From a published list of carrier damage. The ship histories give no figure.", one: true }
+  ],
   doubt: [
     "Neither the Navy's ship history nor Wikipedia names the submarines sunk in July 1943. The numbers come from lists of German losses."
   ],
@@ -2021,7 +2160,8 @@ WWH.ships([
   sources: [
     { title: "USS Santee, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/s/santee-ii.html" },
     { title: "USS Santee (CVE-29)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Santee_(CVE-29)" },
-    { title: "USS Santee, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2428.html" }
+    { title: "USS Santee, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2428.html" },
+    { title: "US fleet carriers, kamikaze damage", publisher: "NavWeaps", url: "http://www.navweaps.com/index_tech/tech-042.php" }
   ]
 },
 {
@@ -2151,11 +2291,14 @@ WWH.ships([
     { d: "1943-11-24", k: "f", t: "Before dawn a torpedo from I-175 sets off her bombs. She sinks 23 minutes later, with Rear Admiral Henry Mullinnix, Captain Irving Wiltsie and the Pearl Harbor hero Doris Miller. 272 men survive.", one: true }
   ],
   lost: "1943-11-24",
+  losses: [
+    { d: "1943-11-24", t: "Torpedoed by I-175", killed: "644 to 702", wounded: "not found", note: "The Navy's ship history counts 683 dead, Wikipedia 702. 272 men survived." }
+  ],
   doubt: [
     "The dead were long given as 644 or 645. Wikipedia now gives 702, which counts the crew, the admiral's staff and the squadron."
   ],
   captains: [
-    { name: "Irving Day Wiltsie", from: "1943-08-07", to: "1943-11-24", photo: { src: "ships/captains/wiltsie.jpg", url: "https://commons.wikimedia.org/wiki/File:NH_96541_Captain_Irving_D._Wiltsie,_USN.jpg" } }
+    { name: "Irving Day Wiltsie", from: "1943-08-07", to: "1943-11-24", person: "wiltsie" }
   ],
   photo: { src: "ships/liscome-bay-cve56.jpg", credit: "US Navy", url: "https://commons.wikimedia.org/wiki/File:USS_Liscome_Bay_CVE56.jpg", alt: "Photograph of the ship USS Liscome Bay", caption: "USS Liscome Bay with aircraft on deck." },
   sources: [
@@ -2339,6 +2482,9 @@ WWH.ships([
     { d: "1945-02", to: "1945-04", k: "r", t: "Repaired in the United States." },
     { d: "1945-06-13", k: "b", t: "Strikes in the Ryukyu Islands." }
   ],
+  losses: [
+    { d: "1945-01-05", t: "Off Luzon", killed: "14 or 15", wounded: "52" }
+  ],
   captains: [
     { name: "Boynton Lewis Braun", from: "1943-10-05", to: "1944-09-02" },
     { name: "Fitzhugh Lee", from: "1944-09-02", to: "1945-03-12", photo: { src: "ships/captains/fitzhugh-lee.jpg", url: "https://commons.wikimedia.org/wiki/File:VADM_Fitzhugh_Lee_III.jpg" } },
@@ -2377,6 +2523,9 @@ WWH.ships([
     { d: "1945-06-07", k: "d", t: "Off Okinawa a suicide aircraft tears a hole of 12 by 20 feet in the flight deck. One officer is killed and four men are wounded." },
     { d: "1945-06-20", k: "r", t: "Leaves for repair at Guam and then in the United States." }
   ],
+  losses: [
+    { d: "1945-06-07", t: "Off Okinawa", killed: "1", wounded: "4" }
+  ],
   captains: [
     { name: "Harold Letcher Meadow", from: "1943-10-14", to: "1944-08-07" },
     { name: "Albert Kellogg Morehouse", from: "1944-08-07", to: "1945-03-01" },
@@ -2413,6 +2562,9 @@ WWH.ships([
     { d: "1944-10-25", k: "f", t: "At 10:51 a Zero crashes through the flight deck. Bombs and torpedoes in the hangar explode, and she sinks about half an hour later. 113 men are killed or missing, and about 30 more die of their wounds.", one: true }
   ],
   lost: "1944-10-25",
+  losses: [
+    { d: "1944-10-25", t: "Battle off Samar", killed: "about 143", wounded: "about 400", note: "113 killed or missing, and about 30 who died of their wounds." }
+  ],
   captains: [
     { name: "Francis Joseph McKenna", from: "1943-10-23", to: "1944-10-25" }
   ],
@@ -2485,6 +2637,9 @@ WWH.ships([
     { d: "1945-04-03", k: "d", t: "Off Okinawa a suicide aircraft explodes beside her and tears a hole 45 feet long below the waterline." },
     { d: "1945-04-10", to: "1945-05-20", k: "r", t: "Repaired in dry dock at Guam. She is judged unsafe for further front-line duty." }
   ],
+  losses: [
+    { d: "1945-04-03", t: "Off Okinawa", killed: "none", wounded: "none" }
+  ],
   captains: [
     { name: "James Robert Tague", from: "1943-11-07", to: "1944-10-03" },
     { name: "Austen Volker Magly", from: "1944-10-03", to: "1945-11-02" }
@@ -2519,6 +2674,9 @@ WWH.ships([
     { d: "1944-10-25", k: "d", t: "Battle off Samar with Taffy 3. Shells straddle and shake her but do not hit. At 11:08 a suicide aircraft crashes yards astern. Eleven men are injured." },
     { d: "1944-11-27", k: "r", t: "Reaches San Diego for repair." },
     { d: "1945", k: "s", t: "Ferries aircraft across the Pacific until the end of the war." }
+  ],
+  losses: [
+    { d: "1944-10-25", t: "Battle off Samar", killed: "none", wounded: "11" }
   ],
   doubt: [
     "Her 5-inch gun is often said to have hit the cruiser Chokai and set off her torpedoes. A 2019 survey of the wreck found the torpedoes intact."
@@ -2594,6 +2752,9 @@ WWH.ships([
     { d: "1944-10-25", k: "d", t: "Battle off Samar with Taffy 3. The Navy counts 15 shell hits, the first at 07:50. Two suicide aircraft then hit her. Five men are killed and 55 wounded." },
     { d: "1944-11-27", to: "1945-01-18", k: "r", t: "Repaired at San Diego. Afterward she ferries aircraft." }
   ],
+  losses: [
+    { d: "1944-10-25", t: "Battle off Samar", killed: "5", wounded: "about 55", note: "Four of her airmen were also killed." }
+  ],
   doubt: [
     "Wikipedia describes fewer shell hits than the Navy's ship history."
   ],
@@ -2668,6 +2829,10 @@ WWH.ships([
     { d: "1944-10-25", k: "d", t: "Battle off Samar. Several 8-inch shells hit her. Four men are killed." },
     { d: "1945-03-25", to: "1945-05-28", k: "b", t: "Off Okinawa.", one: true }
   ],
+  losses: [
+    { d: "1944-06-17", t: "Off Saipan", killed: "14", wounded: "23" },
+    { d: "1944-10-25", t: "Battle off Samar", killed: "4", wounded: "4" }
+  ],
   doubt: [
     "Counts of the shells that hit her at Samar range from four to six, and wounded from four to twenty."
   ],
@@ -2706,6 +2871,10 @@ WWH.ships([
     { d: "1945-01-08", k: "d", t: "Off Lingayen Gulf a suicide aircraft hits at the waterline and a stray American shell hits her bow. 16 men are killed and 37 wounded.", one: true },
     { d: "1945-02-28", to: "1945-04", k: "r", t: "Repaired at San Pedro, California." },
     { d: "1945-07", k: "b", t: "Joins the fleet off Japan at the end of the war." }
+  ],
+  losses: [
+    { d: "1944-10-25", t: "Battle off Samar", killed: "1", wounded: "16" },
+    { d: "1945-01-08", t: "Off Lingayen Gulf", killed: "16", wounded: "37" }
   ],
   captains: [
     { name: "John Perry Whitney", from: "1943-12-15", to: "1944-11-04" },
@@ -2776,6 +2945,9 @@ WWH.ships([
     { d: "1944-10-25", k: "f", t: "Battle off Samar with Taffy 3. Cruisers and battleships of Kurita's force hit her repeatedly from about 08:10. She capsizes at 09:07 and sinks at 09:11. 147 men are killed by one count, and the survivors spend up to two days in the water.", one: true }
   ],
   lost: "1944-10-25",
+  losses: [
+    { d: "1944-10-25", t: "Battle off Samar", killed: "122 to 147", wounded: "not found" }
+  ],
   doubt: [
     "Whether Yamato or a cruiser made the first or the fatal hits is disputed. Counts of the dead range from 122 to about 147."
   ],
@@ -2815,6 +2987,9 @@ WWH.ships([
     { d: "1945-06-07", k: "b", t: "Under suicide attack off Okinawa." },
     { d: "1945-08-31", k: "s", t: "Supports the occupation of Japan, and drops supplies to prisoners of war." }
   ],
+  losses: [
+    { d: "1944-12-18", t: "Typhoon", killed: "none", wounded: "none", note: "Not named in the fleet's official list of men lost in the storm.", one: true }
+  ],
   captains: [
     { name: "Horace Bushnell Butterfield", from: "1944-01-03", to: "1944-12-27" },
     { name: "Edward Orrick McDonnell", from: "1944-12-27", to: "1945-09-25", photo: { src: "ships/captains/mcdonnell.jpg", url: "https://commons.wikimedia.org/wiki/File:Edward_O._McDonnell_4.jpg" } }
@@ -2823,7 +2998,8 @@ WWH.ships([
   sources: [
     { title: "USS Nehenta Bay, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/n/nehenta-bay.html" },
     { title: "USS Nehenta Bay", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Nehenta_Bay" },
-    { title: "USS Nehenta Bay, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2448.html" }
+    { title: "USS Nehenta Bay, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2448.html" },
+    { title: "Personnel Casualties Suffered by Third Fleet, 17-18 December 1944", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/pacific-typhoon-18-december-1944/personnel-casualties-suffered-by-third-fleet-17-18-december-1944-compiled-from-official-sources.html" }
   ]
 },
 {
@@ -2886,6 +3062,9 @@ WWH.ships([
     { d: "1945-02-13", k: "r", t: "Reaches San Francisco for repair." },
     { d: "1945-09", k: "s", t: "Brings troops home." }
   ],
+  losses: [
+    { d: "1945-01-08", t: "Off Luzon", killed: "none", wounded: "3" }
+  ],
   doubt: [
     "The Navy's ship history gives 13 August 1959 for her scrapping. Wikipedia gives a sale in February 1960."
   ],
@@ -2924,6 +3103,9 @@ WWH.ships([
     { d: "1945-01-09", k: "b", t: "Supports the Lingayen Gulf landing.", one: true },
     { d: "1945-03-26", to: "1945-04-29", k: "b", t: "Off Okinawa." }
   ],
+  losses: [
+    { d: "1944-12-15", t: "Off Mindoro", killed: "1", wounded: "7", one: true }
+  ],
   captains: [
     { name: "Charles Frederick Greber", from: "1944-01-26", to: "1945-02-01" },
     { name: "Howard Vaniman Hopkins", from: "1945-02-01", to: "late 1945" }
@@ -2957,6 +3139,9 @@ WWH.ships([
     { d: "1944-10-25", k: "b", t: "Battle off Samar with Taffy 2. Her aircraft make six strikes on the Japanese ships.", one: true },
     { d: "1945-01-05", k: "d", t: "Off Luzon a suicide aircraft grazes the ship.", one: true },
     { d: "1945-03-26", to: "1945-04-27", k: "b", t: "Kerama Retto, Okinawa and Sakishima." }
+  ],
+  losses: [
+    { d: "1945-01-05", t: "Off Luzon", killed: "not found", wounded: "not found" }
   ],
   captains: [
     { name: "Clarence Eugene Ekstrom", from: "1944-02-03", to: "1945-01-19", photo: { src: "ships/captains/ekstrom.jpg", url: "https://commons.wikimedia.org/wiki/File:Vice_Adm._Clarence_Ekstrom_(cropped).jpg" } },
@@ -2993,6 +3178,9 @@ WWH.ships([
     { d: "1945-01-04", k: "f", t: "A twin-engined suicide aircraft reaches her unseen. One bomb explodes among fueled aircraft and one near the engine rooms. She burns, and the destroyer Burns sinks her." }
   ],
   lost: "1945-01-04",
+  losses: [
+    { d: "1945-01-04", t: "Sulu Sea", killed: "93", wounded: "65", note: "Two or three men of the ship that came to help were also killed. The Navy counts 95 in all." }
+  ],
   doubt: [
     "The dead are given as 95 by the Navy, including two men on a rescue ship, and as 93 and three rescuers by Wikipedia."
   ],
@@ -3101,6 +3289,9 @@ WWH.ships([
     { d: "1945-02-19", to: "1945-03-11", k: "b", t: "Off Iwo Jima." },
     { d: "1945-03-25", to: "1945-04-29", k: "b", t: "Off Okinawa.", one: true }
   ],
+  losses: [
+    { d: "1944-11-10", t: "Explosion of the Mount Hood, Manus", killed: "not found", wounded: "not found" }
+  ],
   captains: [
     { name: "Frank Carlin Sutton, Jr.", from: "1944-03-02", to: "1945-03-15" },
     { name: "Robert Goldthwaite", from: "1945-03-15", to: "1946-03-01" }
@@ -3205,6 +3396,9 @@ WWH.ships([
     { d: "1945-05-16", k: "d", t: "Her gasoline tanks are damaged while refueling. She is repaired at Guam and returns on 9 June." },
     { d: "1945-09-26", k: "s", t: "Brings troops home." }
   ],
+  losses: [
+    { d: "1945-05-16", t: "Refueling accident", killed: "not found", wounded: "not found" }
+  ],
   captains: [
     { name: "Edgar Tilghman Neale", from: "1944-03-21", to: "1945-02-01" },
     { name: "Austin Wadsworth Wheelock", from: "1945-02-01", to: "1945-10-18" }
@@ -3305,6 +3499,9 @@ WWH.ships([
     { d: "1944-11-02", k: "b", t: "Supplies the fast carriers during the strikes on Leyte and Luzon." },
     { d: "1944-12-18", k: "d", t: "In the typhoon an aircraft breaks loose and starts a fire on deck. She loses most of her cargo of aircraft.", one: true },
     { d: "1945", k: "s", t: "Carries aircraft to Guam for the Iwo Jima, Okinawa and Japan operations." }
+  ],
+  losses: [
+    { d: "1944-12-18", t: "Typhoon", killed: "none", wounded: "none" }
   ],
   doubt: [
     "Her loss of aircraft in the typhoon is not in the Navy's short ship history."
@@ -3447,6 +3644,9 @@ WWH.ships([
     { d: "1945-06-05", k: "d", t: "A typhoon damages the forward end of her flight deck." },
     { d: "1945-07-11", k: "r", t: "Reaches San Diego for repair." }
   ],
+  losses: [
+    { d: "1945-06-05", t: "Typhoon", killed: "not found", wounded: "not found" }
+  ],
   captains: [
     { name: "Charles William Oexle", from: "1944-05-03" },
     { name: "George Theodore Mundorff", from: "1944-12-19" }
@@ -3518,6 +3718,10 @@ WWH.ships([
     { d: "1945-03-24", to: "1945-06-27", k: "b", t: "Off Okinawa." },
     { d: "1945-09", k: "s", t: "Evacuates Allied prisoners of war from Wakayama and Nagasaki." }
   ],
+  losses: [
+    { d: "1945-01-04", t: "Sulu Sea", killed: "none", wounded: "2", one: true },
+    { d: "1945-02-21", t: "Off Iwo Jima", killed: "none", wounded: "11", one: true }
+  ],
   captains: [
     { name: "George Arthur Tappan Washburn", from: "1944-05-14", to: "1945-07-05" },
     { name: "William Right Hollingsworth", from: "1945-07-05" }
@@ -3553,6 +3757,9 @@ WWH.ships([
     { d: "1945-02-21", k: "f", t: "In the evening two suicide aircraft hit near the after elevator. Fires set off torpedoes and gasoline, and she sinks after about two hours. 318 men are lost." }
   ],
   lost: "1945-02-21",
+  losses: [
+    { d: "1945-02-21", t: "Off Iwo Jima", killed: "318", wounded: "not found" }
+  ],
   captains: [
     { name: "John Lockwood Pratt", from: "1944-05-20", to: "1945-02-21" }
   ],
@@ -3587,6 +3794,10 @@ WWH.ships([
     { d: "1945-05-26", k: "b", t: "Off Okinawa." },
     { d: "1945-06-05", k: "d", t: "Damaged in a typhoon, and repaired at Guam.", one: true },
     { d: "1945-09-02", k: "s", t: "Escorts a troop convoy into Tokyo Bay on the day of the surrender." }
+  ],
+  losses: [
+    { d: "1945-01-13", t: "Off Lingayen Gulf", killed: "15", wounded: "88", note: "The Navy's ship history says that more than 80 were injured." },
+    { d: "1945-06-05", t: "Typhoon", killed: "1", wounded: "not found", one: true }
   ],
   doubt: [
     "The Navy's ship history gives 6 January 1945 as the day she was hit. The history of Kitkun Bay, and Wikipedia, give 13 January."
@@ -3658,6 +3869,9 @@ WWH.ships([
     { d: "1944-12-18", k: "d", t: "Rides out the typhoon, and loses aircraft from the deck.", one: true },
     { d: "1945-03", to: "1945-08", k: "b", t: "Three voyages to supply the fast carriers off Japan." }
   ],
+  losses: [
+    { d: "1944-12-18", t: "Typhoon", killed: "none", wounded: "none", note: "Not named in the fleet's official list of men lost in the storm.", one: true }
+  ],
   doubt: [
     "Loss of aircraft in the typhoon is reported by Wikipedia only."
   ],
@@ -3669,7 +3883,8 @@ WWH.ships([
   sources: [
     { title: "USS Kwajalein, Dictionary of American Naval Fighting Ships", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/k/kwajalein.html" },
     { title: "USS Kwajalein", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/USS_Kwajalein" },
-    { title: "USS Kwajalein, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2472.html" }
+    { title: "USS Kwajalein, building dates and commanders", publisher: "uboat.net", url: "https://uboat.net/allies/warships/ship/2472.html" },
+    { title: "Personnel Casualties Suffered by Third Fleet, 17-18 December 1944", publisher: "US Naval History and Heritage Command", url: "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/pacific-typhoon-18-december-1944/personnel-casualties-suffered-by-third-fleet-17-18-december-1944-compiled-from-official-sources.html" }
   ]
 },
 {
@@ -3728,6 +3943,9 @@ WWH.ships([
     { d: "1945-02", to: "1945-05", k: "b", t: "Supplies the fast carriers during the Iwo Jima and Okinawa operations." },
     { d: "1945-06-05", k: "d", t: "Damaged in a typhoon.", one: true },
     { d: "1945-09-27", k: "s", t: "At Okinawa, then brings troops home." }
+  ],
+  losses: [
+    { d: "1945-06-05", t: "Typhoon", killed: "not found", wounded: "not found" }
   ],
   captains: [
     { name: "Charles Alonzo Bond", from: "1944-06-18", to: "1945-05-28" },
@@ -3794,6 +4012,9 @@ WWH.ships([
     { d: "1944-08-07", k: "s", t: "First voyage, to Hawaii, Guadalcanal and Espiritu Santo." },
     { d: "1945-02", to: "1945-06", k: "b", t: "Supplies the fast carriers during the Iwo Jima and Okinawa operations." },
     { d: "1945-06-05", k: "d", t: "Damaged in a typhoon.", one: true }
+  ],
+  losses: [
+    { d: "1945-06-05", t: "Typhoon", killed: "not found", wounded: "not found" }
   ],
   doubt: [
     "The typhoon damage could be confirmed only in the list of ships caught in the storm."

@@ -712,5 +712,18 @@ WWH.sources({
   "irish-bullock": { title: "Engaging historian who contributed to public life in Britain", publisher: "The Irish Times, 7 February 2004", url: "https://www.irishtimes.com/news/engaging-historian-who-contributed-to-public-life-in-britain-1.1133028" },
   "hypo-godwin": { title: "Honoring and Remembering CAPT Donald C. Godwin", publisher: "Station HYPO, 13 September 2026", url: "https://stationhypo.com/2026/09/13/honoring-and-remembering-capt-donald-c-godwin-usn-cryptologist-and-silver-star-recipient/" },
   "soledad-godwin": { title: "Captain Donald Clark Godwin", publisher: "Mt. Soledad National Veterans Memorial", url: "https://soledadmemorial.org/plaques/captain-donald-clark-godwin/" },
-  "wiki-panam-1104": { title: "Pan Am Flight 1104", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Pan_Am_Flight_1104" }
+  "wiki-panam-1104": { title: "Pan Am Flight 1104", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Pan_Am_Flight_1104" },
+  "danfs-mullinnix": { title: "Mullinnix (DD-944)", publisher: "Naval History and Heritage Command", url: "https://history.navy.mil/research/histories/ship-histories/danfs/m/mullinnix.html" },
+  "danfs-wiltsie": { title: "Wiltsie (DD-716)", publisher: "Naval History and Heritage Command", url: "https://history.navy.mil/research/histories/ship-histories/danfs/w/wiltsie.html" },
+  "danfs-harwood": { title: "Harwood (DD-861)", publisher: "Naval History and Heritage Command", url: "https://history.navy.mil/research/histories/ship-histories/danfs/h/harwood.html" },
+  "danfs-liscome-bay": { title: "Liscome Bay (CVE-56)", publisher: "Naval History and Heritage Command", url: "https://history.navy.mil/research/histories/ship-histories/danfs/l/liscome-bay.html" },
+  "danfs-princeton": { title: "Princeton IV (CV-23)", publisher: "Naval History and Heritage Command", url: "https://history.navy.mil/research/histories/ship-histories/danfs/p/princeton-iv.html" },
+  "ja-kaizuka": { title: "Takeo Kaizuka (in Japanese)", publisher: "Japanese Wikipedia", url: "https://ja.wikipedia.org/wiki/%E8%B2%9D%E5%A1%9A%E6%AD%A6%E7%94%B7" },
+  "ja-jo": { title: "Eiichiro Jo (in Japanese)", publisher: "Japanese Wikipedia", url: "https://ja.wikipedia.org/wiki/%E5%9F%8E%E8%8B%B1%E4%B8%80%E9%83%8E" },
+  "ja-abe-toshio": { title: "Toshio Abe (in Japanese)", publisher: "Japanese Wikipedia", url: "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%83%A8%E4%BF%8A%E9%9B%84" },
+  "it-kishi": { title: "Kishi Yoshiyuki (in Italian)", publisher: "Italian Wikipedia", url: "https://it.wikipedia.org/wiki/Kishi_Yoshiyuki" },
+  "cf-zuikaku": { title: "Zuikaku: record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/Zuikak.htm" },
+  "cf-chitose": { title: "Chitose: record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/ChitoseCV_t.htm" },
+  "cf-chiyoda": { title: "Chiyoda: record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/Chiyoda_t.htm" },
+  "cf-shinano": { title: "Shinano: record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/Shinano.htm" }
 });
