@@ -688,7 +688,6 @@ WWH.sources({
   "nps-ph-military": { title: "Military casualties at Pearl Harbor", publisher: "National Park Service", url: "https://www.nps.gov/valr/learn/historyculture/military-casualties.htm" },
   "wiki-short": { title: "Walter Short", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Walter_Short" },
   "wiki-kimmel": { title: "Husband E. Kimmel", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Husband_E._Kimmel" },
-  "ops-room-pearl": { title: "Pearl Harbor (1/3) - Tora! Tora! Tora! (video, used as a lead and checked against other sources)", publisher: "The Operations Room", url: "https://www.youtube.com/watch?v=DgoKIknmiGI" },
   "war-stories-pearl": { title: "Minute By Minute: Uncensored Footage From The Attack On Pearl Harbor (video, used as a lead and checked against other sources)", publisher: "War Stories", url: "https://www.youtube.com/watch?v=rKqTnHGKpGc" },
   "yamamoto-planning": { title: "Yamamoto and the Planning for Pearl Harbor", publisher: "The History Reader", url: "https://www.thehistoryreader.com/military-history/yamamoto-planning-pearl-harbor/" },
   "usni-taranto": { title: "The Taranto-Pearl Harbor Connection", publisher: "Naval History, US Naval Institute, December 2016", url: "https://www.usni.org/magazines/naval-history-magazine/2016/december/taranto-pearl-harbor-connection" },

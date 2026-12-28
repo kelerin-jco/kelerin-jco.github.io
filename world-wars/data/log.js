@@ -609,5 +609,10 @@ WWH.log([
   at: "2026-12-27T20:43-06:00", title: "Drawing of Takashige Egusa removed",
   note: "The Pearl Harbor page keeps the 1930 photograph.",
   changed: { events: ["pearl-harbor"] }
+},
+{
+  at: "2026-12-27T20:45-06:00", title: "Animated Pearl Harbor video removed",
+  note: "The Pearl Harbor page no longer plays the animated video by The Operations Room.",
+  changed: { events: ["pearl-harbor"] }
 }
 ]);
