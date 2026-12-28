@@ -559,5 +559,10 @@ WWH.log([
   at: "2026-12-27T19:26-06:00", title: "Nine more portraits, found through Wikidata",
   note: "Photos from Wikimedia Commons for nine people who had none. Seven are in the public domain and two are under Creative Commons licenses.",
   changed: { people: ["orbeli", "golo-mann", "mors", "inez-crittenden", "merle-anderson", "yanagimoto", "ferrier", "muri", "taussig"] }
+},
+{
+  at: "2026-12-27T19:27-06:00", title: "Takashige Egusa at Pearl Harbor",
+  note: "The leader of the second wave's dive bombers now has a portrait, under a Creative Commons license, and a place on the Pearl Harbor page.",
+  changed: { people: ["egusa"], events: ["pearl-harbor"] }
 }
 ]);
