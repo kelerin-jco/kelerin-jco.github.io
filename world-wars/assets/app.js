@@ -48,10 +48,8 @@ const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const byName = Object.fromEntries(WWH.pe.flatMap(p => p.names.map(n => [n, p])));
 const nameRe = new RegExp("(?<![\\p{L}\\p{N}-])(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:Line|Offensive|Plan|Telegram|Islands|Sea|and Marshall)\\b)", "gu");
 const linked = new Set();
-/* On the ship pages these names mean ships (Bismarck, Hindenburg, King George V), so they are not linked to the person. */
-if (["ship", "fleet"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii"]) linked.add(i);
-/* On the ship pages these names mean ships (Bismarck, Hindenburg, King George V), so they are not linked to the person. */
-if (["ship", "fleet"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii"]) linked.add(i);
+/* On the ship pages these names mean ships (Bismarck, Hindenburg, Armando Diaz), so they are not linked to the person. */
+if (["ship", "fleet"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz"]) linked.add(i);
 /* Escapes text and links names. "again" links a name even if the page has linked it before, for tables. */
 const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
   const p = i % 2 && byName[x];
@@ -67,7 +65,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T21:38-06:00";
+const REVISED = "2026-12-27T21:46-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -377,7 +375,8 @@ if (page === "fleet") {
   const HEADS = {
     us: ["The American carriers, 1941 to 1945", "The aircraft carriers of the United States, from Pearl Harbor to the surrender in Tokyo Bay."],
     jp: ["The Japanese carriers, 1941 to 1945", "The aircraft carriers of Japan, from Pearl Harbor to the surrender in Tokyo Bay."],
-    de: ["The German Navy at war, 1914 to 1946", "Battleships, cruisers and one carrier: from the first shots in the Baltic to Scapa Flow, and from the Westerplatte to the last wrecks at Kiel."]
+    de: ["The German Navy at war, 1914 to 1946", "Battleships, cruisers and one carrier: from the first shots in the Baltic to Scapa Flow, and from the Westerplatte to the last wrecks at Kiel."],
+    it: ["The Italian Navy at war, 1915 to 1945", "Battleships, cruisers and carriers: from the Adriatic in the First World War to Taranto, Cape Matapan and the armistice of 1943."]
   }, ALL = [$("h1").textContent, $("#fleetlead").textContent];
   const draw = () => {
     [$("h1").textContent, $("#fleetlead").textContent] = HEADS[on] || ALL;
