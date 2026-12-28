@@ -526,5 +526,9 @@ WWH.log([
   at: "2026-12-27T18:42-06:00", title: "Four portraits for the Canaris biographies",
   note: "Photos of Hans Oster, Dietrich Bonhoeffer, Ludwig Beck and Yosef Yitzchak Schneersohn, under Creative Commons licenses with the credit shown.",
   changed: { people: ["oster", "bonhoeffer", "beck", "schneersohn"] }
+},
+{
+  at: "2026-12-27T18:45-06:00", title: "Service emblems in the biographies",
+  note: "220 biographies now show the service each person was in at the time: army, navy, marines, air force, naval aviation or intelligence. The emblems are drawings made for this site, not official insignia. The search box on the Biographies page finds services too."
 }
 ]);

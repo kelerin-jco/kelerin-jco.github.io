@@ -62,7 +62,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T18:42-06:00";
+const REVISED = "2026-12-27T18:45-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -244,17 +244,19 @@ if (page === "story") {
 
 const flagsOf = p => (p.flags || []).map(k => WWH.flags[k]).filter(Boolean);
 const flagImg = (f, alt) => `<img src="assets/flags/${f.file}.svg" alt="${esc(alt)}" title="${esc(f.name)}">`;
+const branchesOf = p => (p.branch || []).map(k => WWH.branches[k]).filter(Boolean);
+const emblemImg = (b, alt) => `<img class="emblem" src="assets/emblems/${b.file}.svg" alt="${esc(alt)}" title="${esc(b.name)}">`;
 
 const country = f => f.country || f.name;
 
 if (page === "people") {
   const F = { q: $("#q"), country: $("#country"), role: $("#role") }, all = [...WWH.pe].sort((a, b) => a.sort.localeCompare(b.sort, "en"));
-  const lands = new Map(all.map(p => [p, new Set(flagsOf(p).map(country))])), text = new Map(all.map(p => [p, norm([p.name, p.sort, p.role, ...p.names].join(" "))]));
+  const lands = new Map(all.map(p => [p, new Set(flagsOf(p).map(country))])), text = new Map(all.map(p => [p, norm([p.name, p.sort, p.role, ...p.names, ...branchesOf(p).map(b => b.name)].join(" "))]));
   const count = {}; lands.forEach(s => s.forEach(c => count[c] = (count[c] || 0) + 1));
   F.country.innerHTML += Object.keys(count).sort((a, b) => a.localeCompare(b)).map(c => `<option value="${esc(c)}">${esc(c)} (${count[c]})</option>`).join("");
   F.role.innerHTML += Object.entries(WWH.roles).map(([k, v]) => [k, v, all.filter(p => p.roles?.includes(k)).length]).filter(x => x[2]).map(([k, v, n]) => `<option value="${k}">${esc(v)} (${n})</option>`).join("");
   for (const k in F) if (q.get(k)) F[k].value = q.get(k);
-  const row = p => `<li class="folk"><a href="${peUrl(p)}">${p.photo ? photoImg(p.photo, "") : `<span class="blank" aria-hidden="true">${esc(p.sort[0])}</span>`}<b>${esc(p.name)}</b><small>${esc(p.role)}</small></a><span class="ui meta"><span class="flags">${flagsOf(p).map(f => flagImg(f, "Flag: " + f.name)).join("")}</span>${p.died ? `${parts(p.born)[0]}–${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`;
+  const row = p => `<li class="folk"><a href="${peUrl(p)}">${p.photo ? photoImg(p.photo, "") : `<span class="blank" aria-hidden="true">${esc(p.sort[0])}</span>`}<b>${esc(p.name)}</b><small>${esc(p.role)}</small></a><span class="ui meta"><span class="flags">${flagsOf(p).map(f => flagImg(f, "Flag: " + f.name)).join("")}${branchesOf(p).map(b => emblemImg(b, "Service: " + b.name)).join("")}</span>${p.died ? `${parts(p.born)[0]}–${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`}</span></li>`;
   const draw = () => {
     const words = norm(F.q.value).split(/\s+/).filter(Boolean), g = {};
     const l = all.filter(p => (!F.country.value || lands.get(p).has(F.country.value)) && (!F.role.value || p.roles?.includes(F.role.value)) && words.every(w => text.get(p).includes(w)));
@@ -283,7 +285,7 @@ if (page === "person") {
     main.innerHTML = `<div class="band field"><div class="wrap${p.photo ? " hero face" : ""}"><div><p class="ui"><a href="biographies.html">Biographies</a></p><h1>${esc(p.name)}</h1><p class="lead">${esc(p.role)}</p></div>${p.photo ? photoFig({ alt: "Portrait of " + p.name, ...p.photo }) : ""}</div></div>
     <div class="band"><div class="wrap art"><div>
       <dl class="life"><div><dt>Born</dt><dd>${life(p.born, p.bornAt)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${life(p.died, p.diedAt)}</dd></div>` : ""}</dl>
-      ${flagsOf(p).length ? `<ul class="flagrow ui">${flagsOf(p).map(f => `<li>${flagImg(f, "")}<span>${esc(f.name)}</span></li>`).join("")}</ul>` : ""}${p.flagNote ? `<p class="meta">${esc(p.flagNote)}</p>` : ""}
+      ${flagsOf(p).length || branchesOf(p).length ? `<ul class="flagrow ui">${flagsOf(p).map(f => `<li>${flagImg(f, "")}<span>${esc(f.name)}</span></li>`).join("")}${branchesOf(p).map(b => `<li>${emblemImg(b, "")}<span>${esc(b.name)}</span></li>`).join("")}</ul>` : ""}${p.flagNote ? `<p class="meta">${esc(p.flagNote)}</p>` : ""}${p.branchNote ? `<p class="meta">${esc(p.branchNote)}</p>` : ""}
       ${p.bio.map(x => `<p>${rich(x)}</p>`).join("")}${p.photos ? gallery(p.photos) : ""}
       ${p.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(p.uncertain)}</p></section>` : ""}
       ${evs.length ? `<section><h2 style="margin-top:28px">Events that mention this person</h2>${evList(evs.map(e => e.id))}</section>` : ""}</div>
@@ -341,7 +343,7 @@ const makeIndex = () => {
   return index = [
     ...WWH.ev.map(e => item("Events", e.title, evUrl(e), [range(e), e.place].filter(Boolean).join(", "), [range(e), e.place, ...(e.topics || []), era(e.era).name, ERAWORDS[e.era] || ""], [e.summary, e.why, e.result, ...(e.more || []).flatMap(x => x.table ? x.table.map(r => r.join(". ")) : partTexts(x)), e.uncertain].filter(Boolean).map(text => ({ text })))),
     ...WWH.st.map(s => item("Backstories", s.title, stUrl(s), era(s.era).name, [s.topic, s.intro, ERAWORDS[s.era] || ""], sections(s))),
-    ...WWH.pe.map(p => item("Biographies", p.name, peUrl(p), p.role, [p.sort, p.role, ...p.names, ...flagsOf(p).map(country)], [...p.bio, p.uncertain, p.flagNote].filter(Boolean).map(text => ({ text })))).map((x, i) => ({ ...x, names: WWH.pe[i].names.map(plainText) })),
+    ...WWH.pe.map(p => item("Biographies", p.name, peUrl(p), p.role, [p.sort, p.role, ...p.names, ...flagsOf(p).map(country), ...branchesOf(p).map(b => b.name)], [...p.bio, p.uncertain, p.flagNote, p.branchNote].filter(Boolean).map(text => ({ text })))).map((x, i) => ({ ...x, names: WWH.pe[i].names.map(plainText) })),
     ...WWH.mp.map(m => item("Maps", m.title, "maps.html#" + m.id, "Map", [...m.places.map(p => p.name), ...m.towns.map(t => t[0]), "map"], [m.intro, ...m.places.map(p => `${p.name}, ${p.date}: ${p.text}`)].map(text => ({ text }))))
   ];
 };
