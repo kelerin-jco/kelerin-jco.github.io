@@ -589,5 +589,10 @@ WWH.log([
   at: "2026-12-27T20:12-06:00", title: "Bruno Gaido's damaged plane",
   note: "A public domain Navy photo of the aircraft he fired from on the Enterprise now stands on his page. No free portrait of him was found.",
   changed: { people: ["gaido"] }
+},
+{
+  at: "2026-12-27T20:16-06:00", title: "Ludwig Gehre, a fuller biography",
+  note: "Expanded from the German Resistance Memorial Center's page. It no longer says as a fact that he shot his wife, because sources disagree.",
+  changed: { people: ["gehre"] }
 }
 ]);

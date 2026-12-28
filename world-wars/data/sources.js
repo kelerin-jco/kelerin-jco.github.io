@@ -622,6 +622,8 @@ WWH.sources({
   "ndb-canaris": { title: "Canaris, Wilhelm (in German)", publisher: "Helmut Krausnick, Neue Deutsche Biographie, 1957", url: "https://www.deutsche-biographie.de/sfz69554.html" },
   "lemo-canaris": { title: "Wilhelm Canaris 1887-1945 (in German)", publisher: "Deutsches Historisches Museum", url: "https://www.dhm.de/lemo/biografie/wilhelm-canaris" },
   "gdw-canaris": { title: "Wilhelm Canaris", publisher: "German Resistance Memorial Center", url: "https://www.gdw-berlin.de/en/recess/biographies/index_of_persons/biographie/view-bio/wilhelm-canaris/" },
+  "gdw-gehre": { title: "Ludwig Gehre", publisher: "German Resistance Memorial Center", url: "https://www.gdw-berlin.de/en/recess/biographies/index-of-persons/biographie/view-bio/ludwig-gehre/" },
+  "de-wiki-gehre": { title: "Ludwig Gehre (in German)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Ludwig_Gehre" },
   "uboat-canaris": { title: "WWI U-boat commanders: Wilhelm Canaris", publisher: "uboat.net", url: "https://uboat.net/wwi/men/commanders/43.html" },
   "krausnick-1955": { title: "The background and beginnings of the military resistance to Hitler (in German)", publisher: "Helmut Krausnick, Aus Politik und Zeitgeschichte, 1955", url: "https://www.bpb.de/shop/zeitschriften/apuz/archiv/524974/vorgeschichte-und-beginn-des-militaerischen-widerstandes-gegen-hitler/" },
   "cryptocellar-huppenkothen": { title: "The Huppenkothen message", publisher: "Geoff Sullivan and Frode Weierud, CryptoCellar", url: "https://www.cryptocellar.org/Flossenbuerg/Huppenkothen.html" },
