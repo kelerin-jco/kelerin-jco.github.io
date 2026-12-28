@@ -272,5 +272,48 @@ WWH.maps([
   seas: [["Germany", 10, 51.3], ["France", 1.6, 47.5], ["English Channel", -2.9, 50], ["North Sea", 3.6, 53.3]],
   lines: [{ kind: "other", label: "Allied landings, 6 June 1944", points: [[-1, 50.6], [-0.95, 50.1], [-0.85, 49.6]] }],
   note: "The arrow is approximate."
+},
+{
+  id: "tide-turns", title: "Where the tide turned, October 1942 to May 1943", era: "ww2", story: "tide-turns-1942",
+  box: [-58, -18, 177, 77], rivers: 1,
+  intro: "The Axis was stopped in the desert, in Russia, in the Pacific and in the Atlantic within about seven months.",
+  places: [
+    { name: "El Alamein", at: [28.95, 30.83], side: "r", date: "23 October to 4 November 1942", text: "The British Eighth Army broke Rommel's front.", events: ["el-alamein"] },
+    { name: "Operation Torch", at: [-7.6, 33.6], side: "l", date: "From 8 November 1942", text: "American and British troops landed at Casablanca, Oran and Algiers. The marker is at Casablanca.", events: ["operation-torch"] },
+    { name: "Guadalcanal", at: [160.1, -9.6], side: "l", date: "August 1942 to February 1943", text: "Japan failed to retake the island and its airfield, and left.", events: ["guadalcanal", "naval-battle-guadalcanal"] },
+    { name: "Stalingrad", at: [44.51, 48.71], side: "r", date: "19 November 1942 to 2 February 1943", text: "The Red Army surrounded and destroyed the German 6th Army.", events: ["stalingrad"] },
+    { name: "Toulon", at: [5.93, 43.12], side: "l", date: "27 November 1942", text: "The French fleet sank itself to keep out of German hands.", events: ["toulon-scuttling"] },
+    { name: "Barents Sea", at: [30, 73], side: "r", date: "31 December 1942", text: "British destroyers saved a convoy to Russia from much larger ships.", events: ["barents-sea"] },
+    { name: "Kasserine", at: [8.7, 35.25], side: "b", date: "14 to 22 February 1943", text: "Rommel beat the Americans in Tunisia, but could not hold what he took.", events: ["kasserine"] },
+    { name: "Kharkov", at: [36.23, 49.99], side: "t", date: "19 February to 18 March 1943", text: "Manstein retook the city. It was Germany's last big victory in the east.", events: ["kharkov-1943"] },
+    { name: "North Atlantic", at: [-35, 54], side: "b", date: "March to May 1943", text: "After heavy losses in March the convoys beat the wolf packs in May.", events: ["convoy-battles-1943"] }
+  ],
+  towns: [],
+  seas: [["Soviet Union", 90, 60], ["Pacific Ocean", 150, 22], ["Indian Ocean", 78, -8], ["Japan", 137, 41]],
+  lines: [],
+  note: "This map stretches distances towards the north. The markers for the sea battles are approximate."
+},
+{
+  id: "stalingrad-1942", title: "The trap at Stalingrad, November 1942 to February 1943", era: "ww2", story: "stalingrad-account",
+  box: [39.6, 47.2, 46.2, 50.3], rivers: 7,
+  intro: "Two arms closed behind the German 6th Army in five days.",
+  places: [
+    { name: "Stalingrad", at: [44.51, 48.71], side: "r", date: "23 August 1942 to 2 February 1943", text: "The city was fought over street by street. The last German troops surrendered here.", events: ["stalingrad"] },
+    { name: "Serafimovich", at: [42.73, 49.58], side: "t", date: "19 November 1942", text: "From ground that the Red Army had kept south of the Don here, its tanks broke through the Romanian Third Army." },
+    { name: "Kalach", at: [43.53, 48.69], side: "l", date: "22 to 23 November 1942", text: "A Soviet battalion took the bridge over the Don. The next day the two arms met at Sovetsky, just to the southeast." },
+    { name: "Kotelnikovo", at: [43.14, 47.63], side: "l", date: "12 December 1942", text: "Hoth's tanks set out from here to open a road to the trapped army." },
+    { name: "Mishkova River", at: [43.95, 48.06], side: "r", date: "19 to 23 December 1942", text: "The relief force got this far, about 35 miles from the pocket, and no farther." },
+    { name: "Tatsinskaya", at: [41.28, 48.19], side: "b", date: "24 December 1942", text: "Soviet tanks drove onto the main airfield of the airlift." }
+  ],
+  towns: [],
+  seas: [["Volga River", 45.6, 49.3], ["Don River", 41.6, 49.75]],
+  lines: [
+    { kind: "other", label: "Operation Uranus, from 19 November", points: [[42.7, 49.45], [42.85, 49.0], [43.4, 48.76]] },
+    { kind: "other", label: "Operation Uranus, from 19 November", points: [[44.65, 48.2], [44.2, 48.4], [43.78, 48.58]] },
+    { kind: "attack", label: "German relief attempt, 12 to 23 December", points: [[43.2, 47.7], [43.5, 47.9], [43.85, 48.03]] },
+    { kind: "other", label: "Operation Little Saturn, from 16 December", points: [[40.7, 49.75], [40.95, 49.0], [41.2, 48.35]] },
+    { kind: "front", label: "The pocket at the end of November", points: [[44.52, 48.86], [44.2, 48.88], [43.95, 48.82], [43.86, 48.68], [44.0, 48.54], [44.3, 48.5], [44.55, 48.55]] }
+  ],
+  note: "The arrows and the outline of the pocket are approximate, drawn by hand. The wide water on the Don is a reservoir that was built after the war."
 }
 ]);

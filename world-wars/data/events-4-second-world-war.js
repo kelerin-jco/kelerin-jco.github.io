@@ -22,7 +22,7 @@ WWH.events([
     "About 3,500 merchant ships were lost in the Atlantic and 36,000 merchant seamen died. Many were from India, China and other parts of the empire. Germany lost 783 submarines and about 30,000 of their crews, the worst loss rate of any German force."
   ],
   sources: ["iwm-atlantic", "iwm-turing", "wiki-atlantic"], check: "checked", uncertain: "The totals for ships and lives come from Wikipedia and differ from one history to another, because some count the whole war at sea.",
-  related: ["convoys-1917", "ultra", "lend-lease", "d-day"]
+  related: ["u-559", "convoy-battles-1943", "convoys-1917", "ultra", "lend-lease", "d-day"]
 },
 {
   id: "rationing-britain", date: "1940-01-08", end: "1954-07-04",
@@ -741,7 +741,7 @@ WWH.events([
   summary: "U.S. Marines landed to capture a Japanese airfield and held it through six months of fighting on land, at sea and in the air.",
   why: "The airfield threatened the sea route between America and Australia.",
   result: "Japan withdrew after losing about 31,000 men. The Allies lost about 7,100. It was the first major Allied land offensive against Japan.",
-  sources: ["wwii-guadalcanal"], check: "checked", related: ["midway", "leyte"]
+  sources: ["wwii-guadalcanal"], check: "checked", related: ["naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
 },
 {
   id: "el-alamein", date: "1942-10-23", end: "1943-05-13",
@@ -751,7 +751,7 @@ WWH.events([
   summary: "Montgomery's Eighth Army broke through German and Italian lines at El Alamein in Egypt. In November American and British troops landed in Morocco and Algeria. Trapped between them, the Axis forces surrendered in Tunisia in May 1943.",
   why: "Both sides wanted control of the Mediterranean, the Suez Canal and the route to Middle Eastern oil.",
   result: "Africa was cleared of Axis troops and the way to Italy was open.",
-  sources: ["iwm-africa", "wwii-italy"], check: "checked", related: ["italy-surrenders"]
+  sources: ["iwm-africa", "wwii-italy"], check: "checked", related: ["operation-torch", "kasserine", "italy-surrenders"]
 },
 {
   id: "stalingrad", date: "1942-08", end: "1943-02-02",
@@ -763,7 +763,7 @@ WWH.events([
   result: "Germany never recovered the advantage in the east.",
   sources: ["ushmm-eastern", "wwii-eastern"], check: "checked",
   uncertain: "Casualty figures are not comparable between sources. The National WWII Museum gives 850,000 Axis and 750,000 Soviet casualties. Many Russian sources give over a million Soviet casualties.",
-  related: ["moscow-1941", "kursk"]
+  related: ["guadalcanal", "kharkov-1943", "moscow-1941", "kursk"]
 },
 {
   id: "casablanca", date: "1943-01",
@@ -773,7 +773,7 @@ WWH.events([
   summary: "Roosevelt and Churchill agreed to fight on until the Axis powers surrendered unconditionally.",
   why: "They wanted to reassure Stalin that they would not make a separate peace, and to avoid the ambiguity of 1918.",
   result: "It ruled out a negotiated end to the war. Germany would be occupied and its leaders could be put on trial.",
-  sources: ["state-conferences"], check: "checked", related: ["armistice", "tehran", "ve-day"]
+  sources: ["state-conferences"], check: "checked", related: ["operation-torch", "armistice", "tehran", "ve-day"]
 },
 {
   id: "ghetto-uprising", date: "1943-04-19", end: "1943-05-16",
@@ -793,7 +793,7 @@ WWH.events([
   summary: "In one of the largest tank battles in history, Germany attacked a bulge in the Soviet line. The Red Army was waiting behind deep defences, then counter-attacked.",
   why: "Hitler wanted to regain the initiative after Stalingrad. Soviet intelligence knew that the attack was coming.",
   result: "It was Germany's last big offensive in the east. Soviet forces reached Kyiv on 6 November.",
-  sources: ["msu-kursk", "ushmm-dates"], check: "checked", uncertain: "Tank numbers and losses vary a great deal between sources.", related: ["stalingrad", "bagration"]
+  sources: ["msu-kursk", "ushmm-dates"], check: "checked", uncertain: "Tank numbers and losses vary a great deal between sources.", related: ["kharkov-1943", "stalingrad", "bagration"]
 },
 {
   id: "italy-surrenders", date: "1943-07-10", end: "1943-10-13",
@@ -1095,5 +1095,84 @@ WWH.events([
   why: "Canaris's diary had been found at Zossen in early April. When Hitler was shown it, he ordered the conspirators killed.",
   result: "American troops reached the camp two weeks later. The SS judge, Otto Thorbeck, was cleared by West Germany's highest criminal court in 1956, a ruling that the court's president called shameful in 2002.",
   sources: ["gdw-canaris", "lemo-canaris", "cryptocellar-huppenkothen", "wiki-thorbeck", "wiki-dohnanyi", "de-wiki-canaris"], check: "checked", uncertain: "The only accounts of the trial come from its judge and its prosecutor. How the diary reached Hitler rests on Wikipedia.", related: ["july-20-plot", "canaris-abwehr", "canaris-protest", "berlin"]
+},
+{
+id: "u-559", date: "1942-10-30", title: "The code books of U-559", era: "ww2", place: "Off Egypt, Mediterranean Sea", topics: ["Naval", "Intelligence", "Turning point"],
+who: "Lieutenant Tony Fasson, Able Seaman Colin Grazier and canteen assistant Tommy Brown of the British destroyer HMS Petard, and the crew of the German submarine U-559.",
+summary: "British warships forced U-559 to the surface off the coast of Egypt after a long hunt. Three men from HMS Petard boarded her as she filled with water. Fasson and Grazier passed up code books, and Brown carried them to the boat. The submarine went down suddenly, and Fasson and Grazier drowned.",
+why: "Germany had changed the cipher of its Atlantic submarines in February 1942. The Allies called the new one Shark, and for months could not read it. The convoys were sailing half blind.",
+result: "The books reached Bletchley Park on 24 November. By mid-December the codebreakers were reading Shark again and could steer convoys away from danger. Fasson and Grazier were given the George Cross, and Brown the George Medal.",
+sources: ["nms-u559", "sale-shark", "wiki-petard"], check: "checked",
+uncertain: "Accounts differ on whether the men swam to the submarine or jumped on board from the destroyer.",
+related: ["battle-of-the-atlantic", "ultra", "convoy-battles-1943"]
+},
+{
+id: "operation-torch", date: "1942-11-08", end: "1942-11-16", title: "Operation Torch: landings in French North Africa", era: "ww2", place: "North Africa", topics: ["Battle", "Naval", "Turning point"],
+who: "About 107,000 American and British troops under Dwight D. Eisenhower, against the forces of Vichy France in Morocco and Algeria.",
+summary: "Allied troops came ashore near Casablanca, Oran and Algiers. Some French units fought back for about three days. Then the senior Vichy commander, Admiral François Darlan, ordered them to stop.",
+why: "Roosevelt and Churchill wanted American troops in action against Germany in 1942, and they were not yet strong enough to land in France. Troops in the west of North Africa could also trap Rommel's army between two fronts.",
+result: "The US Army counted 526 of its soldiers killed. Germany occupied the rest of France and rushed troops to Tunisia, where the fighting went on until 13 May 1943. Eisenhower's deal with Darlan saved lives but was widely condemned. Darlan was shot dead on 24 December.",
+sources: ["ushmm-torch", "cmh-algeria", "iwm-africa", "wiki-torch"], check: "checked",
+uncertain: "Troop numbers differ between histories, depending on whether only the first landings are counted.",
+related: ["el-alamein", "toulon-scuttling", "casablanca", "kasserine"]
+},
+{
+id: "naval-battle-guadalcanal", date: "1942-11-12", end: "1942-11-15", title: "The Naval Battle of Guadalcanal", era: "ww2", place: "Pacific", topics: ["Battle", "Naval", "Turning point"],
+who: "American warships under Daniel Callaghan, Norman Scott and Willis Lee, with aircraft from Guadalcanal and the carrier Enterprise, against a Japanese force of battleships, escorts and troop transports.",
+summary: "Japan sent battleships to shell the American airfield, and eleven transports with troops to retake the island. Two fights at night, at very close range, and air attacks by day broke up both.",
+why: "The airfield on Guadalcanal gave the Americans control of the sea by day. Japan could not land enough men and supplies until it was put out of action.",
+result: "Japan lost the battleships Hiei and Kirishima and all eleven transports. The Americans lost two cruisers and seven destroyers. Callaghan and Scott were both killed. Japan never again tried to land a large force, and gave up the island in February 1943.",
+sources: ["nhhc-naval-guadalcanal", "nhhc-friday-13th", "wiki-naval-guadalcanal"], check: "checked",
+uncertain: "The Navy gives a total of 1,429 dead for the first night and the day after it, but its own list by ship adds up to 1,439.",
+related: ["guadalcanal", "midway"]
+},
+{
+id: "toulon-scuttling", date: "1942-11-27", title: "The French fleet sinks itself at Toulon", era: "ww2", place: "Toulon, France", topics: ["Naval"],
+who: "The crews of the French fleet of Vichy France, against German troops sent to seize the ships.",
+summary: "Before dawn German troops broke into the naval base at Toulon. The French crews opened the valves and set off charges, and 77 vessels were destroyed, among them three battleships, seven cruisers and 15 destroyers.",
+why: "Hitler had occupied the south of France after the Allied landings in North Africa, and wanted the ships. The French navy had promised in 1940 that Germany would never have them.",
+result: "Germany did not get the fleet, but neither did the Allies. A few submarines escaped. Vichy France had lost its last strong card.",
+sources: ["wiki-toulon"], check: "partly",
+uncertain: "The numbers of ships come from Wikipedia only, and counts differ on which small craft to include.",
+related: ["operation-torch", "fall-of-france"]
+},
+{
+id: "barents-sea", date: "1942-12-31", title: "The Battle of the Barents Sea", era: "ww2", place: "Barents Sea, north of Norway", topics: ["Battle", "Naval"],
+who: "British destroyers under Captain Robert Sherbrooke, later joined by two cruisers, against the German heavy ships Admiral Hipper and Lützow and six destroyers.",
+summary: "Convoy JW 51B was carrying supplies to Russia with 14 merchant ships when the German force attacked in the Arctic half-light. Sherbrooke's destroyers kept turning toward the bigger ships as if to fire torpedoes, and held them off until the cruisers came up.",
+why: "Germany wanted to cut the Arctic route to the Soviet Union. Its captains had also been told to take no great risks with the big ships, and that made them cautious.",
+result: "No merchant ship was sunk. The British lost the destroyer Achates, the minesweeper Bramble and about 250 men. The Germans lost the destroyer Friedrich Eckoldt. Hitler was so angry that he ordered the big ships scrapped. Erich Raeder resigned, and Karl Dönitz took over the navy on 30 January 1943.",
+sources: ["usni-barents", "wiki-barents"], check: "checked",
+related: ["battle-of-the-atlantic", "convoy-battles-1943"]
+},
+{
+id: "kasserine", date: "1943-02-14", end: "1943-02-22", title: "The Battle of Kasserine Pass", era: "ww2", place: "North Africa", topics: ["Battle"],
+who: "The American II Corps under Lloyd Fredendall with British and French units, against German and Italian troops under Erwin Rommel and Hans-Jürgen von Arnim.",
+summary: "In the first large fight between American and German troops in the war, the Germans drove the Americans back through the mountains of western Tunisia. The Allied line held farther back, and Rommel withdrew.",
+why: "Rommel wanted to break the Allied line in the west before Montgomery reached him from the east. The American troops were new to battle and badly spread out.",
+result: "It was a painful defeat but not a lasting one. George Patton replaced Fredendall, and the US Army changed its training and the way it used tanks, guns and aircraft together. Three months later the Axis surrendered in Tunisia.",
+sources: ["wwii-kasserine", "iwm-africa", "wiki-tunisia"], check: "checked",
+uncertain: "Loss figures vary with the days and the units that are counted.",
+related: ["operation-torch", "el-alamein", "italy-surrenders"]
+},
+{
+id: "kharkov-1943", date: "1943-02-19", end: "1943-03-18", title: "The German counterattack at Kharkov", era: "ww2", place: "Eastern Front", topics: ["Battle"],
+who: "German Army Group South under Erich von Manstein, with an SS tank corps, against the Red Army.",
+summary: "After Stalingrad the Red Army pushed west and took Kharkov, in Ukraine, in mid-February. It had run ahead of its supplies. Manstein struck its flank, retook the city after days of street fighting, and took Belgorod on 18 March.",
+why: "Stalin hoped to break the whole German front in the south before the spring mud. Manstein saw that the Soviet armies were worn out and too far forward.",
+result: "It was the last big German victory in the east. The front settled around a bulge at Kursk, which Germany attacked in July and failed to take. Soviet troops retook Kharkov for good in August 1943.",
+sources: ["how-kharkov", "wiki-kharkov-third"], check: "partly",
+uncertain: "The Soviet losses, put at more than 80,000, come from Wikipedia only.",
+related: ["stalingrad", "kursk"]
+},
+{
+id: "convoy-battles-1943", date: "1943-03-16", end: "1943-05-24", title: "The convoy battles of spring 1943", era: "ww2", place: "Atlantic Ocean", topics: ["Battle", "Naval", "Air war", "Turning point"],
+who: "German wolf packs under Karl Dönitz, against convoys and their escorts directed by Admiral Max Horton from Liverpool.",
+summary: "In March wolf packs sank 22 ships from convoys SC 122 and HX 229 for the loss of one submarine. Early in May about 40 submarines attacked convoy ONS 5. They sank 13 ships but lost six of their own. By the end of May Germany had lost more than 40 submarines in a single month.",
+why: "Allied armies in Britain and Africa lived on what the convoys carried. In the spring the escorts at last had enough ships, small aircraft carriers, long-range bombers and radar that submarines could not detect.",
+result: "On 24 May Dönitz called his submarines out of the North Atlantic. They came back later in the year, but never again threatened to cut the route.",
+sources: ["nhhc-atlantic-1943", "rn-black-may", "fisher-numbers", "ub-losses-1943", "wiki-hx229", "wiki-ons5", "wiki-black-may"], check: "checked",
+uncertain: "Counts of submarines lost in May 1943 run from 34 to 44, depending on which waters and causes are included. The figures for ONS 5 rest mainly on Wikipedia.",
+related: ["battle-of-the-atlantic", "u-559", "ultra"]
 }
 ]);

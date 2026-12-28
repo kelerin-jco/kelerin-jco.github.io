@@ -814,5 +814,12 @@ WWH.log([
   title: "Recordings and film of Pearl Harbor added as sources",
   note: "Five public sources are now linked on the Pearl Harbor page: interviews recorded after the attack, survivors' voices, Roosevelt's speech, a 1942 newsreel and a National Archives release about the ships' deck logs. The text of the page is unchanged.",
   changed: { events: ["pearl-harbor"] }
+},
+{
+  at: "2026-12-28T12:58-06:00", from: "2026-12-28T12:26-06:00",
+  title: "The winter of 1942, when the tide turned, and the Battle of Stalingrad",
+  note: "Two new backstories. One follows the seven months in which the Axis was stopped in the desert, in Russia, in the Pacific and in the Atlantic. The other is a detailed account of Stalingrad. With them come eight events, 24 biographies, two maps and a photograph for El Alamein.",
+  added: { stories: ["tide-turns-1942", "stalingrad-account"], events: ["u-559", "operation-torch", "naval-battle-guadalcanal", "toulon-scuttling", "barents-sea", "kasserine", "kharkov-1943", "convoy-battles-1943"], people: ["rommel", "alexander-harold", "paulus", "chuikov", "vasilevsky", "rokossovsky", "zaitsev", "hoth", "richthofen-wolfram", "arnim", "fredendall", "darlan", "vandegrift", "hyakutake", "callaghan", "scott-norman", "lee-willis", "basilone", "horton", "sherbrooke", "fasson", "grazier", "gretton", "hurley"] },
+  changed: { events: ["stalingrad", "el-alamein", "guadalcanal", "casablanca", "battle-of-the-atlantic", "kursk"] }
 }
 ]);
