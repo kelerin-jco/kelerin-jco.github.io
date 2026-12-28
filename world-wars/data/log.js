@@ -604,5 +604,10 @@ WWH.log([
   at: "2026-12-27T20:32-06:00", title: "Donald Godwin, and five Pearl Harbor portraits",
   note: "A fuller biography of the Maryland's captain. Godwin, Bunkley, Scanland, Steele and Outerbridge now have portraits from their Naval Academy yearbooks, which are in the public domain.",
   changed: { people: ["godwin", "bunkley", "scanland", "steele", "outerbridge"] }
+},
+{
+  at: "2026-12-27T20:43-06:00", title: "Drawing of Takashige Egusa removed",
+  note: "The Pearl Harbor page keeps the 1930 photograph.",
+  changed: { events: ["pearl-harbor"] }
 }
 ]);
