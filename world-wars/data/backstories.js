@@ -1252,9 +1252,9 @@ WWH.stories([
     what: "Persecution grew by stages into the murder of six million Jews, by hunger, by shooting and by gas.",
     why: "Hatred of Jews was at the core of Nazi belief. Conquest put millions more Jews under German control, and thousands of people took part in each stage.",
     after: "What the soldiers found in the camps became central evidence at Nuremberg." },
-  photo: { src: "warsaw-ghetto-1943.jpg", alt: "A frightened boy with his hands raised stands among women and children as German soldiers point guns at them",
-    caption: "Jews forced out of hiding during the Warsaw ghetto uprising, spring 1943. The SS took this photograph for its own report.",
-    credit: "From the Stroop Report, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg" },
+  photo: { src: "auschwitz-selection-1944.jpg", alt: "A dense crowd of men, women and children stands beside a freight train. SS officers and prisoners in striped uniforms stand among them, and a woman carries a baby. The gatehouse of the camp is in the background",
+      caption: "Jews from Hungary during a selection on the ramp at Auschwitz-Birkenau, May or June 1944. The SS sent most new arrivals to the gas chambers and kept some for forced labour.",
+      credit: "Bernhard Walter, SS, from the Auschwitz Album, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1b.jpg" },
   body: [
     "The Holocaust was the state-sponsored murder of six million European Jews by Nazi Germany and its allies and collaborators. The Nazis also murdered millions of others, including Roma, people with disabilities, Polish civilians and Soviet prisoners of war.",
     { h: "Exclusion, 1933 to 1938" },
@@ -1269,11 +1269,25 @@ WWH.stories([
     { h: "Killing centres, 1941 to 1945" },
     "Five sites in occupied Poland were built or adapted for murder by gas: Chelmno, Belzec, Sobibor, Treblinka and Auschwitz-Birkenau. About 2.7 million Jews were murdered in them. The Wannsee Conference did not decide on the genocide. It organized one that had already begun.",
     { events: ["wannsee", "treblinka-deportations", "hungary-deportations"] },
+    "The photographs below, and the one at the top of this page, come from the Auschwitz Album. SS men took them in the late spring of 1944, as Jews from Hungary arrived at Auschwitz-Birkenau. The album shows each stage except the killing itself. Lili Jacob, a survivor who had arrived on one of those transports, found the album after she was freed from the Dora camp. She gave it to Yad Vashem in 1980.",
+    { gallery: [
+    { src: "auschwitz-arrival-1944.jpg", alt: "A long crowd of people with bundles fills the platform beside a freight train, seen from the roof of a wagon",
+      caption: "Jews from Carpathian Ruthenia, then part of Hungary, just after leaving the train at Auschwitz-Birkenau, May or June 1944. The chimneys of two crematoria are in the background.",
+      credit: "Bernhard Walter or Ernst Hofmann, SS, from the Auschwitz Album, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:May_1944_-_Jews_from_Carpathian_Ruthenia_arrive_at_Auschwitz-Birkenau.jpg" },
+    { src: "auschwitz-families-1944.jpg", alt: "Women in coats and headscarves and several young children walk together past a fence",
+      caption: "Jewish women and children who had been selected for death walk towards the gas chambers at Auschwitz-Birkenau, May 1944.",
+      credit: "Bernhard Walter or Ernst Hofmann, SS, from the Auschwitz Album, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Jewish_women_and_children_from_Subcarpathian_Rus_who_have_been_selected_for_death_at_Auschwitz-Birkenau_walk_toward_the_gas_chambers.jpg" },
+    { src: "auschwitz-shoes-1944.jpg", alt: "Women prisoners bend over a very large heap of shoes beside a long wooden barrack",
+      caption: "Prisoners sort shoes in the part of the camp where stolen belongings were stored, May or June 1944. They are thought to have belonged to Jews from Hungary who were murdered on arrival.",
+      credit: "Bernhard Walter or Ernst Hofmann, SS, from the Auschwitz Album, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Kanada,_Auschwitz_Album,_USHMM,_77394.jpg" } ] },
     { h: "Resistance and liberation" },
+    { gallery: [{ src: "warsaw-ghetto-1943.jpg", alt: "A frightened boy with his hands raised stands among women and children as German soldiers point guns at them",
+    caption: "Jews forced out of hiding during the Warsaw ghetto uprising, spring 1943. The SS took this photograph for its own report.",
+    credit: "From the Stroop Report, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg" }] },
     "Jews resisted in many ghettos and camps, against impossible odds. As the Allies closed in, the SS drove prisoners west on death marches. What the soldiers found in the camps became central evidence at Nuremberg.",
     { events: ["ghetto-uprising", "auschwitz-liberated", "nuremberg-opens"] }
   ],
-  sources: ["ushmm-intro", "ushmm-dates", "ushmm-1933", "ushmm-shootings", "ushmm-wannsee", "ushmm-warsaw"]
+  sources: ["ushmm-intro", "ushmm-dates", "ushmm-1933", "ushmm-shootings", "ushmm-wannsee", "ushmm-warsaw", "yv-album", "ushmm-album"]
 },
 {
   id: "wannsee-conference-account", title: "The Wannsee Conference: who was there and what became of them", era: "ww2", topic: "The Wannsee Conference",
@@ -1297,6 +1311,9 @@ WWH.stories([
     "Heydrich had first invited the officials for 9 December 1941. He postponed the meeting after Pearl Harbor and the Soviet counterattack at Moscow. Since 1992 the villa has been a memorial and museum, the House of the Wannsee Conference.",
     { h: "What was said" },
     "The minutes list more than 11 million Jews to be included, country by country. The list covers neutral states and Britain as well as lands under German control. Those able to work were to be sent east in labour columns to build roads, where \"a large portion will undoubtedly drop out through natural reduction\". Any who survived were to be given \"suitable treatment\".",
+    { gallery: [{ src: "auschwitz-ramp-truck-1944.jpg", alt: "Uniformed SS men and an open truck stand on a platform, with long lines of people waiting beside the railway track",
+      caption: "Jews from Carpathian Ruthenia, then part of Hungary, during a selection at Auschwitz-Birkenau, May 1944, more than two years after the conference. Hungary was one of the countries listed in the minutes.",
+      credit: "Bernhard Walter or Ernst Hofmann, SS, from the Auschwitz Album, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Jews_from_Subcarpathian_Rus_undergo_a_selection_on_the_ramp_at_Auschwitz-Birkenau.jpg" }] },
     "Nobody is recorded as objecting. Josef Bühler asked for the Jews of occupied Poland to be dealt with as quickly as possible. Erich Neumann wanted Jewish workers in war industries kept until they could be replaced. Otto Hofmann and Wilhelm Stuckart spoke in favour of forced sterilization for people of part-Jewish descent.",
     "The minutes use cover words such as \"evacuation\". At his trial in 1961 Adolf Eichmann admitted that means of extermination had been discussed, and that he had left this out of the record on Heydrich's orders.",
     { gallery: [{ src: "eichmann-trial.jpg", alt: "Adolf Eichmann, wearing headphones, writes at a desk inside a glass booth, with police guards beside him", caption: "Adolf Eichmann takes notes in the glass booth at his trial in Jerusalem, 29 May 1961. His lawyer, Robert Servatius, sits in front with headphones.", credit: "Israel Government Press Office", url: "https://commons.wikimedia.org/wiki/File:Adolf_Eichmann_takes_notes_during_his_trial_USHMM_65268.jpg" }] },
@@ -1334,7 +1351,7 @@ WWH.stories([
     "Thirty copies were made. Only number 16 is known to survive, the one sent to Martin Luther at the Foreign Office. American investigators found it in the ministry's captured files after the main Nuremberg trial had ended, and used it in the later trial of government officials."
   ],
   uncertain: "Müller's death was registered in Berlin, but no body has been identified for certain. Sources disagree on whether Lange was killed or shot himself. Meyer's death is usually dated 11 April 1945. The German Historical Museum gives 1948 for Neumann's death, but the Deutsche Biographie and the standard book on the participants give 1951. Accounts differ on how far Hofmann's sentence was cut before his release, and on whether the minutes were found in December 1946 or March 1947. After the war the participants claimed that killing had not been mentioned, which Eichmann's testimony contradicts. Many exact dates and SS ranks here rest on Wikipedia.",
-  sources: ["wannsee-minutes", "jasch-participants", "ghwk-fates", "ghwk-secretary", "ushmm-wannsee", "lemo-wannsee", "bpb-wannsee", "jta-wannsee", "db-neumann", "wiki-wannsee"]
+  sources: ["yv-wannsee-minutes", "wannsee-minutes", "jasch-participants", "ghwk-fates", "ghwk-secretary", "ushmm-wannsee", "lemo-wannsee", "bpb-wannsee", "jta-wannsee", "db-neumann", "wiki-wannsee"]
 },
 {
   id: "mussolini-downfall-account", title: "The downfall of Mussolini: a detailed account", era: "ww2", topic: "The downfall of Mussolini",
@@ -1459,6 +1476,9 @@ WWH.stories([
     "Otto Ohlendorf, who had commanded one of the mobile killing units, said calmly that his men had murdered about 90,000 people in a year.",
     "Marie-Claude Vaillant-Couturier, a member of the French Resistance, testified on 28 January 1946. She had been sent to Auschwitz with 230 French women. Only 49 came home.",
     "Rudolf Höss, the commandant of Auschwitz, was in fact called by the defence, in April 1946. He described the selections and the gas chambers in detail. It was some of the most damaging testimony of the whole trial.",
+    { gallery: [{ src: "auschwitz-ramp-1944.jpg", alt: "A crowd of men, women and children stands beside a freight train, with an SS man in the middle and prisoners in striped uniforms at the left",
+      caption: "A selection of Jews from Hungary on the ramp at Auschwitz-Birkenau, May 1944. Höss described selections like this one to the court.",
+      credit: "Bernhard Walter or Ernst Hofmann, SS, from the Auschwitz Album, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_2.jpg" }] },
     { h: "The Holocaust in court" },
     "The murder of the Jews was not the centre of the case. The prosecutors, the Americans above all, put aggressive war first. Even so, the evidence set out the genocide in public for the first time. An SS officer, Wilhelm Höttl, swore that Adolf Eichmann had told him six million Jews had been killed, and the judgment repeated that figure.",
     "One record this court never saw was the minutes of the Wannsee Conference, where 15 officials had met in January 1942 to organize the murder of Europe's Jews. American investigators found the only surviving copy after the main trial had ended, and used it in the later trial of government officials.",

@@ -821,5 +821,11 @@ WWH.log([
   note: "Two new backstories. One follows the seven months in which the Axis was stopped in the desert, in Russia, in the Pacific and in the Atlantic. The other is a detailed account of Stalingrad. With them come eight events, 24 biographies, two maps and a photograph for El Alamein.",
   added: { stories: ["tide-turns-1942", "stalingrad-account"], events: ["u-559", "operation-torch", "naval-battle-guadalcanal", "toulon-scuttling", "barents-sea", "kasserine", "kharkov-1943", "convoy-battles-1943"], people: ["rommel", "alexander-harold", "paulus", "chuikov", "vasilevsky", "rokossovsky", "zaitsev", "hoth", "richthofen-wolfram", "arnim", "fredendall", "darlan", "vandegrift", "hyakutake", "callaghan", "scott-norman", "lee-willis", "basilone", "horton", "sherbrooke", "fasson", "grazier", "gretton", "hurley"] },
   changed: { events: ["stalingrad", "el-alamein", "guadalcanal", "casablanca", "battle-of-the-atlantic", "kursk"] }
+},
+{
+  at: "2026-12-28T13:04-06:00",
+  title: "Photographs from the Auschwitz Album in the Holocaust backstories",
+  note: "Six photographs taken by the SS at Auschwitz-Birkenau in 1944 now stand in three backstories: the Holocaust, the Wannsee Conference and the Nuremberg trials. The Holocaust account also says where the album came from. Its earlier title photograph, from the Warsaw ghetto, moved into the section on resistance.",
+  changed: { stories: ["the-holocaust", "wannsee-conference-account", "making-of-nuremberg"] }
 }
 ]);
