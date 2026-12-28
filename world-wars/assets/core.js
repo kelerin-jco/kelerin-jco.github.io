@@ -15,7 +15,7 @@ const WWH = {
   /* The ship records are large, so only the pages that show them have them in their script list.
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
   rosterVersion: 1, // raise when a file in data/rosters/ changes
-  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=1", "ships-it.js?v=1", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=1"],
+  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=2", "ships-it.js?v=1", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=1"],
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
     us: { name: "US Navy", flag: "us" },
@@ -135,6 +135,7 @@ const WWH = {
     "gru": { name: "Soviet military intelligence", file: "intelligence" },
     "french-army": { name: "French Army", file: "army" },
     "free-french": { name: "Free French Forces", file: "army" },
+    "italian-navy": { name: "Royal Italian Navy", file: "navy" },
     "italian-army": { name: "Royal Italian Army", file: "army" },
     "polish-army": { name: "Polish Army", file: "army" },
     "polish-cipher": { name: "Polish Cipher Bureau", file: "intelligence" },

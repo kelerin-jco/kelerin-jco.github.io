@@ -71,7 +71,8 @@ WWH.ships([
   photo: { src: "ships/de-nassau.jpg", credit: "US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:German_battleship_SMS_Nassau_NH_46827.jpg", alt: "Photograph of the ship Nassau", caption: "Nassau." },
   sources: [
     { title: "SMS Nassau", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Nassau" },
-    { title: "Nassau", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/nassau/index.html" }
+    { title: "Nassau", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/nassau/index.html" },
+    { title: "Nassau (Schiff, 1909)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Nassau_(Schiff,_1909)" }
   ]
 },
 {
@@ -113,7 +114,8 @@ WWH.ships([
   photo: { src: "ships/de-westfalen.jpg", credit: "Library of Congress", url: "https://commons.wikimedia.org/wiki/File:SMS_Westfalen_LOC_25466u.jpg", alt: "Photograph of the ship Westfalen", caption: "Westfalen." },
   sources: [
     { title: "SMS Westfalen", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Westfalen" },
-    { title: "Westfalen", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/westfalen/index.html" }
+    { title: "Westfalen", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/westfalen/index.html" },
+    { title: "Westfalen (Schiff, 1909)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Westfalen_(Schiff,_1909)" }
   ]
 },
 {
@@ -157,7 +159,8 @@ WWH.ships([
   photo: { src: "ships/de-rheinland.jpg", credit: "Arthur Renard, US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:SMS_Rheinland_NH_46835.jpg", alt: "Photograph of the ship Rheinland", caption: "Rheinland." },
   sources: [
     { title: "SMS Rheinland", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Rheinland" },
-    { title: "Rheinland", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/rheinland/index.html" }
+    { title: "Rheinland", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/rheinland/index.html" },
+    { title: "Rheinland (Schiff, 1910)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Rheinland_(Schiff,_1910)" }
   ]
 },
 {
@@ -196,7 +199,8 @@ WWH.ships([
   photo: { src: "ships/de-posen.jpg", credit: "Arthur Renard, US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:SMS_Posen_NH_46831.jpg", alt: "Photograph of the ship Posen", caption: "Posen." },
   sources: [
     { title: "SMS Posen", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Posen" },
-    { title: "Posen", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/posen/index.html" }
+    { title: "Posen", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/posen/index.html" },
+    { title: "Posen (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Posen_(Schiff)" }
   ]
 },
 {
@@ -239,7 +243,8 @@ WWH.ships([
   photo: { src: "ships/de-helgoland.jpg", credit: "Underwood & Underwood", url: "https://commons.wikimedia.org/wiki/File:SMS_Helgoland_steams_home_with_crews_from_Scapa_Flow.png", alt: "Photograph of the ship Helgoland", caption: "Helgoland bringing home crews from Scapa Flow." },
   sources: [
     { title: "SMS Helgoland (1909)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Helgoland_(1909)" },
-    { title: "Helgoland", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/helgoland/index.html" }
+    { title: "Helgoland", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/helgoland/index.html" },
+    { title: "Helgoland (Schiff, 1911)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Helgoland_(Schiff,_1911)" }
   ]
 },
 {
@@ -281,7 +286,8 @@ WWH.ships([
   photo: { src: "ships/de-ostfriesland.jpg", credit: "US Navy", url: "https://commons.wikimedia.org/wiki/File:USS_Ostfriesland_NH_43709.jpg", alt: "Photograph of the ship Ostfriesland", caption: "Under the American flag as USS Ostfriesland, 1920." },
   sources: [
     { title: "SMS Ostfriesland", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Ostfriesland" },
-    { title: "Ostfriesland", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/ostfriesland/index.html" }
+    { title: "Ostfriesland", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/ostfriesland/index.html" },
+    { title: "Ostfriesland (Schiff, 1911)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Ostfriesland_(Schiff,_1911)" }
   ]
 },
 {
@@ -320,7 +326,8 @@ WWH.ships([
   photo: { src: "ships/de-thuringen.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Thuringen.png", alt: "Photograph of the ship Thüringen", caption: "Thüringen." },
   sources: [
     { title: "SMS Thüringen", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Th%C3%BCringen" },
-    { title: "Thüringen", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/thuringen/index.html" }
+    { title: "Thüringen", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/thuringen/index.html" },
+    { title: "Thüringen (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Th%C3%BCringen_(Schiff)" }
   ]
 },
 {
@@ -360,7 +367,8 @@ WWH.ships([
   photo: { src: "ships/de-oldenburg.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:Linienschiff_SMS_OLDENBURG_um_1910.jpg", alt: "Photograph of the ship Oldenburg", caption: "Oldenburg, about 1912." },
   sources: [
     { title: "SMS Oldenburg (1910)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Oldenburg_(1910)" },
-    { title: "Oldenburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/oldenburg/index.html" }
+    { title: "Oldenburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/oldenburg/index.html" },
+    { title: "Oldenburg (Schiff, 1912)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Oldenburg_(Schiff,_1912)" }
   ]
 },
 {
@@ -405,7 +413,8 @@ WWH.ships([
   photo: { src: "ships/de-kaiser.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Kaiser_parade_1913-14.jpg", alt: "Photograph of the ship Kaiser", caption: "Kaiser at a naval parade, 1913 or 1914." },
   sources: [
     { title: "SMS Kaiser (1911)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Kaiser_(1911)" },
-    { title: "Kaiser", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/kaiser/index.html" }
+    { title: "Kaiser", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/kaiser/index.html" },
+    { title: "Kaiser (Schiff, 1912)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Kaiser_(Schiff,_1912)" }
   ]
 },
 {
@@ -444,7 +453,8 @@ WWH.ships([
   photo: { src: "ships/de-friedrich-der-grosse.jpg", credit: "Royal Navy official photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Friedrich_der_Grosse2.jpg", alt: "Photograph of the ship Friedrich der Grosse", caption: "Friedrich der Grosse." },
   sources: [
     { title: "SMS Friedrich der Grosse (1911)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Friedrich_der_Grosse_(1911)" },
-    { title: "Friedrich der Grosse", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/friedrichdergrosse/index.html" }
+    { title: "Friedrich der Grosse", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/friedrichdergrosse/index.html" },
+    { title: "Friedrich der Große (Schiff, 1912)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Friedrich_der_Gro%C3%9Fe_(Schiff,_1912)" }
   ]
 },
 {
@@ -480,7 +490,8 @@ WWH.ships([
   photo: { src: "ships/de-kaiserin.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Kaiserin_stbd_view.jpeg", alt: "Photograph of the ship Kaiserin", caption: "Kaiserin." },
   sources: [
     { title: "SMS Kaiserin", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Kaiserin" },
-    { title: "Kaiserin", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/kaiserin/index.html" }
+    { title: "Kaiserin", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/kaiserin/index.html" },
+    { title: "Kaiserin (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Kaiserin_(Schiff)" }
   ]
 },
 {
@@ -519,7 +530,8 @@ WWH.ships([
   photo: { src: "ships/de-prinzregent-luitpold.jpg", credit: "Arthur Renard", url: "https://commons.wikimedia.org/wiki/File:SMS_Prinzregent_Luitpold.jpg", alt: "Photograph of the ship Prinzregent Luitpold", caption: "Prinzregent Luitpold." },
   sources: [
     { title: "SMS Prinzregent Luitpold", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Prinzregent_Luitpold" },
-    { title: "Prinzregent Luitpold", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/prinzregentluitpold/index.html" }
+    { title: "Prinzregent Luitpold", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/prinzregentluitpold/index.html" },
+    { title: "Prinzregent Luitpold (Schiff, 1913)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Prinzregent_Luitpold_(Schiff,_1913)" }
   ]
 },
 {
@@ -558,7 +570,8 @@ WWH.ships([
   photo: { src: "ships/de-konig-albert.jpg", credit: "Bain News Service, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:SMS_König_Albert.jpg", alt: "Photograph of the ship König Albert", caption: "König Albert." },
   sources: [
     { title: "SMS König Albert", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_K%C3%B6nig_Albert" },
-    { title: "König Albert", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/konigalbert/index.html" }
+    { title: "König Albert", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/konigalbert/index.html" },
+    { title: "König Albert (Schiff, 1913)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/K%C3%B6nig_Albert_(Schiff,_1913)" }
   ]
 },
 {
@@ -603,7 +616,8 @@ WWH.ships([
   photo: { src: "ships/de-konig.jpg", credit: "British Naval Intelligence", url: "https://commons.wikimedia.org/wiki/File:SMS_Konig.jpg", alt: "Drawing of the ship König", caption: "König on a British recognition drawing of 1918.", label: "Drawing" },
   sources: [
     { title: "SMS König", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_K%C3%B6nig" },
-    { title: "König", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/konig/index.html" }
+    { title: "König", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/konig/index.html" },
+    { title: "König (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/K%C3%B6nig_(Schiff)" }
   ]
 },
 {
@@ -654,7 +668,8 @@ WWH.ships([
   photo: { src: "ships/de-grosser-kurfurst.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Großer_Kurfürst.jpg", alt: "Photograph of the ship Grosser Kurfürst", caption: "Grosser Kurfürst." },
   sources: [
     { title: "SMS Grosser Kurfürst (1913)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Grosser_Kurf%C3%BCrst_(1913)" },
-    { title: "Grosser Kurfürst", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/grosserkurfurst/index.html" }
+    { title: "Grosser Kurfürst", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/grosserkurfurst/index.html" },
+    { title: "Großer Kurfürst (Schiff, 1914)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Kurf%C3%BCrst_(Schiff,_1914)" }
   ]
 },
 {
@@ -698,7 +713,8 @@ WWH.ships([
   photo: { src: "ships/de-markgraf.jpg", credit: "W. L. Wyllie, National Maritime Museum, Greenwich", url: "https://commons.wikimedia.org/wiki/File:The_German_battleships_'Markgraf'_and_'Bayern'_in_the_Firth_of_Forth,_November_1918_RMG_PW1742.jpg", alt: "Painting of the ship Markgraf", caption: "Markgraf and Bayern in the Firth of Forth, November 1918, on their way to internment.", label: "Painting" },
   sources: [
     { title: "SMS Markgraf", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Markgraf" },
-    { title: "Markgraf", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/markgraf/index.html" }
+    { title: "Markgraf", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/markgraf/index.html" },
+    { title: "Markgraf (Schiff, 1914)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Markgraf_(Schiff,_1914)" }
   ]
 },
 {
@@ -744,7 +760,8 @@ WWH.ships([
   photo: { src: "ships/de-kronprinz.jpg", credit: "Royal Navy official photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Kronprinz_Wilhelm_in_Scapa_Flow.jpg", alt: "Photograph of the ship Kronprinz", caption: "Kronprinz Wilhelm at Scapa Flow." },
   sources: [
     { title: "SMS Kronprinz (1914)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Kronprinz_(1914)" },
-    { title: "Kronprinz", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/kronprinzwilhlem/index.html" }
+    { title: "Kronprinz", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/kronprinzwilhlem/index.html" },
+    { title: "Kronprinz (Schiff, 1914)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Kronprinz_(Schiff,_1914)" }
   ]
 },
 {
@@ -783,7 +800,8 @@ WWH.ships([
   photo: { src: "ships/de-bayern.jpg", credit: "German Federal Archives, Bild 183-R17811", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R17811,_Linienschiff_%22Bayern%22.jpg", alt: "Photograph of the ship Bayern", caption: "Bayern.", license: "CC BY-SA 3.0 DE" },
   sources: [
     { title: "SMS Bayern (1915)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Bayern_(1915)" },
-    { title: "Bayern", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/bayern/index.html" }
+    { title: "Bayern", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/bayern/index.html" },
+    { title: "Bayern (Schiff, 1916)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Bayern_(Schiff,_1916)" }
   ]
 },
 {
@@ -817,7 +835,8 @@ WWH.ships([
   photo: { src: "ships/de-baden.jpg", credit: "US Navy", url: "https://commons.wikimedia.org/wiki/File:Light_cruiser_FRANKFURT_(left)_and_battleship_BADEN_(right)_aground_in_Scapa_Flow,_circa_21_June_1919.jpg", alt: "Photograph of the ship Baden", caption: "Baden, right, and the cruiser Frankfurt, left, aground at Scapa Flow, June 1919." },
   sources: [
     { title: "SMS Baden (1915)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Baden_(1915)" },
-    { title: "Baden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/baden/index.html" }
+    { title: "Baden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/baden/index.html" },
+    { title: "Baden (Schiff, 1916)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Baden_(Schiff,_1916)" }
   ]
 },
 {
@@ -862,7 +881,8 @@ WWH.ships([
   photo: { src: "ships/de-von-der-tann.jpg", credit: "B. Hopkins, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:SMS_von_der_Tann_LOC_16927u.jpg", alt: "Photograph of the ship Von der Tann", caption: "Von der Tann." },
   sources: [
     { title: "SMS Von der Tann", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Von_der_Tann" },
-    { title: "Von der Tann", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/vonderTann/index.html" }
+    { title: "Von der Tann", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/vonderTann/index.html" },
+    { title: "Von der Tann (Schiff, 1910)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Von_der_Tann_(Schiff,_1910)" }
   ]
 },
 {
@@ -911,7 +931,8 @@ WWH.ships([
   photo: { src: "ships/de-moltke.jpg", credit: "Harris & Ewing", url: "https://commons.wikimedia.org/wiki/File:SMS_Moltke_Hampton_Roads_1912_FINAL.jpg", alt: "Photograph of the ship Moltke", caption: "Moltke at Hampton Roads, Virginia, 1912." },
   sources: [
     { title: "SMS Moltke", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Moltke" },
-    { title: "Moltke", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/moltke/index.html" }
+    { title: "Moltke", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/moltke/index.html" },
+    { title: "Moltke (Schiff, 1911)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Moltke_(Schiff,_1911)" }
   ]
 },
 {
@@ -956,7 +977,8 @@ WWH.ships([
   photo: { src: "ships/de-goeben.jpg", credit: "Unknown photographer, Imperial War Museums", url: "https://commons.wikimedia.org/wiki/File:Sms_Goeben_Q22325.jpg", alt: "Photograph of the ship Goeben (Yavuz Sultan Selim)", caption: "Goeben." },
   sources: [
     { title: "SMS Goeben", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Goeben" },
-    { title: "Goeben", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/goeben/index.html" }
+    { title: "Goeben", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/goeben/index.html" },
+    { title: "Goeben (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Goeben_(Schiff)" }
   ]
 },
 {
@@ -1000,7 +1022,8 @@ WWH.ships([
   photo: { src: "ships/de-seydlitz.jpg", credit: "M. L. Carstens", url: "https://commons.wikimedia.org/wiki/File:German_battlecruiser_SMS_Seydlitz_in_port_c1913.jpg", alt: "Photograph of the ship Seydlitz", caption: "Seydlitz in port, about 1913." },
   sources: [
     { title: "SMS Seydlitz", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Seydlitz" },
-    { title: "Seydlitz", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/seydlitz/index.html" }
+    { title: "Seydlitz", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/seydlitz/index.html" },
+    { title: "Seydlitz (Schiff, 1913)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Seydlitz_(Schiff,_1913)" }
   ]
 },
 {
@@ -1045,7 +1068,8 @@ WWH.ships([
   photo: { src: "ships/de-derfflinger.jpg", credit: "N. George", url: "https://commons.wikimedia.org/wiki/File:SMS_Derfflinger_in_Scapa_Flow_1919.jpg", alt: "Photograph of the ship Derfflinger", caption: "Derfflinger at Scapa Flow, 1919." },
   sources: [
     { title: "SMS Derfflinger", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Derfflinger" },
-    { title: "Derfflinger", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/derfflinger/index.html" }
+    { title: "Derfflinger", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/derfflinger/index.html" },
+    { title: "Derfflinger (Schiff, 1914)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Derfflinger_(Schiff,_1914)" }
   ]
 },
 {
@@ -1079,7 +1103,8 @@ WWH.ships([
   photo: { src: "ships/de-lutzow-1913.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:Schlachtkreuzer_(Großer_Kreuzer)_SMS_LÜTZOW._Aufnahmeort_und_Aufnahmedatum_unbekannt.jpg", alt: "Photograph of the ship Lützow (1913)", caption: "Lützow, about 1915." },
   sources: [
     { title: "SMS Lützow", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_L%C3%BCtzow" },
-    { title: "Lützow", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/lutzow/index.html" }
+    { title: "Lützow", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/lutzow/index.html" },
+    { title: "Lützow (Schiff, 1915)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/L%C3%BCtzow_(Schiff,_1915)" }
   ]
 },
 {
@@ -1113,7 +1138,8 @@ WWH.ships([
   photo: { src: "ships/de-hindenburg.jpg", credit: "Royal Navy official photographer", url: "https://commons.wikimedia.org/wiki/File:Hindenburg_scapa.jpg", alt: "Photograph of the ship Hindenburg", caption: "Hindenburg after the scuttling at Scapa Flow." },
   sources: [
     { title: "SMS Hindenburg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Hindenburg" },
-    { title: "Hindenburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/hindenburg/index.html" }
+    { title: "Hindenburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battlecruiser/hindenburg/index.html" },
+    { title: "Hindenburg (Schiff, 1917)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Hindenburg_(Schiff,_1917)" }
   ]
 },
 {
@@ -1147,7 +1173,8 @@ WWH.ships([
   photo: { src: "ships/de-pommern.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Pommern_Postkarte_001.jpg", alt: "Photograph of the ship Pommern", caption: "Pommern on a postcard." },
   sources: [
     { title: "SMS Pommern", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Pommern" },
-    { title: "Pommern", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/pommern/index.html" }
+    { title: "Pommern", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/pommern/index.html" },
+    { title: "Pommern (Schiff, 1907)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Pommern_(Schiff,_1907)" }
   ]
 },
 {
@@ -1182,7 +1209,8 @@ WWH.ships([
   photo: { src: "ships/de-hannover.jpg", credit: "K. Koch, US National Archives", url: "https://commons.wikimedia.org/wiki/File:High_Seas_Fleet_2nd_Battleship_Squadron_HD-SN-99-02146.JPG", alt: "Photograph of the ship Hannover", caption: "The Second Battle Squadron, to which Hannover belonged." },
   sources: [
     { title: "SMS Hannover", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Hannover" },
-    { title: "Hannover", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/hannover/index.html" }
+    { title: "Hannover", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/hannover/index.html" },
+    { title: "Hannover (Schiff, 1907)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Hannover_(Schiff,_1907)" }
   ]
 },
 {
@@ -1215,7 +1243,8 @@ WWH.ships([
   photo: { src: "ships/de-deutschland-1904.jpg", credit: "German Federal Archives, DVM 10 Bild-23-61-08", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_DVM_10_Bild-23-61-08,_Linienschiff_%22SMS_Deutschland%22.jpg", alt: "Photograph of the ship Deutschland (1904)", caption: "Deutschland.", license: "CC BY-SA 3.0 DE" },
   sources: [
     { title: "SMS Deutschland (1904)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Deutschland_(1904)" },
-    { title: "Deutschland", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/deutschland/index.html" }
+    { title: "Deutschland", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/deutschland/index.html" },
+    { title: "Deutschland (Schiff, 1906)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Deutschland_(Schiff,_1906)" }
   ]
 },
 {
@@ -1257,7 +1286,8 @@ WWH.ships([
   sources: [
     { title: "SMS Schlesien", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Schlesien" },
     { title: "Schlesien", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/schlesien/index.html" },
-    { title: "Schlesien", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/linienschiffe/schlesien/index.html" }
+    { title: "Schlesien", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/linienschiffe/schlesien/index.html" },
+    { title: "Schlesien (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Schlesien_(Schiff)" }
   ]
 },
 {
@@ -1301,7 +1331,8 @@ WWH.ships([
   sources: [
     { title: "SMS Schleswig-Holstein", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein" },
     { title: "Schleswig-Holstein", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/battleships/schleswigholstein/index.html" },
-    { title: "Schleswig-Holstein", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/linienschiffe/schleswigholstein/index.html" }
+    { title: "Schleswig-Holstein", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/linienschiffe/schleswigholstein/index.html" },
+    { title: "Schleswig-Holstein (Schiff, 1908)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Schleswig-Holstein_(Schiff,_1908)" }
   ]
 },
 {
@@ -1336,7 +1367,8 @@ WWH.ships([
   photo: { src: "ships/de-blucher-1908.jpg", credit: "Bain News Service, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:BLUCHER_-_Germany_LCCN2014697610.jpg", alt: "Photograph of the ship Blücher (1908)", caption: "Blücher." },
   sources: [
     { title: "SMS Blücher", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Bl%C3%BCcher" },
-    { title: "Blücher", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/blucher/index.html" }
+    { title: "Blücher", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/blucher/index.html" },
+    { title: "Blücher (Schiff, 1909)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Bl%C3%BCcher_(Schiff,_1909)" }
   ]
 },
 {
@@ -1371,7 +1403,8 @@ WWH.ships([
   photo: { src: "ships/de-scharnhorst-1906.jpg", credit: "Arthur Renard", url: "https://commons.wikimedia.org/wiki/File:SMS_Scharnhorst_by_Arthur_Renard.jpg", alt: "Photograph of the ship Scharnhorst (1906)", caption: "Scharnhorst." },
   sources: [
     { title: "SMS Scharnhorst", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Scharnhorst" },
-    { title: "Scharnhorst", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/scharnhorst/index.html" }
+    { title: "Scharnhorst", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/scharnhorst/index.html" },
+    { title: "Scharnhorst (Schiff, 1907)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Scharnhorst_(Schiff,_1907)" }
   ]
 },
 {
@@ -1406,7 +1439,8 @@ WWH.ships([
   photo: { src: "ships/de-gneisenau-1906.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Gneisenau.jpg", alt: "Photograph of the ship Gneisenau (1906)", caption: "Gneisenau." },
   sources: [
     { title: "SMS Gneisenau", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Gneisenau" },
-    { title: "Gneisenau", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/gneisenau/index.html" }
+    { title: "Gneisenau", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/gneisenau/index.html" },
+    { title: "Gneisenau (Schiff, 1908)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Gneisenau_(Schiff,_1908)" }
   ]
 },
 {
@@ -1439,7 +1473,8 @@ WWH.ships([
   photo: { src: "ships/de-prinz-adalbert.jpg", credit: "Bain News Service, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:SMS_Prinz_Adalbert_Bain_picture.jpg", alt: "Photograph of the ship Prinz Adalbert", caption: "Prinz Adalbert." },
   sources: [
     { title: "SMS Prinz Adalbert (1901)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Prinz_Adalbert_(1901)" },
-    { title: "Prinz Adalbert", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/prinzadalbert/index.html" }
+    { title: "Prinz Adalbert", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/prinzadalbert/index.html" },
+    { title: "Prinz Adalbert (Schiff, 1904)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Prinz_Adalbert_(Schiff,_1904)" }
   ]
 },
 {
@@ -1467,7 +1502,8 @@ WWH.ships([
   photo: { src: "ships/de-friedrich-carl.jpg", credit: "Max Dreblow", url: "https://commons.wikimedia.org/wiki/File:SMS_Friedrich_Carl_-_Max_Dreblow.jpg", alt: "Photograph of the ship Friedrich Carl", caption: "Friedrich Carl." },
   sources: [
     { title: "SMS Friedrich Carl (1902)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Friedrich_Carl_(1902)" },
-    { title: "Friedrich Carl", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/friedrichcarl/index.html" }
+    { title: "Friedrich Carl", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/friedrichcarl/index.html" },
+    { title: "Friedrich Carl (Schiff, 1903)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Friedrich_Carl_(Schiff,_1903)" }
   ]
 },
 {
@@ -1501,7 +1537,8 @@ WWH.ships([
   photo: { src: "ships/de-yorck.jpg", credit: "Arthur Renard, US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:SMS_Yorck_NH_45198.jpg", alt: "Photograph of the ship Yorck", caption: "Yorck." },
   sources: [
     { title: "SMS Yorck", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Yorck" },
-    { title: "Yorck", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/yorck/index.html" }
+    { title: "Yorck", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/yorck/index.html" },
+    { title: "Yorck (Schiff, 1905)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Yorck_(Schiff,_1905)" }
   ]
 },
 {
@@ -1535,7 +1572,8 @@ WWH.ships([
   photo: { src: "ships/de-roon.jpg", credit: "Bain News Service, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:SMS_Roon_LOC_ggbain_28287.jpg", alt: "Photograph of the ship Roon", caption: "Roon." },
   sources: [
     { title: "SMS Roon", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Roon" },
-    { title: "Roon", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/roon/index.html" }
+    { title: "Roon", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/armoredcruiser/roon/index.html" },
+    { title: "Roon (Schiff, 1906)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Roon_(Schiff,_1906)" }
   ]
 },
 {
@@ -1569,7 +1607,8 @@ WWH.ships([
   photo: { src: "ships/de-emden-1908.jpg", credit: "Allan C. Green, State Library Victoria", url: "https://commons.wikimedia.org/wiki/File:SMS_Emden_SLV_AllanGreen.jpg", alt: "Photograph of the ship Emden (1908)", caption: "The wreck of Emden on the Cocos Islands." },
   sources: [
     { title: "SMS Emden", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Emden" },
-    { title: "Emden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/emden/index.html" }
+    { title: "Emden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/emden/index.html" },
+    { title: "Emden (Schiff, 1909)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Emden_(Schiff,_1909)" }
   ]
 },
 {
@@ -1606,7 +1645,8 @@ WWH.ships([
   photo: { src: "ships/de-dresden.jpg", credit: "Library of Congress", url: "https://commons.wikimedia.org/wiki/File:SMS_Dresden_German_Cruiser_LOC_16727.jpg", alt: "Photograph of the ship Dresden", caption: "Dresden." },
   sources: [
     { title: "SMS Dresden (1907)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Dresden_(1907)" },
-    { title: "Dresden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/dresden/index.html" }
+    { title: "Dresden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/dresden/index.html" },
+    { title: "Dresden (Schiff, 1908)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Dresden_(Schiff,_1908)" }
   ]
 },
 {
@@ -1640,7 +1680,8 @@ WWH.ships([
   photo: { src: "ships/de-karlsruhe-1912.jpg", credit: "Bain News Service, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:SMS_Karlsruhe_LOC_ggbain_18974.jpg", alt: "Photograph of the ship Karlsruhe (1912)", caption: "Karlsruhe." },
   sources: [
     { title: "SMS Karlsruhe (1912)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Karlsruhe_(1912)" },
-    { title: "Karlsruhe", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/karlsruhe/index.html" }
+    { title: "Karlsruhe", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/karlsruhe/index.html" },
+    { title: "Karlsruhe (Schiff, 1914)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Karlsruhe_(Schiff,_1914)" }
   ]
 },
 {
@@ -1674,7 +1715,8 @@ WWH.ships([
   photo: { src: "ships/de-konigsberg-1905.jpg", credit: "Walther Dobbertin, German Federal Archives, Bild 105-DOA3002", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_105-DOA3002,_Deutsch-Ostafrika,_Kreuzer_Königsberg.jpg", alt: "Photograph of the ship Königsberg (1905)", caption: "Königsberg in German East Africa.", license: "CC BY-SA 3.0 DE" },
   sources: [
     { title: "SMS Königsberg (1905)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_K%C3%B6nigsberg_(1905)" },
-    { title: "Königsberg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/konigsberg/index.html" }
+    { title: "Königsberg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/konigsberg/index.html" },
+    { title: "Königsberg (Schiff, 1907)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Schiff,_1907)" }
   ]
 },
 {
@@ -1706,7 +1748,8 @@ WWH.ships([
   photo: { src: "ships/de-leipzig-1905.jpg", credit: "Unknown photographer, from The Great World War: a history", url: "https://commons.wikimedia.org/wiki/File:SMS_Leipzig.jpeg", alt: "Photograph of the ship Leipzig (1905)", caption: "Leipzig." },
   sources: [
     { title: "SMS Leipzig (1905)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Leipzig_(1905)" },
-    { title: "Leipzig", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/leipzig/index.html" }
+    { title: "Leipzig", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/leipzig/index.html" },
+    { title: "Leipzig (Schiff, 1906)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Leipzig_(Schiff,_1906)" }
   ]
 },
 {
@@ -1738,7 +1781,8 @@ WWH.ships([
   photo: { src: "ships/de-nurnberg-1906.jpg", credit: "Bain News Service, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:NURNBERG_LCCN2014698326.jpg", alt: "Photograph of the ship Nürnberg (1906)", caption: "Labeled Nürnberg by the Library of Congress. Another copy names her sister Königsberg." },
   sources: [
     { title: "SMS Nürnberg (1906)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_N%C3%BCrnberg_(1906)" },
-    { title: "Nürnberg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/nurnberg/index.html" }
+    { title: "Nürnberg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/nurnberg/index.html" },
+    { title: "Nürnberg (Schiff, 1908)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/N%C3%BCrnberg_(Schiff,_1908)" }
   ]
 },
 {
@@ -1778,7 +1822,8 @@ WWH.ships([
   photo: { src: "ships/de-breslau.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Breslau_2.jpg", alt: "Photograph of the ship Breslau (Midilli)", caption: "Breslau." },
   sources: [
     { title: "SMS Breslau", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Breslau" },
-    { title: "Breslau", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/breslau/index.html" }
+    { title: "Breslau", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/breslau/index.html" },
+    { title: "Midilli (Schiff)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Midilli_(Schiff)" }
   ]
 },
 {
@@ -1810,7 +1855,8 @@ WWH.ships([
   photo: { src: "ships/de-magdeburg.jpg", credit: "German Federal Archives, Bild 146-2007-0221", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2007-0221,_Kleiner_Kreuzer_Magdeburg.jpg", alt: "Photograph of the ship Magdeburg", caption: "Magdeburg.", license: "CC BY-SA 3.0 DE" },
   sources: [
     { title: "SMS Magdeburg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Magdeburg" },
-    { title: "Magdeburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/magdeburg/index.html" }
+    { title: "Magdeburg", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/magdeburg/index.html" },
+    { title: "Magdeburg (Schiff, 1912)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Magdeburg_(Schiff,_1912)" }
   ]
 },
 {
@@ -1841,7 +1887,8 @@ WWH.ships([
   photo: { src: "ships/de-mainz.jpg", credit: "Arthur Renard, US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:SMS_Mainz_NH_46822.jpg", alt: "Photograph of the ship Mainz", caption: "Mainz." },
   sources: [
     { title: "SMS Mainz", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Mainz" },
-    { title: "Mainz", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/mainz/index.html" }
+    { title: "Mainz", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/mainz/index.html" },
+    { title: "Mainz (Schiff, 1909)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Mainz_(Schiff,_1909)" }
   ]
 },
 {
@@ -1872,7 +1919,8 @@ WWH.ships([
   photo: { src: "ships/de-coln-1909.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:SMS_Coeln.jpg", alt: "Photograph of the ship Cöln", caption: "Cöln." },
   sources: [
     { title: "SMS Cöln (1909)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_C%C3%B6ln_(1909)" },
-    { title: "Cöln", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/coln/index.html" }
+    { title: "Cöln", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/coln/index.html" },
+    { title: "Cöln (Schiff, 1911)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/C%C3%B6ln_(Schiff,_1911)" }
   ]
 },
 {
@@ -1905,7 +1953,8 @@ WWH.ships([
   photo: { src: "ships/de-wiesbaden.jpg", credit: "F. Finke", url: "https://commons.wikimedia.org/wiki/File:Light_Cruiser_SMS_Wiesbaden,_1915.jpg", alt: "Photograph of the ship Wiesbaden", caption: "Wiesbaden, 1915." },
   sources: [
     { title: "SMS Wiesbaden", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Wiesbaden" },
-    { title: "Wiesbaden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/wiesbaden/index.html" }
+    { title: "Wiesbaden", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/wiesbaden/index.html" },
+    { title: "Wiesbaden (Schiff, 1915)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Wiesbaden_(Schiff,_1915)" }
   ]
 },
 {
@@ -1948,7 +1997,8 @@ WWH.ships([
   photo: { src: "ships/de-frankfurt.jpg", credit: "US Navy", url: "https://commons.wikimedia.org/wiki/File:Frankfurt_(ship,_1915)_-_NH_2063_-_cropped.jpg", alt: "Photograph of the ship Frankfurt", caption: "Frankfurt in American hands, about 1920." },
   sources: [
     { title: "SMS Frankfurt", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/SMS_Frankfurt" },
-    { title: "Frankfurt", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/frankfurt/index.html" }
+    { title: "Frankfurt", publisher: "German Naval History", url: "https://german-navy.de/hochseeflotte/ships/smallcruiser/frankfurt/index.html" },
+    { title: "Frankfurt (Schiff, 1915)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Frankfurt_(Schiff,_1915)" }
   ]
 },
 {
@@ -1975,16 +2025,17 @@ WWH.ships([
   ],
   losses: [
     { d: "1941-05-26", t: "Torpedo hit from Swordfish aircraft", killed: "1", wounded: "5", note: "This was the hit amidships in the first carrier attack.", one: true },
-    { d: "1941-05-27", t: "Sunk west of Brest", killed: "about 2,100", wounded: "not found", note: "Worked out from 114 survivors of more than 2,200 on board.", one: true }
+    { d: "1941-05-27", t: "Sunk west of Brest", killed: "about 2,100", wounded: "not found", note: "Worked out from 114 survivors of more than 2,200 on board. Admiral Günther Lütjens and Captain Ernst Lindemann were among the dead.", one: true }
   ],
   captains: [
-    { name: "Ernst Lindemann", from: "1940-08-24", to: "1941-05-27", killed: true }
+    { name: "Ernst Lindemann", from: "1940-08-24", to: "1941-05-27", killed: true, person: "lindemann" }
   ],
   doubt: ["Whether British torpedoes or her own scuttling charges sank her in the end is still debated.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
   photo: { src: "ships/de-bismarck.jpg", credit: "Paul Schmalenbach", url: "https://commons.wikimedia.org/wiki/File:German_Battleship_Bismarck_in_the_Grimstadfjord.jpg", alt: "Photograph of the ship Bismarck", caption: "Bismarck in the Grimstadfjord near Bergen, 21 May 1941." },
   sources: [
     { title: "German battleship Bismarck", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_battleship_Bismarck" },
-    { title: "Bismarck", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/bismarck/index.html" }
+    { title: "Bismarck", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/bismarck/index.html" },
+    { title: "Bismarck (Schiff, 1940)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Bismarck_(Schiff,_1940)" }
   ]
 },
 {
@@ -2030,7 +2081,8 @@ WWH.ships([
   photo: { src: "ships/de-tirpitz.jpg", credit: "US Navy", url: "https://commons.wikimedia.org/wiki/File:Tirpitz-2_b.jpg", alt: "Photograph of the ship Tirpitz", caption: "Tirpitz." },
   sources: [
     { title: "German battleship Tirpitz", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_battleship_Tirpitz" },
-    { title: "Tirpitz", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/tirpitz/index.html" }
+    { title: "Tirpitz", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/tirpitz/index.html" },
+    { title: "Tirpitz (Schiff, 1941)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Tirpitz_(Schiff,_1941)" }
   ]
 },
 {
@@ -2068,13 +2120,14 @@ WWH.ships([
     { name: "Otto Ciliax", from: "1939-01", to: "1939-10" },
     { name: "Kurt Caesar Hoffmann", from: "1939-10", to: "1942-03", photo: { src: "ships/captains/de-kurt-hoffmann.jpg", credit: "Schenck, German Federal Archives", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2004-1123-500,_Kurt-Cäsar_Hoffmann.jpg", license: "CC BY-SA 3.0 DE" } },
     { name: "Friedrich Hüffmeier", from: "1942-04", to: "1943-10" },
-    { name: "Fritz Hintze", from: "1943-10", to: "1943-12-26", killed: true }
+    { name: "Fritz Hintze", from: "1943-10", to: "1943-12-26", killed: true, person: "hintze" }
   ],
   doubt: ["German Naval History prints 25 December 1943 as the date of her loss in one place.", "Merchant ships in Operation Berlin: 22 is the common total for both battleships.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
   photo: { src: "ships/de-scharnhorst.jpg", credit: "National Museum of the US Navy", url: "https://commons.wikimedia.org/wiki/File:Lot-2275-47_(26791518531).jpg", alt: "Photograph of the ship Scharnhorst (1936)", caption: "Scharnhorst." },
   sources: [
     { title: "German battleship Scharnhorst", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_battleship_Scharnhorst" },
-    { title: "Scharnhorst", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/scharnhorst/index.html" }
+    { title: "Scharnhorst", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/scharnhorst/index.html" },
+    { title: "Scharnhorst (Schiff, 1939)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Scharnhorst_(Schiff,_1939)" }
   ]
 },
 {
@@ -2121,7 +2174,8 @@ WWH.ships([
   photo: { src: "ships/de-gneisenau.jpg", credit: "National Museum of the US Navy", url: "https://commons.wikimedia.org/wiki/File:Lot-2275-58_(26254457013).jpg", alt: "Photograph of the ship Gneisenau (1936)", caption: "Gneisenau." },
   sources: [
     { title: "German battleship Gneisenau", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_battleship_Gneisenau" },
-    { title: "Gneisenau", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/gneisenau/index.html" }
+    { title: "Gneisenau", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/gneisenau/index.html" },
+    { title: "Gneisenau (Schiff, 1938)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Gneisenau_(Schiff,_1938)" }
   ]
 },
 {
@@ -2172,7 +2226,8 @@ WWH.ships([
   photo: { src: "ships/de-deutschland.jpg", credit: "Heinrich Hoffmann Collection, US National Archives", url: "https://commons.wikimedia.org/wiki/File:German_cruiser_Deutschland_in_1935.jpg", alt: "Photograph of the ship Deutschland (Lützow)", caption: "Deutschland, 1935." },
   sources: [
     { title: "German cruiser Deutschland", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_Deutschland" },
-    { title: "Deutschland", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/panzerschiffe/deutschland/index.html" }
+    { title: "Deutschland", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/panzerschiffe/deutschland/index.html" },
+    { title: "Deutschland (Schiff, 1933)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Deutschland_(Schiff,_1933)" }
   ]
 },
 {
@@ -2213,7 +2268,8 @@ WWH.ships([
   photo: { src: "ships/de-admiral-scheer.jpg", credit: "US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:Admiral_Scheer_in_Gibraltar.jpg", alt: "Photograph of the ship Admiral Scheer", caption: "Admiral Scheer at Gibraltar, about 1936." },
   sources: [
     { title: "German cruiser Admiral Scheer", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Scheer" },
-    { title: "Admiral Scheer", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/panzerschiffe/admiralscheer/index.html" }
+    { title: "Admiral Scheer", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/panzerschiffe/admiralscheer/index.html" },
+    { title: "Admiral Scheer", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Admiral_Scheer" }
   ]
 },
 {
@@ -2247,7 +2303,8 @@ WWH.ships([
   photo: { src: "ships/de-graf-spee.jpg", credit: "US National Archives", url: "https://commons.wikimedia.org/wiki/File:The_%22Graf_Spee,%22_scuttled_off_Montevideo_-_NARA_-_197095.jpg", alt: "Photograph of the ship Admiral Graf Spee", caption: "Admiral Graf Spee burning off Montevideo, December 1939." },
   sources: [
     { title: "German cruiser Admiral Graf Spee", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Graf_Spee" },
-    { title: "Admiral Graf Spee", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/panzerschiffe/admiralgrafspee/index.html" }
+    { title: "Admiral Graf Spee", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/panzerschiffe/admiralgrafspee/index.html" },
+    { title: "Admiral Graf Spee", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Admiral_Graf_Spee" }
   ]
 },
 {
@@ -2291,7 +2348,8 @@ WWH.ships([
   photo: { src: "ships/de-admiral-hipper.jpg", credit: "Royal Air Force, Pilot Officer J. D. Chandler", url: "https://commons.wikimedia.org/wiki/File:Admiral_Hipper_cruiser_in_dry_dock_at_Brest_1941.jpg", alt: "Photograph of the ship Admiral Hipper", caption: "Admiral Hipper in dry dock at Brest, 1941, seen from the air." },
   sources: [
     { title: "German cruiser Admiral Hipper", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Hipper" },
-    { title: "Admiral Hipper", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/heavycruiser/admiralhipper/index.html" }
+    { title: "Admiral Hipper", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/heavycruiser/admiralhipper/index.html" },
+    { title: "Admiral Hipper", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Admiral_Hipper" }
   ]
 },
 {
@@ -2323,7 +2381,8 @@ WWH.ships([
   photo: { src: "ships/de-blucher.jpg", credit: "A. Klein, German Federal Archives, DVM 10 Bild-23-63-09", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_DVM_10_Bild-23-63-09,_Kreuzer_%22Blücher%22.jpg", alt: "Photograph of the ship Blücher (1937)", caption: "Blücher.", license: "CC BY-SA 3.0 DE" },
   sources: [
     { title: "German cruiser Blücher", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_Bl%C3%BCcher" },
-    { title: "Blücher", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/heavycruiser/blucher/index.html" }
+    { title: "Blücher", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/heavycruiser/blucher/index.html" },
+    { title: "Blücher (Schiff, 1939)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Bl%C3%BCcher_(Schiff,_1939)" }
   ]
 },
 {
@@ -2370,7 +2429,8 @@ WWH.ships([
   photo: { src: "ships/de-prinz-eugen.jpg", credit: "US Navy", url: "https://commons.wikimedia.org/wiki/File:PE_Atomtest_1.jpg", alt: "Photograph of the ship Prinz Eugen", caption: "Prinz Eugen under American control, 1946." },
   sources: [
     { title: "German cruiser Prinz Eugen", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_Prinz_Eugen" },
-    { title: "Prinz Eugen", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/heavycruiser/prinzeugen/index.html" }
+    { title: "Prinz Eugen", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/heavycruiser/prinzeugen/index.html" },
+    { title: "Prinz Eugen (Schiff, 1940)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Prinz_Eugen_(Schiff,_1940)" }
   ]
 },
 {
@@ -2407,7 +2467,8 @@ WWH.ships([
   photo: { src: "ships/de-emden.jpg", credit: "Unknown photographer", url: "https://commons.wikimedia.org/wiki/File:Light_Cruiser_Emden_in_China_1931_crop.jpg", alt: "Photograph of the ship Emden (1925)", caption: "Emden in China, 1931." },
   sources: [
     { title: "German cruiser Emden", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_Emden" },
-    { title: "Emden", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/emden/index.html" }
+    { title: "Emden", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/emden/index.html" },
+    { title: "Emden (Schiff, 1925)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Emden_(Schiff,_1925)" }
   ]
 },
 {
@@ -2439,7 +2500,8 @@ WWH.ships([
   photo: { src: "ships/de-konigsberg.jpg", credit: "US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:Königsberg_3.jpg", alt: "Photograph of the ship Königsberg (1927)", caption: "Königsberg." },
   sources: [
     { title: "German cruiser Königsberg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_K%C3%B6nigsberg" },
-    { title: "Königsberg", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/konigsberg/index.html" }
+    { title: "Königsberg", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/konigsberg/index.html" },
+    { title: "Königsberg (Schiff, 1929)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Schiff,_1929)" }
   ]
 },
 {
@@ -2473,7 +2535,8 @@ WWH.ships([
   photo: { src: "ships/de-karlsruhe.jpg", credit: "German Federal Archives, Bild 102-12746", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12746,_Kaiser-Wilhelm-Kanal,_Kreuzer_%22Karlsruhe%22.jpg", alt: "Photograph of the ship Karlsruhe (1927)", caption: "Karlsruhe in the Kiel Canal.", license: "CC BY-SA 3.0 DE" },
   sources: [
     { title: "German cruiser Karlsruhe", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_Karlsruhe" },
-    { title: "Karlsruhe", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/karlsruhe/index.html" }
+    { title: "Karlsruhe", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/karlsruhe/index.html" },
+    { title: "Karlsruhe (Schiff, 1929)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Karlsruhe_(Schiff,_1929)" }
   ]
 },
 {
@@ -2513,7 +2576,8 @@ WWH.ships([
   photo: { src: "ships/de-koln.jpg", credit: "US Navy", url: "https://commons.wikimedia.org/wiki/File:German_light_cruiser_Köln_underway_during_late_1930s.jpg", alt: "Photograph of the ship Köln", caption: "Köln, late 1930s." },
   sources: [
     { title: "German cruiser Köln", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_K%C3%B6ln" },
-    { title: "Köln", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/koln/index.html" }
+    { title: "Köln", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/koln/index.html" },
+    { title: "Köln (Schiff, 1930)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/K%C3%B6ln_(Schiff,_1930)" }
   ]
 },
 {
@@ -2554,7 +2618,8 @@ WWH.ships([
   photo: { src: "ships/de-leipzig.jpg", credit: "National Museum of the US Navy", url: "https://commons.wikimedia.org/wiki/File:Lot-2275-77_(26867167495).jpg", alt: "Photograph of the ship Leipzig (1929)", caption: "Leipzig." },
   sources: [
     { title: "German cruiser Leipzig", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_Leipzig" },
-    { title: "Leipzig", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/leipzig/index.html" }
+    { title: "Leipzig", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/leipzig/index.html" },
+    { title: "Leipzig (Schiff, 1931)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Leipzig_(Schiff,_1931)" }
   ]
 },
 {
@@ -2594,7 +2659,8 @@ WWH.ships([
   photo: { src: "ships/de-nurnberg.jpg", credit: "German Federal Archives, DVM 10 Bild-23-63-69", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_DVM_10_Bild-23-63-69,_Leichter_Kreuzer_%22Nürnberg%22.jpg", alt: "Photograph of the ship Nürnberg (1934)", caption: "Nürnberg.", license: "CC BY-SA 3.0 DE" },
   sources: [
     { title: "German cruiser Nürnberg", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_cruiser_N%C3%BCrnberg" },
-    { title: "Nürnberg", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/nurnberg/index.html" }
+    { title: "Nürnberg", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/lightcruiser/nurnberg/index.html" },
+    { title: "Nürnberg (Schiff, 1935)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/N%C3%BCrnberg_(Schiff,_1935)" }
   ]
 },
 {
@@ -2624,7 +2690,8 @@ WWH.ships([
   photo: { src: "ships/de-graf-zeppelin.jpg", credit: "US Naval History and Heritage Command", url: "https://commons.wikimedia.org/wiki/File:Graf-Zeppelin-2.jpg", alt: "Photograph of the ship Graf Zeppelin", caption: "Graf Zeppelin with flags flying, probably at her launch in December 1938." },
   sources: [
     { title: "German aircraft carrier Graf Zeppelin", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_aircraft_carrier_Graf_Zeppelin" },
-    { title: "Graf Zeppelin", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/carrier/grafzeppelin/index.html" }
+    { title: "Graf Zeppelin", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/carrier/grafzeppelin/index.html" },
+    { title: "Graf Zeppelin (Schiff, 1938)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Graf_Zeppelin_(Schiff,_1938)" }
   ]
 }
 ]);

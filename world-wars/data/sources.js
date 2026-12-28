@@ -725,5 +725,15 @@ WWH.sources({
   "cf-zuikaku": { title: "Zuikaku: record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/Zuikak.htm" },
   "cf-chitose": { title: "Chitose: record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/ChitoseCV_t.htm" },
   "cf-chiyoda": { title: "Chiyoda: record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/Chiyoda_t.htm" },
-  "cf-shinano": { title: "Shinano: record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/Shinano.htm" }
+  "cf-shinano": { title: "Shinano: record of movement", publisher: "Combined Fleet", url: "https://www.combinedfleet.com/Shinano.htm" },
+  "en-bismarck": { title: "German battleship Bismarck", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_battleship_Bismarck" },
+  "gnh-bismarck": { title: "Bismarck", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/bismarck/index.html" },
+  "de-hintze": { title: "Fritz Hintze (in German)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Fritz_Hintze_(Marineoffizier)" },
+  "en-scharnhorst": { title: "German battleship Scharnhorst", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_battleship_Scharnhorst" },
+  "en-roma": { title: "Italian battleship Roma (1940)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Italian_battleship_Roma_(1940)" },
+  "it-roma-ship": { title: "Roma (in Italian)", publisher: "Italian Wikipedia", url: "https://it.wikipedia.org/wiki/Roma_(nave_da_battaglia_1940)" },
+  "it-cattaneo": { title: "Carlo Cattaneo (in Italian)", publisher: "Italian Wikipedia", url: "https://it.wikipedia.org/wiki/Carlo_Cattaneo_(ammiraglio)" },
+  "en-zara": { title: "Italian cruiser Zara", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Italian_cruiser_Zara" },
+  "it-toscano": { title: "Antonino Toscano (in Italian)", publisher: "Italian Wikipedia", url: "https://it.wikipedia.org/wiki/Antonino_Toscano" },
+  "en-da-barbiano": { title: "Italian cruiser Alberico da Barbiano", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Italian_cruiser_Alberico_da_Barbiano" }
 });

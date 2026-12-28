@@ -656,5 +656,10 @@ WWH.log([
   at: "2026-12-27T21:59-06:00", title: "The Russian and Soviet Navy in both World Wars",
   note: "48 pages for the battleships, battlecruisers and cruisers of the Tsar's fleet and of the Soviet Navy, 46 of them with a photo. Each has her history, damage and repairs, the men lost, her wartime commanders and her fate, and there is a timeline of the navy from 1914 to 1944. Dates that only one source confirms are marked. Submarines and destroyers are not included.",
   added: { ships: ["ru-gangut", "ru-petropavlovsk-1911", "ru-sevastopol-1911", "ru-poltava-1911", "ru-imperatritsa-mariya", "ru-ekaterina-velikaya", "ru-aleksandr-iii", "ru-nikolai-i", "ru-izmail", "ru-slava", "ru-tsesarevich", "ru-andrei-pervozvanny", "ru-pavel-i", "ru-evstafi", "ru-ioann-zlatoust", "ru-potemkin", "ru-rostislav", "ru-tri-sviatitelia", "ru-peresvet", "ru-chesma", "ru-rurik", "ru-pallada", "ru-bayan", "ru-admiral-makarov", "ru-gromoboi", "ru-rossia", "ru-aurora", "ru-diana", "ru-askold", "ru-zhemchug", "ru-oleg", "ru-bogatyr", "ru-pamiat-merkuria", "ru-kagul", "ru-kirov", "ru-voroshilov", "ru-maxim-gorky", "ru-molotov", "ru-kalinin", "ru-kaganovich", "ru-krasny-kavkaz", "ru-krasny-krym", "ru-chervona-ukraina", "ru-arkhangelsk", "ru-murmansk", "ru-tallinn", "ru-sovetsky-soyuz", "ru-kronshtadt"] }
+},
+{
+  at: "2026-12-27T22:02-06:00", title: "Six officers lost with their ships",
+  note: "Biographies of Günther Lütjens and Ernst Lindemann of the Bismarck, Fritz Hintze of the Scharnhorst, Carlo Bergamini of the Roma, Carlo Cattaneo of the Zara and Antonino Toscano of the Alberico da Barbiano. No photo of Hintze with clear rights was found. The German ship pages now also list the German Wikipedia article that their commanders' names come from.",
+  added: { people: ["lutjens", "lindemann", "hintze", "bergamini", "cattaneo", "toscano"] }
 }
 ]);
