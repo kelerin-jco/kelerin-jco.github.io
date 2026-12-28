@@ -46,7 +46,7 @@ const norm = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "
 /* People. The first mention of a person on a page links to their biography. */
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const byName = Object.fromEntries(WWH.pe.flatMap(p => p.names.map(n => [n, p])));
-const nameRe = new RegExp("(?<![\\p{L}\\p{N}-])(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:Line|Offensive|Plan|Telegram|Islands|Sea|and Marshall)\\b)", "gu");
+const nameRe = new RegExp("(?<![\\p{L}\\p{N}-]|Graf )(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:naval dockyard|Line|Offensive|Plan|Telegram|Islands|Sea|and Marshall)\\b)", "gu");
 const linked = new Set();
 /* On the ship pages these names mean ships (Bismarck, Hindenburg, Armando Diaz) or another man (the U-boat captain Helmut Patzig), so they are not linked to the person. */
 if (["ship", "fleet", "subs"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz", "patzig"]) linked.add(i);
@@ -419,7 +419,8 @@ if (page === "fleet") {
     jp: ["The Japanese carriers, 1941 to 1945", "The aircraft carriers of Japan, from Pearl Harbor to the surrender in Tokyo Bay."],
     de: ["The German Navy at war, 1914 to 1946", "Battleships, cruisers and one carrier: from the first shots in the Baltic to Scapa Flow, and from the Westerplatte to the last wrecks at Kiel."],
     it: ["The Italian Navy at war, 1915 to 1945", "Battleships, cruisers and carriers: from the Adriatic in the First World War to Taranto, Cape Matapan and the armistice of 1943."],
-    ru: ["The Russian and Soviet Navy at war, 1914 to 1945", "Battleships and cruisers of the Tsar and of Stalin: from the code books of Magdeburg and the Black Sea to the Ice Voyage, besieged Leningrad and Sevastopol."]
+    ru: ["The Russian and Soviet Navy at war, 1914 to 1945", "Battleships and cruisers of the Tsar and of Stalin: from the code books of Magdeburg and the Black Sea to the Ice Voyage, besieged Leningrad and Sevastopol."],
+    fr: ["The French Navy at war, 1914 to 1945", "Battleships, cruisers and carriers: from the Adriatic and the Dardanelles to Mers-el-Kébir, Dakar, the scuttling at Toulon and the return to France in 1944."]
   }, ALL = [$("h1").textContent, $("#fleetlead").textContent];
   const draw = () => {
     [$("h1").textContent, $("#fleetlead").textContent] = HEADS[on] || ALL;
