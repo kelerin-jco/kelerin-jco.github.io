@@ -599,5 +599,10 @@ WWH.log([
   at: "2026-12-27T20:29-06:00", title: "Georg Hansen, a fuller biography",
   note: "His career, his part in the plot of 20 July 1944 and what happened to his family, with a photo of his memorial stone in Coburg.",
   changed: { people: ["hansen"] }
+},
+{
+  at: "2026-12-27T20:32-06:00", title: "Donald Godwin, and five Pearl Harbor portraits",
+  note: "A fuller biography of the Maryland's captain. Godwin, Bunkley, Scanland, Steele and Outerbridge now have portraits from their Naval Academy yearbooks, which are in the public domain.",
+  changed: { people: ["godwin", "bunkley", "scanland", "steele", "outerbridge"] }
 }
 ]);

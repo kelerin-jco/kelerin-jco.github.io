@@ -710,5 +710,8 @@ WWH.sources({
   "nhhc-bode": { title: "Bode, Howard Douglas", publisher: "Naval History and Heritage Command, biographical files", url: "https://www.history.navy.mil/research/library/biographical-files/modern-biographical-files-ndl/modern-bios-b/bode-howard-douglas.html" },
   "bbc-bullock": { title: "Obituary: Alan Bullock", publisher: "BBC News, 3 February 2004", url: "http://news.bbc.co.uk/1/hi/education/2986727.stm" },
   "ba-bullock": { title: "Alan Louis Charles Bullock, 1914-2004, by Peter Dickson and José Harris", publisher: "British Academy", url: "https://www.thebritishacademy.ac.uk/documents/1672/153p125.pdf" },
-  "irish-bullock": { title: "Engaging historian who contributed to public life in Britain", publisher: "The Irish Times, 7 February 2004", url: "https://www.irishtimes.com/news/engaging-historian-who-contributed-to-public-life-in-britain-1.1133028" }
+  "irish-bullock": { title: "Engaging historian who contributed to public life in Britain", publisher: "The Irish Times, 7 February 2004", url: "https://www.irishtimes.com/news/engaging-historian-who-contributed-to-public-life-in-britain-1.1133028" },
+  "hypo-godwin": { title: "Honoring and Remembering CAPT Donald C. Godwin", publisher: "Station HYPO, 13 September 2026", url: "https://stationhypo.com/2026/09/13/honoring-and-remembering-capt-donald-c-godwin-usn-cryptologist-and-silver-star-recipient/" },
+  "soledad-godwin": { title: "Captain Donald Clark Godwin", publisher: "Mt. Soledad National Veterans Memorial", url: "https://soledadmemorial.org/plaques/captain-donald-clark-godwin/" },
+  "wiki-panam-1104": { title: "Pan Am Flight 1104", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Pan_Am_Flight_1104" }
 });
