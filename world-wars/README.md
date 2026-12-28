@@ -35,7 +35,7 @@ Copy an existing entry in the file for its period and change it.
   summary: "What happened.",
   why: "Why it happened.",
   result: "What came of it.",
-  more: [{ h: "Optional heading" }, "Optional extra paragraph."],  // also { list }, { table }, { gallery } as in backstories, and { map: "map-id" }
+  more: [{ h: "Optional heading" }, "Optional extra paragraph."],  // also { list }, { table }, { gallery } as in backstories, { map: "map-id" } and { video: { id, title, note } }
   sources: ["iwm-somme", { title: "A book", publisher: "Its author", url: "https://..." }],
   check: "open",                 // checked, partly or open
   uncertain: "Optional note on what is disputed.",

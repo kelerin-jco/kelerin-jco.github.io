@@ -498,5 +498,11 @@ WWH.log([
 {
   at: "2026-12-27T17:24-06:00", from: "2026-12-27T16:50-06:00", title: "Event photos from Wikimedia Commons",
   note: "More events have a photo, all marked public domain on Wikimedia Commons."
+},
+{
+  at: "2026-12-27T18:19-06:00", from: "2026-12-27T18:07-06:00", title: "The battleships and the dead of Pearl Harbor",
+  note: "The Pearl Harbor page now lists the battleships and their fate, the killed and wounded on each, their commanders, the civilians and the Japanese aircraft lost. It has a Navy map of the harbor, photos and a video that plays from YouTube.",
+  added: { people: ["van-valkenburgh", "kidd", "bennion", "bode", "bunkley", "scanland", "cooke", "godwin", "steele", "george-welch", "kenneth-taylor"] },
+  changed: { events: ["pearl-harbor"] }
 }
 ]);

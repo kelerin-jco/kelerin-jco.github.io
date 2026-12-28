@@ -62,7 +62,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T17:24-06:00";
+const REVISED = "2026-12-27T18:19-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -84,7 +84,8 @@ $("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.
 const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
 const LICENSES = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/" };
 const rights = p => p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">${p.rights ? "Source" : "Public domain"}</a>${p.rights ? ". " + esc(p.rights) : ""}`;
-const photoFig = p => `<figure>${photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>${esc(p.label || "Photo")}: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
+/* A photo with "zoom" opens the full picture when it is selected. */
+const photoFig = p => `<figure>${p.zoom ? `<a href="assets/photos/${esc(p.src)}">${photoImg(p, p.alt)}</a>` : photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>${esc(p.label || "Photo")}: ${esc(p.credit)}. ${rights(p)}</span></figcaption></figure>`;
 
 if (page === "home") {
   const lo = 1870, hi = Math.max(1949, ...WWH.ev.map(e => parts(e.date)[0])), n = {};
@@ -163,7 +164,7 @@ const onMap = e => {
 };
 
 /* Photos are in the public domain unless they carry a "license". Creative Commons photos must name the license and link to it. */
-const gallery = a => `<div class="gallery${a.length === 1 ? " one" : a.length === 2 ? " pair" : ""}">${a.map(photoFig).join("")}</div>`;
+const gallery = (a, wide) => `<div class="gallery${wide ? " one wide" : a.length === 1 ? " one" : a.length === 2 ? " pair" : ""}">${a.map(photoFig).join("")}</div>`;
 
 /* Maps, from data/maps.js. The coasts and rivers are in data/map-shapes.js, which only the pages that show maps load. */
 const LINE = { attack: "red arrow", other: "blue arrow", front: "red dashes", border: "grey dashes", route: "blue dots", coast: "thick red line" };
@@ -185,8 +186,11 @@ const mapFig = (m, level = 2) => {
     <ol class="places">${m.places.map((p, i) => `<li id="${id}-${i + 1}"><span class="num" aria-hidden="true">${i + 1}</span><div><h${level + 1}>${esc(p.name)}</h${level + 1}><span class="date">${esc(p.date)}</span><p>${esc(p.text)}</p>${(p.events || []).map(k => byId[k]).filter(e => e && !(page === "event" && e.id === q.get("id"))).map(e => `<a class="ui more" href="${evUrl(e)}">${esc(e.title)}</a>`).join("")}</div></li>`).join("")}</ol></div></section>`;
 };
 
+/* A YouTube video: { video: { id, title, note } }. It plays from YouTube, and the link below it works where the player does not. */
+const videoFig = v => `<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(v.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption class="ui">${esc(v.title)}. <span>${esc(v.note)} <a href="https://www.youtube.com/watch?v=${esc(v.id)}" rel="noopener">Watch on YouTube</a></span></figcaption></figure>`;
+
 /* One part of a backstory's "body" or an event's "more", other than a heading. */
-const part = x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? gallery(x.gallery) : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
+const part = x => typeof x === "string" ? `<p>${rich(x)}</p>` : x.list ? `<ul class="pts">${x.list.map(i => `<li>${rich(i)}</li>`).join("")}</ul>` : x.gallery ? gallery(x.gallery, x.wide) : x.video ? videoFig(x.video) : x.events ? evList(x.events) : x.table ? `<div class="scroll"><table class="stack"><thead><tr>${x.table[0].map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.table.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(x.table[0][i])}">${rich(c, true)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
 
 if (page === "event") {
   const e = byId[q.get("id")];
