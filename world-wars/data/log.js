@@ -672,5 +672,11 @@ WWH.log([
   at: "2026-12-27T22:11-06:00", title: "Hitler's visit to the Bismarck",
   note: "Added the date, 5 May 1941, to the history of the battleship Bismarck. The sources agree on the day but not on what Lütjens told Hitler about the coming mission, and the page says so.",
   changed: { ships: ["de-bismarck"] }
+},
+{
+  at: "2026-12-27T22:23-06:00",
+  title: "The British submarines of both World Wars",
+  note: "27 records, one for each class, from the petrol boats of 1903 to the A class of 1945, with the midget X craft and a list of 543 boats. Men lost come from the roll of honour of the Barrow Submariners Association, compared with Wikipedia. Loss dates were also compared with uboat.net.",
+  added: { ships: ["gb-a", "gb-b", "gb-c", "gb-d", "gb-e", "gb-f", "gb-g", "gb-h", "gb-j", "gb-k", "gb-l", "gb-m", "gb-r", "gb-small", "gb-x1", "gb-odin", "gb-river", "gb-porpoise", "gb-s", "gb-t", "gb-u", "gb-v", "gb-p611", "gb-lent", "gb-graph", "gb-xcraft", "gb-a45"] }
 }
 ]);
