@@ -579,5 +579,10 @@ WWH.log([
   at: "2026-12-27T19:52-06:00", title: "A portrait of Howard Bode",
   note: "The captain of the Oklahoma now has a portrait, from his Naval Academy yearbook. The date of his death is corrected to 20 April 1943, as the Navy gives it.",
   changed: { people: ["bode"] }
+},
+{
+  at: "2026-12-27T20:07-06:00", title: "A fuller life of Alan Bullock",
+  note: "His schooling, wartime work at the BBC, books, Oxford posts and public inquiries, from the BBC's obituary checked against the British Academy's memoir.",
+  changed: { people: ["bullock"] }
 }
 ]);

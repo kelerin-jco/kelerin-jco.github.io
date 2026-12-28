@@ -702,5 +702,8 @@ WWH.sources({
   "usaf-rasmussen": { title: "Lt. Philip Rasmussen and His P-36A", publisher: "National Museum of the US Air Force", url: "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195995/lt-philip-rasmussen-and-his-p-36a" },
   "wiki-war-japan": { title: "United States declaration of war on Japan", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/United_States_declaration_of_war_on_Japan" },
   "usni-second-wave": { title: "Second-Wave Attack on Battleship Row", publisher: "Naval History, US Naval Institute, December 2021", url: "https://www.usni.org/magazines/naval-history/2021/december/second-wave-attack-battleship-row" },
-  "nhhc-bode": { title: "Bode, Howard Douglas", publisher: "Naval History and Heritage Command, biographical files", url: "https://www.history.navy.mil/research/library/biographical-files/modern-biographical-files-ndl/modern-bios-b/bode-howard-douglas.html" }
+  "nhhc-bode": { title: "Bode, Howard Douglas", publisher: "Naval History and Heritage Command, biographical files", url: "https://www.history.navy.mil/research/library/biographical-files/modern-biographical-files-ndl/modern-bios-b/bode-howard-douglas.html" },
+  "bbc-bullock": { title: "Obituary: Alan Bullock", publisher: "BBC News, 3 February 2004", url: "http://news.bbc.co.uk/1/hi/education/2986727.stm" },
+  "ba-bullock": { title: "Alan Louis Charles Bullock, 1914-2004, by Peter Dickson and José Harris", publisher: "British Academy", url: "https://www.thebritishacademy.ac.uk/documents/1672/153p125.pdf" },
+  "irish-bullock": { title: "Engaging historian who contributed to public life in Britain", publisher: "The Irish Times, 7 February 2004", url: "https://www.irishtimes.com/news/engaging-historian-who-contributed-to-public-life-in-britain-1.1133028" }
 });
