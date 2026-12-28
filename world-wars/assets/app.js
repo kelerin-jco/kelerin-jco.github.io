@@ -19,6 +19,7 @@ const era = id => WWH.eras.find(x => x.id === id) || { name: id, years: "" };
 const q = new URLSearchParams(location.search);
 const evUrl = e => "event.html?id=" + encodeURIComponent(e.id), stUrl = s => "backstory.html?id=" + encodeURIComponent(s.id);
 const peUrl = p => "person.html?id=" + encodeURIComponent(p.id);
+const shUrl = s => "ship.html?id=" + encodeURIComponent(s.id);
 const evLink = e => `<a href="${evUrl(e)}">${esc(e.title)}</a>`;
 const evList = ids => { const l = (ids || []).map(i => byId[i]).filter(Boolean); return l.length ? `<ul class="evl">${l.map(e => `<li><span class="date">${range(e)}</span><span>${evLink(e)}</span></li>`).join("")}</ul>` : ""; };
 const srcList = a => `<ul class="src">${(a || []).map(s => typeof s === "string" ? WWH.src[s] || { title: s } : s).map(s => {
@@ -45,7 +46,7 @@ const norm = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "
 /* People. The first mention of a person on a page links to their biography. */
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const byName = Object.fromEntries(WWH.pe.flatMap(p => p.names.map(n => [n, p])));
-const nameRe = new RegExp("(?<![\\p{L}\\p{N}-])(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:Line|Offensive|Plan|Telegram)\\b)", "gu");
+const nameRe = new RegExp("(?<![\\p{L}\\p{N}-])(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:Line|Offensive|Plan|Telegram|Islands|Sea|and Marshall)\\b)", "gu");
 const linked = new Set();
 /* Escapes text and links names. "again" links a name even if the page has linked it before, for tables. */
 const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
@@ -59,10 +60,10 @@ const partTexts = x => typeof x === "string" ? [x] : x.h ? [x.h] : x.list || x.g
 const evTexts = e => [e.title, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts)];
 const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(partTexts)];
 
-const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
+const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T20:45-06:00";
+const REVISED = "2026-12-27T21:26-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -78,7 +79,7 @@ const worked = (() => {
   return { days, all: [...days.values()].reduce((a, b) => a + b, 0) };
 })();
 const span = m => { const h = Math.floor(m / 60), r = Math.round(m % 60), s = (n, w) => n ? `${n} ${w}${n === 1 ? "" : "s"}` : ""; return [s(h, "hour"), s(r, "minute")].filter(Boolean).join(" ") || "0 minutes"; };
-$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><form class="find" action="search.html" role="search"><input type="search" name="q" id="find" placeholder="Search the index" aria-label="Search events, backstories, biographies and maps" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><button aria-label="Search"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8.5 2.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12ZM13 13l5 5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><ul id="hits" role="listbox" aria-label="Suggestions" hidden></ul></form><p class="revised ui">Revised Date: ${stamp(REVISED)}<br><a href="log.html#working-time">Working time so far</a>:&nbsp; about ${span(worked.all)}</p></div>`;
+$("header.top").innerHTML = `<div class="wrap"><a class="brand" href="index.html">World War History Index</a><nav aria-label="Main">${nav.map(n => `<a href="${n[0]}"${(document.body.dataset.nav || page) === n[2] ? ' aria-current="page"' : ""}>${n[1]}</a>`).join("")}</nav><form class="find" action="search.html" role="search"><input type="search" name="q" id="find" placeholder="Search the index" aria-label="Search events, backstories, biographies, ships and maps" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><button aria-label="Search"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8.5 2.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12ZM13 13l5 5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><ul id="hits" role="listbox" aria-label="Suggestions" hidden></ul></form><p class="revised ui">Revised Date: ${stamp(REVISED)}<br><a href="log.html#working-time">Working time so far</a>:&nbsp; about ${span(worked.all)}</p></div>`;
 $("footer").innerHTML = `<div class="wrap"><p>${WWH.ev.length} events, ${WWH.st.length} backstories, ${WWH.pe.length} biographies and ${WWH.mp.length} maps so far. Every event shows its sources and how far it has been checked. <a href="about.html">How this index works</a></p><p class="credit ui">Conceived and produced by Joseph O'Malley</p></div>`;
 
 const photoImg = (p, alt) => `<img src="assets/photos/${esc(p.src)}" alt="${esc(alt)}" loading="lazy">`;
@@ -294,6 +295,99 @@ if (page === "person") {
   }
 }
 
+/* Warships, from the data/ships-*.js files, and the combined timeline of the fleets. */
+const shipById = Object.fromEntries(WWH.sh.map(s => [s.id, s]));
+const shipDate = l => range({ date: l.d, end: l.to });
+const shipKind = s => s.role || (WWH.shipTypes[s.type] || "Ship").replace(/s$/, "");
+const shipYear = s => s.commissioned ? "in service " + parts(s.commissioned)[0] : "never in service";
+const shipLink = s => `<a href="${shUrl(s)}">${esc(s.name)}</a>`;
+const LOGKIND = { b: "Battle or operation", d: "Damage", r: "Repair", s: "Service", f: "Fate" };
+const sortDate = d => { const p = parts(d); return p[0] * 10000 + (p[1] || 0) * 100 + (p[2] || 0); };
+const fleetId = f => "f" + f.d + "-" + norm(f.title).replace(/[^a-z0-9]+/g, "-");
+const WARS = { ww1: "First World War", ww2: "Second World War" };
+
+if (page === "ships") {
+  const F = { q: $("#q"), navy: $("#navy"), type: $("#type"), fate: $("#fate"), war: $("#war") }, all = [...WWH.sh];
+  const kindOf = s => s.type + (s.role ? "/" + s.role : "");
+  const fill = (el, list) => { el.innerHTML += list.filter(x => x[2]).map(([v, t, n]) => `<option value="${esc(v)}">${esc(t)} (${n})</option>`).join(""); };
+  const n = f => all.filter(f).length;
+  fill(F.navy, Object.entries(WWH.navies).map(([k, v]) => [k, v.name, n(s => s.navy === k)]));
+  fill(F.type, Object.entries(WWH.shipTypes).flatMap(([k, v]) => [[k, v, n(s => s.type === k)], ...[...new Set(all.filter(s => s.type === k && s.role).map(s => s.role))].map(r => [k + "/" + r, "– " + r, n(s => kindOf(s) === k + "/" + r)])]));
+  fill(F.fate, Object.entries(WWH.fates).map(([k, v]) => [k, v, n(s => s.fate === k)]));
+  fill(F.war, Object.entries(WARS).map(([k, v]) => [k, v, n(s => s.war?.includes(k))]));
+  for (const k in F) if (q.get(k)) F[k].value = q.get(k);
+  const text = new Map(all.map(s => [s, norm([s.name, s.hull, s.role, WWH.cls[s.cls]?.name, s.builder, s.fateText, s.text, ...(s.captains || []).map(c => c.name), ...(s.boats || []).map(b => b.name)].join(" "))]));
+  const card = s => `<li class="folk"><a href="${shUrl(s)}">${s.photo ? photoImg(s.photo, "") : `<span class="blank" aria-hidden="true">${esc(s.name.replace(/^USS |^HMS /, "")[0])}</span>`}<b>${esc(s.name)}${s.hull ? ` <span class="ui hull">${esc(s.hull)}</span>` : ""}</b><small>${esc(shipKind(s))}, ${shipYear(s)}</small></a><span class="ui meta${s.fate === "sunk" ? " lost" : ""}">${esc(s.fateText || WWH.fates[s.fate] || "")}</span></li>`;
+  const draw = () => {
+    const words = norm(F.q.value).split(/\s+/).filter(Boolean), [t, r] = F.type.value.split("/");
+    const l = all.filter(s => (!F.navy.value || s.navy === F.navy.value) && (!t || s.type === t) && (!r || s.role === r) && (!F.fate.value || s.fate === F.fate.value) && (!F.war.value || s.war?.includes(F.war.value)) && words.every(w => text.get(s).includes(w)));
+    const g = new Map();
+    for (const s of l) { const k = `${s.navy}|${s.type}|${s.role || ""}`; g.set(k, [...(g.get(k) || []), s]); }
+    const navies = Object.keys(WWH.navies), roles = ["", "Fleet carrier", "Light carrier", "Escort carrier", "Training carrier", "Army carrier"], rank = ([k]) => { const [navy, , role] = k.split("|"), i = roles.indexOf(role); return navies.indexOf(navy) * 10 + (i < 0 ? 9 : i); };
+    $("#list").innerHTML = l.length ? [...g].sort((x, y) => rank(x) - rank(y)).map(([k, a]) => { const [navy, type, role] = k.split("|"); return `<section class="fleet"><div class="erahead"><h2>${esc(WWH.navies[navy]?.name || navy)}: ${esc((role ? role + (a.length > 1 ? "s" : "") : WWH.shipTypes[type] || "Ships").replace(/^(?!Army)./, c => c.toLowerCase()))}</h2><span class="ui meta">${a.length} ${a.length === 1 ? "record" : "records"}</span></div><ul>${a.sort((x, y) => sortDate(x.commissioned || "1999") - sortDate(y.commissioned || "1999")).map(card).join("")}</ul></section>`; }).join("") : "<p>No ship matches. Clear a filter or try part of a name.</p>";
+    $("#count").textContent = `${l.length} of ${all.length} records`;
+    const p = new URLSearchParams(); for (const k in F) if (F[k].value) p.set(k, F[k].value);
+    try { history.replaceState(null, "", location.pathname + (p + "" ? "?" + p : "") + location.hash); } catch {}
+  };
+  for (const k in F) F[k].addEventListener(k === "q" ? "input" : "change", draw);
+  $("#clear").addEventListener("click", () => { for (const k in F) F[k].value = ""; draw(); F.q.focus(); });
+  draw();
+}
+
+if (page === "ship") {
+  const s = shipById[q.get("id")];
+  if (!s) missing("ship"); else {
+    const c = WWH.cls[s.cls], navy = WWH.navies[s.navy] || { name: "" }, day = d => d ? esc(fmt(d)) : "";
+    describe({ title: `${s.name}${s.hull ? ` (${s.hull})` : ""}: ${shipKind(s)}`, text: `${s.name}, ${shipKind(s).toLowerCase()}, ${navy.name}. ${s.text}`, file: shUrl(s), image: s.photo && "photos/" + s.photo.src, data: { "@type": "Article", headline: s.name } });
+    const sisters = WWH.sh.filter(x => x !== s && s.cls && x.cls === s.cls).sort((a, b) => sortDate(a.commissioned || "1999") - sortDate(b.commissioned || "1999"));
+    const fact = (t, x) => x ? `<div><dt>${t}</dt><dd>${x}</dd></div>` : "";
+    const fleet = WWH.fl.filter(f => f.ships?.includes(s.id)), evs = [...new Set(fleet.map(f => f.event).filter(Boolean))];
+    const cap = k => {
+      const p = WWH.pe.find(x => x.id === k.person), ph = k.photo || p?.photo, term = [k.from && `from ${fmt(k.from)}`, k.to && `to ${fmt(k.to)}`].filter(Boolean).join(" ");
+      return `<li>${ph ? photoImg(ph, "Portrait of " + k.name) : `<span class="blank" aria-hidden="true">${esc(k.name[0])}</span>`}<div><b>${p ? `<a href="${peUrl(p)}">${esc(k.name)}</a>` : esc(k.name)}</b><small class="ui">${esc(term)}${k.acting ? ", acting" : ""}${k.killed ? ". Lost with the ship" : ""}</small></div></li>`;
+    };
+    const credits = (s.captains || []).filter(k => k.photo).map(k => `<li>${esc(k.name)}: ${esc(k.photo.credit || "Wikimedia Commons")}. ${rights(k.photo)}</li>`).join("");
+    main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="ships.html?navy=${esc(s.navy)}">Ships: ${esc(navy.name)}</a></p><h1>${esc(s.name)}</h1><p class="ui lead"><b>${esc(shipKind(s))}${s.hull ? ", " + esc(s.hull) : ""}</b></p><p class="lead">${esc(s.text)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>
+    <div class="band"><div class="wrap art"><div>
+      <dl class="life wide">${fact("Class", c && esc(c.name))}${fact("Builder", esc(s.builder))}${fact("Laid down", day(s.laid))}${fact("Launched", day(s.launched))}${fact("Commissioned", day(s.commissioned))}${s.service && s.service !== s.commissioned ? fact("As a carrier", "from " + day(s.service)) : ""}${fact("Fate", `<b class="${s.fate === "sunk" ? "lost" : ""}">${esc(WWH.fates[s.fate] || "")}</b>${s.fateText ? ". " + esc(s.fateText) : ""}`)}</dl>
+      ${s.carried || c?.aircraft ? `<section><h2>${s.type === "carrier" ? "Aircraft carried" : "Main weapons"}</h2><p>${rich([s.carried, c?.aircraft && !s.carried?.includes(c.aircraft) ? "Typical of the class: " + c.aircraft.replace(/^./, x => x.toLowerCase()) : ""].filter(Boolean).join(" "))}</p></section>` : ""}
+      ${s.boats?.length ? `<section><h2>Notable boats</h2><ul class="log">${s.boats.map(b => `<li>${b.photo ? photoImg(b.photo, b.name) : ""}<div><h3>${esc(b.name)}</h3><p>${rich(b.text)}</p>${b.fate ? `<p class="ui meta">${esc(b.fate)}</p>` : ""}${b.photo ? `<p class="ui meta">Photo: ${esc(b.photo.credit)}. ${rights(b.photo)}</p>` : ""}</div></li>`).join("")}</ul></section>` : ""}
+      ${s.log?.length ? `<section><h2>Service</h2><ol class="log">${s.log.map(l => `<li class="${esc(l.k)}"><span class="date">${shipDate(l)}</span><div><span class="ui kind">${LOGKIND[l.k] || ""}</span><p>${rich(l.t)}${l.one ? ` <span class="ui one">One source</span>` : ""}</p></div></li>`).join("")}</ol>${s.log.some(l => l.one) ? `<p class="meta">“One source” marks an entry whose day or figure was found in only one of the histories compared, or in neither ship history.</p>` : ""}</section>` : ""}
+      ${s.captains?.length ? `<section><h2>Commanding officers</h2><ul class="captains">${s.captains.map(cap).join("")}</ul>${credits ? `<details class="credits page"><summary class="ui">Portrait credits</summary><ul>${credits}</ul></details>` : ""}</section>` : ""}
+      ${s.doubt?.length ? `<section class="doubt"><h2>Uncertain or disputed</h2>${s.doubt.map(d => `<p>${rich(d)}</p>`).join("")}</section>` : ""}</div>
+      <aside>${sisters.length ? `<section><h2>Same class</h2><ul class="src">${(sisters.length > 12 ? sisters.slice(0, 11) : sisters).map(x => `<li>${shipLink(x)}</li>`).join("")}${sisters.length > 12 ? `<li><a href="ships.html?navy=${s.navy}&amp;type=${encodeURIComponent(s.type + (s.role ? "/" + s.role : ""))}">All ${sisters.length + 1} ships</a></li>` : ""}</ul></section>` : ""}
+      ${evs.length ? `<section><h2>Events in this index</h2><ul class="src">${evs.map(i => byId[i]).filter(Boolean).map(e => `<li>${evLink(e)}</li>`).join("")}</ul></section>` : ""}
+      ${fleet.length ? `<section><h2>On the combined timeline</h2><ul class="src">${fleet.map(f => `<li><a href="fleet-timeline.html#${fleetId(f)}">${esc(f.title)}</a><small>${shipDate(f)}</small></li>`).join("")}</ul></section>` : ""}
+      <section><h2>Sources</h2>${srcList(s.sources)}</section></aside></div></div>`;
+  }
+}
+
+if (page === "fleet") {
+  /* The entries of data/fleet-timeline.js, and every log entry of a ship that has "big: true". */
+  const all = [...WWH.fl, ...WWH.sh.flatMap(s => (s.log || []).filter(l => l.big).map(l => ({ d: l.d, to: l.to, navies: [s.navy], title: s.name, text: l.t, ships: [s.id] })))].sort((a, b) => sortDate(a.d) - sortDate(b.d));
+  const has = Object.keys(WWH.navies).filter(k => all.some(f => f.navies.includes(k)));
+  let on = has.includes(q.get("navy")) ? q.get("navy") : "";
+  const draw = () => {
+    const l = all.filter(f => !on || f.navies.includes(on)), years = [...new Set(l.map(f => parts(f.d)[0]))];
+    $("#navies").innerHTML = [["", "All navies"], ...has.map(k => [k, WWH.navies[k].name])].map(([k, t]) => `<button type="button" data-navy="${k}" aria-pressed="${k === on}">${esc(t)}</button>`).join("");
+    $("#list").innerHTML = years.map(y => `<div class="yr" id="y${y}"><h2>${y}</h2><div>${l.filter(f => parts(f.d)[0] === y).map(f => {
+      const s = (f.ships || []).map(i => shipById[i]).filter(Boolean), pic = s.find(x => x.photo)?.photo;
+      return `<article class="ev has-pic" id="${fleetId(f)}"><span class="date">${shipDate(f)}<span class="ui sides">${f.navies.map(k => esc(WWH.navies[k].name)).join(" and ")}</span></span><div><h3>${f.event && byId[f.event] ? `<a href="${evUrl(byId[f.event])}">${esc(f.title)}</a>` : esc(f.title)}</h3><p>${rich(f.text)}</p><p class="ui meta">${s.map(shipLink).join(", ")}</p></div>${pic ? `<a class="thumb" href="${shUrl(s.find(x => x.photo))}" tabindex="-1" aria-hidden="true">${photoImg(pic, "")}</a>` : ""}</article>`;
+    }).join("")}</div></div>`).join("");
+  };
+  $("#navies").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; on = b.dataset.navy; draw(); try { history.replaceState(null, "", location.pathname + (on ? "?navy=" + on : "")); } catch {} });
+  draw();
+  /* Carriers in service, counted from the records: commissioned (or rebuilt as a carrier) by the day, and not yet lost. */
+  const DAYS = [["1941-12-07", "Pearl Harbor"], ["1942-06-08", "After Midway"], ["1942-12-31", ""], ["1943-12-31", ""], ["1944-06-18", "Before the Philippine Sea"], ["1944-12-31", ""], ["1945-08-15", "Surrender"]];
+  const ROLES = [["Fleet carrier", "Fleet"], ["Light carrier", "Light"], ["Escort carrier", "Escort"]], NAV = ["us", "jp"];
+  const count = (navy, role, day) => WWH.sh.filter(s => s.type === "carrier" && s.navy === navy && s.role === role && s.commissioned && sortDate(s.service || s.commissioned) <= sortDate(day) && !(s.lost && sortDate(s.lost) <= sortDate(day))).length;
+  const top = Math.max(1, ...DAYS.flatMap(([d]) => NAV.map(k => ROLES.reduce((n, [r]) => n + count(k, r, d), 0))));
+  $("#strength").innerHTML = `<table class="strength"><thead><tr><th scope="col">Day</th><th scope="col">Navy</th><th scope="col">Carriers in service</th></tr></thead><tbody>${DAYS.map(([d, t]) => NAV.map((k, i) => {
+    const n = ROLES.map(([r, w]) => [w, count(k, r, d)]), sum = n.reduce((a, b) => a + b[1], 0);
+    return `<tr>${i ? "" : `<th scope="rowgroup" rowspan="2">${fmt(d)}${t ? `<small>${t}</small>` : ""}</th>`}<td>${esc(WWH.navies[k].name)}</td><td><div class="stack-bar ${k}">${n.map(([w, x]) => x ? `<i class="${w.toLowerCase()}" style="width:${x / top * 100}%"></i>` : "").join("")}<b>${sum}</b></div><small>${n.filter(x => x[1]).map(([w, x]) => `${x} ${w.toLowerCase()}`).join(", ") || "none"}</small></td></tr>`; }).join("")).join("")}</tbody></table>`;
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+
 if (page === "about") {
   const c = k => WWH.ev.filter(e => check(e) === k).length;
   $("#counts").innerHTML = Object.entries(WWH.checks).map(([k, v]) => `<li><a href="timeline.html?check=${k}">${v}</a>: ${c(k)} events</li>`).join("");
@@ -301,8 +395,8 @@ if (page === "about") {
 }
 
 /* The log of additions, from data/log.js. */
-const kinds = [["events", "event", WWH.ev, evUrl, e => e.title], ["stories", "backstory", WWH.st, stUrl, s => s.title], ["people", "person", WWH.pe, peUrl, p => p.name]];
-const plural = { event: "events", backstory: "backstories", person: "biographies" }, single = { event: "event", backstory: "backstory", person: "biography" };
+const kinds = [["events", "event", WWH.ev, evUrl, e => e.title], ["stories", "backstory", WWH.st, stUrl, s => s.title], ["people", "person", WWH.pe, peUrl, p => p.name], ["ships", "ship", WWH.sh, shUrl, s => s.name]];
+const plural = { event: "events", backstory: "backstories", person: "biographies", ship: "ships" }, single = { event: "event", backstory: "backstory", person: "biography", ship: "ship" };
 const log = [...WWH.lg].sort((a, b) => new Date(b.at) - new Date(a.at));
 
 if (page === "log") {
@@ -326,7 +420,7 @@ if (page === "log") {
 }
 
 /* "Added" and "Last revised" dates beside each event, backstory and biography. */
-const kind = kinds.find(k => k[1] === ({ event: "event", story: "backstory", person: "person" })[page]);
+const kind = kinds.find(k => k[1] === ({ event: "event", story: "backstory", person: "person", ship: "ship" })[page]);
 if (kind) {
   const id = q.get("id"), when = set => log.filter(x => x[set]?.[kind[0]]?.includes(id)), add = when("added").at(-1), rev = when("changed")[0];
   if (add) ($("main .side") || $("main aside"))?.insertAdjacentHTML("beforeend", `<section><h2>In this index</h2><p class="meta">Added ${stamp(add.at)}${rev ? `<br>Last revised ${stamp(rev.at)}` : ""}<br><a href="log.html">See the log</a></p></section>`);
@@ -344,7 +438,8 @@ const makeIndex = () => {
     ...WWH.ev.map(e => item("Events", e.title, evUrl(e), [range(e), e.place].filter(Boolean).join(", "), [range(e), e.place, ...(e.topics || []), era(e.era).name, ERAWORDS[e.era] || ""], [e.summary, e.why, e.result, ...(e.more || []).flatMap(x => x.table ? x.table.map(r => r.join(". ")) : partTexts(x)), e.uncertain].filter(Boolean).map(text => ({ text })))),
     ...WWH.st.map(s => item("Backstories", s.title, stUrl(s), era(s.era).name, [s.topic, s.intro, ERAWORDS[s.era] || ""], sections(s))),
     ...WWH.pe.map(p => item("Biographies", p.name, peUrl(p), p.role, [p.sort, p.role, ...p.names, ...flagsOf(p).map(country), ...branchesOf(p).map(b => b.name)], [...p.bio, p.uncertain, p.flagNote, p.branchNote].filter(Boolean).map(text => ({ text })))).map((x, i) => ({ ...x, names: WWH.pe[i].names.map(plainText) })),
-    ...WWH.mp.map(m => item("Maps", m.title, "maps.html#" + m.id, "Map", [...m.places.map(p => p.name), ...m.towns.map(t => t[0]), "map"], [m.intro, ...m.places.map(p => `${p.name}, ${p.date}: ${p.text}`)].map(text => ({ text }))))
+    ...WWH.mp.map(m => item("Maps", m.title, "maps.html#" + m.id, "Map", [...m.places.map(p => p.name), ...m.towns.map(t => t[0]), "map"], [m.intro, ...m.places.map(p => `${p.name}, ${p.date}: ${p.text}`)].map(text => ({ text })))),
+    ...WWH.sh.map(s => item("Ships", s.name, shUrl(s), [shipKind(s), s.fateText].filter(Boolean).join(". "), [s.hull, shipKind(s), WWH.navies[s.navy]?.name, WWH.cls[s.cls]?.name, WWH.shipTypes[s.type], ...(s.boats || []).map(b => b.name)], [s.text, s.carried, ...(s.log || []).map(l => `${shipDate(l)}: ${l.t}`), ...(s.boats || []).map(b => `${b.name}: ${b.text}`), s.captains?.length ? "Commanding officers: " + s.captains.map(c => c.name).join(", ") + "." : "", ...(s.doubt || [])].filter(Boolean).map(text => ({ text }))))
   ];
 };
 /* Words match from their start, so "lenin" finds "Leningrad" too. Single letters and short numbers must match whole. */
@@ -376,7 +471,7 @@ const passage = (x, words) => {
   return { ...p, text: short(t, 230), found: best[0] };
 };
 
-const find = $("#find"), hits = $("#hits"), form = find.form, TYPE = { Events: "Event", Backstories: "Backstory", Biographies: "Biography", Maps: "Map" };
+const find = $("#find"), hits = $("#hits"), form = find.form, TYPE = { Events: "Event", Backstories: "Backstory", Biographies: "Biography", Maps: "Map", Ships: "Ship" };
 let pick = -1;
 const shut = () => { hits.hidden = true; pick = -1; find.setAttribute("aria-expanded", "false"); find.removeAttribute("aria-activedescendant"); };
 const choose = n => { const l = [...hits.querySelectorAll("[role=option]")]; pick = (n + l.length + 1) % (l.length + 1); l.forEach((o, i) => o.setAttribute("aria-selected", i === pick)); if (l[pick]) find.setAttribute("aria-activedescendant", l[pick].id); else find.removeAttribute("aria-activedescendant"); };
@@ -390,6 +485,10 @@ const suggest = () => {
 };
 find.addEventListener("input", suggest);
 find.addEventListener("focus", () => { if (page !== "search") suggest(); });
+/* The ship records are fetched the first time the search box is used on a page that does not have them. */
+if (!WWH.sh.length) find.addEventListener("focus", () => Promise.all(WWH.shipFiles.map(f => new Promise(done => {
+  const el = document.head.appendChild(document.createElement("script")); el.src = "data/" + f; el.onload = el.onerror = done;
+}))).then(() => { index = undefined; if (document.activeElement === find) suggest(); }), { once: true });
 find.addEventListener("keydown", ev => {
   if (ev.key === "Escape") shut();
   if (hits.hidden || !["ArrowDown", "ArrowUp", "Enter"].includes(ev.key)) return;
@@ -402,7 +501,7 @@ form.addEventListener("focusout", ev => { if (ev.relatedTarget && !form.contains
 
 if (page === "search") {
   const text = (q.get("q") || "").trim(); find.value = text;
-  if (!text) $("#head").innerHTML = `<h1>Search</h1><p class="lead">Type a name, a place, a year or a subject in the box at the top. It looks through every event, backstory, biography and map.</p>`;
+  if (!text) $("#head").innerHTML = `<h1>Search</h1><p class="lead">Type a name, a place, a year or a subject in the box at the top. It looks through every event, backstory, biography, ship and map.</p>`;
   else {
     document.title = `${text}: search | World War History Index`;
     const r = search(text), groups = Object.keys(TYPE).map(k => [k, r.hits.filter(x => x.type === k)]).filter(g => g[1].length);

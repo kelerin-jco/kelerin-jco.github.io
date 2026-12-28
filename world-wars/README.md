@@ -9,6 +9,8 @@ A static website: plain HTML, CSS and JavaScript, with nothing to build. Open `i
 | `data/events-1-road-to-war.js` to `data/events-5-nuremberg.js` | The events, one file for each period |
 | `data/backstories.js` | The longer articles |
 | `data/people.js` | The biographies. The first mention of a person on a page links to theirs |
+| `data/ships-*.js` | Warships, one or more files for each navy |
+| `data/fleet-timeline.js` | The combined timeline of the fleets |
 | `data/maps.js` | The campaign maps: places, arrows and lines. The comment at the top explains the fields |
 | `data/map-shapes.js` | Coasts and rivers for the maps, made by `tools/build-map-shapes.js` |
 | `data/gilbert.js` | Which chapters of Martin Gilbert's The Second World War cover each event |
@@ -51,13 +53,40 @@ Copy an entry in `data/backstories.js`. The comment at the top explains the part
 
 Give it a `topic`, a short name, to put it among the photo cards on the home page. `era` decides its group there and on the Backstories page.
 
+## Add a warship
+
+Each navy has its own files, named `data/ships-<navy>.js`. Copy a record from `data/ships-jp-carriers.js` and change it.
+
+```js
+WWH.shipClasses({ "jp-shokaku": { name: "Shokaku", navy: "jp", aircraft: "Optional: usual for the class." } });
+WWH.ships([{
+  id: "zuikaku",                 // unique over all the ship files
+  name: "Zuikaku", hull: "CV-6", // hull number is optional
+  navy: "jp", type: "carrier",   // keys of "navies" and "shipTypes" in assets/core.js
+  role: "Fleet carrier",         // optional, a narrower kind
+  cls: "jp-shokaku", war: ["ww2"], builder: "Kawasaki, Kobe",
+  laid: "1938-05-25", launched: "1939-11-27", commissioned: "1941-09-25",
+  service: "1944-01-01",         // optional, when she entered service as this type after a rebuilding
+  fate: "sunk", fateText: "Sunk off Cape Engano, 25 October 1944", lost: "1944-10-25",
+  text: "One or two sentences.", carried: "Aircraft, or main weapons.",
+  log: [{ d: "1942-10-26", to: "1942-10-27", k: "b", t: "What happened.", one: true, big: true }],
+  captains: [{ name: "A name", from: "1941-09-25", to: "1942-06-05", killed: true, person: "biography-id", photo: { src, url } }],
+  boats: [{ name: "U-35", text: "What it did.", fate: "What became of it." }],  // for a record of a whole class
+  doubt: ["What is uncertain."], photo: { src, credit, url, alt, caption }, sources: ["key", { title, publisher, url }]
+}]);
+```
+
+In `log`, `k` is b (battle), d (damage), r (repair), s (service) or f (fate). `one: true` marks an entry that only one source confirms. `big: true` puts it on the combined timeline.
+
+For a new file, add it to `shipFiles` in `assets/core.js` and to the script list of ships.html, ship.html, fleet-timeline.html, search.html and log.html. The sitemap tool checks this. Photos go in `assets/photos/ships/`.
+
 ## Add a map
 
 Copy an entry in `data/maps.js`, then run `node tools/build-map-shapes.js <folder>` with the Natural Earth files (public domain) that its comment lists. Raise `maps.js?v=` and `map-shapes.js?v=` in every HTML page that has them. A map with `story` appears in that backstory, and every event named in `places` links to it. Arrows and lines are drawn by hand, so keep the `note` that says they are approximate.
 
 ## Search
 
-The box in the menu searches events, backstories, biographies and maps. It reads the data files, so new entries are found without any extra step.
+The box in the menu searches events, backstories, biographies, ships and maps. It reads the data files, so new entries are found without any extra step.
 
 ## Search engines
 

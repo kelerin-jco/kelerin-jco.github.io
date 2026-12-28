@@ -1,6 +1,6 @@
-/* Loads first. Data files call WWH.sources, WWH.events, WWH.stories, WWH.people, WWH.maps and WWH.log. */
+/* Loads first. Data files call WWH.sources, WWH.events, WWH.stories, WWH.people, WWH.maps, WWH.ships, WWH.fleet and WWH.log. */
 const WWH = {
-  src: {}, ev: [], st: [], pe: [], lg: [], mp: [], shapes: {},
+  src: {}, ev: [], st: [], pe: [], lg: [], mp: [], sh: [], fl: [], shapes: {}, cls: {},
   sources(o) { Object.assign(this.src, o); },
   events(a) { this.ev.push(...a); },
   eventPhotos(m) { for (const e of this.ev) if (m[e.id] && !e.gallery) e.gallery = [m[e.id]]; },
@@ -8,6 +8,24 @@ const WWH = {
   people(a) { this.pe.push(...a); },
   log(a) { this.lg.push(...a); },
   maps(a) { this.mp.push(...a); },
+  ships(a) { this.sh.push(...a); },
+  shipClasses(o) { Object.assign(this.cls, o); },
+  fleet(a) { this.fl.push(...a); },
+  /* The ship records are large, so only the pages that show them have them in their script list.
+     The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
+  shipFiles: ["ships-us-carriers.js?v=1", "ships-jp-carriers.js?v=1"],
+  /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
+  navies: {
+    us: { name: "US Navy", flag: "us" },
+    jp: { name: "Japan", flag: "japan" },
+    de: { name: "Germany", flag: "german-empire" },
+    it: { name: "Italy", flag: "italy" },
+    ru: { name: "Russia and the Soviet Union", flag: "russia" },
+    gb: { name: "Royal Navy", flag: "uk" },
+    fr: { name: "France", flag: "france" }
+  },
+  shipTypes: { "carrier": "Aircraft carriers", "battleship": "Battleships", "old-battleship": "Older battleships", "battlecruiser": "Battlecruisers", "armored-cruiser": "Armored cruisers", "heavy-cruiser": "Heavy cruisers", "light-cruiser": "Light cruisers", "destroyer": "Destroyers", "submarine": "Submarines" },
+  fates: { sunk: "Sunk", scuttled: "Scuttled by her crew", seized: "Handed over or seized", wrecked: "Wrecked", scrapped: "Scrapped", unfinished: "Never finished", surviving: "Still exists" },
   /* Mercator projection for one map, 1000 units wide. The result has the size as w and h. */
   project(m) {
     const [w, s, e, n] = m.box, y = d => Math.log(Math.tan(Math.PI / 4 + d * Math.PI / 360)) * 180 / Math.PI, k = 1000 / (e - w);
