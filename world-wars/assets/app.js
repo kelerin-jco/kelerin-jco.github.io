@@ -38,7 +38,7 @@ const describe = ({ title, text, file, image, type = "article", data }) => {
   for (const [k, v] of [["og:title", full], ["og:description", about], ["og:url", url], ["og:type", type], ["og:image", pic]]) put(`meta[property="${k}"]`, "meta", { property: k, content: v });
   if (data) { const el = document.head.appendChild(document.createElement("script")); el.type = "application/ld+json"; el.textContent = JSON.stringify({ "@context": "https://schema.org", ...data, description: about, url }); }
 };
-const missing = what => { main.innerHTML = `<div class="band"><div class="wrap"><h1>That ${what} was not found</h1><p>It may have been renamed. Try the search box at the top, the <a href="timeline.html">timeline</a> or the <a href="events.html">index of events</a>.</p></div></div>`; };
+const missing = what => { main.innerHTML = `<div class="band"><div class="wrap"><h1>That ${what} was not found</h1><p>It may have been renamed. Try the search box at the top, the <a href="timeline.html">timeline</a> or the <a href="events.html">index</a>.</p></div></div>`; };
 
 /* Lower case without accents, so that "Itō" and "ito" match. */
 const norm = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/ł/g, "l").replace(/ø/g, "o").replace(/ß/g, "ss");
@@ -67,7 +67,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T21:38-06:00";
+const REVISED = "2026-12-27T21:40-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -146,14 +146,6 @@ if (page === "timeline") {
   $("#clear").addEventListener("click", () => { for (const k in F) F[k].value = ""; draw(); F.q.focus(); });
   draw();
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
-}
-
-if (page === "events") {
-  const sortT = t => t.replace(/^(the|a|an)\s+/i, "").replace(/^["“]/, "");
-  const l = [...WWH.ev].sort((a, b) => sortT(a.title).localeCompare(sortT(b.title))), g = {};
-  l.forEach(e => (g[sortT(e.title)[0].toUpperCase()] ??= []).push(e));
-  $("#az").innerHTML = Object.keys(g).map(k => `<a class="ui" href="#l-${k}">${k}</a>`).join("");
-  $("#list").innerHTML = Object.entries(g).map(([k, a]) => `<section class="letter" id="l-${k}"><h2>${k}</h2><ul>${a.map(e => `<li>${evLink(e)}<span class="ui meta">${range(e)}</span></li>`).join("")}</ul></section>`).join("");
 }
 
 /* Reading guide to Martin Gilbert's book, from data/gilbert.js. */
@@ -309,6 +301,67 @@ const LOGKIND = { b: "Battle or operation", d: "Damage", r: "Repair", s: "Servic
 const sortDate = d => { const p = parts(d); return p[0] * 10000 + (p[1] || 0) * 100 + (p[2] || 0); };
 const fleetId = f => "f" + f.d + "-" + norm(f.title).replace(/[^a-z0-9]+/g, "-");
 const WARS = { ww1: "First World War", ww2: "Second World War" };
+
+/* The index: everything on the site in one table that sorts by any column. */
+if (page === "events") {
+  const KIND = { ev: ["Event", "Events"], pe: ["Biography", "Biographies"], sh: ["Ship", "Ships"], st: ["Backstory", "Backstories"], mp: ["Map", "Maps"] };
+  const COLS = { name: "Name", kind: "Kind", date: "Date", sub: "Subject", co: "Place or country" };
+  /* Sorting ignores accents, "The" and a ship's prefix. */
+  const plain = t => norm(t).replace(/^(the|a|an)\s+/, "").replace(/^[^a-z0-9]+/, ""), year = d => parts(d)[0];
+  const span2 = (id, o) => ({ n: +era(id).years.slice(0, 4) * 10000, date: era(id).years, eras: [id], co: "", years: () => [], ...o });
+  const upto = (a, b) => Array.from({ length: year(b || a) - year(a) + 1 }, (_, i) => year(a) + i);
+  const rows = [
+    ...WWH.ev.map(e => ({ k: "ev", so: plain(e.title), n: key(e), date: range(e), sub: e.topics || [], co: e.place, eras: [e.era], years: () => upto(e.date, e.end), url: evUrl(e), t: e.title })),
+    ...WWH.pe.map(p => ({ k: "pe", p, so: plain(p.sort), n: sortDate(p.born), date: p.died ? `${year(p.born)} to ${year(p.died)}` : `born ${year(p.born)}`, sub: [p.role], groups: p.roles.map(r => WWH.roles[r]), co: [...new Set(flagsOf(p).map(country))].join(", "), url: peUrl(p), t: p.sort, find: [p.name, ...p.names, ...branchesOf(p).map(b => b.name)] })),
+    ...WWH.sh.map(s => ({ k: "sh", so: plain(s.name.replace(/^(USS|HMS|SMS) /, "")), n: s.commissioned ? sortDate(s.commissioned) : 1e9, date: shipYear(s), sub: [shipKind(s)], co: WWH.navies[s.navy]?.name || "", eras: s.war || [], years: () => (s.log || []).flatMap(l => upto(l.d, l.to)), url: shUrl(s), t: s.name + (s.hull ? ` (${s.hull})` : "") })),
+    ...WWH.st.map(s => span2(s.era, { k: "st", so: plain(s.title), sub: ["Detailed account"], url: stUrl(s), t: s.title })),
+    ...WWH.mp.map(m => span2(m.era, { k: "mp", so: plain(m.title), sub: ["Campaign map"], url: "maps.html#" + encodeURIComponent(m.id), t: m.title }))
+  ];
+  const text = new Map(rows.map(r => [r, norm([r.t, r.date, ...r.sub, ...(r.groups || []), r.co, KIND[r.k][0], ...(r.find || [])].join(" "))]));
+  /* A person belongs to the years and periods of the events that name them, or else to the periods of the backstories that do.
+     Reading every text for names takes a moment, so it is done when a year or period is first chosen. */
+  const link = () => {
+    if (link.done) return; link.done = true;
+    const of = new Map(WWH.pe.map(p => [p, { years: new Set(), ev: new Set(), st: new Set() }]));
+    const named = a => new Set(a.flatMap(t => [...String(t ?? "").matchAll(nameRe)].map(m => byName[m[0]])));
+    WWH.ev.forEach(e => named(evTexts(e)).forEach(p => { const o = of.get(p); o.ev.add(e.era); upto(e.date, e.end).forEach(y => o.years.add(y)); }));
+    WWH.st.forEach(s => named(stTexts(s)).forEach(p => of.get(p).st.add(s.era)));
+    for (const r of rows) if (r.p) { const o = of.get(r.p); r.eras = [...(o.ev.size ? o.ev : o.st)]; r.years = () => [...o.years]; }
+  };
+  const F = { q: $("#q"), era: $("#era"), year: $("#year"), sub: $("#sub"), sort: $("#sort") }, opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
+  const group = (k, name, l) => `<optgroup label="${name}">${l.filter(t => rows.some(r => r.k === k && (r.groups || r.sub).includes(t))).map(t => opt(k + "|" + t, t)).join("")}</optgroup>`;
+  F.era.innerHTML += WWH.eras.map(r => opt(r.id, r.name)).join("");
+  F.year.innerHTML += [...new Set(WWH.ev.flatMap(e => upto(e.date, e.end)))].sort().map(y => opt(y, y)).join("");
+  F.sub.innerHTML += group("ev", "Events", WWH.topics) + group("pe", "People", Object.values(WWH.roles)) + group("sh", "Ships", [...new Set(WWH.sh.map(shipKind))].sort());
+  F.sort.innerHTML = Object.entries(COLS).map(([k, t]) => opt(k, t)).join("");
+  $("#kinds").innerHTML = [["", "All", rows.length], ...Object.entries(KIND).map(([k, v]) => [k, v[1], rows.filter(r => r.k === k).length])].map(([k, t, n]) => `<button type="button" data-kind="${k}">${t} <span>${n}</span></button>`).join("");
+  $("#heads").innerHTML = Object.entries(COLS).map(([k, t]) => `<th scope="col" data-c="${k}"><button type="button">${t}<i aria-hidden="true"></i></button></th>`).join("");
+  for (const k in F) if (q.get(k) && [...(F[k].options || [{ value: q.get(k) }])].some(o => o.value === q.get(k))) F[k].value = q.get(k);
+  let kind = Object.hasOwn(KIND, q.get("kind") || "") ? q.get("kind") : F.sub.value.slice(0, 2), down = q.get("order") === "down", max = 50;
+  const val = { name: r => r.so, kind: r => KIND[r.k][0], date: r => r.n, sub: r => r.sub[0] || "", co: r => r.co };
+  /* Empty cells go last, whichever way the column is sorted. */
+  const cmp = (a, b) => a === "" || b === "" ? (a === "") - (b === "") : (down ? -1 : 1) * (typeof a === "number" ? a - b : a.localeCompare(b, "en"));
+  const draw = () => {
+    const words = norm(F.q.value).split(/\s+/).filter(Boolean), y = +F.year.value, sub = F.sub.value.slice(3), v = val[F.sort.value];
+    if (F.era.value || y) link();
+    const l = rows.filter(r => (!kind || r.k === kind) && (!F.era.value || r.eras.includes(F.era.value)) && (!y || r.years().includes(y)) && (!sub || (r.groups || r.sub).includes(sub)) && words.every(w => text.get(r).includes(w))).sort((a, b) => cmp(v(a), v(b)) || a.so.localeCompare(b.so, "en"));
+    $("#list").innerHTML = l.slice(0, max).map(r => `<tr><td><a href="${esc(r.url)}">${esc(r.t)}</a></td><td>${KIND[r.k][0]}</td><td>${esc(r.date)}</td><td>${esc(r.sub.join(", "))}</td><td>${esc(r.co)}</td></tr>`).join("") || `<tr><td colspan="5">Nothing matches. Try fewer words or clear the filters.</td></tr>`;
+    $("#count").textContent = `${l.length} of ${rows.length} entries${l.length > max ? `, showing the first ${max}` : ""}${y ? `. For ${y}: events under way, people named in them, and ships with an entry that year` : ""}`;
+    $("#end").innerHTML = l.length > max ? `<button type="button" class="big" id="more">Show ${Math.min(100, l.length - max)} more</button>` : "";
+    $("#kinds").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.kind === kind));
+    $("#heads").querySelectorAll("th").forEach(t => t.dataset.c === F.sort.value ? t.setAttribute("aria-sort", down ? "descending" : "ascending") : t.removeAttribute("aria-sort"));
+    const p = new URLSearchParams(); for (const k in F) if (F[k].value && !(k === "sort" && F[k].value === "name")) p.set(k, F[k].value);
+    if (kind) p.set("kind", kind); if (down) p.set("order", "down");
+    try { history.replaceState(null, "", location.pathname + (p + "" ? "?" + p : "")); } catch {}
+  };
+  for (const k in F) F[k].addEventListener(k === "q" ? "input" : "change", () => { max = 50; if (k === "sort") down = false; if (k === "sub" && F.sub.value) kind = F.sub.value.slice(0, 2); draw(); });
+  $("#kinds").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; kind = b.dataset.kind; max = 50; if (F.sub.value.slice(0, 2) !== kind) F.sub.value = ""; draw(); });
+  $("#heads").addEventListener("click", ev => { const c = ev.target.closest("th")?.dataset.c; if (!c) return; down = F.sort.value === c && !down; F.sort.value = c; max = 50; draw(); });
+  $("#end").addEventListener("click", ev => { if (ev.target.id !== "more") return; max += 100; draw(); $(`#list tr:nth-child(${max - 99}) a`)?.focus(); });
+  $("#clear").addEventListener("click", () => { F.q.value = F.era.value = F.year.value = F.sub.value = kind = ""; max = 50; draw(); F.q.focus(); });
+  $("#filt").addEventListener("click", () => $("#filt").setAttribute("aria-expanded", $("#tools").classList.toggle("show")));
+  draw();
+}
 
 if (page === "ships") {
   const F = { q: $("#q"), navy: $("#navy"), type: $("#type"), fate: $("#fate"), war: $("#war") }, all = [...WWH.sh];
@@ -519,7 +572,7 @@ if (page === "search") {
   else {
     document.title = `${text}: search | World War History Index`;
     const r = search(text), groups = Object.keys(TYPE).map(k => [k, r.hits.filter(x => x.type === k)]).filter(g => g[1].length);
-    $("#head").innerHTML = `<h1>${r.hits.length} result${r.hits.length === 1 ? "" : "s"} for “${esc(text)}”</h1>${r.fixed ? `<p>Showing results for <b>${esc(r.words.join(" "))}</b>, the closest words in the index.</p>` : ""}${r.partial ? `<p>${r.words.length > 1 ? "No page has every one of these words. The pages below have some of them." : ""}</p>` : ""}${r.hits.length ? "" : `<p>Try fewer words or another spelling, or browse the <a href="events.html">index of events</a> and the <a href="biographies.html">biographies</a>.</p>`}`;
+    $("#head").innerHTML = `<h1>${r.hits.length} result${r.hits.length === 1 ? "" : "s"} for “${esc(text)}”</h1>${r.fixed ? `<p>Showing results for <b>${esc(r.words.join(" "))}</b>, the closest words in the index.</p>` : ""}${r.partial ? `<p>${r.words.length > 1 ? "No page has every one of these words. The pages below have some of them." : ""}</p>` : ""}${r.hits.length ? "" : `<p>Try fewer words or another spelling, or browse the <a href="events.html">index</a> and the <a href="biographies.html">biographies</a>.</p>`}`;
     const row = x => { const p = passage(x, r.words); return `<li><h3><a href="${esc(x.url + (x.type === "Backstories" && p.found && p.hash || ""))}">${mark(x.title, r.words)}</a></h3><span class="ui meta">${TYPE[x.type]}${x.type === "Maps" ? "" : ", " + esc(x.meta)}${x.type === "Backstories" && p.found && p.name ? ", in “" + esc(p.name) + "”" : ""}</span><p>${mark(p.text, r.words)}</p></li>`; };
     let type = Object.hasOwn(TYPE, q.get("type") || "") ? q.get("type") : "", max = 25;
     const draw = () => {
