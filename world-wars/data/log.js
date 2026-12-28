@@ -788,5 +788,10 @@ WWH.log([
   at: "2026-12-28T11:39-06:00", from: "2026-12-28T11:39-06:00",
   title: "Google Search Console verification file",
   note: "A small file that lets Google confirm who owns the site. No page of the site changed."
+},
+{
+  at: "2026-12-28T12:06-06:00", from: "2026-12-28T12:05-06:00",
+  title: "“Narrow It Down” above the filter boxes",
+  note: "The Timeline, Biographies and Warships pages now have a small red label, “Narrow It Down”, above their search and filter boxes."
 }
 ]);
