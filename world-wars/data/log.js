@@ -778,5 +778,10 @@ WWH.log([
   at: "2026-12-28T10:23-06:00",
   title: "Copyright line at the foot of every page",
   note: "Every page now ends with a copyright line under the credit: © 2026 Joseph O'Malley. All rights reserved."
+},
+{
+  at: "2026-12-28T10:43-06:00",
+  title: "A visitor counter on every page",
+  note: "Every page now counts its visits with GoatCounter, a privacy-friendly counter. The search page counts visits without listing the words people search for."
 }
 ]);
