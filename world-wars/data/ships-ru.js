@@ -497,7 +497,7 @@ WWH.ships([
   ]
 },
 {
-  id: "ru-andrei-pervozvanny",
+  id: "ru-andrei-pervozvanny", flags: ["russia", "soviet-russia"],
   name: "Andrei Pervozvanny",
   navy: "ru",
   type: "old-battleship",
@@ -1261,7 +1261,7 @@ WWH.ships([
   ]
 },
 {
-  id: "ru-oleg",
+  id: "ru-oleg", flags: ["russia", "soviet-russia"],
   name: "Oleg",
   navy: "ru",
   type: "light-cruiser",

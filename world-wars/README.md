@@ -64,6 +64,7 @@ WWH.ships([{
   name: "Zuikaku", hull: "CV-6", // hull number is optional
   navy: "jp", type: "carrier",   // keys of "navies" and "shipTypes" in assets/core.js
   role: "Fleet carrier",         // optional, a narrower kind
+  flags: ["japan"],              // only if she changed flags; else "shipFlags" in assets/core.js picks by navy and war
   cls: "jp-shokaku", war: ["ww2"], builder: "Kawasaki, Kobe",
   laid: "1938-05-25", launched: "1939-11-27", commissioned: "1941-09-25",
   service: "1944-01-01",         // optional, when she entered service as this type after a rebuilding

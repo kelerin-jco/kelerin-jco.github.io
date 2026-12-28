@@ -936,7 +936,7 @@ WWH.ships([
   ]
 },
 {
-  id: "de-goeben",
+  id: "de-goeben", flags: ["german-empire", "ottoman"],
   name: "Goeben (Yavuz Sultan Selim)",
   navy: "de",
   type: "battlecruiser",
@@ -1786,7 +1786,7 @@ WWH.ships([
   ]
 },
 {
-  id: "de-breslau",
+  id: "de-breslau", flags: ["german-empire", "ottoman"],
   name: "Breslau (Midilli)",
   navy: "de",
   type: "light-cruiser",

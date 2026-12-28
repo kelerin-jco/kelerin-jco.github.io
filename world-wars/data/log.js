@@ -678,5 +678,11 @@ WWH.log([
   title: "The British submarines of both World Wars",
   note: "27 records, one for each class, from the petrol boats of 1903 to the A class of 1945, with the midget X craft and a list of 543 boats. Men lost come from the roll of honour of the Barrow Submariners Association, compared with Wikipedia. Loss dates were also compared with uboat.net.",
   added: { ships: ["gb-a", "gb-b", "gb-c", "gb-d", "gb-e", "gb-f", "gb-g", "gb-h", "gb-j", "gb-k", "gb-l", "gb-m", "gb-r", "gb-small", "gb-x1", "gb-odin", "gb-river", "gb-porpoise", "gb-s", "gb-t", "gb-u", "gb-v", "gb-p611", "gb-lent", "gb-graph", "gb-xcraft", "gb-a45"] }
+},
+{
+  at: "2026-12-27T22:32-06:00",
+  title: "National flags on the Ships list",
+  note: "Every ship on the Ships list has the national flag of her time under her name. Ships that served in both wars, or changed flags, show each one.",
+  changed: { ships: ["de-goeben", "de-breslau", "ru-oleg", "ru-andrei-pervozvanny"] }
 }
 ]);
