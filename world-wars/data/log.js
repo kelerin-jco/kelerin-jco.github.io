@@ -694,5 +694,11 @@ WWH.log([
   title: "The Italian submarines of both World Wars",
   note: "39 records, one for each class or group, from Delfino to the midget submarines and human torpedoes, with a list of 296 boats. Men lost come from regiamarina.net, compared with uboat.net. Dates were also compared with Wikipedia and Navypedia. Where two sources give different numbers of men lost, both are shown.",
   added: { ships: ["it-early", "it-medusa", "it-nautilus", "it-pacinotti", "it-f", "it-sw", "it-h", "it-x", "it-late", "it-midget1", "it-balilla", "it-mameli", "it-pisani", "it-fieramosca", "it-bandiera", "it-squalo", "it-bragadin", "it-settembrini", "it-archimede", "it-glauco", "it-calvi", "it-argo", "it-marcello", "it-brin", "it-liuzzi", "it-marconi", "it-cagni", "it-argonauta", "it-sirena", "it-perla", "it-adua", "it-slc", "it-acciaio", "it-flutto", "it-micca", "it-foca", "it-r", "it-midget2", "it-captured"] }
+},
+{
+  at: "2026-12-28T02:26-06:00",
+  title: "The Russian and Soviet submarines of both World Wars",
+  note: "19 records, one for each class or group, from Delfin of 1903 to the K class, with a list of 342 boats commissioned before the end of the Second World War. Men lost come from Vladimir Boyko's martyrology of lost submarines, compared with uboat.net. Dates were also compared with Wikipedia and Navypedia. Where two sources give different numbers of men lost, both are shown.",
+  added: { ships: ["ru-early", "ru-som", "ru-karp", "ru-kaiman", "ru-akula", "ru-krab", "ru-morzh", "ru-narval", "ru-bars", "ru-georgy", "ru-ag", "ru-d", "ru-p", "ru-shch", "ru-l", "ru-m", "ru-s", "ru-k", "ru-foreign"] }
 }
 ]);
