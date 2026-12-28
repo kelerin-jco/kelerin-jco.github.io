@@ -688,5 +688,11 @@ WWH.log([
 {
   at: "2026-12-27T22:36-06:00", title: "Silhouettes where there is no portrait",
   note: "A biography without a photo that is free to use now shows a black silhouette of a man or a woman. So do captains without a portrait on the ship pages. The two drawings were made for this site."
+},
+{
+  at: "2026-12-28T02:15-06:00",
+  title: "The Italian submarines of both World Wars",
+  note: "39 records, one for each class or group, from Delfino to the midget submarines and human torpedoes, with a list of 296 boats. Men lost come from regiamarina.net, compared with uboat.net. Dates were also compared with Wikipedia and Navypedia. Where two sources give different numbers of men lost, both are shown.",
+  added: { ships: ["it-early", "it-medusa", "it-nautilus", "it-pacinotti", "it-f", "it-sw", "it-h", "it-x", "it-late", "it-midget1", "it-balilla", "it-mameli", "it-pisani", "it-fieramosca", "it-bandiera", "it-squalo", "it-bragadin", "it-settembrini", "it-archimede", "it-glauco", "it-calvi", "it-argo", "it-marcello", "it-brin", "it-liuzzi", "it-marconi", "it-cagni", "it-argonauta", "it-sirena", "it-perla", "it-adua", "it-slc", "it-acciaio", "it-flutto", "it-micca", "it-foca", "it-r", "it-midget2", "it-captured"] }
 }
 ]);
