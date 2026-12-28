@@ -667,5 +667,10 @@ WWH.log([
   title: "The Japanese submarines of both World Wars",
   note: "23 records, one for each type, from the Holland boats of 1905 to the submarine carriers of 1945, with the Army's own submarines, the midgets and the Kaiten, and a list of every boat found. Loss dates were compared between Wikipedia, the US Navy's list of 1949 and the Combined Fleet website. Where no count of the dead was found the page says so.",
   added: { ships: ["jp-early", "jp-ro1", "jp-type-l", "jp-i121", "jp-kaidai", "jp-kd6", "jp-kd7", "jp-junsen", "jp-type-a", "jp-type-b1", "jp-type-b2", "jp-type-c", "jp-i400", "jp-i201", "jp-type-d", "jp-ro35", "jp-ro100", "jp-ha101", "jp-ha201", "jp-yu", "jp-midgets", "jp-kaiten", "jp-axis"] }
+},
+{
+  at: "2026-12-27T22:11-06:00", title: "Hitler's visit to the Bismarck",
+  note: "Added the date, 5 May 1941, to the history of the battleship Bismarck. The sources agree on the day but not on what Lütjens told Hitler about the coming mission, and the page says so.",
+  changed: { ships: ["de-bismarck"] }
 }
 ]);

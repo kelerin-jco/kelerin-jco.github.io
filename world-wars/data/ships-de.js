@@ -2017,6 +2017,7 @@ WWH.ships([
   text: "Her only operation lasted nine days. She sank HMS Hood, was crippled by a torpedo from an old biplane, and went down under the guns of the Home Fleet.",
   carried: "Eight 38 cm guns, twelve 15 cm guns, sixteen 10.5 cm anti-aircraft guns, four floatplanes.",
   log: [
+    { d: "1941-05-05", k: "s", t: "Adolf Hitler visited the ship at Gotenhafen (Gdynia) with Field Marshal Wilhelm Keitel. Admiral Günther Lütjens showed him around, and he stayed about four hours." },
     { d: "1941-05-19", k: "s", t: "Sailed from Gotenhafen with Prinz Eugen on Operation Rheinübung, to attack Atlantic convoys." },
     { d: "1941-05-24", k: "b", t: "Battle of the Denmark Strait. Sank the battlecruiser HMS Hood, of whose crew three survived, and damaged HMS Prince of Wales. Three hits cost her fuel." },
     { d: "1941-05-26", k: "d", t: "Swordfish aircraft from HMS Ark Royal hit her stern with a torpedo and jammed the rudders." },
@@ -2030,11 +2031,13 @@ WWH.ships([
   captains: [
     { name: "Ernst Lindemann", from: "1940-08-24", to: "1941-05-27", killed: true, person: "lindemann" }
   ],
-  doubt: ["Whether British torpedoes or her own scuttling charges sank her in the end is still debated.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
+  doubt: ["What Lütjens told Hitler on 5 May 1941 is disputed. Wikipedia says that they discussed the coming mission; KBismarck.com says that Lütjens did not tell him about it.", "Whether British torpedoes or her own scuttling charges sank her in the end is still debated.", "The names and dates of her commanding officers come from one source, the German Wikipedia."],
   photo: { src: "ships/de-bismarck.jpg", credit: "Paul Schmalenbach", url: "https://commons.wikimedia.org/wiki/File:German_Battleship_Bismarck_in_the_Grimstadfjord.jpg", alt: "Photograph of the ship Bismarck", caption: "Bismarck in the Grimstadfjord near Bergen, 21 May 1941." },
   sources: [
     { title: "German battleship Bismarck", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/German_battleship_Bismarck" },
     { title: "Bismarck", publisher: "German Naval History", url: "https://german-navy.de/kriegsmarine/ships/battleships/bismarck/index.html" },
+    { title: "Bismarck: operational history", publisher: "KBismarck.com", url: "https://kbismarck.com/histoperi.html" },
+    { title: "Operation Rheinübung", publisher: "KBismarck.com", url: "https://kbismarck.com/operheini.html" },
     { title: "Bismarck (Schiff, 1940)", publisher: "German Wikipedia", url: "https://de.wikipedia.org/wiki/Bismarck_(Schiff,_1940)" }
   ]
 },
