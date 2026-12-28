@@ -62,7 +62,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["maps.html", "Maps", "maps"], ["log.html", "Log", "log"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T18:47-06:00";
+const REVISED = "2026-12-27T18:53-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -163,7 +163,7 @@ const onMap = e => {
   return l.length ? `<section><h2>On the map</h2><ul class="src">${l.map(m => `<li><a href="maps.html#${esc(m.id)}">${esc(m.title)}</a></li>`).join("")}</ul></section>` : "";
 };
 
-/* Only public domain photos and videos are used on this site. */
+/* Photos are in the public domain unless they carry a "license". Creative Commons photos must name the license and link to it. */
 const gallery = (a, wide) => `<div class="gallery${wide ? " one wide" : a.length === 1 ? " one" : a.length === 2 ? " pair" : ""}">${a.map(photoFig).join("")}</div>`;
 
 /* Maps, from data/maps.js. The coasts and rivers are in data/map-shapes.js, which only the pages that show maps load. */
