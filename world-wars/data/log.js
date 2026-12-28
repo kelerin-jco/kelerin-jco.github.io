@@ -521,5 +521,10 @@ WWH.log([
   note: "The Pearl Harbor page now covers how the attack was planned, the spy in Honolulu, where the American carriers were, the smaller ships that were hit, the midget submarines and the vote for war.",
   added: { people: ["yoshikawa", "sakamaki", "rasmussen", "taussig"] },
   changed: { events: ["pearl-harbor"] }
+},
+{
+  at: "2026-12-27T18:42-06:00", title: "Four portraits for the Canaris biographies",
+  note: "Photos of Hans Oster, Dietrich Bonhoeffer, Ludwig Beck and Yosef Yitzchak Schneersohn, under Creative Commons licenses with the credit shown.",
+  changed: { people: ["oster", "bonhoeffer", "beck", "schneersohn"] }
 }
 ]);
