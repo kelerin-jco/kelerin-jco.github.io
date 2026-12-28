@@ -554,5 +554,10 @@ WWH.log([
   at: "2026-12-27T19:10-06:00", title: "Karl Sack's plaque moved to the top",
   note: "The photo of the memorial plaque now stands beside the name and on the Biographies page.",
   changed: { people: ["karl-sack"] }
+},
+{
+  at: "2026-12-27T19:26-06:00", title: "Nine more portraits, found through Wikidata",
+  note: "Photos from Wikimedia Commons for nine people who had none. Seven are in the public domain and two are under Creative Commons licenses.",
+  changed: { people: ["orbeli", "golo-mann", "mors", "inez-crittenden", "merle-anderson", "yanagimoto", "ferrier", "muri", "taussig"] }
 }
 ]);
