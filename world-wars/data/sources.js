@@ -856,5 +856,9 @@ WWH.sources({
   "wiki-hx229": { title: "Convoys HX 229/SC 122", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Convoys_HX_229/SC_122" },
   "wiki-ons5": { title: "Convoy ONS 5", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Convoy_ONS_5" },
   "wiki-black-may": { title: "Black May (1943)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Black_May_(1943)" },
-  "wiki-petard": { title: "HMS Petard (G56)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/HMS_Petard_(G56)" }
+  "wiki-petard": { title: "HMS Petard (G56)", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/HMS_Petard_(G56)" },
+"milner-papua": { title: "Victory in Papua, chapter 19, by Samuel Milner", publisher: "U.S. Army Center of Military History, at HyperWar", url: "http://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-19.html" },
+  "cmh-papua": { title: "Papua, The U.S. Army Campaigns of World War II", publisher: "U.S. Army Center of Military History, at HyperWar", url: "https://www.ibiblio.org/hyperwar/USA/USA-C-Papua/index.html" },
+  "nma-kokoda": { title: "Kokoda Trail", publisher: "National Museum of Australia", url: "https://www.nma.gov.au/defining-moments/resources/kokoda-trail" },
+  "wiki-kokoda": { title: "Kokoda Track campaign", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Kokoda_Track_campaign" }
 });

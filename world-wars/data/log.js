@@ -827,5 +827,12 @@ WWH.log([
   title: "Photographs from the Auschwitz Album in the Holocaust backstories",
   note: "Six photographs taken by the SS at Auschwitz-Birkenau in 1944 now stand in three backstories: the Holocaust, the Wannsee Conference and the Nuremberg trials. The Holocaust account also says where the album came from. Its earlier title photograph, from the Warsaw ghetto, moved into the section on resistance.",
   changed: { stories: ["the-holocaust", "wannsee-conference-account", "making-of-nuremberg"] }
+},
+{
+  at: "2026-12-28T13:05-06:00",
+  title: "New Guinea, from the Kokoda Track to Buna",
+  note: "A new event on the fighting in Papua from July 1942 to January 1943, with four biographies. The backstory on the winter of 1942 now has a paragraph about it.",
+  added: { events: ["new-guinea-1942"], people: ["blamey", "horii", "eichelberger", "harding"] },
+  changed: { stories: ["tide-turns-1942"], events: ["coral-sea", "guadalcanal"] }
 }
 ]);

@@ -144,7 +144,7 @@ WWH.events([
   why: "Port Moresby would have given Japan an air base within reach of Australia. American codebreakers had learned of the plan.",
   result: "The Americans lost the carrier Lexington, a destroyer and a tanker, and Japan the light carrier Shoho. Japan came out ahead in ships sunk, but it called off the landing. One of its big carriers was damaged and another had lost its aircrews, so both missed Midway a month later.",
   gallery: [{ src: "lexington-1942.jpg", alt: "Smoke pours from an aircraft carrier on the horizon, seen from another warship", caption: "The carrier Lexington explodes and burns on 8 May 1942.", credit: "US Navy, 80-G-7413", url: "https://commons.wikimedia.org/wiki/File:A_heavy_explosion_on_board_USS_Lexington_(CV-2)_blows_an_aircraft_over_her_side,_8_May_1942_(80-G-7413).jpg" }],
-  sources: ["nhhc-coral-sea", "nhhc-coral-photos"], check: "checked", related: ["doolittle-raid", "midway", "guadalcanal", "ultra"]
+  sources: ["nhhc-coral-sea", "nhhc-coral-photos"], check: "checked", related: ["new-guinea-1942", "doolittle-raid", "midway", "guadalcanal", "ultra"]
 },
 {
   id: "bombing-of-germany", date: "1942-02-14", end: "1945-04",
@@ -741,7 +741,7 @@ WWH.events([
   summary: "U.S. Marines landed to capture a Japanese airfield and held it through six months of fighting on land, at sea and in the air.",
   why: "The airfield threatened the sea route between America and Australia.",
   result: "Japan withdrew after losing about 31,000 men. The Allies lost about 7,100. It was the first major Allied land offensive against Japan.",
-  sources: ["wwii-guadalcanal"], check: "checked", related: ["naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
+  sources: ["wwii-guadalcanal"], check: "checked", related: ["new-guinea-1942", "naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
 },
 {
   id: "el-alamein", date: "1942-10-23", end: "1943-05-13",
@@ -1174,5 +1174,34 @@ result: "On 24 May Dönitz called his submarines out of the North Atlantic. They
 sources: ["nhhc-atlantic-1943", "rn-black-may", "fisher-numbers", "ub-losses-1943", "wiki-hx229", "wiki-ons5", "wiki-black-may"], check: "checked",
 uncertain: "Counts of submarines lost in May 1943 run from 34 to 44, depending on which waters and causes are included. The figures for ONS 5 rest mainly on Wikipedia.",
 related: ["battle-of-the-atlantic", "u-559", "ultra"]
+},
+{
+id: "new-guinea-1942", date: "1942-07-21", end: "1943-01-22", title: "New Guinea: from the Kokoda Track to Buna", era: "ww2", place: "Papua, New Guinea", topics: ["Battle", "Turning point"],
+who: "Australian and American troops under Douglas MacArthur and Thomas Blamey, with Papuan soldiers and carriers, against Japanese troops first led by Tomitarō Horii.",
+summary: "Japanese troops landed on the north coast of Papua and marched over the mountains toward Port Moresby. Australian troops fought them along the Kokoda Track and beat a second landing at Milne Bay. The Japanese were then driven back to the coast and beaten at Gona, Buna and Sanananda.",
+why: "The Battle of the Coral Sea had stopped Japan from taking Port Moresby by sea, so it tried by land. From there its aircraft could have reached northern Australia.",
+result: "The Allies held Papua and lost 3,095 dead, most of them Australians. The Japanese lost about 12,000 men. Together with Guadalcanal it ended Japan's advance in the South Pacific.",
+more: [
+  { h: "Over the mountains" },
+  "The first Japanese troops came ashore near Gona and Buna on 21 July 1942. Only a few hundred Australian and Papuan soldiers stood in their way. The path over the Owen Stanley mountains was steep, wet and too narrow for vehicles. Everything had to be carried or dropped from aircraft. Papuan men, many of them made to serve, brought up supplies and carried the wounded back.",
+  "By the middle of September the Japanese were on the ridge at Ioribaiwa, about 25 to 30 miles from Port Moresby. They were short of food. On 18 September Horii was ordered to go back, because Japan needed its strength for Guadalcanal. He drowned in November while trying to get away by river and sea.",
+  { h: "Milne Bay" },
+  "On the night of 25 to 26 August Japanese marines landed at Milne Bay, on the eastern tip of the island, to take the airfields there. They expected little resistance and met thousands of Australians and some American engineers. After about ten days the survivors were taken off by sea.",
+  { h: "Buna, Gona and Sanananda" },
+  "On 16 November Australian and American troops attacked the beach positions. Allied intelligence had put the defenders at 1,500 to 2,000. There were about 6,500, in log bunkers that could hardly be seen, with swamp on all sides. The American 32nd Division was new to battle and had few heavy guns.",
+  "MacArthur sent Robert Eichelberger to take over, with the order to take Buna or not come back alive. Eichelberger dismissed the division's commander, Edwin Harding. The Australians took Gona on 9 December. Buna fell at the start of January, and the last resistance at Sanananda ended on 22 January 1943.",
+  { gallery: [{ src: "buna-wounded-1942.jpg", alt: "A Papuan man leads a soldier with bandaged eyes along a path through tall grass.", caption: "A Papuan orderly leads a wounded Australian soldier near Buna, 25 December 1942.", credit: "George Silk", url: "https://commons.wikimedia.org/wiki/File:Wounded_Australian_soldier_led_by_a_Papuan_orderly_at_Buna.jpg" }] },
+  { h: "What it cost" },
+  { table: [
+    ["Losses", "Dead", "Wounded"],
+    ["Australians", "2,165", "3,533"],
+    ["Americans", "930, with the missing", "1,918"],
+    ["Japanese", "About 12,000 lost, of 16,000 to 17,000 sent", "Not known"]
+  ] },
+  "Disease took far more men out of the line than the enemy did. In the 32nd Division alone 7,125 men fell ill, about two out of three. The US Army's historian of the campaign called it one of the costliest victories of the Pacific war for the number of troops engaged."
+],
+sources: ["milner-papua", "cmh-papua", "nma-kokoda", "wiki-kokoda", "wiki-buna-gona"], check: "checked",
+uncertain: "Figures differ. The National Museum of Australia puts Japanese deaths at over 13,000. Many Australians feared an invasion in 1942. According to Wikipedia, the Japanese high command had considered one in February and judged it beyond its means. The American dead in the table include 66 missing.",
+related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
 }
 ]);
