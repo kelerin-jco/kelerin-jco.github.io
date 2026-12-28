@@ -65,7 +65,7 @@ const stTexts = s => [s.title, s.intro, s.uncertain, s.note, ...s.body.flatMap(p
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-27T22:02-06:00";
+const REVISED = "2026-12-27T22:05-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -363,7 +363,7 @@ if (page === "ship") {
       <aside>${sisters.length ? `<section><h2>Same class</h2><ul class="src">${(sisters.length > 12 ? sisters.slice(0, 11) : sisters).map(x => `<li>${shipLink(x)}</li>`).join("")}${sisters.length > 12 ? `<li><a href="ships.html?navy=${s.navy}&amp;type=${encodeURIComponent(s.type + (s.role ? "/" + s.role : ""))}">All ${sisters.length + 1} ships</a></li>` : ""}</ul></section>` : ""}
       ${evs.length ? `<section><h2>Events in this index</h2><ul class="src">${evs.map(i => byId[i]).filter(Boolean).map(e => `<li>${evLink(e)}</li>`).join("")}</ul></section>` : ""}
       ${fleet.length ? `<section><h2>On the combined timeline</h2><ul class="src">${fleet.map(f => `<li><a href="fleet-timeline.html#${fleetId(f)}">${esc(f.title)}</a><small>${shipDate(f)}</small></li>`).join("")}</ul></section>` : ""}
-      ${s.type === "submarine" ? `<section><h2>More</h2><ul class="src"><li><a href="submarine-timeline.html?navy=${s.navy}">The submarines of ${esc(navy.name)} on one timeline</a></li></ul></section>` : ""}
+      ${s.type === "submarine" ? `<section><h2>More</h2><ul class="src"><li><a href="submarine-timeline.html?navy=${s.navy}">The submarines of ${esc(navy.name.replace(/^US Navy|^Royal Navy|^Soviet Union/, "the $&"))} on one timeline</a></li></ul></section>` : ""}
       <section><h2>Sources</h2>${srcList(s.sources)}</section></aside></div></div>`;
     /* The list of every boat of a class: [name, type, builder, commissioned, fate, men lost, where the sources differ]. */
     if (s.roster) {
