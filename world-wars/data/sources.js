@@ -671,5 +671,18 @@ WWH.sources({
   "ebw-scanland": { title: "Francis Worth Scanland", publisher: "EverybodyWiki", url: "https://en.everybodywiki.com/Francis_Worth_Scanland" },
   "usna-godwin": { title: "Donald C. Godwin", publisher: "USNA Virtual Memorial Hall", url: "https://usnamemorialhall.org/index.php/DONALD_C._GODWIN,_CAPT,_USN" },
   "bb58-steele": { title: "James Mortimer Steele", publisher: "USS Indiana BB-58 history pages", url: "https://www.oocities.org/bb58.geo/bios/steelejm.html" },
-  "utah-steele": { title: "Captain James M. Steele", publisher: "USS Utah association", url: "https://ussutah1941.org/james-m.-steele.html" }
+  "utah-steele": { title: "Captain James M. Steele", publisher: "USS Utah association", url: "https://ussutah1941.org/james-m.-steele.html" },
+  "nps-ph-timeline": { title: "Remembering Pearl Harbor: Minute by Minute", publisher: "National Park Service", url: "https://www.nps.gov/valr/learn/historyculture/timeline.htm" },
+  "nps-opana": { title: "Opana Mobile Radar Site", publisher: "National Park Service", url: "https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm" },
+  "nhhc-ward": { title: "H-Gram 001-2: the Ward and the midget submarines", publisher: "Naval History and Heritage Command", url: "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-001/h-001-2.html" },
+  "ha-midget-2002": { title: "1941 Japanese mini sub found off Pearl Harbor", publisher: "Honolulu Advertiser, 29 August 2002", url: "https://the.honoluluadvertiser.com/article/2002/Aug/29/ln/ln03a.html" },
+  "knox-letter-1941": { title: "Frank Knox to the Secretary of War, 24 January 1941 (text)", publisher: "Pearl Harbor history documents, ibiblio", url: "https://ibiblio.org/pha/timeline/410124awar.html" },
+  "nps-hickam": { title: "Hickam Field", publisher: "National Park Service", url: "https://www.nps.gov/articles/hickam-field.htm" },
+  "nps-wheeler": { title: "Wheeler Field", publisher: "National Park Service", url: "https://www.nps.gov/articles/wheeler-field.htm" },
+  "nps-oahu": { title: "Battlefield O'ahu", publisher: "National Park Service", url: "https://www.nps.gov/valr/learn/historyculture/oahu.htm" },
+  "nps-ph-military": { title: "Military casualties at Pearl Harbor", publisher: "National Park Service", url: "https://www.nps.gov/valr/learn/historyculture/military-casualties.htm" },
+  "wiki-short": { title: "Walter Short", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Walter_Short" },
+  "wiki-kimmel": { title: "Husband E. Kimmel", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Husband_E._Kimmel" },
+  "ops-room-pearl": { title: "Pearl Harbor (1/3) - Tora! Tora! Tora! (video, used as a lead and checked against other sources)", publisher: "The Operations Room", url: "https://www.youtube.com/watch?v=DgoKIknmiGI" },
+  "war-stories-pearl": { title: "Minute By Minute: Uncensored Footage From The Attack On Pearl Harbor (video, used as a lead and checked against other sources)", publisher: "War Stories", url: "https://www.youtube.com/watch?v=rKqTnHGKpGc" }
 });

@@ -509,5 +509,11 @@ WWH.log([
   at: "2026-12-27T18:21-06:00", title: "Pearl Harbor videos",
   note: "The Pearl Harbor page plays an animated account by The Operations Room. The Minute By Minute documentary is now a link, because YouTube does not let other sites play it.",
   changed: { events: ["pearl-harbor"] }
+},
+{
+  at: "2026-12-27T18:31-06:00", title: "Pearl Harbor: the warnings, the morning and the airfields",
+  note: "Two video accounts were compared with other sources. What those confirm is now on the page: the missed warnings, the morning minute by minute, the airfields, and what the Japanese left standing.",
+  added: { people: ["kimmel", "walter-short", "outerbridge", "john-finn", "cornelia-fort"] },
+  changed: { events: ["pearl-harbor"] }
 }
 ]);
