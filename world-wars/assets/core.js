@@ -1,6 +1,6 @@
-/* Loads first. Data files call WWH.sources, WWH.events, WWH.stories, WWH.people, WWH.maps, WWH.ships, WWH.fleet and WWH.log. */
+/* Loads first. Data files call WWH.sources, WWH.events, WWH.stories, WWH.people, WWH.maps, WWH.ships, WWH.weapons, WWH.fleet and WWH.log. */
 const WWH = {
-  src: {}, ev: [], st: [], pe: [], lg: [], mp: [], sh: [], fl: [], shapes: {}, cls: {}, ro: {},
+  src: {}, ev: [], st: [], pe: [], lg: [], mp: [], sh: [], we: [], fl: [], shapes: {}, cls: {}, ro: {},
   sources(o) { Object.assign(this.src, o); },
   events(a) { this.ev.push(...a); },
   eventPhotos(m) { for (const e of this.ev) if (m[e.id] && !e.gallery) e.gallery = [m[e.id]]; },
@@ -9,6 +9,7 @@ const WWH = {
   log(a) { this.lg.push(...a); },
   maps(a) { this.mp.push(...a); },
   ships(a) { this.sh.push(...a); },
+  weapons(a) { this.we.push(...a); },
   shipClasses(o) { Object.assign(this.cls, o); },
   fleet(a) { this.fl.push(...a); },
   rosters(o) { Object.assign(this.ro, o); }, /* data/rosters/, loaded by ship.html for a class with "roster" */
@@ -16,6 +17,7 @@ const WWH = {
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
   rosterVersion: 2, // raise when a file in data/rosters/ changes
   shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=2", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=3", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=3", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1", "ships-fr-classes.js?v=1", "ships-it-classes.js?v=1", "ships-gb.js?v=2", "ships-ru-classes.js?v=1", "ships-gb-classes.js?v=1"],
+  weaponFiles: ["weapons-tanks.js?v=1"], // the same, for the weapons that are not ships
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
     us: { name: "US Navy", flag: "us" },
@@ -26,7 +28,15 @@ const WWH = {
     gb: { name: "Royal Navy", flag: "uk" },
     fr: { name: "France", flag: "france" }
   },
-  /* The national flag a ship flew in each war. A ship that changed flags gives its own "flags" instead. */
+  /* The categories on weapons.html, in order. Each has its own data file, except the warships, which have their own pages ("url").
+     Add a category here only when its weapons are written, so that no page is empty, and take it out of the line in weapons.html about what comes later. */
+  weaponCats: {
+    warships: { name: "Warships", url: "ships.html", text: "Battleships, carriers, cruisers, submarines and every smaller type, ship by ship or class by class.", photo: { src: "ships/enterprise-cv6.jpg", alt: "An aircraft carrier at sea" } },
+    tanks: { name: "Tanks and armored vehicles", text: "From the first tanks on the Somme to the T-34, the Sherman and the Tiger.", lead: "The tank was a new idea in 1916, made to cross trenches and barbed wire. By 1940 fast columns of tanks decided whole campaigns.", photo: { src: "cambrai-tank-1917.jpg", alt: "A British tank stuck in a trench" },
+      kinds: { light: "Light tanks", medium: "Medium tanks", heavy: "Heavy tanks", gun: "Assault guns and tank destroyers", car: "Armored cars and carriers" }, specs: ["Crew", "Weight", "Weapons", "Armor", "Top speed"] }
+  },
+  weaponNations: { gb: "Britain", fr: "France", de: "Germany", it: "Italy", jp: "Japan", ru: "Soviet Union", us: "United States" },
+  /* The national flag a ship or a weapon had in each war. A ship that changed flags gives its own "flags" instead. */
   shipFlags: { us: "us", jp: "japan", gb: "uk", fr: "france", it: "italy", de: { ww1: "german-empire", ww2: "nazi" }, ru: { ww1: "russia", ww2: "ussr" } },
   shipTypes: { "carrier": "Aircraft carriers", "battleship": "Battleships", "old-battleship": "Older battleships", "battlecruiser": "Battlecruisers", "armored-cruiser": "Armored cruisers", "heavy-cruiser": "Heavy cruisers", "light-cruiser": "Light cruisers", "coast-defense": "Coast defense ships", "auxiliary-cruiser": "Auxiliary cruisers", "destroyer": "Destroyers", "torpedo-boat": "Torpedo boats", "motor-torpedo-boat": "Motor torpedo boats", "escort": "Escort ships", "gunboat": "Gunboats", "minelayer": "Minelayers", "minesweeper": "Minesweepers", "landing-craft": "Landing craft", "submarine": "Submarines" },
   fates: { sunk: "Sunk", scuttled: "Scuttled by her crew", seized: "Handed over or seized", wrecked: "Wrecked", scrapped: "Scrapped", unfinished: "Never finished", surviving: "Still exists" },

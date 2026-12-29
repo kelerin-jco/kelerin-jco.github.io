@@ -95,13 +95,21 @@ Submarines have a timeline of their own for each navy, `submarine-timeline.html?
 
 For a new file, add it to `shipFiles` in `assets/core.js` and to the script list of ships.html, ship.html, fleet-timeline.html, search.html and log.html. The sitemap tool checks this. Photos go in `assets/photos/ships/`.
 
+## Add a weapon
+
+Weapons other than ships are in `data/weapons-<category>.js`, for now `data/weapons-tanks.js`. Copy an entry. `cat` and `kind` are keys of `weaponCats` in `assets/core.js`, `nation` is a key of `weaponNations`, and `year` is when it entered service. `war` lists every war it fought in; it stands under the first one, and one with both is marked "Used in both wars". `specs` holds the key figures in the order that the category lists them. `log` is the "In battle" list of dates and texts. `doubt` says where the sources differ. `events` and `people` are ids. Every weapon needs a `photo` and `sources`. Photos go in `assets/photos/weapons/`, and a photo under a Creative Commons license needs `license`.
+
+Raise the file's number in `weaponFiles` in `assets/core.js` and in the pages that load it: `weapons.html`, `weapon.html`, `search.html` and `log.html`. Other pages fetch it when someone uses the search box. Log new weapons under `weapons` in `data/log.js`.
+
+To add a category, add it to `weaponCats` and `weaponFiles`, make its data file, and take it out of the "Still to come" line in `weapons.html`. Ships keep their own pages.
+
 ## Add a map
 
 Copy an entry in `data/maps.js`, then run `node tools/build-map-shapes.js <folder>` with the Natural Earth files (public domain) that its comment lists. Raise `maps.js?v=` and `map-shapes.js?v=` in every HTML page that has them. A map with `story` appears in that backstory, and every event named in `places` links to it. Arrows and lines are drawn by hand, so keep the `note` that says they are approximate.
 
 ## Search
 
-The box in the menu searches events, backstories, biographies, ships and maps. It reads the data files, so new entries are found without any extra step.
+The box in the menu searches events, backstories, biographies, weapons, ships and maps. It reads the data files, so new entries are found without any extra step.
 
 ## Search engines
 
