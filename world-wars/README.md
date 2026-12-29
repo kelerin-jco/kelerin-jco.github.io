@@ -56,7 +56,7 @@ Copy an entry in `data/backstories.js`. The comment at the top explains the part
 
 Give it `five`, short answers to the same five questions as on the event pages: `{ who, when, what, why, after }`. They stand at the top, above the full account, and say only what the account says. A part left out shows as "Not yet researched".
 
-Small portraits of the people named in a paragraph appear beside it, linked to their biographies. On a phone each person is shown once per backstory, at the first mention. That needs no step: it uses `names` and `photo` in `data/people.js`. If a paragraph uses only a first name, or a surname that is not in `names`, add it to the backstory's `faces`.
+Small portraits of the people named in a paragraph appear beside it, linked to their biographies. Each person is shown at most once per section, and not again within eight paragraphs. On a phone each person is shown once per backstory, at the first mention. That needs no step: it uses `names` and `photo` in `data/people.js`. If a paragraph uses only a first name, or a surname that is not in `names`, add it to the backstory's `faces`.
 
 Give it a `topic`, a short name, to put it among the photo cards on the home page. `era` decides its group there and on the Backstories page.
 

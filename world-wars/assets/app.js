@@ -74,18 +74,22 @@ const facesIn = (t, extra = {}) => {
   const found = [...own.map(m => [m.index, WWH.pe.find(p => p.id === extra[m[0]])]), ...[...t.matchAll(nameRe)].filter(m => !inside(m)).map(m => [m.index, byName[m[0]]])];
   return [...new Set(found.sort((a, b) => a[0] - b[0]).map(x => x[1]))].filter(p => p?.photo);
 };
-/* On a phone each person is shown once, beside the first paragraph that names them: "again" marks the later ones, which style.css hides there. */
-const shown = new Set();
+/* Each person is shown once per section, and not again under a new heading when the portrait stood beside one of the eight paragraphs before it.
+   On a phone each person is shown once in the whole backstory: "again" marks the later ones, which style.css hides there. */
+const shown = new Set(), lastPara = {};
+let paraNo = 0, sectionFrom = 0;
+const newSection = () => { sectionFrom = paraNo + 1; };
 const withFaces = (t, extra, first) => {
-  const l = facesIn(t, extra), fresh = l.filter(p => !shown.has(p.id));
-  fresh.forEach(p => shown.add(p.id));
+  paraNo++;
+  const l = facesIn(t, extra).filter(p => !(lastPara[p.id] >= Math.min(sectionFrom, paraNo - 8))), fresh = l.filter(p => !shown.has(p.id));
+  l.forEach(p => { shown.add(p.id); lastPara[p.id] = paraNo; });
   return `<div class="para${first ? " first" : ""}">${l.length ? `<ul class="who ui${l.length > 2 ? " many" : ""}${!fresh.length ? " again" : fresh.length < 3 ? " few" : ""}" aria-label="People in this paragraph">${l.map(p => `<li${fresh.includes(p) ? "" : ' class="again"'}><a href="${peUrl(p)}" title="${esc(p.name)}"><img src="assets/photos/${esc(p.photo.src)}" alt="" loading="lazy" width="72" height="90"><span>${esc(surname(p))}</span></a></li>`).join("")}</ul>` : ""}<p>${rich(t)}</p></div>`;
 };
 
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["ships.html", "Ships", "ships"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-28T13:05-06:00";
+const REVISED = "2026-12-28T20:09-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -265,7 +269,7 @@ if (page === "story") {
     const maps = WWH.mp.filter(m => m.story === s.id).map(m => mapFig(m)).join("");
     const hs = s.body.filter(x => x.h), hid = x => "s" + (hs.indexOf(x) + 1);
     main.innerHTML = `<div class="band field"><div class="wrap${s.photo ? " hero" : ""}"><div><p class="ui"><a href="backstories.html">Backstories</a></p><h1>${esc(s.title)}</h1><p class="lead">${esc(s.intro)}</p></div>${s.photo ? photoFig(s.photo) : ""}</div></div>
-    <div class="band"><div class="wrap read-on"><aside><div class="side">${hs.length ? `<nav aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}<li><a href="#sources">Sources (${s.sources.length})</a></li></ol></nav>` : ""}</div></aside><div class="text art-text">${inShort(s.five)}${hs.length ? "" : maps}${s.body.map(x => x.h ? `${x === hs[0] ? maps : ""}<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : typeof x === "string" ? withFaces(x, s.faces, x === s.body.find(y => typeof y === "string")) : part(x)).join("")}
+    <div class="band"><div class="wrap read-on"><aside><div class="side">${hs.length ? `<nav aria-label="In this account"><h2>In this account</h2><ol>${hs.map(x => `<li><a href="#${hid(x)}">${esc(x.h)}</a></li>`).join("")}<li><a href="#sources">Sources (${s.sources.length})</a></li></ol></nav>` : ""}</div></aside><div class="text art-text">${inShort(s.five)}${hs.length ? "" : maps}${s.body.map(x => x.h ? `${newSection(), x === hs[0] ? maps : ""}<h2 id="${hid(x)}" style="margin-top:28px">${esc(x.h)}</h2>` : typeof x === "string" ? withFaces(x, s.faces, x === s.body.find(y => typeof y === "string")) : part(x)).join("")}
     ${s.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(s.uncertain)}</p></section>` : ""}${s.note ? `<section class="doubt"><h2>Still to be sourced</h2><p>${rich(s.note)}</p></section>` : ""}</div></div></div>
     <div class="band panel" id="sources"><div class="wrap"><h2>Sources</h2>${srcList(s.sources).replace('class="src"', 'class="src srcs"')}</div></div>`;
     if (/^#s\d+$/.test(location.hash)) $(location.hash)?.scrollIntoView();

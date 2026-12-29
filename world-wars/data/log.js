@@ -834,5 +834,10 @@ WWH.log([
   note: "A new event on the fighting in Papua from July 1942 to January 1943, with four biographies. The backstory on the winter of 1942 now has a paragraph about it.",
   added: { events: ["new-guinea-1942"], people: ["blamey", "horii", "eichelberger", "harding"] },
   changed: { stories: ["tide-turns-1942"], events: ["coral-sea", "guadalcanal"] }
+},
+{
+  at: "2026-12-28T20:09-06:00", from: "2026-12-28T20:07-06:00",
+  title: "Fewer repeated portraits in the backstories",
+  note: "The same person's portrait no longer stands beside one paragraph after another. Each person is shown once per section at most, and not again until well further down the page. Everyone shown before is still shown on every page."
 }
 ]);
