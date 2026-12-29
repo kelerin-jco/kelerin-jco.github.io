@@ -1688,7 +1688,7 @@ WWH.stories([
     "The war history is still in print and has been translated into at least eight languages. There is also a revised American edition, which this site cites by page.",
     { h: "How this site uses the book" },
     "Event pages from September 1939 on carry a guide to the chapters of this book that cover the same dates. In December 2026 the dates and figures of events from August 1939 on were compared with the revised American edition of 1991. This was done by searching the text event by event, not by reading it from cover to cover. The book is now cited on 88 event pages, by chapter and page.",
-    "Where Gilbert's figure differs from a newer or more specialized source, the page keeps its figure and says so under \"Uncertain or disputed\". Some of his numbers were overtaken by later research, such as his count of the dead at Dresden and at Midway. The book itself is under copyright, so this site cites it and does not reprint it.",
+    "Where Gilbert's figure differs from a newer or more specialized source, the page keeps its own figure. The main differences are noted under \"Uncertain or disputed\". Some of his numbers were overtaken by later research, such as his count of the dead at Dresden and at Midway. The book itself is under copyright, so this site cites it and does not reprint it.",
     { h: "Reading it beside Shirer" },
     "Gilbert and William L. Shirer make a useful pair. Shirer has a thesis about why Germany followed Hitler, and critics attacked the thesis. Gilbert mostly leaves the thesis out, and critics attacked the gap. Shirer stays with Germany and its leaders. Gilbert covers every front, and gives much of his space to ordinary people."
   ],

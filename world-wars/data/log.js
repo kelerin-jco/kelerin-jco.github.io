@@ -841,9 +841,9 @@ WWH.log([
   note: "The same person's portrait no longer stands beside one paragraph after another. Each person is shown once per section at most, and not again until well further down the page. Everyone shown before is still shown on every page."
 },
 {
-  at: "2026-12-29T11:17-06:00", from: "2026-12-29T11:10-06:00",
+  at: "2026-12-29T11:19-06:00", from: "2026-12-29T11:10-06:00",
   title: "Events checked against Martin Gilbert's history of the war",
-  note: "Events from August 1939 on now cite The Second World War: A Complete History (revised edition, 1991) by chapter and page. Where its figures differ from those used here, the page says so.",
+  note: "Events from August 1939 on now cite The Second World War: A Complete History (revised edition, 1991) by chapter and page. The main differences between its figures and those used here are noted on the pages.",
   changed: { stories: ["gilbert-second-world-war"], events: ["nazi-soviet-pact", "battle-of-the-atlantic", "ultra", "blitz", "sorge-arrest", "doolittle-raid", "coral-sea", "bombing-of-germany", "manhattan-project", "mincemeat", "hamburg-1943", "fortitude", "dresden", "atomic-spies", "winter-war", "katyn", "denmark-norway", "fall-of-france", "dunkirk", "sea-lion", "tripartite-pact", "warsaw-ghetto", "balkans-1941", "barbarossa", "atlantic-charter", "leningrad", "babyn-yar", "moscow-1941", "rKqTnHGKpGc", "germany-declares-war-us", "wannsee", "singapore", "bataan", "midway", "treblinka-deportations", "guadalcanal", "el-alamein", "stalingrad", "casablanca", "ghetto-uprising", "kursk", "italy-surrenders", "fall-of-mussolini", "gran-sasso-raid", "tehran", "verona-trial", "hungary-deportations", "overlord", "d-day", "bagration", "july-20-plot", "warsaw-uprising", "paris-liberated", "leyte", "bulge", "auschwitz-liberated", "yalta", "iwo-jima", "okinawa", "berlin", "mussolini-killed", "ve-day", "potsdam", "hiroshima", "nagasaki", "japan-surrenders", "canaris-protest", "canaris-execution", "u-559", "operation-torch", "naval-battle-guadalcanal", "toulon-scuttling", "barents-sea", "kasserine", "kharkov-1943", "convoy-battles-1943", "new-guinea-1942", "marshall-plan", "london-charter", "indictment", "nuremberg-opens", "tokyo-trial", "nuremberg-verdicts", "nuremberg-executions", "subsequent-trials"] }
 }
 ]);
