@@ -1,5 +1,5 @@
-/* Chapters of Martin Gilbert's The Second World War, matched to events by the dates in the chapter titles.
-   This is a reading guide, not a source check. "chapters" is the book's contents list. "events" gives [first, last] chapter for an event id. */
+/* Chapters of Martin Gilbert's The Second World War, matched to events by the dates in the chapter titles, and corrected from the pages themselves on 29 December 2026.
+   This is a reading guide. The pages that back a claim are in the "sources" of each event. "chapters" is the book's contents list. "events" gives [first, last] chapter for an event id. */
 WWH.gilbert = {
   contents: "https://www.perlego.com/book/2441176/the-second-world-war-a-complete-history-pdf",
   chapters: [
@@ -16,15 +16,15 @@ WWH.gilbert = {
     "The defeat of Japan, August 1945", "Retribution and Remembrance, 1945–1952", "\"Unfinished business\", 1953–1989"
   ],
   events: {
-    "invasion-of-poland": [1, 2], "soviet-invasion-poland": [1, 1], "winter-war": [3, 4], "denmark-norway": [4, 5], "fall-of-france": [5, 8], "dunkirk": [6, 6], "battle-of-britain": [8, 10], "sea-lion": [8, 10], "tripartite-pact": [9, 9], "warsaw-ghetto": [11, 11],
-    "balkans-1941": [13, 13], "barbarossa": [15, 15], "atlantic-charter": [16, 16], "leningrad": [17, 18], "babyn-yar": [17, 18], "moscow-1941": [20, 20], "pearl-harbor": [21, 21], "germany-declares-war-us": [20, 21],
-    "wannsee": [22, 22], "singapore": [23, 23], "bataan": [23, 23], "midway": [24, 24], "treblinka-deportations": [25, 26], "guadalcanal": [26, 26], "el-alamein": [27, 28], "stalingrad": [26, 30], "casablanca": [29, 29],
-    "u-559": [27, 28], "operation-torch": [27, 28], "new-guinea-1942": [25, 29], "naval-battle-guadalcanal": [28, 28], "toulon-scuttling": [28, 28], "barents-sea": [28, 29], "kasserine": [30, 30], "kharkov-1943": [30, 31], "convoy-battles-1943": [30, 31],
-    "ghetto-uprising": [31, 31], "kursk": [32, 32], "italy-surrenders": [32, 33], "fall-of-mussolini": [32, 32], "gran-sasso-raid": [33, 33], "verona-trial": [35, 35], "mussolini-killed": [47, 47], "moscow-declaration": [33, 33], "tehran": [33, 34], "hungary-deportations": [37, 39], "overlord": [38, 40], "d-day": [38, 38], "bagration": [38, 40],
-    "july-20-plot": [39, 39], "warsaw-uprising": [40, 41], "paris-liberated": [40, 40], "leyte": [43, 43], "bulge": [43, 44], "auschwitz-liberated": [44, 44], "yalta": [45, 45], "iwo-jima": [45, 45], "okinawa": [46, 49],
-    "berlin": [47, 48], "ve-day": [48, 48], "potsdam": [50, 50], "hiroshima": [50, 50], "nagasaki": [50, 51], "japan-surrenders": [51, 51], "london-charter": [52, 52], "indictment": [52, 52], "nuremberg-opens": [52, 52],
+    "nazi-soviet-pact": [1, 1], "invasion-of-poland": [1, 2], "soviet-invasion-poland": [1, 1], "winter-war": [3, 4], "katyn": [4, 4], "denmark-norway": [4, 7], "fall-of-france": [5, 8], "dunkirk": [6, 6], "battle-of-britain": [8, 10], "sea-lion": [8, 10], "tripartite-pact": [10, 10], "warsaw-ghetto": [10, 11],
+    "balkans-1941": [11, 13], "barbarossa": [14, 15], "atlantic-charter": [17, 17], "leningrad": [17, 29], "babyn-yar": [17, 18], "moscow-1941": [20, 20], "pearl-harbor": [21, 21], "germany-declares-war-us": [20, 21],
+    "wannsee": [22, 22], "singapore": [22, 23], "bataan": [23, 23], "midway": [24, 24], "treblinka-deportations": [25, 26], "guadalcanal": [26, 29], "el-alamein": [27, 28], "stalingrad": [26, 30], "casablanca": [29, 29],
+    "u-559": [27, 28], "operation-torch": [27, 28], "new-guinea-1942": [25, 29], "naval-battle-guadalcanal": [27, 27], "toulon-scuttling": [28, 28], "barents-sea": [28, 29], "kasserine": [30, 30], "kharkov-1943": [30, 31], "convoy-battles-1943": [30, 31],
+    "ghetto-uprising": [31, 31], "kursk": [32, 34], "italy-surrenders": [32, 33], "fall-of-mussolini": [32, 32], "gran-sasso-raid": [33, 33], "verona-trial": [35, 35], "mussolini-killed": [47, 47], "moscow-declaration": [33, 33], "tehran": [33, 34], "hungary-deportations": [36, 39], "overlord": [38, 40], "d-day": [38, 38], "bagration": [38, 40],
+    "july-20-plot": [39, 39], "warsaw-uprising": [40, 42], "paris-liberated": [41, 41], "leyte": [43, 43], "bulge": [43, 44], "auschwitz-liberated": [44, 44], "yalta": [45, 45], "iwo-jima": [45, 45], "okinawa": [46, 49],
+    "berlin": [47, 49], "ve-day": [48, 48], "potsdam": [50, 50], "hiroshima": [50, 50], "nagasaki": [50, 51], "japan-surrenders": [51, 51], "london-charter": [51, 51], "indictment": [52, 52], "nuremberg-opens": [52, 52],
     "tokyo-trial": [52, 52], "nuremberg-verdicts": [52, 52], "nuremberg-executions": [52, 52], "subsequent-trials": [52, 52],
-    "battle-of-the-atlantic": [1, 48], "rationing-britain": [4, 4], "ultra": [4, 48], "blitz": [9, 14], "lend-lease": [12, 12], "war-bonds": [14, 14], "sorge-arrest": [18, 18], "women-ww2": [20, 20],
+    "battle-of-the-atlantic": [1, 48], "rationing-britain": [4, 4], "ultra": [3, 48], "blitz": [9, 14], "lend-lease": [12, 12], "war-bonds": [14, 14], "sorge-arrest": [18, 18], "women-ww2": [20, 20],
     "japanese-american-internment": [23, 23], "doolittle-raid": [23, 23], "coral-sea": [24, 24], "bombing-of-germany": [24, 45], "propaganda-ww2": [24, 24], "manhattan-project": [26, 50], "mincemeat": [31, 31], "hamburg-1943": [32, 32],
     "fortitude": [37, 38], "dresden": [45, 45], "atomic-spies": [49, 49], "marshall-plan": [52, 52],
     "canaris-protest": [1, 1], "canaris-execution": [46, 47]

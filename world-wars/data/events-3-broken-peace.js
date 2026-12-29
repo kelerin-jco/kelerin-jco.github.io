@@ -421,7 +421,7 @@ WWH.events([
   summary: "Germany and the Soviet Union, sworn enemies, agreed not to attack each other. A secret protocol divided Poland and Eastern Europe between them.",
   why: "Hitler wanted to avoid a war on two fronts. Stalin distrusted Britain and France and wanted time and territory.",
   result: "Poland was doomed. Germany invaded nine days later.",
-  sources: ["ushmm-pact"], check: "checked",
+  sources: ["ushmm-pact", { title: "The Second World War: A Complete History, revised edition (1991), chapter 1, page 9", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Some sources give 24 August, because it was signed after midnight.", related: ["invasion-of-poland", "soviet-invasion-poland", "barbarossa"]
 },
 {

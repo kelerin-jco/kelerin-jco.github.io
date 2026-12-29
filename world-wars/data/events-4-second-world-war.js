@@ -21,7 +21,7 @@ WWH.events([
     { h: "What it cost" },
     "About 3,500 merchant ships were lost in the Atlantic and 36,000 merchant seamen died. Many were from India, China and other parts of the empire. Germany lost 783 submarines and about 30,000 of their crews, the worst loss rate of any German force."
   ],
-  sources: ["iwm-atlantic", "iwm-turing", "wiki-atlantic"], check: "checked", uncertain: "The totals for ships and lives come from Wikipedia and differ from one history to another, because some count the whole war at sea.",
+  sources: ["iwm-atlantic", "iwm-turing", "wiki-atlantic", { title: "The Second World War: A Complete History, revised edition (1991), chapters 31 and 48, pages 431 and 689", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The totals for ships and lives come from Wikipedia and differ from one history to another, because some count the whole war at sea. Martin Gilbert gives lower figures: 754 of 863 submarines lost, 27,491 of their men killed, and 2,800 Allied merchant ships sunk.",
   related: ["u-559", "convoy-battles-1943", "convoys-1917", "ultra", "lend-lease", "d-day"]
 },
 {
@@ -53,7 +53,7 @@ WWH.events([
     { h: "The American side" },
     "In 1940 a US Army team led by William Friedman and Frank Rowlett solved Japan's diplomatic cipher, which they called Purple. The messages gave no warning of where the blow would fall in December 1941, because Tokyo did not tell its diplomats. The US Navy's work on a Japanese naval code did make the victory at Midway possible."
   ],
-  sources: ["gchq-pyry", "febreaks", "iwm-turing", "nsa-purple", "wiki-colossus"], check: "checked",
+  sources: ["gchq-pyry", "febreaks", "iwm-turing", "nsa-purple", "wiki-colossus", { title: "The Second World War: A Complete History, revised edition (1991), chapter 3, page 39", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "It is often said that Ultra shortened the war by two years or more. No one can prove such a figure.",
   related: ["room-40", "battle-of-the-atlantic", "midway", "fortitude", "pearl-harbor"]
 },
@@ -65,7 +65,7 @@ WWH.events([
   summary: "After failing to beat the Royal Air Force by day, the German air force bombed British cities by night. London was hit first, on 7 September 1940. Coventry, Liverpool, Plymouth, Belfast, Hull and others followed.",
   why: "Hitler hoped to wreck British industry and ports and to break the will to fight on without the risk of an invasion.",
   result: "More than 43,000 civilians were killed. The worst night was the last big raid on London, 10 to 11 May 1941, when 1,436 died. War production went on, and morale did not collapse. The bombers were then moved east for the attack on the Soviet Union.",
-  sources: ["iwm-blitz", "iwm-allied-bombing"], check: "checked", related: ["battle-of-britain", "sea-lion", "air-raids-ww1", "bombing-of-germany", "barbarossa"]
+  sources: ["iwm-blitz", "iwm-allied-bombing", { title: "The Second World War: A Complete History, revised edition (1991), chapters 11 and 14, pages 142 and 181", publisher: "Martin Gilbert" }], check: "checked", related: ["battle-of-britain", "sea-lion", "air-raids-ww1", "bombing-of-germany", "barbarossa"]
 },
 {
   id: "lend-lease", date: "1941-03-11",
@@ -99,7 +99,7 @@ WWH.events([
   summary: "Richard Sorge was a German journalist, a Nazi Party member and a friend of the German ambassador. He was also an officer of Soviet military intelligence. With Hotsumi Ozaki, an adviser close to the Japanese prime minister, he had sent Moscow secrets for eight years.",
   why: "Japanese police had been tracking the ring's radio for a long time. One arrest led to the next.",
   result: "Sorge had warned Stalin of the German attack in June 1941 and was not believed. In September he reported that Japan would strike south and not attack the Soviet Union, and by then he was. Both men were hanged on 7 November 1944. Moscow did not admit that he was its agent until the 1960s.",
-  sources: ["nippon-sorge"], check: "checked", uncertain: "It is often said that his report let Stalin move Siberian divisions to save Moscow. Stalin had other sources too, and some of the troops were moved earlier.",
+  sources: ["nippon-sorge", { title: "The Second World War: A Complete History, revised edition (1991), chapter 18, pages 245 to 246", publisher: "Martin Gilbert" }], check: "checked", uncertain: "It is often said that his report let Stalin move Siberian divisions to save Moscow. Stalin had other sources too, and some of the troops were moved earlier.",
   related: ["barbarossa", "moscow-1941", "pearl-harbor"]
 },
 {
@@ -132,7 +132,7 @@ WWH.events([
   summary: "Sixteen army bombers led by James Doolittle took off from the carrier Hornet, about 650 miles from Japan. They bombed Tokyo and other cities. They were too big to land on the ship again and flew on towards China.",
   why: "Roosevelt wanted to strike back for Pearl Harbor and lift spirits at home.",
   result: "The damage was small and all the aircraft were lost, but most of the crews survived. Three captured airmen were executed. The Japanese army killed very many Chinese in the areas that had sheltered the crews. The raid also ended the doubts in Tokyo about attacking Midway.",
-  sources: ["nhhc-doolittle"], check: "checked", uncertain: "Chinese deaths in the reprisals are often put at as many as 250,000. The source used here gives no figure, and the real number is not known.",
+  sources: ["nhhc-doolittle", { title: "The Second World War: A Complete History, revised edition (1991), chapter 23, pages 317 to 318", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Chinese deaths in the reprisals are often put at as many as 250,000. The source used here gives no figure, and the real number is not known. Accounts give the distance differently. Martin Gilbert says that the bombers flew 823 miles.",
   related: ["pearl-harbor", "coral-sea", "midway"]
 },
 {
@@ -144,7 +144,7 @@ WWH.events([
   why: "Port Moresby would have given Japan an air base within reach of Australia. American codebreakers had learned of the plan.",
   result: "The Americans lost the carrier Lexington, a destroyer and a tanker, and Japan the light carrier Shoho. Japan came out ahead in ships sunk, but it called off the landing. One of its big carriers was damaged and another had lost its aircrews, so both missed Midway a month later.",
   gallery: [{ src: "lexington-1942.jpg", alt: "Smoke pours from an aircraft carrier on the horizon, seen from another warship", caption: "The carrier Lexington explodes and burns on 8 May 1942.", credit: "US Navy, 80-G-7413", url: "https://commons.wikimedia.org/wiki/File:A_heavy_explosion_on_board_USS_Lexington_(CV-2)_blows_an_aircraft_over_her_side,_8_May_1942_(80-G-7413).jpg" }],
-  sources: ["nhhc-coral-sea", "nhhc-coral-photos"], check: "checked", related: ["new-guinea-1942", "doolittle-raid", "midway", "guadalcanal", "ultra"]
+  sources: ["nhhc-coral-sea", "nhhc-coral-photos", { title: "The Second World War: A Complete History, revised edition (1991), chapter 24, page 322", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Martin Gilbert dates the first contact to 2 May, two days before the start used here.", related: ["new-guinea-1942", "doolittle-raid", "midway", "guadalcanal", "ultra"]
 },
 {
   id: "bombing-of-germany", date: "1942-02-14", end: "1945-04",
@@ -155,7 +155,7 @@ WWH.events([
   why: "For years it was the only way for the Western Allies to hit Germany directly. Early raids on precise targets had missed badly. Harris believed that destroying cities would destroy the war industry and the will to go on.",
   result: "Bombing tied down guns, fighters and soldiers that Germany needed at the front, and in 1944 attacks on oil and railways crippled the army. It did not break morale. Several hundred thousand civilians died, foreign forced workers among them. More than 55,000 men of Bomber Command were killed.",
   gallery: [{ src: "cologne-1945.jpg", alt: "An aerial view of a ruined city with a cathedral still standing and a broken bridge in the river", caption: "Cologne on 24 April 1945. The cathedral was hit many times but stood.", credit: "US Army Signal Corps", url: "https://commons.wikimedia.org/wiki/File:Koeln_1945.jpg" }],
-  sources: ["iwm-bomber-command", "iwm-allied-bombing", "wiki-cologne-bombing", "wiki-strategic-bombing"], check: "checked",
+  sources: ["iwm-bomber-command", "iwm-allied-bombing", "wiki-cologne-bombing", "wiki-strategic-bombing", { title: "The Second World War: A Complete History, revised edition (1991), chapter 24, page 328", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Estimates of German civilian deaths run from about 353,000 to 635,000. Whether area bombing was justified, or was itself a crime, has been debated since the war.",
   related: ["blitz", "hamburg-1943", "dresden", "overlord"]
 },
@@ -178,7 +178,7 @@ WWH.events([
   summary: "The US Army ran a secret programme to build an atomic bomb, with British and Canadian help. General Leslie Groves directed it, and J. Robert Oppenheimer led the laboratory at Los Alamos. The first bomb was tested in the New Mexico desert at 5:30 in the morning on 16 July 1945.",
   why: "Scientists who had fled Europe warned that Germany might build such a weapon first. In fact the German programme never came close.",
   result: "The blast equalled about 21,000 tons of TNT. Truman heard the news at Potsdam. Three weeks later a bomb of another type destroyed Hiroshima, and the design tested at Trinity was used on Nagasaki.",
-  sources: ["osti-trinity"], check: "checked", related: ["atomic-spies", "potsdam", "hiroshima", "nagasaki"]
+  sources: ["osti-trinity", { title: "The Second World War: A Complete History, revised edition (1991), chapter 26, page 363", publisher: "Martin Gilbert" }], check: "checked", related: ["atomic-spies", "potsdam", "hiroshima", "nagasaki"]
 },
 {
   id: "mincemeat", date: "1943-04-30",
@@ -188,7 +188,7 @@ WWH.events([
   summary: "A British submarine put a body into the sea off Spain, dressed as a Royal Marines officer, Major Martin. Letters in his briefcase hinted that the Allies would land in Greece and Sardinia. A fisherman found him, and Spanish officials let German agents copy the letters.",
   why: "Sicily was the obvious target for 1943. The planners wanted Hitler to look somewhere else.",
   result: "It worked. Germany sent troops to Greece and strengthened Sardinia, and the Allies landed in Sicily on 9 to 10 July. The dead man was Glyndwr Michael, a homeless Welshman who had died after swallowing rat poison. His name became public only in the 1990s.",
-  sources: ["wwii-mincemeat", "iwm-mincemeat"], check: "checked", related: ["italy-surrenders", "fortitude"]
+  sources: ["wwii-mincemeat", "iwm-mincemeat", { title: "The Second World War: A Complete History, revised edition (1991), chapter 31, pages 423 to 424", publisher: "Martin Gilbert" }], check: "checked", related: ["italy-surrenders", "fortitude"]
 },
 {
   id: "hamburg-1943", date: "1943-07-24", end: "1943-08-03",
@@ -198,7 +198,7 @@ WWH.events([
   summary: "British and American bombers attacked Hamburg for ten days in Operation Gomorrah. On the night of 27 July the fires joined into one storm, with winds that pulled people off their feet. About 37,000 died.",
   why: "Hamburg was a great port that built submarines. The RAF used strips of foil for the first time, which blinded German radar.",
   result: "Around 900,000 people fled the city. The raid shook the German leaders more than any before it. Production in the city was partly running again within months.",
-  sources: ["iwm-bomber-command", "wiki-hamburg-bombing"], check: "checked", uncertain: "Estimates of the dead run from about 35,000 to 40,000.",
+  sources: ["iwm-bomber-command", "wiki-hamburg-bombing", { title: "The Second World War: A Complete History, revised edition (1991), chapter 32, pages 446 to 448", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Estimates of the dead run from about 35,000 to more than 42,000. The highest is Martin Gilbert's, for the night of 27 to 28 July alone.",
   related: ["bombing-of-germany", "dresden", "battle-of-the-atlantic"]
 },
 {
@@ -210,7 +210,7 @@ WWH.events([
   why: "The Germans had more divisions in the west than the Allies could land in the first days. If they gathered quickly, the invasion could fail.",
   result: "Joan Pujol, a Spanish double agent known as Garbo, sent Germany reports from 27 helpers who did not exist. On 9 June, three days after D-Day, he told the Germans that Normandy was only a trick. German divisions waited near Calais for weeks for a second landing that never came. Both sides decorated him.",
   gallery: [{ src: "dummy-tank.jpg", alt: "An inflatable copy of a Sherman tank stands on grass in front of trees", caption: "An inflatable Sherman tank, one of the dummies used to mislead German observers.", credit: "War Office, Imperial War Museums H 42531", url: "https://commons.wikimedia.org/wiki/File:Dummy_Vehicles_and_Equipment_USED_For_Deception_during_the_Second_World_War_H42531.jpg" }],
-  sources: ["iwm-fortitude", "wiki-double-cross", "wiki-pujol"], check: "checked", related: ["ultra", "overlord", "d-day", "mincemeat"]
+  sources: ["iwm-fortitude", "wiki-double-cross", "wiki-pujol", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, pages 537 and 542", publisher: "Martin Gilbert" }], check: "checked", related: ["ultra", "overlord", "d-day", "mincemeat"]
 },
 {
   id: "dresden", date: "1945-02-13", end: "1945-02-15",
@@ -220,7 +220,7 @@ WWH.events([
   summary: "Almost 800 British bombers attacked Dresden in two waves on the night of 13 February, and American bombers followed on the next two days. The old city burned in a firestorm. It was full of refugees from the east.",
   why: "Dresden was a railway centre behind the Eastern Front, and the Allies had promised the Soviets to disrupt German movements. The aiming point was the crowded city centre.",
   result: "Up to 25,000 people were killed, by the count of a commission of historians in 2010. The war was nearly over, and the raid was questioned at once, even by Churchill. Goebbels claimed ten times as many dead, and that false figure still circulates on the far right.",
-  sources: ["dresden-commission", "whe-dresden", "iwm-allied-bombing"], check: "checked", uncertain: "The commission of historians appointed by the city counted up to 25,000 dead. Some writers still give 30,000 or more.",
+  sources: ["dresden-commission", "whe-dresden", "iwm-allied-bombing", { title: "The Second World War: A Complete History, revised edition (1991), chapter 45, pages 640 to 641", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The commission of historians appointed by the city counted up to 25,000 dead. Some writers still give 30,000 or more. Martin Gilbert, writing before the commission, gave 39,773 identified dead and at least 20,000 more.",
   related: ["bombing-of-germany", "hamburg-1943", "yalta"]
 },
 {
@@ -243,7 +243,7 @@ WWH.events([
       ["Ethel Rosenberg", "Knew of the ring and sometimes helped", "Executed on 19 June 1953"]
     ] }
   ],
-  sources: ["osti-espionage", "fbi-atom-spy", "ahf-gold", "wiki-fuchs"], check: "checked",
+  sources: ["osti-espionage", "fbi-atom-spy", "ahf-gold", "wiki-fuchs", { title: "The Second World War: A Complete History, revised edition (1991), chapters 34 and 49, pages 479 and 702", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Whether Ethel Rosenberg took an active part is still disputed. Greenglass later said that he had given false evidence against her in court. How much time the spies saved the Soviet Union is also uncertain, with estimates of one to two years.",
   related: ["manhattan-project", "nagasaki", "potsdam"]
 },
@@ -279,8 +279,8 @@ WWH.events([
   summary: "The Soviet Union attacked Finland, whose small army inflicted heavy losses before being forced to give up territory.",
   why: "Stalin wanted a buffer to protect Leningrad.",
   result: "The Red Army looked weak, which encouraged Hitler to attack it. Finland later fought alongside Germany.",
-  sources: ["ushmm-pact", "ushmm-ww2"], check: "partly",
-  uncertain: "The start date matches the linked page. The end date still needs a source.", related: ["barbarossa"]
+  sources: ["ushmm-pact", "ushmm-ww2", { title: "The Second World War: A Complete History, revised edition (1991), chapters 3 and 4, pages 31, 40 and 49", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The dates match the linked pages and Martin Gilbert. He gives more than 27,000 Finnish soldiers killed, and 58,000 Soviet dead by Molotov's own count.", related: ["barbarossa"]
 },
 {
   id: "katyn", date: "1940",
@@ -290,8 +290,8 @@ WWH.events([
   summary: "The Soviet secret police, the NKVD, murdered thousands of Polish officers and other prisoners and buried them in mass graves. German troops found the graves in the Katyn Forest in 1943.",
   why: "Stalin wanted to remove the people most likely to lead a free Poland.",
   result: "Moscow blamed Germany for decades. Soviet prosecutors even raised Katyn at Nuremberg, but the judgment did not mention it. The Soviet Union admitted responsibility in 1990.",
-  sources: ["cia-katyn", "na-katyn", "msu-katyn", "imt-warcrimes"], check: "checked",
-  uncertain: "The order that Stalin approved on 5 March 1940 covered 21,857 people, killed at several sites. Some researchers think the total was higher.",
+  sources: ["cia-katyn", "na-katyn", "msu-katyn", "imt-warcrimes", { title: "The Second World War: A Complete History, revised edition (1991), chapter 4, page 53", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The order that Stalin approved on 5 March 1940 covered 21,857 people, killed at several sites. Some researchers think the total was higher. Martin Gilbert, writing before the order was published, counted 15,000 officers: 5,000 taken to Katyn and 10,000 whose bodies had not been found.",
   related: ["soviet-invasion-poland", "nuremberg-opens"]
 },
 {
@@ -303,7 +303,7 @@ WWH.events([
   why: "Germany wanted naval bases and safe passage for Swedish iron ore.",
   result: "The failed Allied campaign brought down British prime minister Neville Chamberlain. Winston Churchill replaced him on 10 May.",
   more: ["King Haakon VII refused German demands and left for exile in Britain on 7 June. The historian Martin Gilbert writes that on 3 June, as he prepared to go, the British War Cabinet was told that he still \"believed that the Allies would win in the end\"."],
-  sources: ["ushmm-dates", "ushmm-ww2", "gilbert-p85", { title: "Haakon VII", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Haakon_VII" }], check: "partly", uncertain: "The dates match the linked pages. The background still needs a source.", related: ["fall-of-france"]
+  sources: ["ushmm-dates", "ushmm-ww2", "gilbert-p85", { title: "Haakon VII", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Haakon_VII" }, { title: "The Second World War: A Complete History, revised edition (1991), chapters 4 and 7, pages 47, 54 and 88", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The dates match the linked pages. Martin Gilbert confirms the German aims, which Hitler set out in a directive on 1 March 1940. The link between the Norwegian campaign and Chamberlain's fall still needs a source.", related: ["fall-of-france"]
 },
 {
   id: "fall-of-france", date: "1940-05-10", end: "1940-06-22",
@@ -314,7 +314,7 @@ WWH.events([
   why: "German tanks came through the Ardennes and crossed the Meuse at Sedan, behind the strongest Allied armies.",
   result: "France signed an armistice in the same railway carriage used in 1918. Germany occupied the north, and a collaborating government was set up at Vichy. Italy joined the war.",
   more: ["On 3 June the German air force bombed Paris. The historian Martin Gilbert writes that 254 people were killed, 195 of them civilians. Many were schoolchildren whose shelter, a truck, took a direct hit."],
-  sources: ["iwm-france", "ushmm-ww2", "gilbert-p85"], check: "checked", related: ["armistice", "dunkirk", "battle-of-britain"]
+  sources: ["iwm-france", "ushmm-ww2", "gilbert-p85", { title: "The Second World War: A Complete History, revised edition (1991), chapters 5 and 7, pages 61, 64 and 101", publisher: "Martin Gilbert" }], check: "checked", related: ["armistice", "dunkirk", "battle-of-britain"]
 },
 {
   id: "dunkirk", date: "1940-05-26", end: "1940-06-04",
@@ -324,7 +324,7 @@ WWH.events([
   summary: "More than 338,000 British and French soldiers were rescued from the port and beaches of Dunkirk. Planners had hoped to save about 30,000.",
   why: "The German advance to the Channel had cut the Allied armies in two.",
   result: "Britain kept the core of its army and stayed in the war, but lost most of its tanks and heavy guns. About 90,000 men were left behind.",
-  sources: ["iwm-dunkirk"], check: "checked", related: ["fall-of-france", "battle-of-britain"]
+  sources: ["iwm-dunkirk", { title: "The Second World War: A Complete History, revised edition (1991), chapter 6, page 83", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Martin Gilbert gives the total as 338,226 men, and counts the last of them at midnight on 2 June. The source used here ends the evacuation on 4 June.", related: ["fall-of-france", "battle-of-britain"]
 },
 {
   id: "battle-of-britain", date: "1940-07-10", end: "1940-10-31",
@@ -346,7 +346,7 @@ WWH.events([
   why: "France had fallen, and Britain refused to make peace. Hitler hoped that the threat of invasion, or the invasion itself, would force it out of the war.",
   result: "The German air force could not defeat the RAF, and the German navy was far too weak to face the Royal Navy. Hitler turned to planning the attack on the Soviet Union.",
   more: ["The German navy never liked the plan. Its commander, Erich Raeder, told Hitler on 11 July that invasion should be a last resort. The army wanted to land on a wide front, and the navy said that it could protect only a narrow one."],
-  sources: ["hansard-sealion", "assmann-sealion", "directive-16", "rusi-naval", "wiki-sealion"], check: "checked",
+  sources: ["hansard-sealion", "assmann-sealion", "directive-16", "rusi-naval", "wiki-sealion", { title: "The Second World War: A Complete History, revised edition (1991), chapters 8 and 10, pages 110 and 130", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "It is disputed how serious Hitler was, and whether the RAF or the Royal Navy did more to prevent the landing. The number of barges rests on Wikipedia.",
   related: ["fall-of-france", "dunkirk", "battle-of-britain", "barbarossa"]
 },
@@ -358,7 +358,7 @@ WWH.events([
   summary: "The three Axis powers promised to help each other if attacked by a country not yet in the war.",
   why: "It was a warning to the United States to stay out.",
   result: "It linked the wars in Europe and Asia, and hardened American attitudes to Japan.",
-  sources: ["state-pearl", "ushmm-ww2"], check: "checked", related: ["pearl-harbor", "germany-declares-war-us"]
+  sources: ["state-pearl", "ushmm-ww2", { title: "The Second World War: A Complete History, revised edition (1991), chapter 10, page 129", publisher: "Martin Gilbert" }], check: "checked", related: ["pearl-harbor", "germany-declares-war-us"]
 },
 {
   id: "warsaw-ghetto", date: "1940-11",
@@ -368,7 +368,7 @@ WWH.events([
   summary: "German authorities walled more than 400,000 Jews into about 1.3 square miles of Warsaw, with an average of more than seven people to a room.",
   why: "Nazi leaders wanted Jews isolated and stripped of their property while deciding what to do with them.",
   result: "Hunger and disease killed 83,000 people there by mid-1942, before the mass deportations began.",
-  sources: ["ushmm-warsaw"], check: "checked", related: ["treblinka-deportations", "ghetto-uprising"]
+  sources: ["ushmm-warsaw", { title: "The Second World War: A Complete History, revised edition (1991), chapter 10, page 130", publisher: "Martin Gilbert" }], check: "checked", related: ["treblinka-deportations", "ghetto-uprising"]
 },
 {
   id: "balkans-1941", date: "1941-04-06",
@@ -378,7 +378,7 @@ WWH.events([
   summary: "German, Italian, Hungarian and Bulgarian forces overran both countries within weeks.",
   why: "Hitler wanted to rescue Italy's failed attack on Greece and secure his southern flank before attacking the Soviet Union.",
   result: "Harsh occupation, famine in Greece and a bitter partisan war in Yugoslavia followed.",
-  sources: ["ushmm-dates", "ushmm-ww2"], check: "partly", uncertain: "The date and countries match the linked pages. The background still needs a source.", related: ["barbarossa"]
+  sources: ["ushmm-dates", "ushmm-ww2", { title: "The Second World War: A Complete History, revised edition (1991), chapters 11 and 13, pages 149, 166 and 169 to 170", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The date and countries match the linked pages. Martin Gilbert confirms that Hitler was coming to Mussolini's help. The occupation still needs a closer check.", related: ["barbarossa"]
 },
 {
   id: "barbarossa", date: "1941-06-22",
@@ -388,7 +388,7 @@ WWH.events([
   summary: "Operation Barbarossa sent about 3.5 million German and 700,000 allied troops across the Soviet border. It was the largest invasion in history.",
   why: "Hitler wanted land and resources in the east, and saw the war as a fight to the death against communism and the Jews.",
   result: "By December the Red Army had about four million casualties, three million of them prisoners. Two million Soviet prisoners were dead by February 1942. Most German war deaths came on this front.",
-  sources: ["wwii-barbarossa", "ushmm-eastern"], check: "checked", related: ["nazi-soviet-pact", "leningrad", "babyn-yar", "moscow-1941"]
+  sources: ["wwii-barbarossa", "ushmm-eastern", { title: "The Second World War: A Complete History, revised edition (1991), chapter 14, page 197", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Counts of the German force differ. Martin Gilbert gives an estimated 3.2 million men.", related: ["nazi-soviet-pact", "leningrad", "babyn-yar", "moscow-1941"]
 },
 {
   id: "atlantic-charter", date: "1941-08-14",
@@ -398,7 +398,7 @@ WWH.events([
   summary: "Franklin Roosevelt and Winston Churchill met off Newfoundland and set out shared aims for the postwar world, including self-government and freer trade.",
   why: "Churchill wanted to draw the United States closer. Roosevelt wanted to define what the war was for.",
   result: "It became a foundation for the United Nations.",
-  sources: ["state-atlantic"], check: "partly", uncertain: "The date is confirmed. The details still need checking against the linked page.", related: ["fourteen-points", "yalta"]
+  sources: ["state-atlantic", { title: "The Second World War: A Complete History, revised edition (1991), chapter 17, page 222", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The date matches the linked page. Martin Gilbert says that the text was made public on 12 August. He confirms the promise of self-government. The part on trade still needs checking.", related: ["fourteen-points", "yalta"]
 },
 {
   id: "leningrad", date: "1941-09-08", end: "1944-01-27",
@@ -414,7 +414,7 @@ WWH.events([
     { h: "The Road of Life" },
     "The only way in or out was across Lake Ladoga, by boat in summer and by truck over the ice in winter. The ice road carried food in and more than half a million people out between January and April 1942."
   ],
-  sources: ["bidlack-leningrad", "ehne-leningrad", "we-leningrad", "history-leningrad", "imt-jodl-leningrad", "wiki-road-of-life", "wiki-leningrad"], check: "checked",
+  sources: ["bidlack-leningrad", "ehne-leningrad", "we-leningrad", "history-leningrad", "imt-jodl-leningrad", "wiki-road-of-life", "wiki-leningrad", { title: "The Second World War: A Complete History, revised edition (1991), chapters 17, 23 and 29, pages 228, 232 to 233, 317 and 392", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Soviet prosecutors at Nuremberg reported 632,253 deaths from hunger. Many historians now put civilian deaths at 800,000 to a million. How far Finland took part in the siege is also argued over.",
   related: ["winter-war", "barbarossa", "moscow-1941", "stalingrad", "subsequent-trials"]
 },
@@ -426,7 +426,7 @@ WWH.events([
   summary: "German units and their helpers shot 33,771 Jews in two days at a ravine in Kyiv, by the killers' own count.",
   why: "Special SS and police units, the Einsatzgruppen, followed the army east to murder Jews, Roma and communist officials.",
   result: "About 100,000 people were killed at the site by 1943. As many as two million Jews were murdered in mass shootings and gas vans in lands taken from the Soviets.",
-  sources: ["ushmm-shootings"], check: "checked", related: ["barbarossa", "wannsee", "subsequent-trials"]
+  sources: ["ushmm-shootings", { title: "The Second World War: A Complete History, revised edition (1991), chapter 18, page 239", publisher: "Martin Gilbert" }], check: "checked", related: ["barbarossa", "wannsee", "subsequent-trials"]
 },
 {
   id: "moscow-1941", date: "1941-12-05", end: "1942-01",
@@ -436,7 +436,7 @@ WWH.events([
   summary: "With German troops close to Moscow, General Zhukov struck back with fresh armies and drove them away from the city.",
   why: "The Germans were exhausted, short of supplies and not equipped for winter.",
   result: "Hitler's hope of a quick victory was gone.",
-  sources: ["wwii-barbarossa", "ushmm-dates"], check: "checked", uncertain: "Sources give 5 or 6 December for the start of the counter-attack.", related: ["barbarossa", "stalingrad"]
+  sources: ["wwii-barbarossa", "ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 20, page 270", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Sources give 5 or 6 December for the start of the counter-attack.", related: ["barbarossa", "stalingrad"]
 },
 {
   id: "pearl-harbor", date: "1941-12-07",
@@ -518,8 +518,8 @@ WWH.events([
     { h: "Watch: a documentary" },
     { video: { id: "rKqTnHGKpGc", title: "Minute By Minute: Uncensored Footage From The Attack On Pearl Harbor", note: "A documentary that can only be watched on YouTube itself, because its owner does not let other sites play it. From the War Stories channel. Its account was compared with other sources for this page.", link: true } }
   ],
-  sources: ["iwm-pearl", "state-pearl", "nps-ph-navy", "nps-ph-marines", "nps-ph-civilians", "nps-battleship-row", "batfor-ph", "nhhc-ph-factsheet", "nhhc-h001", "danfs-oklahoma", "danfs-west-virginia", "danfs-california", "nhhc-nevada", "wiki-nevada", "danfs-pennsylvania", "pennsylvania-report", "wiki-pennsylvania", "danfs-tennessee", "tennessee-report", "danfs-maryland", "maryland-report", "utah-report", "wiki-utah", "aaf-7dec", "starbulletin-civilians", "wiki-pearl", "nps-ph-timeline", "nps-opana", "nhhc-ward", "ha-midget-2002", "knox-letter-1941", "nps-hickam", "nps-wheeler", "nps-oahu", "nps-ph-military", "wiki-short", "wiki-kimmel", "war-stories-pearl", "yamamoto-planning", "usni-taranto", "nww2m-fleet-bluff", "wiki-yoshikawa", "mt-yoshikawa", "navy-carriers-1941", "wiki-enterprise-air", "usmc-infamous-day", "cincpac-damage", "nhhc-salvage", "wiki-ph-ships", "danfs-aylwin", "wiki-taussig", "wiki-sakamaki", "usaf-rasmussen", "wiki-war-japan", "usni-second-wave", "ja-egusa", "loc-ph-interviews", "nps-ph-audio", "dpla-infamy-audio", "castle-ph-newsreel", "nara-ph-decklogs"], check: "checked",
-  uncertain: "The count of ships sunk or damaged differs between sources, from 18 to 21. Deaths on each ship also differ, partly because some counts leave out Marines or men who died later of wounds. No final count of the wounded was found for each ship, and none at all for the Utah. The Park Service names 49 civilians killed, a Honolulu list of 1996 had 48, and most books say 68. No source was found that explains the gap. The usual total of 2,403 dead counts 68 civilians and 2,335 service members. American aircraft destroyed are given as 188 or as 169, and counts for single airfields also vary. Of the 29 Japanese aircraft, it is not known how many fell to ships, to guns ashore and to fighters.",
+  sources: ["iwm-pearl", "state-pearl", "nps-ph-navy", "nps-ph-marines", "nps-ph-civilians", "nps-battleship-row", "batfor-ph", "nhhc-ph-factsheet", "nhhc-h001", "danfs-oklahoma", "danfs-west-virginia", "danfs-california", "nhhc-nevada", "wiki-nevada", "danfs-pennsylvania", "pennsylvania-report", "wiki-pennsylvania", "danfs-tennessee", "tennessee-report", "danfs-maryland", "maryland-report", "utah-report", "wiki-utah", "aaf-7dec", "starbulletin-civilians", "wiki-pearl", "nps-ph-timeline", "nps-opana", "nhhc-ward", "ha-midget-2002", "knox-letter-1941", "nps-hickam", "nps-wheeler", "nps-oahu", "nps-ph-military", "wiki-short", "wiki-kimmel", "war-stories-pearl", "yamamoto-planning", "usni-taranto", "nww2m-fleet-bluff", "wiki-yoshikawa", "mt-yoshikawa", "navy-carriers-1941", "wiki-enterprise-air", "usmc-infamous-day", "cincpac-damage", "nhhc-salvage", "wiki-ph-ships", "danfs-aylwin", "wiki-taussig", "wiki-sakamaki", "usaf-rasmussen", "wiki-war-japan", "usni-second-wave", "ja-egusa", "loc-ph-interviews", "nps-ph-audio", "dpla-infamy-audio", "castle-ph-newsreel", "nara-ph-decklogs", { title: "The Second World War: A Complete History, revised edition (1991), chapter 21, page 272", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The count of ships sunk or damaged differs between sources, from 18 to 21. Deaths on each ship also differ, partly because some counts leave out Marines or men who died later of wounds. No final count of the wounded was found for each ship, and none at all for the Utah. The Park Service names 49 civilians killed, a Honolulu list of 1996 had 48, and most books say 68. No source was found that explains the gap. The usual total of 2,403 dead counts 68 civilians and 2,335 service members. American aircraft destroyed are given as 188 or as 169, and counts for single airfields also vary. Of the 29 Japanese aircraft, it is not known how many fell to ships, to guns ashore and to fighters. Martin Gilbert gives 2,330 dead or dying and 366 aircraft.",
   related: ["marco-polo-bridge", "tripartite-pact", "singapore", "midway"]
 },
 {
@@ -530,7 +530,7 @@ WWH.events([
   summary: "Four days after Pearl Harbor, Germany and Italy declared war on the United States.",
   why: "Hitler thought war with America was coming anyway, and wanted his submarines free to attack its shipping. The Tripartite Pact did not oblige him to act.",
   result: "The two wars became one. Roosevelt and Churchill agreed to defeat Germany first.",
-  sources: ["ushmm-dates", "ushmm-ww2"], check: "checked", related: ["pearl-harbor", "tripartite-pact"]
+  sources: ["ushmm-dates", "ushmm-ww2", { title: "The Second World War: A Complete History, revised edition (1991), chapter 21, page 277", publisher: "Martin Gilbert" }], check: "checked", related: ["pearl-harbor", "tripartite-pact"]
 },
 {
   id: "wannsee", date: "1942-01-20",
@@ -540,7 +540,7 @@ WWH.events([
   summary: "Reinhard Heydrich of the SS met 14 other officials at a villa on the edge of Berlin, Am Großen Wannsee 56-58, to coordinate the murder of Europe's Jews, which the Nazis called the \"Final Solution\".",
   why: "The decision had already been taken in 1941. The SS needed ministries to cooperate and to accept that it was in charge.",
   result: "Deportations from across Europe to killing centres in occupied Poland grew quickly. Six million Jews were murdered in the Holocaust.",
-  sources: ["wannsee-minutes", "ushmm-wannsee", "ushmm-intro"], check: "checked", related: ["babyn-yar", "treblinka-deportations", "nuremberg-opens"]
+  sources: ["wannsee-minutes", "ushmm-wannsee", "ushmm-intro", { title: "The Second World War: A Complete History, revised edition (1991), chapter 22, page 292", publisher: "Martin Gilbert" }], check: "checked", related: ["babyn-yar", "treblinka-deportations", "nuremberg-opens"]
 },
 {
   id: "singapore", date: "1942-02-15",
@@ -550,7 +550,7 @@ WWH.events([
   summary: "Britain's great base in Asia surrendered to a smaller Japanese force after a ten-week campaign down the Malay peninsula. About 85,000 troops were captured.",
   why: "The defenders lacked aircraft, tanks and preparation, and the Japanese moved faster than expected.",
   result: "It was one of Britain's worst defeats, and damaged the prestige of European empires in Asia for good.",
-  sources: ["iwm-singapore"], check: "checked", related: ["pearl-harbor", "bataan"]
+  sources: ["iwm-singapore", { title: "The Second World War: A Complete History, revised edition (1991), chapter 22, page 300", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Counts of the prisoners differ. Martin Gilbert gives 62,000: 32,000 Indian, 16,000 British and 14,000 Australian soldiers.", related: ["pearl-harbor", "bataan"]
 },
 {
   id: "bataan", date: "1942-04-09",
@@ -560,7 +560,7 @@ WWH.events([
   summary: "American and Filipino forces surrendered after three months. Japan forced the prisoners, about 66,000 Filipinos and 12,000 Americans, to march some 65 miles with little food or water. Those who fell behind were killed.",
   why: "The defenders were starving and cut off. Their captors were unprepared for so many prisoners and treated surrender as shameful.",
   result: "Thousands died on the march and in the camps. The Japanese commander, Masaharu Homma, was executed in April 1946.",
-  sources: ["usaf-bataan", "wwii-bataan", "wiki-homma"], check: "partly", uncertain: "Prisoner numbers range from 60,000 to 80,000. The death toll still needs a firm source.", related: ["pearl-harbor", "leyte"]
+  sources: ["usaf-bataan", "wwii-bataan", "wiki-homma", { title: "The Second World War: A Complete History, revised edition (1991), chapter 23, page 316", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Prisoner numbers range from 60,000 to 80,000. Martin Gilbert gives 76,000. He puts the deaths on the march at more than 600 Americans and at least 5,000 Filipinos, and those in the first weeks in the camps at 16,000 Filipinos and at least 1,000 Americans.", related: ["pearl-harbor", "leyte"]
 },
 {
   id: "midway", date: "1942-06-03", end: "1942-06-07",
@@ -719,8 +719,8 @@ WWH.events([
       ["Yahachi Tanabe", "Submarine I-168", "Sank the Yorktown and the Hammann."]
     ] }
   ],
-  sources: ["nhhc-midway", "cincpac-midway", "nhhc-h006-1", "nhhc-h006-2", "nhhc-h006-3", "nhhc-h006-4", "nhhc-h068-2", "nhhc-h072-1", "nhhc-midway-casualties", "usmc-midway-3", "usmc-midway-4", "usni-sinking-carriers", "usni-mitscher-midway", "usni-tanabe", "wiki-midway", "wiki-midway-forces", "wiki-hiryu", "wiki-soryu", "wiki-kaga", "wiki-akagi", "wiki-mikuma", "wiki-hammann", "wiki-yorktown", "wiki-midway-film", "nautilus-midway-wrecks", "wwii-midway"], check: "checked",
-  uncertain: "American deaths are given as 307 in most Navy accounts and as 362 by the National WWII Museum. For a long time books said that Nagumo's aircraft were about to take off when the bombs fell. That came from Mitsuo Fuchida, and later research, above all Shattered Sword by Jonathan Parshall and Anthony Tully (2005), has shown that they were still in the hangars. Exact times, the number of hits and the names of the pilots who scored them also differ between accounts. Navy accounts disagree on whether William Richards or Gaylord Propst hit the tanker on the night of 3 June.",
+  sources: ["nhhc-midway", "cincpac-midway", "nhhc-h006-1", "nhhc-h006-2", "nhhc-h006-3", "nhhc-h006-4", "nhhc-h068-2", "nhhc-h072-1", "nhhc-midway-casualties", "usmc-midway-3", "usmc-midway-4", "usni-sinking-carriers", "usni-mitscher-midway", "usni-tanabe", "wiki-midway", "wiki-midway-forces", "wiki-hiryu", "wiki-soryu", "wiki-kaga", "wiki-akagi", "wiki-mikuma", "wiki-hammann", "wiki-yorktown", "wiki-midway-film", "nautilus-midway-wrecks", "wwii-midway", { title: "The Second World War: A Complete History, revised edition (1991), chapter 24, page 330", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "American deaths are given as 307 in most Navy accounts and as 362 by the National WWII Museum. For a long time books said that Nagumo's aircraft were about to take off when the bombs fell. That came from Mitsuo Fuchida, and later research, above all Shattered Sword by Jonathan Parshall and Anthony Tully (2005), has shown that they were still in the hangars. Exact times, the number of hits and the names of the pilots who scored them also differ between accounts. Navy accounts disagree on whether William Richards or Gaylord Propst hit the tanker on the night of 3 June. Martin Gilbert gives higher Japanese losses than the later research used here: 3,500 men and 332 aircraft.",
   related: ["pearl-harbor", "doolittle-raid", "coral-sea", "ultra", "guadalcanal"]
 },
 {
@@ -731,7 +731,7 @@ WWH.events([
   summary: "In two months German forces deported about 265,000 Jews from the Warsaw ghetto to the Treblinka killing centre, and killed about 35,000 inside the ghetto.",
   why: "It was part of the plan to murder all the Jews of occupied Poland.",
   result: "Treblinka was one of five killing centres, with Chelmno, Belzec, Sobibor and Auschwitz-Birkenau. About 2.7 million Jews were murdered in them.",
-  sources: ["ushmm-warsaw", "ushmm-intro"], check: "checked", related: ["warsaw-ghetto", "wannsee", "ghetto-uprising"]
+  sources: ["ushmm-warsaw", "ushmm-intro", { title: "The Second World War: A Complete History, revised edition (1991), chapter 25, pages 343 to 344", publisher: "Martin Gilbert" }], check: "checked", related: ["warsaw-ghetto", "wannsee", "ghetto-uprising"]
 },
 {
   id: "guadalcanal", date: "1942-08-07", end: "1943-02",
@@ -741,7 +741,7 @@ WWH.events([
   summary: "U.S. Marines landed to capture a Japanese airfield and held it through six months of fighting on land, at sea and in the air.",
   why: "The airfield threatened the sea route between America and Australia.",
   result: "Japan withdrew after losing about 31,000 men. The Allies lost about 7,100. It was the first major Allied land offensive against Japan.",
-  sources: ["wwii-guadalcanal"], check: "checked", related: ["new-guinea-1942", "naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
+  sources: ["wwii-guadalcanal", { title: "The Second World War: A Complete History, revised edition (1991), chapters 26 and 29, pages 350 and 391", publisher: "Martin Gilbert" }], check: "checked", related: ["new-guinea-1942", "naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
 },
 {
   id: "el-alamein", date: "1942-10-23", end: "1943-05-13",
@@ -751,7 +751,7 @@ WWH.events([
   summary: "Montgomery's Eighth Army broke through German and Italian lines at El Alamein in Egypt. In November American and British troops landed in Morocco and Algeria. Trapped between them, the Axis forces surrendered in Tunisia in May 1943.",
   why: "Both sides wanted control of the Mediterranean, the Suez Canal and the route to Middle Eastern oil.",
   result: "Africa was cleared of Axis troops and the way to Italy was open.",
-  sources: ["iwm-africa", "wwii-italy"], check: "checked", related: ["operation-torch", "kasserine", "italy-surrenders"]
+  sources: ["iwm-africa", "wwii-italy", { title: "The Second World War: A Complete History, revised edition (1991), chapters 27 and 31, pages 371 to 372 and 426 to 427", publisher: "Martin Gilbert" }], check: "checked", related: ["operation-torch", "kasserine", "italy-surrenders"]
 },
 {
   id: "stalingrad", date: "1942-08", end: "1943-02-02",
@@ -761,8 +761,8 @@ WWH.events([
   summary: "German troops fought house by house for the city on the Volga. On 19 November the Red Army attacked the weak flanks and surrounded the German 6th Army, whose survivors surrendered by 2 February.",
   why: "Germany was driving toward the oil of the Caucasus, and the city named after Stalin became a test of will.",
   result: "Germany never recovered the advantage in the east.",
-  sources: ["ushmm-eastern", "wwii-eastern"], check: "checked",
-  uncertain: "Casualty figures are not comparable between sources. The National WWII Museum gives 850,000 Axis and 750,000 Soviet casualties. Many Russian sources give over a million Soviet casualties.",
+  sources: ["ushmm-eastern", "wwii-eastern", { title: "The Second World War: A Complete History, revised edition (1991), chapters 28 and 29, pages 381 and 398", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Casualty figures are not comparable between sources. The National WWII Museum gives 850,000 Axis and 750,000 Soviet casualties. Many Russian sources give over a million Soviet casualties. Martin Gilbert says that 284,000 German soldiers were caught in the pocket, 160,000 were killed there and about 90,000 were taken prisoner.",
   related: ["guadalcanal", "kharkov-1943", "moscow-1941", "kursk"]
 },
 {
@@ -773,7 +773,7 @@ WWH.events([
   summary: "Roosevelt and Churchill agreed to fight on until the Axis powers surrendered unconditionally.",
   why: "They wanted to reassure Stalin that they would not make a separate peace, and to avoid the ambiguity of 1918.",
   result: "It ruled out a negotiated end to the war. Germany would be occupied and its leaders could be put on trial.",
-  sources: ["state-conferences"], check: "checked", related: ["operation-torch", "armistice", "tehran", "ve-day"]
+  sources: ["state-conferences", { title: "The Second World War: A Complete History, revised edition (1991), chapter 29, page 392", publisher: "Martin Gilbert" }], check: "checked", related: ["operation-torch", "armistice", "tehran", "ve-day"]
 },
 {
   id: "ghetto-uprising", date: "1943-04-19", end: "1943-05-16",
@@ -783,7 +783,7 @@ WWH.events([
   summary: "When German forces came to empty the ghetto, about 700 poorly armed Jewish fighters resisted for almost a month.",
   why: "By then the people left in the ghetto knew that deportation meant death.",
   result: "At least 7,000 Jews died in the fighting or in hiding, and about 42,000 were deported. It was the largest Jewish uprising of the war.",
-  sources: ["ushmm-warsaw"], check: "checked", related: ["treblinka-deportations", "warsaw-uprising"]
+  sources: ["ushmm-warsaw", { title: "The Second World War: A Complete History, revised edition (1991), chapter 31, pages 421 and 428", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Martin Gilbert counts 1,200 Jewish fighters and dates the start to 18 April.", related: ["treblinka-deportations", "warsaw-uprising"]
 },
 {
   id: "kursk", date: "1943-07-05", end: "1943-08-23",
@@ -793,7 +793,7 @@ WWH.events([
   summary: "In one of the largest tank battles in history, Germany attacked a bulge in the Soviet line. The Red Army was waiting behind deep defences, then counter-attacked.",
   why: "Hitler wanted to regain the initiative after Stalingrad. Soviet intelligence knew that the attack was coming.",
   result: "It was Germany's last big offensive in the east. Soviet forces reached Kyiv on 6 November.",
-  sources: ["msu-kursk", "ushmm-dates"], check: "checked", uncertain: "Tank numbers and losses vary a great deal between sources.", related: ["kharkov-1943", "stalingrad", "bagration"]
+  sources: ["msu-kursk", "ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapters 32 and 34, pages 441 to 442 and 473", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Tank numbers and losses vary a great deal between sources. Martin Gilbert gives six thousand tanks in all.", related: ["kharkov-1943", "stalingrad", "bagration"]
 },
 {
   id: "italy-surrenders", date: "1943-07-10", end: "1943-10-13",
@@ -803,7 +803,7 @@ WWH.events([
   summary: "The Allies landed in Sicily on the night of 9 to 10 July. Mussolini was removed on 25 July, and Italy's surrender was announced on 8 September.",
   why: "Italy was the weakest Axis power, and its people were tired of war.",
   result: "Germany occupied most of Italy and rescued Mussolini to lead a puppet state. Italy declared war on Germany in October, and hard fighting went on until 1945.",
-  sources: ["wwii-italy"], check: "checked", related: ["el-alamein", "fall-of-mussolini", "gran-sasso-raid", "d-day"]
+  sources: ["wwii-italy", { title: "The Second World War: A Complete History, revised edition (1991), chapters 32 and 33, pages 442, 446 and 467", publisher: "Martin Gilbert" }], check: "checked", related: ["el-alamein", "fall-of-mussolini", "gran-sasso-raid", "d-day"]
 },
 {
   id: "fall-of-mussolini", date: "1943-07-24", end: "1943-07-25",
@@ -813,7 +813,7 @@ WWH.events([
   summary: "The Grand Council of Fascism voted 19 to 8 for a motion against Mussolini. The next afternoon King Victor Emmanuel III dismissed him and had him arrested. Marshal Pietro Badoglio took over the government.",
   why: "North Africa was lost, the Allies were in Sicily, and American bombers had struck Rome on 19 July. Dino Grandi and other Fascist leaders wanted the king to take back command. The king and the army command had plans of their own to remove Mussolini.",
   result: "Almost twenty-one years of Fascist government ended in a day. Badoglio said that the war would continue while he sought terms with the Allies, and Germany moved troops into Italy.",
-  sources: ["wwii-italy", "ushmm-italy", "history-duce-falls", "wiki-25-luglio"], check: "checked",
+  sources: ["wwii-italy", "ushmm-italy", "history-duce-falls", "wiki-25-luglio", { title: "The Second World War: A Complete History, revised edition (1991), chapter 32, page 446", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "How much the king knew of Grandi's plan, and how many council members understood what they were voting for, is still debated.",
   related: ["march-on-rome", "italy-surrenders", "gran-sasso-raid", "verona-trial"]
 },
@@ -825,7 +825,7 @@ WWH.events([
   summary: "German gliders landed beside the mountain hotel where Mussolini was held and freed him within minutes. A small plane flew him out, and two days later he met Hitler.",
   why: "Italy's armistice with the Allies had been announced four days earlier. Hitler wanted his ally back, and a Fascist government in the part of Italy that Germany held.",
   result: "Mussolini became head of the Italian Social Republic, a German puppet state in the north and centre of Italy. Nazi propaganda made Otto Skorzeny famous for the raid.",
-  sources: ["wwii-italy", "arsof-eiche", "wfn-oak", "wiki-gran-sasso", "wiki-rsi"], check: "checked",
+  sources: ["wwii-italy", "arsof-eiche", "wfn-oak", "wiki-gran-sasso", "wiki-rsi", { title: "The Second World War: A Complete History, revised edition (1991), chapter 33, page 461", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Who deserves the credit is disputed. A U.S. Army history gives the leading part to Skorzeny. Other accounts say that Major Harald Mors planned the raid and that paratroopers, not the SS, did most of the work.",
   related: ["fall-of-mussolini", "italy-surrenders", "verona-trial", "mussolini-killed"]
 },
@@ -847,7 +847,7 @@ WWH.events([
   summary: "Roosevelt, Churchill and Stalin met together for the first time and confirmed plans to invade France in 1944.",
   why: "Stalin had long demanded a second front to take pressure off the Red Army.",
   result: "Stalin promised to join the war against Japan later on.",
-  sources: ["state-conferences"], check: "checked", uncertain: "It ran from late November into 1 December. The exact dates still need a source.", related: ["casablanca", "d-day", "yalta"]
+  sources: ["state-conferences", { title: "The Second World War: A Complete History, revised edition (1991), chapter 34, page 478", publisher: "Martin Gilbert" }], check: "checked", uncertain: "It ran from late November into 1 December. The exact dates still need a source.", related: ["casablanca", "d-day", "yalta"]
 },
 {
   id: "verona-trial", date: "1944-01-08", end: "1944-01-11",
@@ -857,8 +857,8 @@ WWH.events([
   summary: "Mussolini's new state tried the 19 Fascist leaders who had voted against him. Five were shot on 11 January, including his son-in-law Galeazzo Ciano and Marshal Emilio De Bono.",
   why: "Mussolini's German backers and the hard-line Fascists around him wanted the men of July 1943 punished as traitors.",
   result: "Of the six men in custody only Tullio Cianetti, who had withdrawn his vote, was spared. The other 13 were tried in their absence. Ciano's diaries reached Switzerland and were later published.",
-  sources: ["wiki-verona", "wiki-ciano", "wiki-rsi"], check: "partly",
-  uncertain: "The dates and sentences were compared with Wikipedia only. Its pages disagree on Cianetti's sentence: one says 30 years, another life.",
+  sources: ["wiki-verona", "wiki-ciano", "wiki-rsi", { title: "The Second World War: A Complete History, revised edition (1991), chapter 35, page 488", publisher: "Martin Gilbert" }], check: "partly",
+  uncertain: "The five executions on 11 January match Martin Gilbert. The other dates and sentences were compared with Wikipedia only. Its pages disagree on Cianetti's sentence: one says 30 years, another life.",
   related: ["fall-of-mussolini", "gran-sasso-raid", "mussolini-killed"]
 },
 {
@@ -869,7 +869,7 @@ WWH.events([
   summary: "Hungarian and German authorities deported about 440,000 Jews in less than two months, most of them to Auschwitz.",
   why: "Germany had occupied Hungary in March, and sent Adolf Eichmann to organize the deportations.",
   result: "Most were murdered on arrival. Hungary's regent, Horthy, ordered a halt on 7 July under international pressure. Raoul Wallenberg reached Budapest days later and helped to save thousands.",
-  sources: ["ushmm-dates", "ushmm-1944"], check: "checked", related: ["wannsee", "auschwitz-liberated"]
+  sources: ["ushmm-dates", "ushmm-1944", { title: "The Second World War: A Complete History, revised edition (1991), chapters 36 and 39, pages 509 and 550", publisher: "Martin Gilbert" }], check: "checked", related: ["wannsee", "auschwitz-liberated"]
 },
 {
   id: "overlord", date: "1944-06-06", end: "1944-08",
@@ -890,7 +890,7 @@ WWH.events([
     { h: "The cost" },
     "Just over 200,000 Allied soldiers were killed, wounded or captured in Normandy, about 37,000 of them killed. German losses are put at between 300,000 and 450,000. About 20,000 civilians in Normandy died, most of them in bombardments."
   ],
-  sources: ["wwii-overlord", "iwm-falaise", "nam-normandy", "cdm-normandy", "cdm-civilians", "iwm-dday", "iwm-ddaywhy"], check: "checked",
+  sources: ["wwii-overlord", "iwm-falaise", "nam-normandy", "cdm-normandy", "cdm-civilians", "iwm-dday", "iwm-ddaywhy", { title: "The Second World War: A Complete History, revised edition (1991), chapters 38, 39 and 40, pages 534, 548, 561 and 566", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Sources do not agree on when the battle ended. French government pages give 19 or 23 August, others use the liberation of Paris on 25 August or the end of the month. They also differ by a day or so on Cherbourg and Caen. German losses are estimates.",
   related: ["d-day", "tehran", "bagration", "paris-liberated", "bulge"]
 },
@@ -902,7 +902,7 @@ WWH.events([
   summary: "More than 150,000 Allied troops landed on five beaches and by parachute in the largest seaborne invasion ever.",
   why: "Defeating Germany meant liberating Western Europe. Elaborate deception made the Germans expect the main attack at Calais.",
   result: "Germany now had to fight major campaigns in France, Italy and the east at once. Paris was free by late August.",
-  sources: ["iwm-dday", "ushmm-dates"], check: "checked", related: ["overlord", "tehran", "paris-liberated", "bagration"]
+  sources: ["iwm-dday", "ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, page 534", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "tehran", "paris-liberated", "bagration"]
 },
 {
   id: "bagration", date: "1944-06-22", end: "1944-08",
@@ -912,7 +912,7 @@ WWH.events([
   summary: "A huge Soviet offensive destroyed the German Army Group Centre in Belarus and reached the edge of Warsaw by late July.",
   why: "It was timed to follow D-Day, and opened three years to the day after Germany's invasion.",
   result: "It was one of the worst defeats in German military history, although it is less well known in the West than D-Day.",
-  sources: ["ushmm-1944", "ushmm-eastern"], check: "checked", related: ["d-day", "warsaw-uprising", "kursk"]
+  sources: ["ushmm-1944", "ushmm-eastern", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, page 544", publisher: "Martin Gilbert" }], check: "checked", related: ["d-day", "warsaw-uprising", "kursk"]
 },
 {
   id: "july-20-plot", date: "1944-07-20",
@@ -922,7 +922,7 @@ WWH.events([
   summary: "Colonel Claus von Stauffenberg planted a bomb at Hitler's headquarters. Hitler survived, and the attempted coup in Berlin collapsed that night.",
   why: "A group of officers and civilians believed that Hitler was leading Germany to ruin. Some were also moved by the regime's crimes.",
   result: "More than 7,000 people were arrested and 4,980 were executed.",
-  sources: ["ushmm-july20"], check: "checked", related: ["d-day", "canaris-execution"]
+  sources: ["ushmm-july20", { title: "The Second World War: A Complete History, revised edition (1991), chapter 39, pages 557 to 558", publisher: "Martin Gilbert" }], check: "checked", related: ["d-day", "canaris-execution"]
 },
 {
   id: "warsaw-uprising", date: "1944-08-01", end: "1944-10-02",
@@ -932,7 +932,7 @@ WWH.events([
   summary: "The Polish Home Army rose against the Germans and fought for 63 days. German forces killed civilians on a massive scale.",
   why: "Poles wanted to free their capital before the Red Army arrived and imposed its own government.",
   result: "The Soviets stopped outside the city and gave little help. About 166,000 people died, and the Germans then demolished much of Warsaw.",
-  sources: ["ushmm-uprising44", "ushmm-ww2"], check: "checked", uncertain: "The death toll is from the U.S. Holocaust Memorial Museum. Other estimates run to 200,000. The end date still needs a source.", related: ["ghetto-uprising", "bagration"]
+  sources: ["ushmm-uprising44", "ushmm-ww2", { title: "The Second World War: A Complete History, revised edition (1991), chapters 40 and 42, pages 561 to 562 and 597", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The death toll is from the U.S. Holocaust Memorial Museum. Martin Gilbert estimates 200,000 civilians and 15,000 resistance fighters killed. The end date still needs a source.", related: ["ghetto-uprising", "bagration"]
 },
 {
   id: "paris-liberated", date: "1944-08-25",
@@ -942,7 +942,7 @@ WWH.events([
   summary: "French and American troops entered Paris after its people had risen against the occupiers.",
   why: "The Allies had broken out of Normandy in late July, and the German front in France was collapsing.",
   result: "Charles de Gaulle took charge of a new French government.",
-  sources: ["ushmm-dates"], check: "checked", related: ["overlord", "d-day", "bulge"]
+  sources: ["ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 41, pages 578 and 580", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "d-day", "bulge"]
 },
 {
   id: "leyte", date: "1944-10-20", end: "1944-10-26",
@@ -952,7 +952,7 @@ WWH.events([
   summary: "American forces landed on Leyte in the Philippines. Days later the Japanese navy attacked and was decisively beaten.",
   why: "Taking the Philippines would cut Japan off from its oil in Southeast Asia.",
   result: "Japan's navy was finished as a fighting force. Its first organized kamikaze attacks came in this battle.",
-  sources: ["wwii-philippines"], check: "partly", uncertain: "The landing date matches the linked page. The battle's end date and the kamikaze detail still need a source.", related: ["bataan", "iwo-jima"]
+  sources: ["wwii-philippines", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 604 and 606", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The landing date matches the linked page. Martin Gilbert confirms the first kamikaze attacks, on 25 October, which he calls the last day of the battle. The end date used here is a day later.", related: ["bataan", "iwo-jima"]
 },
 {
   id: "bulge", date: "1944-12-16", end: "1945-01-25",
@@ -962,7 +962,7 @@ WWH.events([
   summary: "Germany made a surprise attack through the Ardennes. More than 600,000 Americans fought in the battle, and 19,246 died by the Army's count.",
   why: "Hitler gambled that taking Antwerp would split the Allies.",
   result: "The attack failed and used up Germany's last reserves. SS troops murdered more than 80 American prisoners at Malmedy.",
-  sources: ["wwii-bulge"], check: "checked", related: ["paris-liberated", "berlin"]
+  sources: ["wwii-bulge", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "berlin"]
 },
 {
   id: "auschwitz-liberated", date: "1945-01-27",
@@ -972,7 +972,7 @@ WWH.events([
   summary: "Soviet troops reached Auschwitz and found about 7,000 prisoners alive. Nine days before, the SS had begun marching nearly 60,000 others west.",
   why: "The Red Army's winter offensive was sweeping through Poland, and the SS was trying to hide the evidence.",
   result: "About 1.1 million people had been murdered there, most of them Jews. The date is now International Holocaust Remembrance Day.",
-  sources: ["ushmm-dates"], check: "partly", uncertain: "The dates and the march match the linked page. The number of survivors found and the total killed need a source.", related: ["hungary-deportations", "nuremberg-opens"]
+  sources: ["ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 44, pages 631 and 634", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The dates and the march match the linked page. Martin Gilbert confirms the number of survivors found. The total killed still needs a source.", related: ["hungary-deportations", "nuremberg-opens"]
 },
 {
   id: "yalta", date: "1945-02-04", end: "1945-02-11",
@@ -982,7 +982,7 @@ WWH.events([
   summary: "Roosevelt, Churchill and Stalin planned the occupation of Germany, the United Nations and the future of Poland. Stalin agreed to fight Japan in return for territory.",
   why: "Victory in Europe was near, and the Red Army already held most of Eastern Europe.",
   result: "Stalin's promise of free elections in the east was not kept. Yalta became a symbol of Europe's division.",
-  sources: ["state-yalta"], check: "checked", related: ["tehran", "potsdam"]
+  sources: ["state-yalta", { title: "The Second World War: A Complete History, revised edition (1991), chapter 45, page 638", publisher: "Martin Gilbert" }], check: "checked", related: ["tehran", "potsdam"]
 },
 {
   id: "iwo-jima", date: "1945-02-19", end: "1945-03-26",
@@ -992,7 +992,7 @@ WWH.events([
   summary: "U.S. Marines fought for more than five weeks to take a small volcanic island from 20,000 dug-in defenders. The battle killed 6,821 Americans and wounded 19,217.",
   why: "The island lay on the bombers' route to Japan.",
   result: "Only a few hundred Japanese were captured in the battle. The losses shaped fears about invading Japan itself.",
-  sources: ["wwii-iwo"], check: "checked", uncertain: "The end date still needs a source. The linked page says only that the fighting lasted more than five weeks.", related: ["leyte", "okinawa"]
+  sources: ["wwii-iwo", { title: "The Second World War: A Complete History, revised edition (1991), chapter 45, pages 642 to 643", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The exact end date still needs a source. The linked page says only that the fighting lasted more than five weeks, and Martin Gilbert puts the victory at the end of March. He counts 1,083 Japanese prisoners.", related: ["leyte", "okinawa"]
 },
 {
   id: "okinawa", date: "1945-04-01", end: "1945-06-22",
@@ -1002,7 +1002,7 @@ WWH.events([
   summary: "The last big battle of the war cost about 12,000 American and 90,000 Japanese military lives. As many as 150,000 Okinawan civilians may have died.",
   why: "Okinawa was to be the base for invading Japan.",
   result: "The scale of death weighed on American leaders as they decided whether to use the atomic bomb.",
-  sources: ["wwii-iwo"], check: "checked", uncertain: "Civilian deaths are uncertain, and 150,000 is the high end. The end date still needs a source.", related: ["iwo-jima", "hiroshima"]
+  sources: ["wwii-iwo", { title: "The Second World War: A Complete History, revised edition (1991), chapters 46 and 49, pages 655 to 657 and 700", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Civilian deaths are uncertain, and 150,000 is the high end. Martin Gilbert gives that figure in one place and 80,000 in another. He puts Japanese military deaths higher than the source used here, at 107,500 to more than 127,000. The Japanese commanders killed themselves before dawn on 22 June.", related: ["iwo-jima", "hiroshima"]
 },
 {
   id: "berlin", date: "1945-04-16", end: "1945-05-02",
@@ -1012,7 +1012,7 @@ WWH.events([
   summary: "The Red Army surrounded Berlin and fought its way in. Hitler killed himself in his bunker on 30 April, and the city surrendered on 2 May.",
   why: "Stalin wanted to reach Berlin before the Western Allies. American and Soviet troops had met at Torgau on 25 April.",
   result: "Goebbels and Himmler also killed themselves, so the most senior Nazi left to stand trial was Hermann Göring.",
-  sources: ["ushmm-eastern", "ushmm-dates", "ushmm-imt"], check: "checked", related: ["bulge", "mussolini-killed", "ve-day", "nuremberg-opens"]
+  sources: ["ushmm-eastern", "ushmm-dates", "ushmm-imt", { title: "The Second World War: A Complete History, revised edition (1991), chapters 47, 48 and 49, pages 673, 681 to 683 and 695", publisher: "Martin Gilbert" }], check: "checked", related: ["bulge", "mussolini-killed", "ve-day", "nuremberg-opens"]
 },
 {
   id: "mussolini-killed", date: "1945-04-27", end: "1945-04-29",
@@ -1022,7 +1022,7 @@ WWH.events([
   summary: "Italian partisans caught Mussolini near Dongo on 27 April as he fled in a German convoy. They shot him and Clara Petacci the next day. On 29 April the bodies were hung up in a square in Milan.",
   why: "The Allies had broken through in northern Italy, and the partisans had called a general rising on 25 April. Resistance leaders chose to kill Mussolini rather than let the Allies take him.",
   result: "The Italian Social Republic collapsed. German forces in Italy signed a surrender on 29 April, and it took effect on 2 May.",
-  sources: ["history-duce-final", "ushmm-italy", "ilpost-mussolini", "wiki-mussolini-death"], check: "checked",
+  sources: ["history-duce-final", "ushmm-italy", "ilpost-mussolini", "wiki-mussolini-death", { title: "The Second World War: A Complete History, revised edition (1991), chapter 47, page 676", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Walter Audisio said that he fired the shots, and most accounts accept this. Other names have been put forward since. There was no trial, and why Petacci was killed is not settled.",
   related: ["gran-sasso-raid", "verona-trial", "berlin", "ve-day"]
 },
@@ -1034,7 +1034,7 @@ WWH.events([
   summary: "Germany signed an unconditional surrender at Reims on 7 May, to take effect late on 8 May. A second document was signed in Berlin at Stalin's insistence.",
   why: "Germany had been overrun, and its new leader, Admiral Dönitz, had nothing left to bargain with.",
   result: "The war in Europe was over, and the Allies took control of Germany. Russia marks Victory Day on 9 May because it was already past midnight in Moscow.",
-  sources: ["ushmm-dates", "surrender-text"], check: "checked", related: ["berlin", "potsdam", "london-charter"]
+  sources: ["ushmm-dates", "surrender-text", { title: "The Second World War: A Complete History, revised edition (1991), chapter 48, pages 689 to 690", publisher: "Martin Gilbert" }], check: "checked", related: ["berlin", "potsdam", "london-charter"]
 },
 {
   id: "potsdam", date: "1945-07-17", end: "1945-08-02",
@@ -1044,7 +1044,7 @@ WWH.events([
   summary: "Truman, Stalin and Churchill, who was replaced partway by Clement Attlee, settled how to run defeated Germany. They agreed to disarm it and to put war criminals on trial.",
   why: "The Allies had to turn wartime promises into plans, and trust between them was fading.",
   result: "The Potsdam Declaration warned Japan of \"prompt and utter destruction\". Truman had just learned that the atomic bomb worked.",
-  sources: ["state-potsdam", "state-conferences"], check: "checked", related: ["yalta", "hiroshima", "london-charter"]
+  sources: ["state-potsdam", "state-conferences", { title: "The Second World War: A Complete History, revised edition (1991), chapter 50, pages 704, 708 and 711", publisher: "Martin Gilbert" }], check: "checked", related: ["yalta", "hiroshima", "london-charter"]
 },
 {
   id: "hiroshima", date: "1945-08-06",
@@ -1054,7 +1054,7 @@ WWH.events([
   summary: "At 8:15 a.m. a single American bomb destroyed the centre of Hiroshima. Between 90,000 and 166,000 people died within four months.",
   why: "American leaders wanted to force a surrender without an invasion. Historians still debate how far the wish to impress the Soviet Union played a part, and whether Japan would have surrendered anyway.",
   result: "It was the first use of a nuclear weapon in war.",
-  sources: ["ahf-bombings", "wwii-vj"], check: "checked", uncertain: "Death tolls are estimates, because records and whole neighbourhoods were destroyed.", related: ["okinawa", "potsdam", "nagasaki"]
+  sources: ["ahf-bombings", "wwii-vj", { title: "The Second World War: A Complete History, revised edition (1991), chapter 50, pages 712 and 714", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Death tolls are estimates, because records and whole neighbourhoods were destroyed.", related: ["okinawa", "potsdam", "nagasaki"]
 },
 {
   id: "nagasaki", date: "1945-08-09",
@@ -1064,7 +1064,7 @@ WWH.events([
   summary: "A second atomic bomb killed about 40,000 people at once and about 70,000 by early 1946. On the same day Soviet armies invaded Japanese-held Manchuria.",
   why: "Japan had not yet answered the call to surrender. The Soviet Union was honouring its promise to join the war, and claiming its rewards.",
   result: "Japan's leaders were still split. Emperor Hirohito stepped in and chose surrender.",
-  sources: ["wwii-nagasaki", "wwii-vj", "ahf-bombings"], check: "checked", uncertain: "Estimates of deaths by the end of 1945 run up to 80,000.", related: ["hiroshima", "japan-surrenders", "yalta"]
+  sources: ["wwii-nagasaki", "wwii-vj", "ahf-bombings", { title: "The Second World War: A Complete History, revised edition (1991), chapter 51, pages 715 to 716", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Estimates of deaths by the end of 1945 run up to 80,000.", related: ["hiroshima", "japan-surrenders", "yalta"]
 },
 {
   id: "japan-surrenders", date: "1945-08-15", end: "1945-09-02",
@@ -1074,7 +1074,7 @@ WWH.events([
   summary: "Hirohito announced the surrender by radio on 15 August. The formal papers were signed aboard USS Missouri in Tokyo Bay on 2 September.",
   why: "The atomic bombs, the Soviet attack and the naval blockade had left no way to continue.",
   result: "The deadliest war in history was over. About 15 million soldiers had died in battle, and about 45 million civilians had died.",
-  sources: ["wwii-vj", "na-surrender", "wwii-deaths"], check: "checked", uncertain: "Worldwide totals vary widely. The figures here come from the National WWII Museum, which warns that deaths in China may be badly undercounted.", related: ["nagasaki", "tokyo-trial"]
+  sources: ["wwii-vj", "na-surrender", "wwii-deaths", { title: "The Second World War: A Complete History, revised edition (1991), chapters 51 and 53, pages 717, 722 and 746", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Worldwide totals vary widely. The figures here come from the National WWII Museum, which warns that deaths in China may be badly undercounted. Martin Gilbert's total is lower, at more than 46 million.", related: ["nagasaki", "tokyo-trial"]
 },
 {
   id: "canaris-protest", date: "1939-09-12",
@@ -1084,7 +1084,7 @@ WWH.events([
   summary: "In Hitler's command train, Wilhelm Canaris warned Wilhelm Keitel about the planned shooting of Polish nobles, clergy and educated people. He said the world would one day hold the Wehrmacht responsible.",
   why: "As head of military intelligence, Canaris knew of the plans to destroy Poland's leading classes.",
   result: "Keitel answered that Hitler had already decided, and the killings went on. Erwin Lahousen wrote the talk down. In November 1945 he described it to the court at Nuremberg.",
-  sources: ["avalon-lahousen", "wiki-canaris"], check: "checked", uncertain: "The account comes from Lahousen's testimony and notes. German Wikipedia dates the protest to 14 September.", related: ["invasion-of-poland", "canaris-abwehr", "canaris-execution", "nuremberg-opens"]
+  sources: ["avalon-lahousen", "wiki-canaris", { title: "The Second World War: A Complete History, revised edition (1991), chapter 1, page 8", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The account comes from Lahousen's testimony and notes. German Wikipedia dates the protest to 14 September. Martin Gilbert gives 12 September, as here.", related: ["invasion-of-poland", "canaris-abwehr", "canaris-execution", "nuremberg-opens"]
 },
 {
   id: "canaris-execution", date: "1945-04-09",
@@ -1094,7 +1094,7 @@ WWH.events([
   summary: "The SS hanged Wilhelm Canaris, Hans Oster, Dietrich Bonhoeffer, Karl Sack and Ludwig Gehre in the prison yard of Flossenbürg concentration camp, after a trial the day before without witnesses or defense lawyers.",
   why: "Canaris's diary had been found at Zossen in early April. When Hitler was shown it, he ordered the conspirators killed.",
   result: "American troops reached the camp two weeks later. The SS judge, Otto Thorbeck, was cleared by West Germany's highest criminal court in 1956, a ruling that the court's president called shameful in 2002.",
-  sources: ["gdw-canaris", "lemo-canaris", "cryptocellar-huppenkothen", "wiki-thorbeck", "wiki-dohnanyi", "de-wiki-canaris"], check: "checked", uncertain: "The only accounts of the trial come from its judge and its prosecutor. How the diary reached Hitler rests on Wikipedia.", related: ["july-20-plot", "canaris-abwehr", "canaris-protest", "berlin"]
+  sources: ["gdw-canaris", "lemo-canaris", "cryptocellar-huppenkothen", "wiki-thorbeck", "wiki-dohnanyi", "de-wiki-canaris", { title: "The Second World War: A Complete History, revised edition (1991), chapter 46, page 660", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The only accounts of the trial come from its judge and its prosecutor. How the diary reached Hitler rests on Wikipedia.", related: ["july-20-plot", "canaris-abwehr", "canaris-protest", "berlin"]
 },
 {
 id: "u-559", date: "1942-10-30", title: "The code books of U-559", era: "ww2", place: "Off Egypt, Mediterranean Sea", topics: ["Naval", "Intelligence", "Turning point"],
@@ -1102,8 +1102,8 @@ who: "Lieutenant Tony Fasson, Able Seaman Colin Grazier and canteen assistant To
 summary: "British warships forced U-559 to the surface off the coast of Egypt after a long hunt. Three men from HMS Petard boarded her as she filled with water. Fasson and Grazier passed up code books, and Brown carried them to the boat. The submarine went down suddenly, and Fasson and Grazier drowned.",
 why: "Germany had changed the cipher of its Atlantic submarines in February 1942. The Allies called the new one Shark, and for months could not read it. The convoys were sailing half blind.",
 result: "The books reached Bletchley Park on 24 November. By mid-December the codebreakers were reading Shark again and could steer convoys away from danger. Fasson and Grazier were given the George Cross, and Brown the George Medal.",
-sources: ["nms-u559", "sale-shark", "wiki-petard"], check: "checked",
-uncertain: "Accounts differ on whether the men swam to the submarine or jumped on board from the destroyer.",
+sources: ["nms-u559", "sale-shark", "wiki-petard", { title: "The Second World War: A Complete History, revised edition (1991), chapter 27, page 374", publisher: "Martin Gilbert" }], check: "checked",
+uncertain: "Accounts differ on whether the men swam to the submarine or jumped on board from the destroyer. Martin Gilbert says that the men also brought out the submarine's Enigma machine.",
 related: ["battle-of-the-atlantic", "ultra", "convoy-battles-1943"]
 },
 {
@@ -1112,7 +1112,7 @@ who: "About 107,000 American and British troops under Dwight D. Eisenhower, agai
 summary: "Allied troops came ashore near Casablanca, Oran and Algiers. Some French units fought back for about three days. Then the senior Vichy commander, Admiral François Darlan, ordered them to stop.",
 why: "Roosevelt and Churchill wanted American troops in action against Germany in 1942, and they were not yet strong enough to land in France. Troops in the west of North Africa could also trap Rommel's army between two fronts.",
 result: "The US Army counted 526 of its soldiers killed. Germany occupied the rest of France and rushed troops to Tunisia, where the fighting went on until 13 May 1943. Eisenhower's deal with Darlan saved lives but was widely condemned. Darlan was shot dead on 24 December.",
-sources: ["ushmm-torch", "cmh-algeria", "iwm-africa", "wiki-torch"], check: "checked",
+sources: ["ushmm-torch", "cmh-algeria", "iwm-africa", "wiki-torch", { title: "The Second World War: A Complete History, revised edition (1991), chapters 27 and 28, pages 375 to 376 and 389", publisher: "Martin Gilbert" }], check: "checked",
 uncertain: "Troop numbers differ between histories, depending on whether only the first landings are counted.",
 related: ["el-alamein", "toulon-scuttling", "casablanca", "kasserine"]
 },
@@ -1122,7 +1122,7 @@ who: "American warships under Daniel Callaghan, Norman Scott and Willis Lee, wit
 summary: "Japan sent battleships to shell the American airfield, and eleven transports with troops to retake the island. Two fights at night, at very close range, and air attacks by day broke up both.",
 why: "The airfield on Guadalcanal gave the Americans control of the sea by day. Japan could not land enough men and supplies until it was put out of action.",
 result: "Japan lost the battleships Hiei and Kirishima and all eleven transports. The Americans lost two cruisers and seven destroyers. Callaghan and Scott were both killed. Japan never again tried to land a large force, and gave up the island in February 1943.",
-sources: ["nhhc-naval-guadalcanal", "nhhc-friday-13th", "wiki-naval-guadalcanal"], check: "checked",
+sources: ["nhhc-naval-guadalcanal", "nhhc-friday-13th", "wiki-naval-guadalcanal", { title: "The Second World War: A Complete History, revised edition (1991), chapter 27, page 377", publisher: "Martin Gilbert" }], check: "checked",
 uncertain: "The Navy gives a total of 1,429 dead for the first night and the day after it, but its own list by ship adds up to 1,439.",
 related: ["guadalcanal", "midway"]
 },
@@ -1132,8 +1132,8 @@ who: "The crews of the French fleet of Vichy France, against German troops sent 
 summary: "Before dawn German troops broke into the naval base at Toulon. The French crews opened the valves and set off charges, and 77 vessels were destroyed, among them three battleships, seven cruisers and 15 destroyers.",
 why: "Hitler had occupied the south of France after the Allied landings in North Africa, and wanted the ships. The French navy had promised in 1940 that Germany would never have them.",
 result: "Germany did not get the fleet, but neither did the Allies. A few submarines escaped. Vichy France had lost its last strong card.",
-sources: ["wiki-toulon"], check: "partly",
-uncertain: "The numbers of ships come from Wikipedia only, and counts differ on which small craft to include.",
+sources: ["wiki-toulon", { title: "The Second World War: A Complete History, revised edition (1991), chapter 28, page 383", publisher: "Martin Gilbert" }], check: "partly",
+uncertain: "The numbers of ships come from Wikipedia only, and counts differ on which small craft to include. Martin Gilbert names 57 ships sunk: four battleships and battle-cruisers, six cruisers, 30 destroyers, 16 submarines and an aircraft transport.",
 related: ["operation-torch", "fall-of-france"]
 },
 {
@@ -1142,7 +1142,7 @@ who: "British destroyers under Captain Robert Sherbrooke, later joined by two cr
 summary: "Convoy JW 51B was carrying supplies to Russia with 14 merchant ships when the German force attacked in the Arctic half-light. Sherbrooke's destroyers kept turning toward the bigger ships as if to fire torpedoes, and held them off until the cruisers came up.",
 why: "Germany wanted to cut the Arctic route to the Soviet Union. Its captains had also been told to take no great risks with the big ships, and that made them cautious.",
 result: "No merchant ship was sunk. The British lost the destroyer Achates, the minesweeper Bramble and about 250 men. The Germans lost the destroyer Friedrich Eckoldt. Hitler was so angry that he ordered the big ships scrapped. Erich Raeder resigned, and Karl Dönitz took over the navy on 30 January 1943.",
-sources: ["usni-barents", "wiki-barents"], check: "checked",
+sources: ["usni-barents", "wiki-barents", { title: "The Second World War: A Complete History, revised edition (1991), chapter 28, page 389", publisher: "Martin Gilbert" }], check: "checked",
 related: ["battle-of-the-atlantic", "convoy-battles-1943"]
 },
 {
@@ -1151,7 +1151,7 @@ who: "The American II Corps under Lloyd Fredendall with British and French units
 summary: "In the first large fight between American and German troops in the war, the Germans drove the Americans back through the mountains of western Tunisia. The Allied line held farther back, and Rommel withdrew.",
 why: "Rommel wanted to break the Allied line in the west before Montgomery reached him from the east. The American troops were new to battle and badly spread out.",
 result: "It was a painful defeat but not a lasting one. George Patton replaced Fredendall, and the US Army changed its training and the way it used tanks, guns and aircraft together. Three months later the Axis surrendered in Tunisia.",
-sources: ["wwii-kasserine", "iwm-africa", "wiki-tunisia"], check: "checked",
+sources: ["wwii-kasserine", "iwm-africa", "wiki-tunisia", { title: "The Second World War: A Complete History, revised edition (1991), chapter 30, page 402", publisher: "Martin Gilbert" }], check: "checked",
 uncertain: "Loss figures vary with the days and the units that are counted.",
 related: ["operation-torch", "el-alamein", "italy-surrenders"]
 },
@@ -1161,8 +1161,8 @@ who: "German Army Group South under Erich von Manstein, with an SS tank corps, a
 summary: "After Stalingrad the Red Army pushed west and took Kharkov, in Ukraine, in mid-February. It had run ahead of its supplies. Manstein struck its flank, retook the city after days of street fighting, and took Belgorod on 18 March.",
 why: "Stalin hoped to break the whole German front in the south before the spring mud. Manstein saw that the Soviet armies were worn out and too far forward.",
 result: "It was the last big German victory in the east. The front settled around a bulge at Kursk, which Germany attacked in July and failed to take. Soviet troops retook Kharkov for good in August 1943.",
-sources: ["how-kharkov", "wiki-kharkov-third"], check: "partly",
-uncertain: "The Soviet losses, put at more than 80,000, come from Wikipedia only.",
+sources: ["how-kharkov", "wiki-kharkov-third", { title: "The Second World War: A Complete History, revised edition (1991), chapter 30, pages 410 and 412", publisher: "Martin Gilbert" }], check: "partly",
+uncertain: "The Soviet losses, put at more than 80,000, come from Wikipedia only. Martin Gilbert gives more than 23,000 Soviet dead by 10 March.",
 related: ["stalingrad", "kursk"]
 },
 {
@@ -1171,8 +1171,8 @@ who: "German wolf packs under Karl Dönitz, against convoys and their escorts di
 summary: "In March wolf packs sank 22 ships from convoys SC 122 and HX 229 for the loss of one submarine. Early in May about 40 submarines attacked convoy ONS 5. They sank 13 ships but lost six of their own. By the end of May Germany had lost more than 40 submarines in a single month.",
 why: "Allied armies in Britain and Africa lived on what the convoys carried. In the spring the escorts at last had enough ships, small aircraft carriers, long-range bombers and radar that submarines could not detect.",
 result: "On 24 May Dönitz called his submarines out of the North Atlantic. They came back later in the year, but never again threatened to cut the route.",
-sources: ["nhhc-atlantic-1943", "rn-black-may", "fisher-numbers", "ub-losses-1943", "wiki-hx229", "wiki-ons5", "wiki-black-may"], check: "checked",
-uncertain: "Counts of submarines lost in May 1943 run from 34 to 44, depending on which waters and causes are included. The figures for ONS 5 rest mainly on Wikipedia.",
+sources: ["nhhc-atlantic-1943", "rn-black-may", "fisher-numbers", "ub-losses-1943", "wiki-hx229", "wiki-ons5", "wiki-black-may", { title: "The Second World War: A Complete History, revised edition (1991), chapter 31, pages 425 and 431", publisher: "Martin Gilbert" }], check: "checked",
+uncertain: "Counts of submarines lost in May 1943 run from 34 to 44, depending on which waters and causes are included. The figures for ONS 5 rest mainly on Wikipedia. Martin Gilbert gives 11 ships lost from that convoy.",
 related: ["battle-of-the-atlantic", "u-559", "ultra"]
 },
 {
@@ -1200,7 +1200,7 @@ more: [
   ] },
   "Disease took far more men out of the line than the enemy did. In the 32nd Division alone 7,125 men fell ill, about two out of three. The US Army's historian of the campaign called it one of the costliest victories of the Pacific war for the number of troops engaged."
 ],
-sources: ["milner-papua", "cmh-papua", "nma-kokoda", "wiki-kokoda", "wiki-buna-gona"], check: "checked",
+sources: ["milner-papua", "cmh-papua", "nma-kokoda", "wiki-kokoda", "wiki-buna-gona", { title: "The Second World War: A Complete History, revised edition (1991), chapters 25, 26 and 29, pages 345, 361 and 391", publisher: "Martin Gilbert" }], check: "checked",
 uncertain: "Figures differ. The National Museum of Australia puts Japanese deaths at over 13,000. Many Australians feared an invasion in 1942. According to Wikipedia, the Japanese high command had considered one in February and judged it beyond its means. The American dead in the table include 66 missing.",
 related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
 }

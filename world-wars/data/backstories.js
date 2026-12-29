@@ -1656,7 +1656,7 @@ WWH.stories([
     when: "Published in Britain in August 1989 and in the United States that November.",
     what: "The Second World War tells the story of the war in date order, on every front, with its victims at the centre.",
     why: "Gilbert saw himself as \"a narrative chronicler, a slave of the facts\". Reviewers disagreed about whether dates alone can explain a war.",
-    after: "The book is still in print and has been translated into at least eight languages. This site uses it as a guide to events from September 1939 on." },
+    after: "The book is still in print and has been translated into at least eight languages. This site cites it on 88 event pages from August 1939 on." },
   photo: { src: "coventry-1941.jpg", alt: "Winston Churchill walks with two men through the roofless ruins of Coventry Cathedral",
     caption: "Winston Churchill in the ruins of Coventry Cathedral, 28 September 1941. Gilbert was his official biographer.",
     credit: "William George Horton, Library of Congress", url: "https://commons.wikimedia.org/wiki/File:Winston_Churchill_at_Coventry_Cathedral_cph.3a18421.jpg" },
@@ -1687,7 +1687,8 @@ WWH.stories([
     "Gilbert died in February 2015. The Irish Times remembered him as a chronicler who built his story from documents and left readers to judge for themselves. That November the historian Richard J. Evans praised his \"huge appetite for facts\" and called The Holocaust his masterpiece.",
     "The war history is still in print and has been translated into at least eight languages. There is also a revised American edition, which this site cites by page.",
     { h: "How this site uses the book" },
-    "Event pages from September 1939 on carry a guide to the chapters of this book that cover the same dates. The guide is built from the book's contents list. Only the opening, on Poland in September and October 1939, and page 85, on June 1940, have been read for this site. Five events cite those pages as a source: the German and Soviet invasions of Poland, the invasion of Denmark and Norway, the fall of France and the Battle of Britain.",
+    "Event pages from September 1939 on carry a guide to the chapters of this book that cover the same dates. In December 2026 the dates and figures of events from August 1939 on were compared with the revised American edition of 1991. This was done by searching the text event by event, not by reading it from cover to cover. The book is now cited on 88 event pages, by chapter and page.",
+    "Where Gilbert's figure differs from a newer or more specialized source, the page keeps its figure and says so under \"Uncertain or disputed\". Some of his numbers were overtaken by later research, such as his count of the dead at Dresden and at Midway. The book itself is under copyright, so this site cites it and does not reprint it.",
     { h: "Reading it beside Shirer" },
     "Gilbert and William L. Shirer make a useful pair. Shirer has a thesis about why Germany followed Hitler, and critics attacked the thesis. Gilbert mostly leaves the thesis out, and critics attacked the gap. Shirer stays with Germany and its leaders. Gilbert covers every front, and gives much of his space to ordinary people."
   ],

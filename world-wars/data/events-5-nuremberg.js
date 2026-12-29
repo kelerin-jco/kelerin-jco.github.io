@@ -8,7 +8,7 @@ WWH.events([
   summary: "Secretary of State George C. Marshall proposed at Harvard on 5 June 1947 that the United States should pay to rebuild Europe. Truman signed the act on 3 April 1948. About $13 billion in food, fuel, machines and credit went to Western Europe over four years.",
   why: "Two years after the war Europe was hungry and short of coal and dollars, and the winter of 1946 to 1947 had been terrible. Washington feared that misery would help the communist parties, and remembered what debts and reparations had done after 1919.",
   result: "The aid was offered to all of Europe. Stalin refused it and made his neighbours refuse. In the west, trade and industry recovered fast. Western Germany was included, only a few years after its defeat. Marshall received the Nobel Peace Prize in 1953.",
-  sources: ["state-marshall-plan", "na-marshall-plan"], check: "checked", uncertain: "Economists disagree about how much of the recovery was due to the money. It was a small part of Europe's income, but it paid for goods that could not be bought any other way.",
+  sources: ["state-marshall-plan", "na-marshall-plan", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, pages 732 to 733", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Economists disagree about how much of the recovery was due to the money. It was a small part of Europe's income, but it paid for goods that could not be bought any other way.",
   related: ["reparations", "dawes-plan", "lend-lease", "potsdam"]
 },
 {
@@ -19,7 +19,7 @@ WWH.events([
   summary: "The United States, Britain, France and the Soviet Union agreed to set up an International Military Tribunal. Its charter defined three kinds of crime: crimes against peace, war crimes and crimes against humanity.",
   why: "Some Allied leaders had favoured shooting the top Nazis. Others, led by American justice Robert Jackson, argued for a fair trial and a public record.",
   result: "The court opened at Nuremberg that November. Under Article 8, following orders was no longer a full defence, though it could reduce a sentence.",
-  sources: ["imt-charter", "ushmm-trials"], check: "checked", related: ["moscow-declaration", "kellogg-briand", "indictment"]
+  sources: ["imt-charter", "ushmm-trials", { title: "The Second World War: A Complete History, revised edition (1991), chapter 51, page 715", publisher: "Martin Gilbert" }], check: "checked", related: ["moscow-declaration", "kellogg-briand", "indictment"]
 },
 {
   id: "indictment", date: "1945-10-18",
@@ -29,7 +29,7 @@ WWH.events([
   summary: "The charges named 24 men. Robert Ley killed himself before the trial and the industrialist Gustav Krupp was too ill to be tried, so 22 were judged. Martin Bormann was tried in his absence. There were four counts: conspiracy, crimes against peace, war crimes and crimes against humanity.",
   why: "Prosecutors chose men who stood for each part of the regime: party, government, military, economy and propaganda.",
   result: "The trial opened at Nuremberg on 20 November 1945. On 1 October 1946 the tribunal convicted 19 of the 22 men.",
-  sources: ["ushmm-imt", "imt-indictment"], check: "checked", uncertain: "Bormann was later shown to have died in Berlin in May 1945.", related: ["london-charter", "nuremberg-opens"]
+  sources: ["ushmm-imt", "imt-indictment", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, page 724", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Bormann was later shown to have died in Berlin in May 1945. Martin Gilbert says that 22 men were indicted, on 20 October.", related: ["london-charter", "nuremberg-opens"]
 },
 {
   id: "nuremberg-opens", date: "1945-11-20", end: "1946-09-01",
@@ -39,7 +39,7 @@ WWH.events([
   summary: "Judges from four countries heard the case over 216 trial days in four languages. The prosecution relied mostly on the Nazis' own records: about 100,000 captured documents were screened and some 4,000 were used.",
   why: "In the Moscow Declaration of 1943 the Allies had promised to punish the major war criminals. Nuremberg had a large, only lightly damaged courthouse with a prison beside it. It was also the city of the Nazi rallies and race laws.",
   result: "Film from the camps and testimony from killers and survivors put the crimes, including the murder of six million Jews, on the public record.",
-  sources: ["jackson-report", "ushmm-imt", "nmb-choice", "ushmm-evidence", "imt-judgment"], check: "checked", uncertain: "Sources put the end of the hearings at 31 August or 1 September 1946.", related: ["indictment", "nuremberg-laws", "nuremberg-verdicts", "wannsee"]
+  sources: ["jackson-report", "ushmm-imt", "nmb-choice", "ushmm-evidence", "imt-judgment", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, page 726", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Sources put the end of the hearings at 31 August or 1 September 1946.", related: ["indictment", "nuremberg-laws", "nuremberg-verdicts", "wannsee"]
 },
 {
   id: "tokyo-trial", date: "1946-05-03", end: "1948-11",
@@ -49,7 +49,7 @@ WWH.events([
   summary: "The International Military Tribunal for the Far East tried 28 Japanese leaders. Seven were sentenced to death, 16 to life in prison and two to shorter terms. Two died during the trial and one was found unfit.",
   why: "The Allies wanted Japan's leaders held to the same standard as Germany's.",
   result: "Former prime minister Hideki Tojo was hanged in December 1948. Emperor Hirohito was never charged, a choice that is still debated.",
-  sources: ["army-tokyo", "usc-nanjing", "wiki-tojo"], check: "partly", uncertain: "The sentences match the linked page. The opening day and the decision about Hirohito still need a source.", related: ["japan-surrenders", "nanjing", "nuremberg-verdicts"]
+  sources: ["army-tokyo", "usc-nanjing", "wiki-tojo", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, page 733", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The death and life sentences match the linked page and Martin Gilbert, who dates the hangings to 23 November 1948, a month earlier than here. The opening day and the decision about Hirohito still need a source.", related: ["japan-surrenders", "nanjing", "nuremberg-verdicts"]
 },
 {
   id: "nuremberg-verdicts", date: "1946-10-01",
@@ -59,7 +59,7 @@ WWH.events([
   summary: "The tribunal convicted 19 of the 22 defendants. It sentenced 12 to death, three to life in prison and four to terms of 10 to 20 years. Schacht, von Papen and Fritzsche were acquitted.",
   why: "The judges weighed each man separately. The acquittals, to which the Soviet judge objected, showed that the result was not fixed in advance.",
   result: "The judgment held that starting an aggressive war is a crime, and that individuals, not only states, answer for it.",
-  sources: ["imt-sentences", "ushmm-imt", "jackson-report"], check: "checked", related: ["nuremberg-opens", "nuremberg-executions", "subsequent-trials"]
+  sources: ["imt-sentences", "ushmm-imt", "jackson-report", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, page 731", publisher: "Martin Gilbert" }], check: "checked", related: ["nuremberg-opens", "nuremberg-executions", "subsequent-trials"]
 },
 {
   id: "nuremberg-executions", date: "1946-10-16",
@@ -69,7 +69,7 @@ WWH.events([
   summary: "Ten men were hanged in the early hours. Hermann Göring had killed himself with poison the night before. The ashes were scattered in the Isar River.",
   why: "The Allied Control Council had rejected appeals for mercy.",
   result: "The seven men with prison terms were later held at Spandau in Berlin. The last, Rudolf Hess, died there in 1987.",
-  sources: ["ushmm-imt", "nmb-verdicts", "wiki-spandau"], check: "partly", uncertain: "How Göring got the poison has never been settled. The rejection of the appeals still needs a source. Museums disagree on whether the bodies were cremated at Dachau or in Munich.", related: ["nuremberg-verdicts"]
+  sources: ["ushmm-imt", "nmb-verdicts", "wiki-spandau", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, page 731", publisher: "Martin Gilbert" }], check: "partly", uncertain: "How Göring got the poison has never been settled. The rejection of the appeals still needs a source. Museums disagree on whether the bodies were cremated at Dachau or in Munich. Martin Gilbert says Dachau.", related: ["nuremberg-verdicts"]
 },
 {
   id: "subsequent-trials", date: "1946-12", end: "1949-04",
@@ -79,6 +79,6 @@ WWH.events([
   summary: "American military judges tried 177 doctors, judges, generals, industrialists, officials and leaders of the Einsatzgruppen. They convicted 142.",
   why: "The first trial had covered only the top leaders. These trials showed how many professions had taken part.",
   result: "The Doctors' Trial led to the Nuremberg Code on medical experiments. The trials as a whole became a foundation for modern international criminal law.",
-  sources: ["ushmm-trials", "ushmm-code", "wwii-nuremberg"], check: "checked", related: ["nuremberg-verdicts", "babyn-yar"]
+  sources: ["ushmm-trials", "ushmm-code", "wwii-nuremberg", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, page 731", publisher: "Martin Gilbert" }], check: "checked", related: ["nuremberg-verdicts", "babyn-yar"]
 }
 ]);
