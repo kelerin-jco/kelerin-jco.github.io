@@ -864,5 +864,12 @@ WWH.log([
   title: "Aircraft of both wars in the Weapons section",
   note: "61 aircraft and airships, 17 of the First World War and 44 of the Second, each with its makers, key figures, battles, a place to see one, a photograph and sources. Where the sources give different figures, the page says so.",
   added: { weapons: ["be2", "fokker-eindecker", "zeppelin", "short-184", "nieuport-17", "caproni-ca3", "albatros-d3", "sopwith-camel", "se5a", "bristol-fighter", "spad-xiii", "dh4", "breguet-14", "gotha", "handley-page-o400", "fokker-dr1", "fokker-d7", "hurricane", "spitfire", "mosquito", "wellington", "halifax", "lancaster", "swordfish", "sunderland", "bf-109", "bf-110", "fw-190", "me-262", "ju-87", "ju-88", "he-111", "ju-52", "d520", "sm79", "mc202", "i-16", "po-2", "il-2", "pe-2", "yak-9", "zero", "ki-43", "b5n", "d3a", "g4m", "p-40", "p-38", "p-47", "p-51", "f4f", "f6f", "f4u", "sbd", "tbf", "pby", "b-17", "b-24", "b-25", "b-29", "c-47"] }
+},
+{
+  at: "2026-12-29T16:23-06:00", from: "2026-12-29T15:48-06:00",
+  title: "The Battle for Normandy, and the coast today",
+  note: "A detailed account from the airborne landings to the Falaise pocket, with a second half on Normandy today: bunkers, the artificial harbor, cemeteries, memorials and erosion. It has two of Joseph O'Malley's photographs from 2008, two maps, eleven events and 37 biographies.",
+  added: { stories: ["battle-of-normandy-account"], events: ["airborne-normandy", "pointe-du-hoc", "ardenne-abbey", "villers-bocage", "mulberry-storm", "cherbourg-1944", "battle-of-caen", "saint-lo", "operation-cobra", "mortain", "falaise-pocket"], people: ["bradley", "collins", "roosevelt-jr", "cota", "rudder", "lomell", "mcnair", "woodson", "ridgway", "maxwell-taylor", "tedder", "leigh-mallory", "ramsay", "dempsey", "hobart", "stagg", "gale", "howard-john", "otway", "hollis", "lovat", "millin", "kieffer", "crerar", "guy-simonds", "keller", "currie", "maczek", "gellhorn", "kluge", "kurt-meyer", "wittmann", "hausser", "bayerlein", "schlieben", "gillard", "wilmot"] },
+  changed: { events: ["overlord", "d-day"] }
 }
 ]);

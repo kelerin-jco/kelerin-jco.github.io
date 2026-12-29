@@ -317,5 +317,66 @@ WWH.maps([
     { kind: "front", label: "The pocket at the end of November", points: [[44.52, 48.86], [44.2, 48.88], [43.95, 48.82], [43.86, 48.68], [44.0, 48.54], [44.3, 48.5], [44.55, 48.55]] }
   ],
   note: "The arrows and the outline of the pocket are approximate, drawn by hand. The wide water on the Don is a reservoir that was built after the war."
+},
+{
+  id: "normandy-1944", title: "The battle for Normandy, June to August 1944", era: "ww2", story: "battle-of-normandy-account",
+  box: [-2.05, 48.42, 0.62, 49.78], rivers: 9,
+  intro: "From five beaches to the trap at Falaise in eleven weeks.",
+  places: [
+    { name: "Utah Beach", at: [-1.17, 49.415], side: "l", date: "6 June 1944", text: "The US 4th Infantry Division landed here. The 82nd and 101st Airborne Divisions had come down inland during the night.", events: ["d-day", "airborne-normandy"] },
+    { name: "Pointe du Hoc", at: [-0.989, 49.396], side: "t", date: "6 to 8 June", text: "The Rangers climbed the cliff and held it for two days.", events: ["pointe-du-hoc"] },
+    { name: "Omaha Beach", at: [-0.87, 49.37], side: "b", date: "6 June", text: "The hardest of the five landings, with about 2,400 American casualties.", events: ["d-day", "mulberry-storm"] },
+    { name: "Gold Beach", at: [-0.57, 49.342], side: "t", date: "6 June", text: "The British 50th Division landed here. The harbor of Arromanches was built at its western end.", events: ["d-day", "mulberry-storm"] },
+    { name: "Juno and Sword", at: [-0.33, 49.315], side: "r", date: "6 June", text: "Canadians landed at Juno, British and French troops at Sword. The British airborne division held the ground east of the Orne.", events: ["d-day", "airborne-normandy"] },
+    { name: "Caen", at: [-0.36, 49.18], side: "r", date: "6 June to 20 July", text: "The goal of the first day took more than six weeks. Prisoners were murdered at the Abbaye d'Ardenne just to the northwest.", events: ["battle-of-caen", "ardenne-abbey"] },
+    { name: "Villers-Bocage", at: [-0.656, 49.08], side: "b", date: "13 June", text: "Tiger tanks stopped a British move around Caen.", events: ["villers-bocage"] },
+    { name: "Cherbourg", at: [-1.62, 49.64], side: "r", date: "22 June to 1 July", text: "The port fell after a week of fighting. It had been wrecked.", events: ["cherbourg-1944"] },
+    { name: "Saint-Lô", at: [-1.09, 49.115], side: "b", date: "18 July", text: "The town was taken in ruins after two weeks in the hedgerows. Operation Cobra started just west of it on 25 July.", events: ["saint-lo", "operation-cobra"] },
+    { name: "Avranches", at: [-1.357, 48.685], side: "l", date: "30 to 31 July", text: "The way out of Normandy. Patton's Third Army poured through from 1 August.", events: ["operation-cobra"] },
+    { name: "Mortain", at: [-0.945, 48.65], side: "b", date: "7 to 13 August", text: "A German attack toward the sea was stopped here.", events: ["mortain"] },
+    { name: "Falaise", at: [-0.198, 48.893], side: "l", date: "16 August", text: "The Canadians entered the town from the north.", events: ["falaise-pocket"] },
+    { name: "Chambois", at: [0.107, 48.805], side: "r", date: "19 to 21 August", text: "Poles and Americans met here and closed the ring. The Montormel ridge is just to the northeast.", events: ["falaise-pocket"] }
+  ],
+  towns: [["Bayeux", -0.703, 49.276, "b"], ["Le Havre", 0.107, 49.494, "r"], ["Argentan", -0.02, 48.744, "b"], ["Coutances", -1.445, 49.046, "l"], ["Vire", -0.889, 48.84, "r"]],
+  seas: [["English Channel", -0.75, 49.66], ["Bay of the Seine", -0.55, 49.49]],
+  lines: [
+    { kind: "other", label: "Allied attacks", points: [[-1.3, 49.36], [-1.5, 49.42], [-1.6, 49.58]] },
+    { kind: "other", label: "Allied attacks", points: [[-1.2, 49.1], [-1.36, 48.95], [-1.36, 48.74]] },
+    { kind: "other", label: "Allied attacks", points: [[-1.3, 48.63], [-0.95, 48.48], [-0.35, 48.52], [-0.04, 48.7]] },
+    { kind: "other", label: "Allied attacks", points: [[-0.32, 49.14], [-0.24, 49.02], [-0.16, 48.93]] },
+    { kind: "attack", label: "German attack at Mortain, 7 August", points: [[-0.72, 48.74], [-0.9, 48.7], [-1.17, 48.68]] },
+    { kind: "front", label: "The front on 24 July", points: [[-1.63, 49.2], [-1.35, 49.16], [-1.1, 49.09], [-0.85, 49.08], [-0.55, 49.12], [-0.35, 49.12], [-0.2, 49.17], [-0.17, 49.28]] }
+  ],
+  note: "The arrows and the front are approximate, drawn by hand. Juno and Sword were two beaches side by side, and share one number here."
+},
+{
+  id: "normandy-today", title: "Normandy today: what there is to see", era: "ww2", story: "battle-of-normandy-account",
+  box: [-1.52, 49.0, 0.1, 49.54], rivers: 9,
+  intro: "Bunkers, harbors, cemeteries and memorials along the landing coast.",
+  places: [
+    { name: "Utah Beach", at: [-1.175, 49.415], side: "t", date: "Beach and museum", text: "The museum stands on the dune, in the ruins of a German strongpoint.", events: ["d-day"] },
+    { name: "Sainte-Mère-Église", at: [-1.317, 49.409], side: "b", date: "Town", text: "The first town freed by American troops on D-Day.", events: ["airborne-normandy"] },
+    { name: "Pointe du Hoc", at: [-0.989, 49.396], side: "t", date: "Memorial, under repair to mid-2027", text: "Craters and bunkers on a cliff that the sea is cutting away.", events: ["pointe-du-hoc"] },
+    { name: "La Cambe", at: [-1.026, 49.343], side: "l", date: "German cemetery", text: "21,245 graves, and a peace park of maple trees." },
+    { name: "American cemetery", at: [-0.857, 49.36], side: "b", date: "Colleville-sur-Mer", text: "9,389 graves above Omaha Beach." },
+    { name: "Longues battery", at: [-0.693, 49.343], side: "t", date: "Bunkers and guns", text: "The only battery on this coast that kept its guns. Joseph O'Malley's 2008 photograph of a bunker was taken here, judging by comparison with other pictures." },
+    { name: "Arromanches", at: [-0.622, 49.34], side: "r", date: "Artificial harbor", text: "Concrete blocks of the British Mulberry harbor lie in the bay.", events: ["mulberry-storm"], shift: [6, 0] },
+    { name: "Bayeux", at: [-0.714, 49.273], side: "l", date: "Commonwealth cemetery", text: "4,144 Commonwealth graves and a memorial to more than 1,800 missing." },
+    { name: "Creully", at: [-0.539, 49.286], side: "b", date: "Castle", text: "The BBC's studio in June and July 1944." },
+    { name: "Bény-sur-Mer", at: [-0.451, 49.303], side: "r", date: "Canadian cemetery", text: "2,049 graves, most from the landings and the fight for Caen." },
+    { name: "Pegasus Bridge", at: [-0.275, 49.242], side: "r", date: "Museum", text: "The old bridge stands beside the canal.", events: ["airborne-normandy"] },
+    { name: "Merville battery", at: [-0.196, 49.27], side: "r", date: "Museum", text: "Four gun shelters taken by British parachutists.", events: ["airborne-normandy"] },
+    { name: "Abbaye d'Ardenne", at: [-0.414, 49.197], side: "l", date: "Memorial garden", text: "Twenty Canadian prisoners were murdered here.", events: ["ardenne-abbey"] }
+  ],
+  towns: [["Caen", -0.36, 49.18, "r"], ["Carentan", -1.243, 49.304, "b"], ["Saint-Lô", -1.09, 49.115, "r"], ["Villers-Bocage", -0.656, 49.08, "r"]],
+  seas: [["Bay of the Seine", -0.55, 49.46]],
+  lines: [
+    { kind: "coast", label: "The five landing beaches", points: [[-1.2, 49.445], [-1.15, 49.4]] },
+    { kind: "coast", label: "The five landing beaches", points: [[-0.94, 49.387], [-0.8, 49.358]] },
+    { kind: "coast", label: "The five landing beaches", points: [[-0.61, 49.345], [-0.5, 49.343]] },
+    { kind: "coast", label: "The five landing beaches", points: [[-0.48, 49.342], [-0.35, 49.333]] },
+    { kind: "coast", label: "The five landing beaches", points: [[-0.34, 49.327], [-0.24, 49.298]] }
+  ],
+  note: "The beaches are marked roughly. The Polish cemetery at Urville-Langannerie and the memorial at Montormel lie farther south, off this map. Check opening times before a visit."
 }
 ]);

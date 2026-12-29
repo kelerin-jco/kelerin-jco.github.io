@@ -892,7 +892,7 @@ WWH.events([
   ],
   sources: ["wwii-overlord", "iwm-falaise", "nam-normandy", "cdm-normandy", "cdm-civilians", "iwm-dday", "iwm-ddaywhy", { title: "The Second World War: A Complete History, revised edition (1991), chapters 38, 39 and 40, pages 534, 548, 561 and 566", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Sources do not agree on when the battle ended. French government pages give 19 or 23 August, others use the liberation of Paris on 25 August or the end of the month. They also differ by a day or so on Cherbourg and Caen. German losses are estimates.",
-  related: ["d-day", "tehran", "bagration", "paris-liberated", "bulge"]
+  related: ["d-day", "airborne-normandy", "pointe-du-hoc", "mulberry-storm", "cherbourg-1944", "battle-of-caen", "saint-lo", "operation-cobra", "mortain", "falaise-pocket", "tehran", "bagration", "paris-liberated", "bulge"]
 },
 {
   id: "d-day", date: "1944-06-06",
@@ -902,7 +902,206 @@ WWH.events([
   summary: "More than 150,000 Allied troops landed on five beaches and by parachute in the largest seaborne invasion ever.",
   why: "Defeating Germany meant liberating Western Europe. Elaborate deception made the Germans expect the main attack at Calais.",
   result: "Germany now had to fight major campaigns in France, Italy and the east at once. Paris was free by late August.",
-  sources: ["iwm-dday", "ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, page 534", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "tehran", "paris-liberated", "bagration"]
+  sources: ["iwm-dday", "ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, page 534", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "airborne-normandy", "pointe-du-hoc", "ardenne-abbey", "tehran", "paris-liberated", "bagration"]
+},
+{
+  id: "airborne-normandy", date: "1944-06-06",
+  title: "Airborne landings in Normandy",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Air war"],
+  who: "The British 6th Airborne Division under Richard Gale and the American 82nd and 101st Airborne Divisions under Matthew Ridgway and Maxwell Taylor, against German troops behind the coast.",
+  summary: "In the first hours of D-Day about 23,400 men landed by parachute and glider at both ends of the invasion coast. They took bridges, causeways and a gun battery before the first boats reached the beaches.",
+  why: "The beaches could be cut off from inland. The airborne troops were to hold the crossings of the Orne in the east and the causeways behind Utah Beach in the west, and to slow any counterattack.",
+  result: "Most of the main targets were taken, though the drops were badly scattered. The Americans had 2,499 casualties that day. The British division held the ground east of the Orne until August.",
+  more: [
+    { h: "Pegasus Bridge" },
+    "Three gliders came down just after midnight beside the canal bridge at Bénouville, the nearest within yards of it. John Howard's company took the bridge in about ten minutes and the Orne bridge next to it soon after. They held both until help came. Lord Lovat's commandos arrived from Sword Beach shortly after one in the afternoon with Bill Millin playing the pipes.",
+    { h: "The Merville battery" },
+    "Terence Otway's battalion was to have about 640 men for the attack on the Merville battery. By ten to three in the morning he had found about 150, and he went ahead with them. They took the four gun shelters at the cost of nearly half their number. The guns were smaller than expected, old Czech pieces of 100 mm.",
+    { h: "Sainte-Mère-Église and La Fière" },
+    "The American drop was spread over the countryside by cloud and gunfire. Of the three parachute regiments of the 82nd only the 505th came down near its zone. It took Sainte-Mère-Église shortly after four. Lieutenant Turner Turnbull and about 40 men held a roadblock north of the town for hours. At the little bridge of La Fière the fight for the causeway over the flooded Merderet went on for days. Fifteen of the division's sixteen battalion commanders were killed or wounded."
+  ],
+  sources: ["nor-wwii-air", "nor-wwii-dday", "nor-paradata-merville", "nor-merville", "nor-cdm-pegasus", "nor-abmc-utah", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, page 534", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Figures for the airborne force differ. The National WWII Museum gives 23,400 men, the Imperial War Museums and Martin Gilbert about 18,000 parachutists. The minutes at Pegasus Bridge come from later accounts.",
+  related: ["d-day", "overlord", "pointe-du-hoc"]
+},
+{
+  id: "pointe-du-hoc", date: "1944-06-06", end: "1944-06-08",
+  title: "Rangers climb Pointe du Hoc",
+  era: "ww2", place: "Western Europe", topics: ["Battle"],
+  who: "About 225 men of the US 2nd Ranger Battalion under James Earl Rudder, against the German garrison of the battery.",
+  summary: "American Rangers climbed a cliff about 100 feet high under fire to destroy a German gun battery between Utah and Omaha beaches. Then they held the point for two days against counterattacks.",
+  why: "Planners believed that the battery's 155 mm guns could reach both American beaches and the ships offshore.",
+  result: "The guns had been moved off the point. Leonard Lomell and Jack Kuhn found five of them in a lane inland and wrecked them. When relief broke through on 8 June, about 90 of the Rangers could still fight.",
+  more: [
+    { h: "The climb" },
+    "The boats steered for the wrong point at first and landed about forty minutes late. The Germans were awake again after the bombardment. The Rangers fired ropes with grapnels over the edge, fitted ladders together and cut handholds. The first men were on top within minutes.",
+    { h: "The missing guns" },
+    "The gun positions held only beams of wood. Patrols went on to the coast road. About nine o'clock Lomell and Kuhn followed tracks down a lane between hedges and found the guns under camouflage nets, with ammunition ready and nobody beside them. They put them out of action with thermite grenades.",
+    { h: "The place now" },
+    "The cratered ground has been a memorial since the war and is in the care of the American Battle Monuments Commission. The sea is undercutting the cliff. The path along the edge closed in March 2023 and the platform on the bunker that November. Repairs began in February 2026 and should end in the middle of 2027."
+  ],
+  sources: ["nor-smallunit", "nor-abmc-hoc", "nor-abmc-hocnow", "nor-abmc-hocfix"], check: "checked",
+  uncertain: "Accounts differ on how many guns the battery had and on whether the planners knew that they had been moved.",
+  related: ["d-day", "airborne-normandy", "overlord"]
+},
+{
+  id: "ardenne-abbey", date: "1944-06-07", end: "1944-06-17",
+  title: "Canadian prisoners murdered in Normandy",
+  era: "ww2", place: "Western Europe", topics: ["Genocide and war crimes"],
+  who: "Soldiers of the 12th SS Panzer Division Hitler Youth, among them the regiment of Kurt Meyer. The victims were Canadian and some British prisoners of war.",
+  summary: "In the days after D-Day men of an SS division shot captured Canadian soldiers at the Abbaye d'Ardenne, the Château d'Audrieu and other places near Caen. Up to 156 Canadian prisoners were killed in Normandy.",
+  why: "The division was led by officers from the war in the east, where killing prisoners was common. Its soldiers were mostly teenagers brought up in the Hitler Youth. Kurt Meyer was heard to ask what should be done with prisoners who only ate the Germans' rations.",
+  result: "Meyer was the only senior officer tried for the killings by Canada. He was sentenced to death in December 1945. The sentence was commuted to life, and he was released on 7 September 1954.",
+  more: [
+    { h: "The abbey" },
+    "Meyer used the old abbey outside Caen as his command post. On the evening of 7 June and the next day 18 prisoners were led one by one into the garden and killed. Two more died there on 17 June. The family who lived at the abbey found the graves the following winter and spring.",
+    { h: "Audrieu, Authie and Buron" },
+    "At the Château d'Audrieu 45 Canadian prisoners were shot. Others were killed in the villages of Authie and Buron on 7 June, in the streets and in the houses. Martin Gilbert counts 34 there. On 17 June seven more were questioned and shot at Mouen.",
+    { h: "Memory" },
+    "A memorial in the abbey garden was dedicated on 6 June 1984. Canadian visitors leave flags and photographs there."
+  ],
+  sources: ["nor-tce-murders", "nor-vac-ardenne", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, pages 535 and 542", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The total is given as up to 156. Not every killing could be tied to a named officer, and Meyer denied that he had given an order.",
+  related: ["d-day", "battle-of-caen", "overlord"]
+},
+{
+  id: "villers-bocage", date: "1944-06-13",
+  title: "Villers-Bocage",
+  era: "ww2", place: "Western Europe", topics: ["Battle"],
+  who: "A column of the British 7th Armoured Division, against Tiger tanks of a heavy SS battalion, one of them commanded by Michael Wittmann.",
+  summary: "A British force slipped through a gap west of Caen and reached the small town of Villers-Bocage. German Tiger tanks caught it strung out along the road and destroyed its leading part.",
+  why: "Montgomery hoped to get around Caen, since it could not be taken from the front. The Germans saw the same gap and were sending tanks to close it.",
+  result: "The British pulled back, and the chance to take Caen from behind was gone. The fight for the city went on for five more weeks. Allied bombers wrecked Villers-Bocage on 30 June.",
+  more: [
+    "A British Ministry of Defence history says that 13 Tigers destroyed 53 vehicles in two hours and that four Tigers were lost. The Imperial War Museums credit Wittmann's tank with ten tanks and 18 carriers. German propaganda made him a star, and his part has been told larger than it was ever since."
+  ],
+  sources: ["nor-mod-caen", { title: "Michael Wittmann", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Michael_Wittmann" }], check: "checked",
+  uncertain: "The number of vehicles that Wittmann himself destroyed differs from source to source.",
+  related: ["battle-of-caen", "overlord", "d-day"]
+},
+{
+  id: "mulberry-storm", date: "1944-06-19", end: "1944-06-22",
+  title: "The great storm and the Mulberry harbors",
+  era: "ww2", place: "Western Europe", topics: ["Naval", "Technology"],
+  who: "Allied sailors, engineers and dock troops off Omaha Beach and Arromanches.",
+  summary: "A storm of three days struck the invasion coast two weeks after D-Day. It wrecked the American artificial harbor off Omaha Beach and threw about 800 craft ashore.",
+  why: "The Allies did not expect to capture a working port soon, so they had built two harbors of concrete and steel in Britain and towed them over the Channel in pieces.",
+  result: "The American harbor was given up, and parts of it were used to repair the British one. Supplies came in over the open beaches at Omaha and Utah faster than anyone had planned. The British harbor at Arromanches worked for ten months.",
+  more: [
+    "French government figures for Arromanches are 146 concrete caissons, 2.5 million men, 500,000 vehicles and 4 million tons of supplies.",
+    "Remains of both harbors are still there. The blocks off Arromanches can be seen from the shore. French archaeologists surveyed them in 2011."
+  ],
+  sources: ["nor-xchannel", "nor-navy", "nor-cdm-arromanches", "nor-mulberry-survey"], check: "checked",
+  uncertain: "How much the harbors mattered is debated, since the open beaches alone brought in so much.",
+  related: ["overlord", "d-day", "cherbourg-1944"]
+},
+{
+  id: "cherbourg-1944", date: "1944-06-22", end: "1944-07-01",
+  title: "The capture of Cherbourg",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Naval"],
+  who: "The US VII Corps under J. Lawton Collins, with American and British warships, against the garrison of Karl-Wilhelm von Schlieben.",
+  summary: "American troops cut off the Cotentin peninsula and took the port of Cherbourg in a week of fighting through forts and streets.",
+  why: "The Allies needed a deep-water port to land heavy cargo straight from America. It had been a main reason for choosing Normandy.",
+  result: "Schlieben was captured on 26 June, and the last forts gave up by 1 July. About 39,000 Germans were taken. The port had been destroyed so thoroughly that the first supplies came through only on 16 July.",
+  more: [
+    "Hitler had ordered the fortress held at all costs. On 25 June Schlieben asked Rommel for permission to surrender and told him of 2,000 wounded who could not be treated. Rommel answered that he was to fight to the last round. The same day Allied warships dueled with the coastal guns.",
+    "Admiral Walter Hennecke had the harbor blown up, blocked and mined. Hitler gave him the Knight's Cross for it. He was captured together with Schlieben.",
+    "The campaign on the peninsula cost VII Corps more than 22,000 casualties, about 2,800 of them killed."
+  ],
+  sources: ["nor-utah-cherbourg", "nor-wwii-cherbourg", { title: "The Second World War: A Complete History, revised edition (1991), chapters 38 and 39, pages 542 to 549", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The last surrender is dated 29 June or 1 July, depending on which outposts are counted.",
+  related: ["overlord", "d-day", "mulberry-storm", "saint-lo"]
+},
+{
+  id: "battle-of-caen", date: "1944-06-06", end: "1944-07-20",
+  title: "The battle for Caen",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Air war", "Civilian bombing"],
+  who: "The British Second Army under Miles Dempsey, with Canadian divisions, against German armored divisions, many of them SS.",
+  summary: "Caen was meant to fall on D-Day. It took more than six weeks, four large attacks and the bombing of the city.",
+  why: "Roads and railways met there, and the open country to the south was good for tanks and airfields. For the same reason the Germans put most of their armor in front of it.",
+  result: "The north of the city was taken on 9 July and the rest by 20 July. Much of Caen was destroyed and 1,741 civilians were killed there. The German tanks were held in the east while the Americans prepared to break out in the west.",
+  more: [
+    { table: [
+      ["Attack", "Dates", "What came of it"],
+      ["Epsom", "26 to 30 June", "About 60,000 men attacked west of Caen, with 4,020 casualties."],
+      ["Charnwood", "8 to 9 July", "After 443 bombers dropped 2,276 tons on 7 July, British and Canadian troops took the north of the city for about 3,500 casualties."],
+      ["Goodwood", "18 to 20 July", "Three armored divisions attacked east of the city after a huge air raid. More than 400 tanks were lost or damaged."],
+    ] },
+    "Goodwood took the ground across the Orne but did not break through. Eisenhower and his deputy Arthur Tedder were angry, because they had expected more. Montgomery said that tying down the German tanks had been the point. Historians still argue about it.",
+    "Thousands of people sheltered in the abbey church, the hospital and old quarries outside the city while it was bombed."
+  ],
+  sources: ["nor-mod-caen", "nor-mod-normandy", "nor-cdm-caen", "cdm-civilians", { title: "The Second World War: A Complete History, revised edition (1991), chapter 39, pages 553 and 557", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Martin Gilbert writes that as many as 3,000 French people died in the bombing of 18 July. The French study used here gives 1,741 dead for Caen in the whole battle. Tank losses in Goodwood are given as anything from about 250 to more than 400, because many were repaired.",
+  related: ["overlord", "villers-bocage", "ardenne-abbey", "operation-cobra"]
+},
+{
+  id: "saint-lo", date: "1944-07-03", end: "1944-07-18",
+  title: "The hedgerows and Saint-Lô",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Civilian bombing"],
+  who: "The US First Army under Omar Bradley, against the German Seventh Army.",
+  summary: "American infantry fought south from field to field through the Norman hedgerows and took the ruined town of Saint-Lô.",
+  why: "Bradley needed firm ground and a road junction from which his tanks could break out. Saint-Lô was the center of the roads.",
+  result: "The town fell on 18 July. In July the First Army lost about 40,000 men, nine in ten of them infantry. A week later Operation Cobra began from the road west of the town.",
+  more: [
+    "The hedgerows are banks of earth and roots with bushes on top, around fields that are often no bigger than a football pitch. A machine gun in one corner could stop a company. In time the Americans learned to send tanks, engineers and infantry through together. Soldiers welded steel teeth to the front of tanks so that they could cut through a bank instead of climbing it.",
+    "Bombs had struck Saint-Lô on the night of D-Day. About 400 of its people died in the battle, and 95 percent of the town was destroyed."
+  ],
+  sources: ["nor-breakout9", "nor-cdm-hedgerows", "cdm-civilians"], check: "checked",
+  related: ["overlord", "operation-cobra", "cherbourg-1944"]
+},
+{
+  id: "operation-cobra", date: "1944-07-25", end: "1944-07-31",
+  title: "Operation Cobra: the breakout from Normandy",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Air war", "Turning point"],
+  who: "The US First Army under Omar Bradley, led by the VII Corps of J. Lawton Collins, against the German Seventh Army of Paul Hausser and the Panzer Lehr Division of Fritz Bayerlein.",
+  summary: "American bombers blasted a hole in the German front west of Saint-Lô, and tanks drove through it. In a week the slow battle of the hedgerows became a chase.",
+  why: "After seven weeks the Americans were still among the hedgerows. Bradley wanted to put all his strength into one narrow stretch of front.",
+  result: "Avranches was taken on 30 and 31 July, which opened the way to Brittany and to the south. George Patton's Third Army went into action on 1 August. Hitler answered with the attack at Mortain.",
+  more: [
+    { h: "Bombs on their own men" },
+    "On 24 July the attack was called off because of the weather, but some aircraft bombed anyway and killed 25 Americans and wounded 131. The next day about 1,500 heavy bombers dropped more than 3,300 tons. Some of the bombs fell short again: 111 Americans were killed and 490 wounded. Lieutenant General Lesley McNair, who had come to watch, was one of the dead.",
+    { h: "The hole in the front" },
+    "About 1,000 Germans were killed in the target area, and Bayerlein's division almost ceased to exist. The first day's advance was short, and it looked as if the attack had failed. Collins guessed that nothing solid was left in front of him and sent in his tanks on 26 July without waiting. He was right."
+  ],
+  sources: ["nor-breakout12", "nor-army-cobra", "iwm-falaise", { title: "The Second World War: A Complete History, revised edition (1991), chapter 40, page 561", publisher: "Martin Gilbert" }], check: "checked",
+  related: ["saint-lo", "mortain", "battle-of-caen", "overlord", "falaise-pocket"]
+},
+{
+  id: "mortain", date: "1944-08-07", end: "1944-08-13",
+  title: "The German counterattack at Mortain",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Air war", "Intelligence"],
+  who: "German armored divisions under Günther von Kluge, against the US 30th Infantry Division and Allied fighter-bombers.",
+  summary: "Hitler ordered his tanks to drive to the sea at Avranches and cut off the American breakout. They took Mortain, were stopped the same day, and lost a week that they did not have.",
+  why: "All supplies for Patton's army passed through a corridor about 20 miles wide behind Avranches. Hitler saw a chance to close it.",
+  result: "The attack failed. It drew the best German divisions deeper into the trap that closed at Falaise two weeks later.",
+  more: [
+    "The attack began soon after midnight on 7 August without a bombardment. The Germans had between 120 and 190 tanks. They passed on both sides of the hill east of Mortain, where the 2nd Battalion of the 120th Infantry was dug in. It was surrounded and held out until 12 August. Aircraft and even guns dropped or fired supplies to it. From the top its observers could see the roads and direct the artillery.",
+    "When the mist lifted around noon, British Typhoons and American fighter-bombers attacked the columns. The British flew 294 sorties that day. The 30th Division lost more than 600 men on 7 August alone.",
+    "Decoded German messages had told the Allied commanders that something was coming, but only a short time before."
+  ],
+  sources: ["nor-breakout24", "nor-mod-normandy", { title: "The Second World War: A Complete History, revised edition (1991), chapter 40, pages 565 to 567", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The hill is called Hill 314 or Hill 317, after two figures for its height. Later studies found that aircraft destroyed far fewer tanks than the pilots reported. How much warning the codebreakers gave is described differently in different books.",
+  related: ["operation-cobra", "falaise-pocket", "ultra", "overlord"]
+},
+{
+  id: "falaise-pocket", date: "1944-08-12", end: "1944-08-21",
+  title: "The Falaise pocket",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Air war", "Turning point"],
+  who: "The First Canadian Army under Harry Crerar, with the Polish 1st Armoured Division of Stanisław Maczek, and British and American armies, against the German Seventh Army and Fifth Panzer Army.",
+  summary: "Two Allied arms closed around the German army in Normandy, between Falaise in the north and Argentan in the south. The ring was shut on 19 August and held until 21 August.",
+  why: "Hitler had sent his tanks west to Mortain while the Americans were already behind them to the south. Pulling back in time would have meant giving up France, and he would not allow it until 16 August.",
+  result: "About 60,000 Germans were killed or captured and almost all their heavy equipment was lost. Perhaps 50,000 got away. Paris was free on 25 August.",
+  more: [
+    { h: "Closing the ring" },
+    "The Canadians attacked down the road from Caen in Operation Totalize on 8 August and Operation Tractable on 14 August, both planned by Guy Simonds. They entered Falaise on 16 August. On 19 August Polish and American troops met at Chambois.",
+    { h: "Saint-Lambert and Hill 262" },
+    "At Saint-Lambert-sur-Dives Major David Currie, with about 175 men and a few tanks, held on for three days in the middle of the German retreat. He was given the Victoria Cross. On the ridge to the northeast, which their maps showed as Hill 262, the Poles were attacked from inside and outside the pocket. More than 300 of them were killed. Canadian tanks reached them on 21 August.",
+    { h: "The end of a field marshal" },
+    "Kluge was cut off from his headquarters for much of 15 August by air attack. Hitler suspected that he had tried to make contact with the Allies and replaced him the next day. Kluge took poison on 19 August on the way to Germany."
+  ],
+  sources: ["iwm-falaise", "nor-cdm-falaise", "nor-lr-montormel", "nor-mod-normandy", { title: "The Second World War: A Complete History, revised edition (1991), chapters 40 and 41, pages 566 to 574", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Martin Gilbert gives 10,000 Germans killed and more than 50,000 captured. French figures are 10,000 killed and 40,000 to 50,000 captured. Between 40,000 and 50,000 are thought to have escaped. Gilbert has the Canadians entering Falaise on 17 August. Whether the Allies could have shut the gap sooner is one of the long arguments of the war.",
+  related: ["mortain", "operation-cobra", "overlord", "paris-liberated", "battle-of-caen"]
 },
 {
   id: "bagration", date: "1944-06-22", end: "1944-08",
