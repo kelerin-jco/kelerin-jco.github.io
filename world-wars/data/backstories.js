@@ -2306,7 +2306,7 @@ WWH.stories([
       ["American Forces in France", "1 September 1919 to 8 January 1920", "William D. Connor", "Sent the last men and prisoners home and closed the bases"],
       ["American Forces in Germany", "3 July 1919 to January 1923", "Henry T. Allen", "Held the American zone on the Rhine after the Third Army left"]
     ] },
-    "The two forces in Russia have an account of their own on this site.",
+    "The two forces in Russia have an account of their own on this site. So do the 43 divisions that did the fighting.",
     { gallery: [{ src: "events/ehrenbreitstein-flag-1919.jpg", alt: "The American flag flies from a tall pole above a long stone fortress building, with a soldier standing at the right", caption: "The American flag over the fortress of Ehrenbreitstein, across the Rhine from Coblenz. It was raised on Washington's birthday, 22 February 1919, and came down on 24 January 1923.", credit: "Underwood & Underwood, US National Archives (165-WW-60-9)", url: "https://catalog.archives.gov/id/20807170" }] },
     { events: ["north-russia-expedition", "siberia-expedition", "american-forces-france", "american-forces-germany"] },
     { h: "What became of it" },
@@ -2369,5 +2369,588 @@ WWH.stories([
   ],
   sources: ["ob-aef", "na-russia-army", "bentley-polar-bear", "army-siberia", "ww1museum-siberia", "historynet-romanovka", "wiki-polar-bear", "wiki-tulgas", "wiki-shenkursk", "wiki-bolshie-ozerki", "wiki-romanovka", "wiki-aef-siberia", "wiki-semyonov", "graves-foreword"],
   uncertain: "The details of the fights in North Russia rest mainly on Wikipedia, which draws on veterans' books. Shenkursk accounts agree that seven of the 47 men got back at first, and that others were found later. The dead in Siberia are counted as 170, 189 or nearly 200. For Romanovka the sources give 19 to 24 dead, between 200 and 400 attackers, and two different names for their leader. Japan's strength is put at 60,000 to 72,000."
+},
+{
+ id: "aef-divisions-account",
+ title: "The American divisions of the First World War",
+ era: "ww1",
+ topic: "The American divisions",
+ intro: "Forty-three divisions crossed the Atlantic. Thirty of them fought. This is where their men came from, who led them, what they did and what it cost.",
+ five: {
+  "who": "Forty-three divisions of about 28,000 men each at full strength: regulars, National Guardsmen, drafted men and two divisions of Black soldiers.",
+  "when": "From June 1917, when the first troops of the 1st Division landed, to the autumn of 1919, when the same division came home last.",
+  "what": "The divisions were the units that did the fighting. The Army's own count is 50,280 killed in battle and 205,690 wounded.",
+  "why": "The Allies wanted American men to fill their own ranks. Pershing wanted whole American divisions, twice as big as European ones, that could fight as an army.",
+  "after": "All but a few were broken up in 1919. Their numbers, badges and nicknames were used again in the Second World War, and many are still in use."
+ },
+ photo: {
+  "src": "events/varennes-28th-1918.jpg",
+  "alt": "American soldiers with rifles walk in single file along a narrow railway track through a ruined town",
+  "caption": "American infantry pass through Varennes, taken on the first day of the Meuse-Argonne offensive, 26 September 1918. The town lay in the path of the 28th Division from Pennsylvania.",
+  "credit": "US Army Signal Corps, US National Archives (111-SC-22335)",
+  "url": "https://catalog.archives.gov/id/55204369"
+ },
+ faces: {
+  "Pershing": "pershing",
+  "Edwards": "clarence-edwards",
+  "Wood": "leonard-wood",
+  "Duncan": "george-duncan",
+  "Alexander": "robert-alexander",
+  "Brown": "preston-brown",
+  "Buck": "beaumont-buck",
+  "Parker": "frank-parker",
+  "Ely": "hanson-ely",
+  "Hayward": "hayward",
+  "Kuhn": "joseph-kuhn",
+  "Lewis": "edward-lewis",
+  "Hale": "harry-hale",
+  "Smith": "william-r-smith",
+  "Johnston": "william-johnston",
+  "York": "",
+  "Duffy": "duffy",
+  "Donovan": "donovan",
+  "Europe": "james-europe"
+ },
+ body: [
+  "In the spring of 1917 the United States Army did not have a single division ready to fight. Eighteen months later 42 had reached France, and a 43rd, the 93rd, was serving with the French in separate regiments. General Leonard P. Ayres, the army's statistician, counted 29 that went into battle as divisions. This account takes them all, one by one.",
+  "The facts come from the second volume of the army's Order of Battle, printed in 1931, which follows each division day by day. The figures for losses are from the table that Ayres published in 1919. The headquarters above them, the armies and corps, have an account of their own: The American Expeditionary Forces, unit by unit.",
+  {
+   "h": "What a division was"
+  },
+  {
+   "table": [
+    [
+     "Part",
+     "What it was"
+    ],
+    [
+     "Two infantry brigades",
+     "Four regiments of about 3,800 men each. The regiment was what a soldier called home"
+    ],
+    [
+     "Three machine-gun battalions",
+     "Mostly armed with French guns until the last weeks"
+    ],
+    [
+     "One artillery brigade",
+     "72 guns, nearly all of them French"
+    ],
+    [
+     "Engineers, signals, medical and supply trains",
+     "Roads, telephones, ambulances, food and shells"
+    ],
+    [
+     "In all",
+     "About 28,000 men, twice as many as a French, British or German division had by 1918"
+    ]
+   ]
+  },
+  "Pershing's staff chose this size in 1917. A big division could stay in battle longer before it had to be relieved, and the army had few trained generals and staff officers to go round. The price was that such divisions were clumsy. On the narrow roads of the Argonne they blocked each other for days.",
+  {
+   "h": "Three kinds of soldiers"
+  },
+  {
+   "list": [
+    "Regular Army, numbers 1 to 20. The first eight went to France. They kept the old regiments, but most of their men were new volunteers.",
+    "National Guard, 26 to 42. These were state militias called into federal service. Men served beside neighbors, and governors watched over them.",
+    "National Army, 76 to 93. These were made from the draft of 1917. Each trained in a huge wooden camp built in a few months."
+   ]
+  },
+  "In August 1918 the army dropped the three names. By then the difference was fading, because every division was filled up with whoever came off the ships. The 82nd found that its draftees came from every state, and many had been born abroad. Its first commander in France, William P. Burnham, named it the All-American.",
+  {
+   "h": "The Regular divisions"
+  },
+  {
+   "table": [
+    [
+     "Division",
+     "From",
+     "Main commanders",
+     "What it did",
+     "Dead / wounded"
+    ],
+    [
+     "1st \"Big Red One\"",
+     "Regular regiments from the Mexican border. In France from June 1917",
+     "William L. Sibert, Robert Lee Bullard from December 1917, Charles P. Summerall from July 1918, Frank Parker from 18 October",
+     "Cantigny, Soissons, Saint-Mihiel, Meuse-Argonne. 220 days in the line",
+     "4,411 / 17,201"
+    ],
+    [
+     "2nd \"Indianhead\"",
+     "Formed in France from a brigade of army regulars and a brigade of marines",
+     "Omar Bundy, James G. Harbord in July 1918, John A. Lejeune from 28 July",
+     "Belleau Wood, Soissons, Saint-Mihiel, Blanc Mont, Meuse-Argonne",
+     "4,478 / 17,752"
+    ],
+    [
+     "3rd \"Rock of the Marne\"",
+     "Camp Greene, North Carolina",
+     "Joseph T. Dickman, Beaumont B. Buck from August 1918, Preston Brown from October",
+     "Château-Thierry, the Marne, Meuse-Argonne",
+     "3,177 / 12,940"
+    ],
+    [
+     "4th \"Ivy\"",
+     "Camp Greene, North Carolina",
+     "George H. Cameron, John L. Hines from August 1918, Mark L. Hersey from the end of October",
+     "The Vesle, Saint-Mihiel, Meuse-Argonne",
+     "2,611 / 9,893"
+    ],
+    [
+     "5th \"Red Diamond\"",
+     "Camp Logan, Texas",
+     "John E. McMahon, Hanson E. Ely from 18 October 1918",
+     "Saint-Mihiel, Cunel, the crossing of the Meuse",
+     "1,976 / 6,864"
+    ],
+    [
+     "6th",
+     "Camp McClellan, Alabama",
+     "Walter H. Gordon",
+     "A quiet front in the Vosges, then reserve in the Meuse-Argonne",
+     "93 / 453"
+    ],
+    [
+     "7th",
+     "Camp Wheeler, Georgia",
+     "Charles H. Barth, Edmund Wittenmyer from October 1918",
+     "The Moselle front, with the attack of the Second Army in the last days",
+     "296 / 1,397"
+    ]
+   ]
+  },
+  "The 1st Division was made up at the docks from regiments that had been on the Mexican border. Pershing found it badly trained that autumn and dismissed its commander, William L. Sibert. It became the division he trusted most. The 2nd was the odd one: half of it were marines, and from July 1918 its commander was a marine too, John A. Lejeune.",
+  "On 15 July 1918 the last German offensive of the war crossed the Marne in front of the 3rd Division. Ulysses G. McAlexander's regiment bent its line into a horseshoe and stayed on the river bank. Three days later the 1st and 2nd Divisions struck at Soissons, and the Germans began the retreat that ended in November.",
+  {
+   "gallery": [
+    {
+     "src": "events/soissons-1918.jpg",
+     "alt": "Soldiers in helmets dig into a steep grassy bank beside a path",
+     "caption": "Men of the 16th Infantry, 1st Division, dig in behind a railway bank north of Chaudun, 18 July 1918.",
+     "credit": "US Army",
+     "url": "https://commons.wikimedia.org/wiki/File:Chaudun.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "cantigny",
+    "belleau-wood",
+    "rock-of-the-marne",
+    "soissons-1918",
+    "meuse-crossing-1918"
+   ]
+  },
+  {
+   "h": "The National Guard divisions"
+  },
+  {
+   "table": [
+    [
+     "Division",
+     "From",
+     "Main commanders",
+     "What it did",
+     "Dead / wounded"
+    ],
+    [
+     "26th \"Yankee\"",
+     "The six New England states",
+     "Clarence R. Edwards to October 1918, then F. E. Bamford",
+     "Seicheprey, the Marne, Saint-Mihiel, the hills east of the Meuse. 193 days in the line",
+     "2,135 / 11,325"
+    ],
+    [
+     "27th \"New York\"",
+     "New York",
+     "John F. O'Ryan",
+     "With the British: Ypres, the Hindenburg Line, the Selle",
+     "1,785 / 7,201"
+    ],
+    [
+     "28th \"Keystone\"",
+     "Pennsylvania",
+     "Charles H. Muir, William H. Hay from 25 October 1918",
+     "The Marne, the Ourcq, Fismette, the Argonne",
+     "2,551 / 11,429"
+    ],
+    [
+     "29th \"Blue and Gray\"",
+     "Delaware, Maryland, New Jersey, Virginia, Washington, D.C.",
+     "Charles G. Morton",
+     "The hills east of the Meuse in October 1918",
+     "951 / 4,268"
+    ],
+    [
+     "30th \"Old Hickory\"",
+     "North Carolina, South Carolina, Tennessee",
+     "Edward M. Lewis from July 1918, after several others",
+     "With the British: Ypres, Bellicourt and the Hindenburg Line, the Selle",
+     "1,629 / 7,325"
+    ],
+    [
+     "32nd \"Red Arrow\"",
+     "Michigan and Wisconsin",
+     "William G. Haan. William Lassiter after the Armistice",
+     "The Ourcq, Fismes, Juvigny, Romagne and the Côte Dame Marie",
+     "2,915 / 10,477"
+    ],
+    [
+     "33rd \"Prairie\"",
+     "Illinois",
+     "George Bell Jr.",
+     "With the Australians and British on the Somme, then the Meuse-Argonne",
+     "989 / 6,266"
+    ],
+    [
+     "35th \"Santa Fe\"",
+     "Missouri and Kansas",
+     "William M. Wright, Peter E. Traub from July 1918",
+     "The Argonne from 26 September to 1 October 1918",
+     "1,067 / 6,216"
+    ],
+    [
+     "36th \"Arrowhead\"",
+     "Texas and Oklahoma",
+     "William R. Smith",
+     "Champagne, from Blanc Mont to the Aisne",
+     "600 / 1,928"
+    ],
+    [
+     "37th \"Buckeye\"",
+     "Ohio",
+     "Charles S. Farnsworth from May 1918",
+     "The woods west of Montfaucon, then Belgium",
+     "977 / 4,266"
+    ],
+    [
+     "42nd \"Rainbow\"",
+     "National Guard units from 26 states and Washington, D.C.",
+     "Charles T. Menoher, Douglas MacArthur for the last days, Clement A. F. Flagler from 22 November 1918",
+     "Champagne, the Ourcq, Saint-Mihiel, the Côte de Châtillon. 164 days in the line",
+     "2,644 / 11,275"
+    ]
+   ]
+  },
+  "The 26th, from New England, was the first complete American division in France. It paid for that at Seicheprey in April 1918. Clarence R. Edwards was loved by his men and disliked at headquarters, and lost his command in the middle of the last battle. The 42nd was made up of units from 26 states so that no part of the country would be first. Douglas MacArthur, its chief of staff, is said to have remarked that it stretched over the land like a rainbow.",
+  "In the 42nd's 165th Infantry, the old Irish 69th of New York, served three men who are still remembered: Father Duffy the chaplain, William J. Donovan, who later founded the OSS, and the poet Joyce Kilmer, who was killed on the Ourcq.",
+  {
+   "gallery": [
+    {
+     "src": "events/burial-42nd-1918.jpg",
+     "alt": "A long line of soldiers walks across a field beside a wood, following a wagon",
+     "caption": "A burial party of the 42nd Division in the summer of 1918.",
+     "credit": "US Army Quartermaster Museum",
+     "url": "https://commons.wikimedia.org/wiki/File:WWI_42nd_Division_burial_party.jpg"
+    }
+   ]
+  },
+  "The 27th and 30th Divisions never served in an American army at all. They fought under the British to the end and broke into the Hindenburg Line in September 1918. The 35th, from Missouri and Kansas, went to pieces in five days in the Argonne. The 32nd took one hard place after another, and a red arrow through a line became its badge.",
+  {
+   "events": [
+    "seicheprey",
+    "ourcq-fismette-1918",
+    "exermont-1918",
+    "blanc-mont",
+    "kriemhilde-1918",
+    "st-quentin-canal"
+   ]
+  },
+  {
+   "h": "The drafted divisions"
+  },
+  {
+   "table": [
+    [
+     "Division",
+     "From",
+     "Main commanders",
+     "What it did",
+     "Dead / wounded"
+    ],
+    [
+     "77th \"Liberty\"",
+     "New York City",
+     "George B. Duncan from May 1918, Robert Alexander from 27 August",
+     "The Vesle, then the whole length of the Argonne forest. It advanced farther than any other, about 71 kilometers",
+     "1,992 / 8,505"
+    ],
+    [
+     "78th \"Lightning\"",
+     "New Jersey, New York, Delaware",
+     "James H. McRae from spring 1918",
+     "Saint-Mihiel, Grandpré",
+     "1,384 / 5,861"
+    ],
+    [
+     "79th \"Cross of Lorraine\"",
+     "Pennsylvania, Maryland, Washington, D.C.",
+     "Joseph E. Kuhn",
+     "Montfaucon, then the hills east of the Meuse",
+     "1,419 / 5,331"
+    ],
+    [
+     "80th \"Blue Ridge\"",
+     "Virginia, West Virginia, Pennsylvania",
+     "Adelbert Cronkhite. Samuel D. Sturgis Jr. after the Armistice",
+     "Three times in the line in the Meuse-Argonne",
+     "1,132 / 5,000"
+    ],
+    [
+     "81st \"Wildcat\"",
+     "North Carolina, South Carolina, Florida",
+     "Charles J. Bailey",
+     "The Vosges, then an attack east of Verdun from 9 November",
+     "251 / 973"
+    ],
+    [
+     "82nd \"All-American\"",
+     "Georgia, Alabama and Tennessee at first, then every state",
+     "William P. Burnham, George B. Duncan from 4 October 1918",
+     "Saint-Mihiel, the hills east of the Argonne forest",
+     "1,298 / 6,248"
+    ],
+    [
+     "88th \"Clover Leaf\"",
+     "Minnesota, Iowa, Illinois, North Dakota",
+     "Edward H. Plummer, William Weigel from September 1918",
+     "A quiet front in Alsace",
+     "29 / 89"
+    ],
+    [
+     "89th \"Middle West\"",
+     "Missouri, Kansas, Nebraska and the states around them",
+     "Leonard Wood in training, F. L. Winn, William M. Wright from September 1918",
+     "Saint-Mihiel, Barricourt, the crossing of the Meuse",
+     "1,433 / 5,858"
+    ],
+    [
+     "90th \"Tough Ombres\"",
+     "Texas and Oklahoma",
+     "Henry T. Allen",
+     "Saint-Mihiel, Meuse-Argonne from 19 October",
+     "1,392 / 5,885"
+    ],
+    [
+     "91st \"Wild West\"",
+     "California and the northwestern states",
+     "Frederick S. Foltz for a time, William H. Johnston from 29 August 1918",
+     "Gesnes in the Meuse-Argonne, then Belgium",
+     "1,414 / 4,364"
+    ]
+   ]
+  },
+  "The best known of them was the 77th from New York City. Its men were said to speak 42 languages, and few had ever been in a forest. They were sent into the Argonne, the worst forest on the front. On 2 October 1918 Charles W. Whittlesey led about 550 of them through a gap in the German line, and the gap closed behind them. The newspapers called them the Lost Battalion.",
+  {
+   "gallery": [
+    {
+     "src": "events/alexander-77th-1918.jpg",
+     "alt": "A general sits at a table covered with maps and photographs, with three officers standing behind him",
+     "caption": "Robert Alexander of the 77th Division studies air photographs of the Argonne with his chief of staff and aides, October 1918.",
+     "credit": "US Army Signal Corps, US National Archives (111-SC-42747)",
+     "url": "https://commons.wikimedia.org/wiki/File:111-SC-42747_-_NARA_-_55244695-cropped.jpg"
+    }
+   ]
+  },
+  "The way to reach them was from the side. On 7 October the 82nd and 28th Divisions attacked the hills on the forest's eastern edge. The next morning Alvin York of the 82nd came back from one of those hills with 132 prisoners.",
+  "Leonard Wood, the most famous general in the country, trained the 89th Division in Kansas and was kept back when it sailed. Pershing did not want a rival in France. The 89th went without him and became one of the strongest divisions of the last weeks.",
+  {
+   "events": [
+    "montfaucon-1918",
+    "lost-battalion",
+    "argonne-flank-1918",
+    "flanders-americans-1918"
+   ]
+  },
+  {
+   "h": "The Black divisions"
+  },
+  {
+   "table": [
+    [
+     "Division",
+     "From",
+     "Main commanders",
+     "What it did",
+     "Dead / wounded"
+    ],
+    [
+     "92nd \"Buffalo\"",
+     "Draftees from the whole country",
+     "Charles C. Ballou. Charles H. Martin after the Armistice",
+     "One regiment in the Argonne, the division on the Moselle",
+     "176 / 1,466"
+    ],
+    [
+     "93rd",
+     "The 369th from New York, 370th from Illinois, 371st of draftees, 372nd from the Guard of several states and Washington, D.C.",
+     "Roy Hoffman. The regiments served in French divisions",
+     "Champagne, the Argonne, the Oise and Aisne",
+     "584 / 2,582"
+    ]
+   ]
+  },
+  "The army kept Black and white soldiers apart. It planned to use most Black men as laborers, and did. Two divisions were formed for combat because Black leaders demanded it. The regiments of the 93rd were lent to the French, who treated them as soldiers and gave them medals. The 369th under William Hayward spent 191 days at the front. Its bandleader, James Reese Europe, took ragtime across France.",
+  "The 92nd had the harder lot. It was kept with an army whose commanders expected it to fail, got little training together, and was judged for years by the confused fight of a single regiment in the Argonne. Freddie Stowers of the 371st died leading an attack on 28 September 1918. He received the Medal of Honor in 1991.",
+  {
+   "gallery": [
+    {
+     "src": "events/black-divisions-ww1.jpg",
+     "alt": "Black officers in uniform pose in two rows with a small girl who holds a bunch of flowers",
+     "caption": "Officers of the 367th Infantry, 92nd Division, in France. The regiment took the name Buffaloes. The army's caption gives the wrong division.",
+     "credit": "International Film Service, US National Archives (165-WW-127A-114)",
+     "url": "https://catalog.archives.gov/id/26431510"
+    }
+   ]
+  },
+  {
+   "events": [
+    "black-divisions-ww1"
+   ]
+  },
+  {
+   "h": "Thirteen that never fought as divisions"
+  },
+  {
+   "table": [
+    [
+     "Division",
+     "From",
+     "Commanders in France"
+    ],
+    [
+     "8th",
+     "Camp Fremont, California. Only parts reached France. Thousands of its men went to Siberia",
+     "William S. Graves in training, Eli A. Helmick"
+    ],
+    [
+     "31st \"Dixie\"",
+     "Alabama, Florida, Georgia",
+     "LeRoy S. Lyon"
+    ],
+    [
+     "34th \"Sandstorm\"",
+     "Iowa, Minnesota, Nebraska, the Dakotas",
+     "John A. Johnston. Beaumont B. Buck for a few days"
+    ],
+    [
+     "38th \"Cyclone\"",
+     "Indiana, Kentucky, West Virginia",
+     "Robert L. Howze"
+    ],
+    [
+     "39th \"Delta\"",
+     "Arkansas, Louisiana, Mississippi",
+     "Henry C. Hodges Jr."
+    ],
+    [
+     "40th \"Sunshine\"",
+     "California, Arizona, Colorado, Nevada, New Mexico, Utah",
+     "Frederick S. Strong"
+    ],
+    [
+     "41st \"Sunset\"",
+     "Washington, Oregon, Idaho, Montana, Wyoming",
+     "Hunter Liggett, Robert Alexander and others"
+    ],
+    [
+     "76th",
+     "New England and New York",
+     "Harry F. Hodges"
+    ],
+    [
+     "83rd \"Ohio\"",
+     "Ohio and Pennsylvania. One regiment, the 332nd, was the only American infantry in Italy",
+     "Edwin F. Glenn"
+    ],
+    [
+     "84th \"Lincoln\"",
+     "Illinois, Indiana, Kentucky",
+     "Harry C. Hale"
+    ],
+    [
+     "85th \"Custer\"",
+     "Michigan and Wisconsin. One regiment, the 339th, went to North Russia",
+     "Chase W. Kennedy"
+    ],
+    [
+     "86th \"Black Hawk\"",
+     "Illinois and Wisconsin",
+     "Charles H. Martin"
+    ],
+    [
+     "87th \"Acorn\"",
+     "Arkansas, Louisiana, Mississippi, Alabama",
+     "Samuel D. Sturgis Jr."
+    ]
+   ]
+  },
+  "Losses had to be made good. Divisions that reached France late were turned into depots or broken up, and their men were sent to others in a few days. When Robert L. Howze brought the 38th over in October 1918, he was soon left with a handful of men. To soldiers who had trained together for a year it was a bitter end. Many went into battle a week later among strangers.",
+  {
+   "h": "What it cost"
+  },
+  {
+   "table": [
+    [
+     "Record",
+     "Division",
+     "Figure"
+    ],
+    [
+     "Most men killed in battle",
+     "2nd",
+     "4,478"
+    ],
+    [
+     "Longest time in the line",
+     "1st",
+     "220 days"
+    ],
+    [
+     "Farthest advance against the enemy",
+     "77th",
+     "about 71 km"
+    ],
+    [
+     "Most prisoners taken",
+     "2nd",
+     "12,026"
+    ],
+    [
+     "Fewest losses of those in the line",
+     "88th",
+     "29 killed, 89 wounded"
+    ]
+   ]
+  },
+  "Seven Regular, eleven National Guard and eleven National Army divisions fought. More than half of all the Americans in France saw action, about 1,390,000 of 2,084,000. The Germans captured 4,480 Americans. The Americans captured 63,079 Germans.",
+  "Pershing replaced commanders without mercy. In October 1918 alone Beaumont B. Buck, John E. McMahon and Clarence R. Edwards lost their divisions. George B. Duncan had been sent away as unfit that summer and talked his way back. Preston Brown, Frank Parker and Hanson E. Ely, who took over in the same month, were colonels or lower when the year began.",
+  {
+   "h": "Afterwards"
+  },
+  "After the Armistice the Third Army marched into Germany with veteran divisions. The others waited for ships. The last to leave was the 1st, which marched through New York and Washington in September 1919.",
+  "In the next war the numbers came back. The 1st, 4th and 29th landed in Normandy on 6 June 1944, and the 82nd, now airborne, had jumped the night before. The 28th fought in the Ardennes and the 42nd reached Dachau.",
+  {
+   "events": [
+    "third-army-rhine",
+    "american-forces-germany",
+    "d-day"
+   ]
+  }
+ ],
+ sources: [
+  "ob-aef-2",
+  "ayres-war-with-germany",
+  "ob-aef",
+  "abmc-section2",
+  "abmc-section4",
+  "na-black-soldiers-ww1",
+  "park-92nd",
+  "na-lost-battalion",
+  "wiki-42nd",
+  "wiki-stowers"
+ ],
+ uncertain: "The figures for dead and wounded were compiled by the army in 1919, and later counts differ a little. Dates of command also differ by a few days between sources. Nicknames and badges were often adopted only at the end of the war or after it. MacArthur's remark about the rainbow is known only from later accounts. Roy Hoffman of the 93rd and some generals who held a division for a short time have no biography here."
 }
 ]);

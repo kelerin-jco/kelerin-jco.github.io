@@ -265,7 +265,7 @@ WWH.events([
   why: "Ludendorff wanted to draw Allied reserves away from Flanders, where he planned a final blow. Prisoners had given the plan away.",
   result: "The Germans gave up the ground they had won since May and never attacked on that scale again. Three weeks later the Allies began the advance that ended the war.",
   sources: ["wiki-second-marne"], check: "partly", uncertain: "Some accounts end the battle on 18 July, when the counter-attack began. Others include the German retreat, up to 6 August.",
-  related: ["spring-offensive", "belleau-wood", "hundred-days"]
+  related: ["spring-offensive", "belleau-wood", "hundred-days", "rock-of-the-marne", "soissons-1918", "ourcq-fismette-1918"]
 },
 {
   id: "vittorio-veneto", date: "1918-10-24", end: "1918-11-04",
@@ -544,7 +544,7 @@ WWH.events([
   result: "About 2.7 million men were drafted, more than half of all the Americans who served.",
   sources: ["na-america", "wiki-selective-service", "crs-casualties"], check: "checked",
   uncertain: "Sources give slightly different totals for the men drafted, from 2.7 to 2.8 million.",
-  related: ["us-enters-ww1", "aef-arrives"]
+  related: ["us-enters-ww1", "aef-arrives", "black-divisions-ww1"]
 },
 {
   id: "aef-arrives", date: "1917-06-26", end: "1917-06-30",
@@ -696,7 +696,7 @@ WWH.events([
     { src: "chamois-farm-1918.jpg", alt: "A smashed trench with splintered timbers runs across churned ground towards bare trees and a wooded hill", caption: "No Man's Land at Chamois Farm, Badonviller, on 7 March 1918, just after the raid.", credit: "US Army Signal Corps, National Archives", url: "https://catalog.archives.gov/id/55176216", rights: "Unrestricted use, as a work of the US Army" }],
   sources: ["tompkins-rainbow", "valor-fanning", "stars-stripes-1918", "military-times-117th"], check: "partly",
   uncertain: "Captions of the army's photos give 4 March. The division's story and the citation for Harry W. Fanning's Distinguished Service Cross both give 5 March. The German side has not been checked, and the reason given for the raid is the usual one for this kind of attack, not taken from a German source.",
-  related: ["aef-arrives", "spring-offensive", "cantigny"]
+  related: ["aef-arrives", "spring-offensive", "cantigny", "seicheprey"]
 },
 {
   id: "spring-offensive", date: "1918-03-21", end: "1918-07-18",
@@ -759,7 +759,7 @@ WWH.events([
   ],
   sources: ["abmc-cantigny", "wiki-cantigny", "wiki-marshall", "cantigny-park", "mccormick-cantigny", "legion-lion", "herald-museum", "army-cantigny-100", "herald-monument", "heritage-mccormick"], check: "partly",
   uncertain: "Casualty figures were compared with Wikipedia only, and it gives two different numbers for the American dead: 199 and 318.",
-  related: ["spring-offensive", "belleau-wood"]
+  related: ["spring-offensive", "belleau-wood", "seicheprey"]
 },
 {
   id: "belleau-wood", date: "1918-06-01", end: "1918-06-26",
@@ -771,7 +771,7 @@ WWH.events([
   result: "The wood was taken on 26 June at a cost of 9,777 American casualties, 1,811 of them killed. It became the founding legend of the modern Marine Corps, and France renamed it the Wood of the Marine Brigade.",
   sources: ["wiki-belleau", "nps-wwi"], check: "partly",
   uncertain: "The casualty figures were compared with Wikipedia only.",
-  related: ["cantigny", "spring-offensive", "saint-mihiel"]
+  related: ["cantigny", "spring-offensive", "saint-mihiel", "soissons-1918"]
 },
 {
   id: "influenza", date: "1918", end: "1919",
@@ -821,7 +821,7 @@ WWH.events([
   summary: "Starting at Amiens, Allied armies used infantry, artillery, tanks and aircraft together and pushed the Germans back until the war ended.",
   why: "Germany's spring attacks had left it overstretched, while the Allies were growing stronger with American help.",
   result: "German commander Erich Ludendorff called the first day the \"black day\" of the German army. The Hindenburg Line was broken on 29 September. Casualties were about 700,000 Allied and 760,000 German.",
-  sources: ["iwm-hundred", "iwm-battles"], check: "checked", related: ["spring-offensive", "armistice", "st-quentin-canal"]
+  sources: ["iwm-hundred", "iwm-battles"], check: "checked", related: ["spring-offensive", "armistice", "st-quentin-canal", "flanders-americans-1918"]
 },
 {
   id: "saint-mihiel", date: "1918-09-12", end: "1918-09-16",
@@ -845,7 +845,7 @@ WWH.events([
   result: "The first attacks bogged down in mud, traffic jams and four lines of defences. After fresh divisions came in and Hunter Liggett took over the First Army in October, the front broke open. The Americans were on the heights above Sedan when the Armistice came.",
   sources: ["loc-meuse-argonne", "na-meuse-argonne", "army-meuse-argonne", "nps-wwi", "wiki-meuse-argonne"], check: "checked",
   uncertain: "Total American casualties are given as between 117,000 and 122,000.",
-  related: ["saint-mihiel", "hundred-days", "influenza", "armistice", "heights-of-the-meuse", "first-army-formed", "second-army-formed"]
+  related: ["saint-mihiel", "hundred-days", "influenza", "armistice", "heights-of-the-meuse", "first-army-formed", "second-army-formed", "montfaucon-1918", "lost-battalion", "kriemhilde-1918"]
 },
 {
   id: "megiddo", date: "1918-09-19", end: "1918-09-25",
@@ -916,7 +916,7 @@ WWH.events([
     ["Meuse-Argonne, September to November 1918", "I, III and V Corps. The French XVII Corps, and later the II Colonial Corps, east of the Meuse"]
   ] }],
   sources: ["ob-aef", "wiki-saint-mihiel"], check: "checked",
-  related: ["saint-mihiel", "meuse-argonne", "second-army-formed", "heights-of-the-meuse"]
+  related: ["saint-mihiel", "meuse-argonne", "second-army-formed", "heights-of-the-meuse", "montfaucon-1918"]
 },
 {
   id: "belfort-ruse", date: "1918-08-19", end: "1918-09-12",
@@ -993,7 +993,7 @@ WWH.events([
   ] }],
   sources: ["ob-aef", "wiki-claudel"], check: "partly",
   uncertain: "The account of 8 October follows the army's Order of Battle and was not compared with a second source.",
-  related: ["meuse-argonne", "verdun", "saint-mihiel", "first-army-formed"]
+  related: ["meuse-argonne", "verdun", "saint-mihiel", "first-army-formed", "meuse-crossing-1918"]
 },
 {
   id: "second-army-formed", date: "1918-10-12", end: "1919-04-15",
@@ -1018,5 +1018,167 @@ WWH.events([
   sources: ["ob-aef", "abmc-occupation"], check: "checked",
   uncertain: "The army's Order of Battle says that the Third Army was ordered into being on 7 November 1918 and that Dickman took command on 15 November. The monuments commission gives 14 November as the day it was chosen for the occupation.",
   related: ["armistice", "versailles", "american-forces-germany"]
+},
+{
+  id: "seicheprey", date: "1918-04-20", end: "1918-04-21",
+  title: "The raid on Seicheprey",
+  era: "ww1", place: "Seicheprey, Lorraine, France", topics: ["Battle"],
+  who: "The 26th \"Yankee\" Division, National Guardsmen from New England, under Clarence R. Edwards. The blow fell mainly on the 102nd Infantry from Connecticut.",
+  summary: "Before dawn on 20 April 1918 German assault troops came through the fog behind a heavy bombardment. They overran the trenches in front of Seicheprey and fought the Americans in the village streets. About 1,800 attackers met about 950 defenders. The Germans held the American front trench for a day, then went home with their prisoners.",
+  why: "The 26th Division had just taken over this sector north-west of Toul from the 1st Division. The Germans held the high ground at Montsec and could see everything below it. They wanted to show the world, and their own men, that the newcomers could be beaten.",
+  result: "The Germans had never planned to stay. A counterattack ordered for 21 April was called off by the major who was to lead it, and he was court-martialled. By then the trench was already empty. The Americans learned how thinly their front line should be held and how closely the guns had to work with the infantry.",
+  more: [{ h: "What it cost" }, "The companies that took the first blow lost 278 men, by a count in the records of the National Archives. The whole fight cost the division several hundred killed, wounded and captured. It was the largest action American troops had been in up to that day.", "The regiment's stray dog, Stubby, was wounded by a grenade there. He became the best known animal of the American army after Cher Ami, the pigeon of the Lost Battalion."],
+  sources: ["na-seicheprey", "wiki-seicheprey", "ob-aef-2"], check: "partly",
+  uncertain: "The losses are counted in different ways. Wikipedia gives 81 Americans killed, 424 wounded and 130 captured. The National Archives article gives about 300 German losses, Wikipedia more than 600.",
+  related: ["badonviller-raid", "cantigny", "saint-mihiel"]
+},
+{
+  id: "rock-of-the-marne", date: "1918-07-15", end: "1918-07-17",
+  title: "The 3rd Division holds the Marne",
+  era: "ww1", place: "The Marne east of Château-Thierry, France", topics: ["Battle", "Turning point"],
+  who: "The 3rd Division under Joseph T. Dickman. Ulysses G. McAlexander and his 38th Infantry held the mouth of the Surmelin valley.",
+  summary: "Shortly after midnight on 15 July 1918 the last great German offensive of the war opened. German infantry crossed the Marne in boats and on pontoons under cover of shellfire and smoke. On the right of the 3rd Division the line beside it gave way. The 38th Infantry held the river bank with one battalion and turned the others to face both flanks, so that the regiment stood like a horseshoe.",
+  why: "The Germans wanted a wide bridgehead south of the Marne, and the Surmelin valley was the road out of it. If they had taken it, the way toward Paris along the south bank would have been open.",
+  result: "The Germans got as far as Crézancy and Fossoy, but could not widen the gap. Mézy was retaken on 17 July. The next day the French and Americans attacked at Soissons, and the Germans had to give up the south bank. On 21 July the 3rd Division crossed the river after them.",
+  more: ["The division has been called the Rock of the Marne ever since, and its motto is \"Nous resterons là\", we shall stay there. Four companies of the 28th Division from Pennsylvania, fighting beside the French to the east, were cut off that same morning when their neighbors fell back."],
+  sources: ["ob-aef-2", "army-rock-marne", "wiki-mcalexander", "abmc-section2"], check: "checked",
+  related: ["second-marne", "belleau-wood", "soissons-1918"]
+},
+{
+  id: "soissons-1918", date: "1918-07-18", end: "1918-07-22",
+  title: "The 1st and 2nd Divisions attack at Soissons",
+  era: "ww1", place: "South-west of Soissons, France", topics: ["Battle", "Turning point"],
+  who: "Charles P. Summerall's 1st Division and James G. Harbord's 2nd Division, with the 1st Moroccan Division between them. They served in a French corps of Charles Mangin's Tenth Army.",
+  summary: "At 4:35 in the morning of 18 July 1918, without any warning bombardment, hundreds of French tanks and three picked divisions came out of the forest of Retz. The Germans were taken by surprise. In two days the 2nd Division went through Beaurepaire Farm, Vauxcastille and Vierzy, and stopped within 700 yards of the road from Soissons to Château-Thierry.",
+  why: "The Germans had pushed a deep bulge toward the Marne, and nearly everything they needed there came through Soissons. An attack on its western shoulder threatened to cut off all the troops inside.",
+  result: "The Germans pulled out of the bulge. The initiative passed to the Allies and never went back. The 1st Division stayed in for five days, took Missy-aux-Bois and then Berzy-le-Sec on 21 July, and was relieved by the 15th Scottish Division in the night of 22 July. Beaumont B. Buck, who led his brigade in the assault on Berzy, received the Distinguished Service Cross. The two American divisions took about 6,500 prisoners and 143 guns. The 1st lost about 6,900 men and the 2nd about 4,300.",
+  more: [{ h: "A march to the start line" }, "Many of the men had been brought up in trucks and then marched through a night of rain and traffic. They held on to the belt of the man in front in the dark. Some units of the 2nd Division ran the last stretch and arrived just as the attack began, without maps and without their machine guns."],
+  sources: ["ob-aef-2", "abmc-section2", "usni-soissons", "wiki-soissons-1918"], check: "checked",
+  related: ["second-marne", "belleau-wood", "rock-of-the-marne", "hundred-days"]
+},
+{
+  id: "ourcq-fismette-1918", date: "1918-07-26", end: "1918-09-04",
+  title: "From the Ourcq to the Vesle: Fismes and Fismette",
+  era: "ww1", place: "Fismes and the Ourcq, France", topics: ["Battle"],
+  who: "The 42nd Division (Charles T. Menoher), 32nd (William G. Haan), 28th (Charles H. Muir), 4th (George H. Cameron) and, from mid-August, the 77th.",
+  summary: "As the Germans drew back from the Marne they stood and fought on each river. The 42nd Division took Croix Rouge Farm on 26 July and crossed the Ourcq on 28 July. The 32nd and 28th Divisions stormed the Bois des Grimpettes on 30 July. In the first days of August the 32nd reached the Vesle at Fismes. The 28th then fought for weeks over Fismette, a cluster of houses on the far bank.",
+  why: "The Allies wanted to turn the German withdrawal into a rout. The Germans needed time to carry away their stores, and the Vesle gave them a strong line with high ground behind it.",
+  result: "Fismette was taken, lost and taken again. On 27 August a German attack with flamethrowers overran the two companies holding it. Of about 230 men some 30 got back, most by swimming the river. About 75 were killed and 127 captured. The Germans gave up the Vesle on their own a week later, in the night of 3 September, when French and American attacks farther west threatened their flank. About nine tenths of Fismes lay in ruins.",
+  more: ["Muir, with the approval of his corps commander Robert Lee Bullard, had ordered the men in Fismette back across the river. The French army commander, Jean Degoutte, canceled the order and told them to hold at all costs. Pershing later asked Bullard why he had not disobeyed.", "The poet Joyce Kilmer, a sergeant of the 165th Infantry of the 42nd Division, was shot by a sniper near Seringes-et-Nesles on 30 July. He had gone forward with William J. Donovan, whose battalion led the attack."],
+  sources: ["ob-aef-2", "abmc-section2", "historynet-fismette", "army-fismette", "wiki-fismette", "wiki-42nd"], check: "partly",
+  uncertain: "Wikipedia says Fismes and Fismette changed hands five times in August. The army's own record confirms the main dates but not that count.",
+  related: ["second-marne", "soissons-1918", "first-army-formed"]
+},
+{
+  id: "black-divisions-ww1", date: "1918-04-08", end: "1918-11-11",
+  title: "The Black divisions: the 92nd and 93rd in France",
+  era: "ww1", place: "Champagne, the Argonne and the Moselle, France", topics: ["Battle", "Home front and society"],
+  who: "The 92nd Division under Charles C. Ballou, and the four regiments of the 93rd: the 369th from New York under William Hayward, the 370th from Illinois, the 371st of drafted men and the 372nd of National Guardsmen from several states and Washington, D.C.",
+  summary: "The American army of 1918 was segregated. It sent two divisions of Black infantry to France. The 93rd never fought as a division. Pershing lent its four regiments to the French, who gave them French rifles and helmets and put them in the line. The 92nd stayed with the American army and was drawn from draftees all over the United States.",
+  why: "Most white commanders wanted Black men to unload ships, not to fight. Black leaders and newspapers pressed for combat units and Black officers. The French needed infantry badly and had long used African troops at the front.",
+  result: "The 369th Infantry spent 191 days at the front and took Séchault on 29 September 1918. The 371st and 372nd fought beside it in Champagne in the same offensive. The 370th, led mostly by Black officers, ended the war just inside Belgium. France gave whole regiments the Croix de Guerre. At home the men returned to segregation, and to the riots of the summer of 1919.",
+  more: [{ h: "The 368th Infantry" }, "One regiment of the 92nd was sent into the Argonne on 26 September to fill a gap between the French and the 77th Division. It had few maps, no wire cutters strong enough for the thick belts of wire, and little artillery that could help it. Its battalions lost touch with one another in the forest and fell back. White officers blamed the race of their men, and the story was used for years to argue against Black combat troops. On 30 September one battalion went forward against orders and entered Binarville. The regiment had 279 casualties in those five days. The rest of the division attacked near the Moselle on the last two days of the war.", { h: "A medal 73 years late" }, "Corporal Freddie Stowers of the 371st was killed on 28 September 1918 leading his company against a hill near Ardeuil. He had been recommended for the Medal of Honor, but the paper was never acted on. His sisters received it at the White House on 24 April 1991. Until then no Black soldier of the First World War had been given it. Henry Johnson of the 369th followed in 2015."],
+  sources: ["ob-aef-2", "na-black-soldiers-ww1", "park-92nd", "wiki-369th", "wiki-92nd", "wiki-93rd", "wiki-stowers"], check: "checked",
+  related: ["meuse-argonne", "second-army-formed", "selective-service"]
+},
+{
+  id: "montfaucon-1918", date: "1918-09-26", end: "1918-09-30",
+  title: "Montfaucon and the first days in the Argonne",
+  era: "ww1", place: "Montfaucon, France", topics: ["Battle"],
+  who: "The 79th Division under Joseph E. Kuhn, with the 37th Division under Charles S. Farnsworth on its left and the 4th Division under John L. Hines on its right.",
+  summary: "Montfaucon is a steep hill that looks over the whole ground between the Argonne forest and the Meuse. It was the key to the first day's plan. The 79th Division, which had never been in battle, was told to take it by the afternoon of 26 September 1918. It took Malancourt, but got stuck in front of the hill at dusk.",
+  why: "The experienced American divisions were still at Saint-Mihiel, so Pershing opened his greatest battle mostly with new ones. He counted on numbers and speed to break through before German reserves could arrive.",
+  result: "The 79th took the hill about noon on 27 September, a day late. In that day the Germans filled the line behind it. The 79th took Nantillois on 28 September, was stopped beyond it, and was relieved by the 3rd Division on 30 September. The whole offensive had stalled, and Pershing had to bring in veteran divisions and start again on 4 October.",
+  more: ["The 4th Division had reached its line east of the hill by 12:30 on the first day and then waited for hours. Whether it should have turned to help the 79th, and who failed to order it, was argued over for years.", "A column 180 feet high stands on the hill today, with a figure of Liberty on top."],
+  sources: ["ob-aef-2", "abmc-section4", "historynet-meuse-argonne"], check: "checked",
+  related: ["meuse-argonne", "exermont-1918", "first-army-formed"]
+},
+{
+  id: "exermont-1918", date: "1918-09-26", end: "1918-10-04",
+  title: "The 35th Division breaks at Exermont",
+  era: "ww1", place: "Exermont, France", topics: ["Battle"],
+  who: "The 35th Division, National Guardsmen from Missouri and Kansas, under Peter E. Traub. Captain Harry S. Truman led one of its batteries. The 1st Division under Charles P. Summerall took over from it.",
+  summary: "The 35th Division went forward beside the river Aire on 26 September 1918. It took Cheppy that day, and then Charpentry and Baulny. On 29 September part of it reached Exermont. A German counterattack threw it back past Montrebeau Wood to a ridge near Baulny.",
+  why: "The division had never fought a battle. Several of its senior officers had been replaced only days before it began. Units mixed, telephone lines failed, and by the third day many of the men had no leaders they knew.",
+  result: "The 1st Division relieved it on 1 October and took Exermont on 4 October, at a heavy price. The 35th went to a quiet front and never fought another great battle. The army counted 1,067 dead and 6,216 wounded for its whole time in France, and these were its only five days of heavy fighting.",
+  more: ["Truman's Battery D fired in support of the attack from the first morning. He did not lose a man in combat."],
+  sources: ["ob-aef-2", "ayres-war-with-germany", "wiki-35th", "historynet-meuse-argonne", "tli-captain-truman"], check: "checked",
+  related: ["meuse-argonne", "montfaucon-1918", "argonne-flank-1918"]
+},
+{
+  id: "lost-battalion", date: "1918-10-02", end: "1918-10-07",
+  title: "The Lost Battalion",
+  era: "ww1", place: "Charlevaux ravine, Argonne forest, France", topics: ["Battle"],
+  who: "Major Charles W. Whittlesey, Captain George G. McMurtry and about 550 men of the 77th Division from New York City. Robert Alexander commanded the division.",
+  summary: "On 2 October 1918 Whittlesey's men found a gap in the German line and dug in on a hillside in the Charlevaux ravine, as they had been ordered. The troops on both sides of them had not come up. The Germans closed the ring behind them. For five days they held a pocket a few hundred yards long, with almost no food.",
+  why: "The 77th Division had been ordered to push on through the forest. Whittlesey's men believed that the troops on their flanks were coming up too, but these had been stopped.",
+  result: "On the evening of 7 October the 77th Division broke through to them, after the attack of the 28th and 82nd Divisions farther east had begun to loosen the German hold on the forest. Of 554 men, 107 were dead, 190 wounded and 63 missing. The other 194 walked out. Whittlesey and McMurtry both received the Medal of Honor.",
+  more: [{ h: "Cher Ami" }, "On 4 October American shells began to fall on the pocket. Whittlesey sent his last pigeon with this note: \"We are along the road parallel 276.4. Our artillery is dropping a barrage directly on us. For heaven's sake stop it.\" The bird, known as Cher Ami, came home badly wounded, and the shelling stopped. It is now in the Smithsonian in Washington. Army papers called it a hen, but a DNA test in 2021 showed that it was male.", { h: "The call to surrender" }, "On 7 October the Germans sent back a captured American with a polite letter that asked Whittlesey to give up for the sake of his wounded. He gave no answer. The newspapers wrote that he had shouted \"Go to hell\". He said himself that he had not replied at all.", { gallery: [{ src: "events/cher-ami.jpg", alt: "A stuffed pigeon standing on one leg on a wooden base", caption: "Cher Ami, now kept at the Smithsonian. The bird lost its right leg.", credit: "US Army Signal Corps, by way of the Smithsonian Institution", url: "https://commons.wikimedia.org/wiki/File:Cher_Ami.jpg" }] }],
+  sources: ["na-lost-battalion", "wiki-lost-battalion", "smithsonian-cher-ami", "ob-aef-2"], check: "checked",
+  uncertain: "It was not one battalion, but parts of several, and it was never lost: headquarters knew where it was. Historians cannot prove that the message of 4 October was carried by this very pigeon, or that the bird alone stopped the shelling. The counts of men in the pocket differ slightly.",
+  related: ["meuse-argonne", "argonne-flank-1918"]
+},
+{
+  id: "blanc-mont", date: "1918-10-03", end: "1918-10-28",
+  title: "Blanc Mont Ridge",
+  era: "ww1", place: "Blanc Mont, near Sommepy, Champagne, France", topics: ["Battle"],
+  who: "The 2nd Division under John A. Lejeune, half army and half marines, and then the 36th Division from Texas and Oklahoma under William R. Smith. Both served in the French Fourth Army of Henri Gouraud.",
+  summary: "Blanc Mont is a long white ridge that the Germans had held since 1914 and dug full of bunkers. The French had not been able to take it. On 3 October 1918 the 2nd Division attacked with its marine brigade on the left and its infantry brigade on the right, behind a short bombardment and a line of French tanks. By about 8:40 that morning it stood on the crest.",
+  why: "Gouraud asked Pershing for help because his offensive had stuck in front of the ridge. As long as the Germans held it they covered the city of Reims and the western side of the Argonne.",
+  result: "The Germans had to give up the ground around Reims and fall back to the Aisne. The 2nd Division fought its way to the village of Saint-Étienne and lost 4,821 men. The 36th Division had never been under fire when it was sent in on 8 October, and one of its brigades lost more than 1,300 men that day. It followed the Germans to the Aisne on 13 October and took Forest Farm in a bend of the river on 27 October.",
+  more: ["On 26 October Choctaw soldiers of the 142nd Infantry, 36th Division, passed the orders for a night move by telephone in their own language. The Germans were taken by surprise. A captured officer said the language had confused them completely. They are remembered as the first of the American Indian code talkers.", "Lejeune feared that the French would split his division up. He promised Gouraud that it would take the ridge if it was kept together and given a narrow front."],
+  sources: ["wfa-blanc-mont", "wiki-blanc-mont", "ob-aef-2", "na-code-talkers", "wiki-code-talkers"], check: "checked",
+  related: ["meuse-argonne", "belleau-wood", "saint-mihiel"]
+},
+{
+  id: "argonne-flank-1918", date: "1918-10-07", end: "1918-10-10",
+  title: "The attack that cleared the Argonne forest",
+  era: "ww1", place: "Châtel-Chéhéry and Cornay, France", topics: ["Battle"],
+  who: "The 82nd \"All-American\" Division under George B. Duncan and the 28th Division under Charles H. Muir, in Hunter Liggett's I Corps. Corporal Alvin C. York was one of the 82nd's men.",
+  summary: "For ten days the 77th Division had been pushing north through the Argonne forest and getting nowhere. Liggett proposed to strike it from the side. On 7 October 1918 fresh troops of the 82nd Division crossed the Aire beside the 28th and climbed the hills on the eastern edge of the forest. They took Hill 180 and Hill 223 that day.",
+  why: "German guns on those hills fired into the flank of the 1st Division in the valley, and the Lost Battalion was still cut off in the forest. A blow into the German flank would solve both problems. Some officers thought it reckless to turn a division sideways across the front of the enemy.",
+  result: "The Germans began to leave the forest. The Lost Battalion was reached on the evening of the first day. Cornay changed hands in hard fighting, and by 10 October the Argonne was clear. The 82nd stayed in the line until the end of the month.",
+  more: [{ h: "Alvin York" }, "On 8 October, west of Hill 223, a patrol of 17 men of the 328th Infantry got behind the Germans who were holding up the regiment. Machine guns killed six of the Americans and wounded three. York, a marksman from the mountains of Tennessee who had once asked to be excused from the war for his faith, kept firing until the German officer in charge gave up. The survivors marched 132 prisoners back."],
+  sources: ["ob-aef-2", "abmc-section4", "historynet-meuse-argonne"], check: "checked",
+  uncertain: "What York did alone, and what the others in the patrol did, has been argued about since 1919. Researchers also disagree about the exact spot.",
+  related: ["meuse-argonne", "lost-battalion", "exermont-1918"]
+},
+{
+  id: "kriemhilde-1918", date: "1918-10-12", end: "1918-10-19",
+  title: "Breaking the Kriemhilde line",
+  era: "ww1", place: "Romagne, Cunel and the Côte de Châtillon, France", topics: ["Battle", "Turning point"],
+  who: "The 32nd Division under William G. Haan, the 42nd under Charles T. Menoher with Douglas MacArthur's brigade, and the 5th, later under Hanson E. Ely. Charles P. Summerall commanded V Corps.",
+  summary: "The Kriemhilde Stellung was the strongest German line in the Meuse-Argonne, and it ran along the hills around Romagne. On 14 October 1918 the 32nd Division took Romagne and the Côte Dame Marie. The 42nd Division attacked to its left. In three days MacArthur's brigade took Hill 288, the Tuilerie Farm and, on 16 October, the wooded Côte de Châtillon.",
+  why: "Pershing had planned to reach this line on the first day of the offensive. It had taken nearly three weeks. Until it was broken, the railway at Sedan was out of reach.",
+  result: "The line had been pierced, and the Germans had nothing as strong behind it. Both sides were worn out. The First Army stopped for two weeks to rest, repair roads and bring up shells. When it attacked again on 1 November it broke through.",
+  more: [{ h: "Five thousand casualties" }, "Summerall came to MacArthur before the attack and, as the story goes, told him to hand over Châtillon or a list of five thousand casualties. MacArthur answered that he would take the hill or his own name would head the list. On the other side of the division the attack failed in front of uncut wire near Landres-et-Saint-Georges. William J. Donovan was wounded there and refused to be carried off until it was over. Summerall dismissed the brigade commander, Michael J. Lenihan, and the colonel of the 165th Infantry.", { h: "Samuel Woodfill" }, "On 12 October, in the fog near Cunel, Lieutenant Samuel Woodfill of the 5th Division went ahead of his company and put three machine-gun nests out of action alone, the last of them with a pick. Pershing called him the outstanding soldier of the American army."],
+  sources: ["ob-aef-2", "abmc-section4", "pbs-chatillon", "historynet-meuse-argonne", "wiki-woodfill"], check: "partly",
+  uncertain: "The army's record and the American Battle Monuments Commission date the capture of the Côte Dame Marie to 14 October. Some later accounts put it about 16 October. The words of Summerall and MacArthur come from MacArthur's memoirs, written long afterwards.",
+  related: ["meuse-argonne", "second-army-formed", "meuse-crossing-1918"]
+},
+{
+  id: "flanders-americans-1918", date: "1918-10-30", end: "1918-11-11",
+  title: "Two American divisions in Flanders",
+  era: "ww1", place: "Between the Lys and the Scheldt, Belgium", topics: ["Battle"],
+  who: "The 37th Division from Ohio under Charles S. Farnsworth and the 91st from the western states under William H. Johnston. They fought in the army group of King Albert of Belgium, under French corps.",
+  summary: "In the middle of October 1918 two American divisions were sent by train from the Meuse-Argonne to Belgium. They attacked east from the area of Waregem on 31 October. The 91st cleared the wood of Spitaals-Bosschen and entered Oudenaarde, which the Americans called Audenarde, on 2 November. The 37th reached the Scheldt near Eyne and threw footbridges over it under fire.",
+  why: "Ferdinand Foch asked for them. The Germans were falling back across Belgium and he wanted fresh weight behind the last push there.",
+  result: "The 37th Division held its bridgehead on the far bank from 2 to 4 November. Both divisions came back for a second attack on 10 and 11 November, and were still going forward when the Armistice came.",
+  more: ["The Flanders Field American Cemetery at Waregem holds 368 of the dead, many of them from the 91st Division. It is the only American cemetery of the First World War in Belgium.", "The 27th and 30th Divisions had fought near Ypres with the British in August and September, before they went to the Hindenburg Line."],
+  sources: ["ob-aef-2", "abmc-flanders"], check: "checked",
+  related: ["hundred-days", "st-quentin-canal", "armistice"]
+},
+{
+  id: "meuse-crossing-1918", date: "1918-11-03", end: "1918-11-10",
+  title: "The 5th Division crosses the Meuse",
+  era: "ww1", place: "Brieulles and Dun-sur-Meuse, France", topics: ["Battle"],
+  who: "Hanson E. Ely's 5th Division, in the III Corps of John L. Hines.",
+  summary: "After the breakthrough of 1 November 1918 the Germans went back behind the Meuse. The river, a canal beside it and a strip of marsh lay between them and the Americans. The 5th Division sent patrols across on 3 November. On 4 and 5 November it won bridgeheads near Brieulles and Cléry-le-Petit, and then Dun-sur-Meuse with the steep hill above it.",
+  why: "The hills on the far bank were the last natural defense in front of the German supply railway. As long as the Germans held them they could shell the whole American right wing.",
+  result: "In a week the division pushed on through Murvaux, Brandeville, Jametz and Louppy. The Germans had lost the Meuse as a winter line.",
+  more: ["The 2nd Division crossed farther north on the last night of the war. At Létanne marines went over a footbridge that army engineers had laid under fire. The 5th Marines lost 32 killed and 148 wounded within hours of the Armistice. Another crossing near Mouzon failed."],
+  sources: ["ob-aef-2", "abmc-section4", "usni-final-night"], check: "checked",
+  uncertain: "The capture of Dun-sur-Meuse is dated 4 November in some accounts and 5 November in the army's record.",
+  related: ["meuse-argonne", "heights-of-the-meuse", "kriemhilde-1918", "armistice"]
 }
 ]);

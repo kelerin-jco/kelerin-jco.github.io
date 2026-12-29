@@ -871,5 +871,12 @@ WWH.log([
   note: "A detailed account from the airborne landings to the Falaise pocket, with a second half on Normandy today: bunkers, the artificial harbor, cemeteries, memorials and erosion. It has two of Joseph O'Malley's photographs from 2008, two maps, eleven events and 37 biographies.",
   added: { stories: ["battle-of-normandy-account"], events: ["airborne-normandy", "pointe-du-hoc", "ardenne-abbey", "villers-bocage", "mulberry-storm", "cherbourg-1944", "battle-of-caen", "saint-lo", "operation-cobra", "mortain", "falaise-pocket"], people: ["bradley", "collins", "roosevelt-jr", "cota", "rudder", "lomell", "mcnair", "woodson", "ridgway", "maxwell-taylor", "tedder", "leigh-mallory", "ramsay", "dempsey", "hobart", "stagg", "gale", "howard-john", "otway", "hollis", "lovat", "millin", "kieffer", "crerar", "guy-simonds", "keller", "currie", "maczek", "gellhorn", "kluge", "kurt-meyer", "wittmann", "hausser", "bayerlein", "schlieben", "gillard", "wilmot"] },
   changed: { events: ["overlord", "d-day"] }
+},
+{
+  at: "2026-12-29T16:30-06:00", from: "2026-12-29T16:10-06:00",
+  title: "The American divisions of the First World War",
+  note: "A backstory on all 43 American divisions that reached France: where their men came from, who led them, where they fought and what it cost. With it came 13 battles and 38 biographies. The main sources are the army's own Order of Battle of 1931 and its statistical summary of 1919.",
+  added: { stories: ["aef-divisions-account"], events: ["seicheprey", "rock-of-the-marne", "soissons-1918", "ourcq-fismette-1918", "black-divisions-ww1", "montfaucon-1918", "exermont-1918", "lost-battalion", "blanc-mont", "argonne-flank-1918", "kriemhilde-1918", "flanders-americans-1918", "meuse-crossing-1918"], people: ["sibert", "clarence-edwards", "oryan", "william-hay", "charles-morton", "edward-lewis", "traub", "william-r-smith", "farnsworth", "george-duncan", "robert-alexander", "mcrae", "joseph-kuhn", "charles-bailey", "sturgis", "burnham", "weigel", "leonard-wood", "william-johnston", "hersey", "hanson-ely", "wittenmyer", "preston-brown", "frank-parker", "beaumont-buck", "howze", "harry-hale", "mcalexander", "hayward", "mcmurtry", "whittlesey", "woodfill", "stowers", "james-europe", "donovan", "duffy", "lassiter", "flagler"] },
+  changed: { stories: ["aef-units-account"], events: ["badonviller-raid", "cantigny", "second-marne", "belleau-wood", "meuse-argonne", "hundred-days", "heights-of-the-meuse", "first-army-formed", "selective-service"] }
 }
 ]);
