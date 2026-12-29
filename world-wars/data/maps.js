@@ -75,6 +75,68 @@ WWH.maps([
   note: "The front lines and arrows are approximate, drawn by hand from general descriptions."
 },
 {
+  id: "american-battles-1918", title: "The American battles of 1918", era: "ww1", story: "aef-divisions-account",
+  box: [2.2, 48.4, 7.05, 51.1], rivers: 7,
+  intro: "Twelve places where American divisions fought, from a raid in Lorraine in April to the Scheldt in November.",
+  places: [
+    { name: "Seicheprey", at: [5.8, 48.87], shift: [10, 0], side: "r", date: "20 to 21 April 1918", text: "The 26th Division from New England took the first big German raid on American troops.", events: ["seicheprey"] },
+    { name: "Cantigny", at: [2.49, 49.66], side: "r", date: "28 to 31 May 1918", text: "The 1st Division took the village and held it.", events: ["cantigny"] },
+    { name: "Belleau Wood", at: [3.29, 49.07], side: "l", date: "1 to 26 June 1918", text: "The 2nd Division, with its brigade of marines, fought for the wood for three weeks.", events: ["belleau-wood"] },
+    { name: "The Marne", at: [3.51, 49.06], shift: [4, 4], side: "b", date: "15 to 17 July 1918", text: "The 3rd Division held the river bank against the last German offensive.", events: ["rock-of-the-marne", "second-marne"] },
+    { name: "Soissons", at: [3.25, 49.32], side: "l", date: "18 to 22 July 1918", text: "The 1st and 2nd Divisions attacked beside the French, and the Germans began to pull back.", events: ["soissons-1918"] },
+    { name: "Fismes", at: [3.68, 49.31], side: "t", date: "26 July to 4 September 1918", text: "The 42nd, 32nd, 28th, 4th and 77th Divisions followed the Germans from the Ourcq to the Vesle.", events: ["ourcq-fismette-1918"] },
+    { name: "Saint-Mihiel", at: [5.54, 48.89], side: "l", date: "12 to 16 September 1918", text: "The new First Army cut off the bulge in the front in four days.", events: ["saint-mihiel", "first-army-formed"] },
+    { name: "Meuse-Argonne", at: [5.1, 49.27], side: "r", date: "26 September to 11 November 1918", text: "The greatest American battle of the war. It has a map of its own.", events: ["meuse-argonne"] },
+    { name: "Séchault", at: [4.74, 49.27], side: "b", date: "26 September to early October 1918", text: "Three Black regiments of the 93rd Division attacked here with the French. The 369th took the village on 29 September.", events: ["black-divisions-ww1"] },
+    { name: "Bellicourt", at: [3.23, 49.96], side: "r", date: "27 September to 21 October 1918", text: "The 27th and 30th Divisions broke into the Hindenburg Line with the British and Australians.", events: ["st-quentin-canal"] },
+    { name: "Blanc Mont", at: [4.51, 49.28], side: "t", date: "3 to 28 October 1918", text: "The 2nd Division took the ridge for the French Fourth Army, and the 36th followed the Germans to the Aisne.", events: ["blanc-mont"] },
+    { name: "Oudenaarde", at: [3.6, 50.85], side: "l", date: "31 October to 11 November 1918", text: "The 37th and 91st Divisions fought their way to the Scheldt under the King of the Belgians.", events: ["flanders-americans-1918"] }
+  ],
+  towns: [["Paris", 2.35, 48.86, "b"], ["Reims", 4.03, 49.26, "b"], ["Verdun", 5.38, 49.16, "r"], ["Sedan", 4.94, 49.7, "r"], ["Metz", 6.18, 49.12, "r"], ["Amiens", 2.3, 49.89, "r"], ["Brussels", 4.35, 50.85, "r"], ["Nancy", 6.18, 48.69, "r"]],
+  seas: [["France", 4, 48.6], ["Belgium", 4.9, 50.45], ["Germany", 6.6, 50.2]],
+  lines: [
+    { kind: "front", label: "Front line about 18 July 1918", points: [[2.75, 51.13], [2.9, 50.85], [2.62, 50.63], [2.8, 50.42], [2.8, 50.2], [2.6, 50], [2.53, 49.68], [2.9, 49.5], [3.15, 49.36], [3.2, 49.1], [3.42, 49.05], [3.75, 49.08], [4.0, 49.2], [4.15, 49.27], [4.6, 49.19], [5.05, 49.2], [5.4, 49.27], [5.6, 49.1], [5.5, 48.9], [5.65, 48.84], [6.05, 48.93], [6.45, 48.75], [6.85, 48.5], [7.05, 48.2], [7.1, 47.85]] },
+    { kind: "border", label: "Front line at the Armistice, 11 November 1918", points: [[3.75, 51.22], [3.75, 51], [3.85, 50.7], [4.05, 50.45], [4.2, 50.15], [4.4, 49.9], [4.75, 49.76], [4.98, 49.66], [5.25, 49.5], [5.45, 49.3], [5.75, 49.1], [6.05, 48.95]] }
+  ],
+  note: "The front lines are approximate, drawn by hand from general descriptions."
+},
+
+{
+  id: "meuse-argonne-1918", title: "The Meuse-Argonne offensive, 26 September to 11 November 1918", era: "ww1", story: "aef-divisions-account",
+  box: [4.78, 49.17, 5.52, 49.72], rivers: 9,
+  intro: "Five weeks to go the first ten miles or so, then eleven days to reach the hills above Sedan.",
+  places: [
+    { name: "Montfaucon", at: [5.142, 49.272], side: "t", date: "26 to 30 September 1918", text: "The hill was to fall on the first day. The 79th Division took it on the second, and the offensive stalled beyond it.", events: ["montfaucon-1918"] },
+    { name: "Exermont", at: [4.999, 49.29], side: "r", date: "29 September to 4 October 1918", text: "The 35th Division was thrown back from here. The 1st Division took the village five days later.", events: ["exermont-1918"] },
+    { name: "Binarville", at: [4.892, 49.24], side: "l", date: "30 September 1918", text: "A battalion of the 368th Infantry, from the 92nd Division, went into the village against orders.", events: ["black-divisions-ww1"] },
+    { name: "The Lost Battalion", at: [4.918, 49.251], shift: [6, -8], side: "r", date: "2 to 7 October 1918", text: "About 550 men of the 77th Division were cut off below the Charlevaux road.", events: ["lost-battalion"] },
+    { name: "Châtel-Chéhéry", at: [4.957, 49.281], side: "l", date: "7 to 10 October 1918", text: "The 82nd and 28th Divisions struck the Argonne forest from the side. Alvin York fought west of the village.", events: ["argonne-flank-1918"] },
+    { name: "Consenvoye", at: [5.288, 49.287], side: "b", date: "From 8 October 1918", text: "The French XVII Corps attacked the hills east of the river, with the American 29th and 33rd Divisions, to get at the German guns there.", events: ["heights-of-the-meuse"] },
+    { name: "Romagne", at: [5.085, 49.331], side: "b", date: "12 to 19 October 1918", text: "The 32nd, 42nd and 5th Divisions broke the Kriemhilde line in the hills around the village.", events: ["kriemhilde-1918"] },
+    { name: "Grandpré", at: [4.872, 49.34], side: "l", date: "15 to 27 October 1918", text: "The 77th Division reached the river here, and the 78th Division then fought around the town until 27 October.", events: ["meuse-argonne"] },
+    { name: "Bayonville", at: [5.011, 49.396], side: "l", date: "1 November 1918", text: "The last attack broke through. The 2nd and 89th Divisions went nearly four miles in a day.", events: ["meuse-argonne"] },
+    { name: "Dun-sur-Meuse", at: [5.181, 49.388], side: "r", date: "3 to 10 November 1918", text: "The 5th Division crossed the river on both sides of the town and climbed the hills behind it.", events: ["meuse-crossing-1918"] },
+    { name: "Létanne", at: [5.082, 49.545], side: "l", date: "10 to 11 November 1918", text: "Marines of the 2nd Division crossed the Meuse here on the last night of the war.", events: ["meuse-crossing-1918", "armistice"] },
+    { name: "Sedan", at: [4.941, 49.702], side: "l", date: "7 November 1918", text: "The 42nd Division reached the hills across the river. The railway through the town had been the goal from the start.", events: ["meuse-argonne", "armistice"] }
+  ],
+  towns: [["Varennes", 5.034, 49.226, "l"], ["Damvillers", 5.399, 49.34, "t"], ["Stenay", 5.187, 49.491, "l"], ["Buzancy", 4.954, 49.424, "l"], ["Mouzon", 5.077, 49.607, "r"], ["Jametz", 5.385, 49.428, "l"], ["Beaumont", 5.41, 49.245, "b"]],
+  seas: [["Argonne forest", 4.93, 49.215]],
+  lines: [
+    { kind: "border", label: "Front on the morning of 26 September 1918", points: [[4.918, 49.204], [4.934, 49.194], [4.955, 49.185], [4.974, 49.187], [4.993, 49.19], [5.009, 49.194], [5.039, 49.2], [5.059, 49.202], [5.089, 49.202], [5.114, 49.202], [5.134, 49.206], [5.149, 49.213], [5.167, 49.226], [5.185, 49.236], [5.205, 49.243], [5.233, 49.247], [5.273, 49.252], [5.318, 49.257], [5.36, 49.256], [5.41, 49.257], [5.44, 49.248], [5.474, 49.243]] },
+    { kind: "coast", label: "The Kriemhilde line, the main German position", points: [[4.891, 49.332], [4.917, 49.352], [4.928, 49.349], [4.953, 49.353], [4.987, 49.348], [5.012, 49.351], [5.039, 49.346], [5.069, 49.339], [5.097, 49.335], [5.123, 49.338], [5.149, 49.346], [5.171, 49.35], [5.183, 49.348], [5.213, 49.341], [5.248, 49.34], [5.271, 49.347], [5.333, 49.34], [5.418, 49.338]] },
+    { kind: "front", label: "Front on 31 October, before the last attack", points: [[4.857, 49.362], [4.875, 49.359], [4.91, 49.358], [4.923, 49.353], [4.944, 49.352], [4.984, 49.353], [4.992, 49.356], [5.004, 49.359], [5.019, 49.358], [5.039, 49.359], [5.057, 49.362], [5.082, 49.362], [5.092, 49.363], [5.097, 49.369], [5.12, 49.373], [5.137, 49.368], [5.148, 49.356], [5.164, 49.349], [5.169, 49.344], [5.185, 49.333], [5.213, 49.33], [5.238, 49.329], [5.253, 49.326], [5.253, 49.32], [5.267, 49.318], [5.302, 49.311], [5.322, 49.317], [5.357, 49.308], [5.367, 49.308], [5.381, 49.3], [5.391, 49.287], [5.398, 49.267], [5.412, 49.257]] },
+    { kind: "route", label: "Front at the Armistice, 11 November 1918", points: [[4.949, 49.681], [4.976, 49.661], [5.009, 49.649], [5.031, 49.631], [5.042, 49.616], [5.076, 49.601], [5.088, 49.591], [5.083, 49.58], [5.07, 49.564], [5.089, 49.551], [5.103, 49.537], [5.123, 49.544], [5.143, 49.551], [5.155, 49.548], [5.159, 49.53], [5.169, 49.514], [5.175, 49.502], [5.246, 49.495], [5.251, 49.485], [5.292, 49.482], [5.316, 49.476], [5.335, 49.456], [5.364, 49.447], [5.395, 49.434], [5.38, 49.411], [5.397, 49.391], [5.414, 49.378], [5.42, 49.361], [5.423, 49.342], [5.43, 49.32], [5.441, 49.304], [5.436, 49.293], [5.435, 49.27], [5.434, 49.249], [5.444, 49.244], [5.474, 49.243]] },
+    { kind: "other", label: "Main attacks", points: [[5.07, 49.204], [5.078, 49.232], [5.075, 49.262]] },
+    { kind: "other", label: "Main attacks", points: [[5.125, 49.208], [5.13, 49.232], [5.13, 49.253]] },
+    { kind: "other", label: "Main attacks", points: [[5.225, 49.25], [5.222, 49.28], [5.205, 49.312]] },
+    { kind: "other", label: "Main attacks", points: [[5.33, 49.26], [5.34, 49.28], [5.345, 49.303]] },
+    { kind: "other", label: "Main attacks", points: [[5.05, 49.365], [5.06, 49.42], [5.05, 49.5]] },
+    { kind: "other", label: "Main attacks", points: [[5.19, 49.355], [5.24, 49.36], [5.3, 49.378]] }
+  ],
+  note: "The lines were traced from the map that American headquarters printed for Pershing's report of 20 November 1918, and are good to about half a mile. The army's map leaves gaps in the Kriemhilde line, which are joined up here. The arrows are drawn by hand."
+},
+
+{
   id: "western-front", title: "The Western Front, 1914 to 1918", era: "ww1",
   box: [0.6, 47.4, 8.2, 51.7], rivers: 6,
   intro: "After the first autumn the line hardly moved for more than three years.",

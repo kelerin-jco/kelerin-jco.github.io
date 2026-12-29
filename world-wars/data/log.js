@@ -878,5 +878,12 @@ WWH.log([
   note: "A backstory on all 43 American divisions that reached France: where their men came from, who led them, where they fought and what it cost. With it came 13 battles and 38 biographies. The main sources are the army's own Order of Battle of 1931 and its statistical summary of 1919.",
   added: { stories: ["aef-divisions-account"], events: ["seicheprey", "rock-of-the-marne", "soissons-1918", "ourcq-fismette-1918", "black-divisions-ww1", "montfaucon-1918", "exermont-1918", "lost-battalion", "blanc-mont", "argonne-flank-1918", "kriemhilde-1918", "flanders-americans-1918", "meuse-crossing-1918"], people: ["sibert", "clarence-edwards", "oryan", "william-hay", "charles-morton", "edward-lewis", "traub", "william-r-smith", "farnsworth", "george-duncan", "robert-alexander", "mcrae", "joseph-kuhn", "charles-bailey", "sturgis", "burnham", "weigel", "leonard-wood", "william-johnston", "hersey", "hanson-ely", "wittenmyer", "preston-brown", "frank-parker", "beaumont-buck", "howze", "harry-hale", "mcalexander", "hayward", "mcmurtry", "whittlesey", "woodfill", "stowers", "james-europe", "donovan", "duffy", "lassiter", "flagler"] },
   changed: { stories: ["aef-units-account"], events: ["badonviller-raid", "cantigny", "second-marne", "belleau-wood", "meuse-argonne", "hundred-days", "heights-of-the-meuse", "first-army-formed", "selective-service"] }
+},
+{
+  at: "2026-12-29T17:15-06:00", from: "2026-12-29T17:09-06:00",
+  title: "Two maps of the American battles of 1918",
+  note: "One map shows the twelve places where American divisions fought in 1918. The other is a close-up of the Meuse-Argonne offensive, with its front lines traced from the map that the American army printed in November 1918. The army's map itself is on the event page.",
+  added: {},
+  changed: { stories: ["aef-divisions-account"], events: ["meuse-argonne"] }
 }
 ]);
