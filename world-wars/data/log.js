@@ -851,5 +851,12 @@ WWH.log([
   title: "Weapons section, with tanks and armored vehicles",
   note: "Weapons takes the place of Ships in the menu. The ship pages keep their addresses and are now the first category. The second is new: 38 tanks and armored vehicles of both wars, each with its makers, key figures, battles, a place to see one and sources.",
   added: { weapons: ["mark-i", "schneider-ca1", "saint-chamond", "mark-iv", "whippet", "a7v", "renault-ft", "mark-v", "rolls-royce-armoured-car", "t-26", "panzer-i", "panzer-ii", "char-b1", "somua-s35", "type-95-ha-go", "type-97-chi-ha", "panzer-38t", "panzer-iii", "panzer-iv", "matilda-ii", "kv-1", "t-34", "m13-40", "stug-iii", "valentine", "universal-carrier", "crusader", "churchill", "m3-stuart", "m3-lee", "m4-sherman", "m10", "tiger-i", "panther", "tiger-ii", "cromwell", "is-2", "m26-pershing"] }
+},
+{
+  at: "2026-12-29T11:36-06:00", from: "2026-12-29T11:01-06:00",
+  title: "The American Expeditionary Forces, unit by unit",
+  note: "Two backstories: every headquarters, army and corps of the AEF, with the Services of Supply and the separate forces, and the Americans in North Russia and Siberia. With them came twelve events and 37 biographies, each with a photograph. The main source is the army's own Order of Battle of 1937.",
+  added: { stories: ["aef-units-account", "americans-in-russia-account"], events: ["ghq-chaumont", "services-of-supply", "first-army-formed", "belfort-ruse", "north-russia-expedition", "siberia-expedition", "st-quentin-canal", "heights-of-the-meuse", "second-army-formed", "third-army-rhine", "american-forces-france", "american-forces-germany"], people: ["mcandrew", "blatchford", "mason-patrick", "kernan", "william-connor", "atterbury", "brent", "heintzelman", "malin-craig", "mcglachlin", "george-bell", "henry-allen", "william-wright", "read", "simonds", "hines", "muir", "cameron", "bundy", "conger", "ballou", "menoher", "charles-martin", "cronkhite", "haan", "walter-gordon", "blondlat", "claudel", "monash", "george-stewart", "wilds-richardson", "poole", "ironside", "maynard", "graves", "otani", "semyonov"] },
+  changed: { stories: ["america-enters-ww1-account"], events: ["aef-arrives", "hello-girls", "saint-mihiel", "meuse-argonne", "hundred-days", "armistice", "russian-civil-war", "versailles", "ruhr-hyperinflation"] }
 }
 ]);

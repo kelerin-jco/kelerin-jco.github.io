@@ -73,7 +73,7 @@ WWH.events([
   why: "France wanted security, Britain wanted a balance, and Wilson wanted a new world order. The treaty was a compromise between them. Germany was not allowed to negotiate.",
   result: "Germans of nearly every party resented it, and the Nazis built on that resentment. Historians still argue over whether it was too harsh or too weak.",
   sources: ["iwm-treaties", "versailles-8", "ushmm-weimar"], check: "checked",
-  related: ["armistice", "reparations", "league-of-nations"]
+  related: ["armistice", "reparations", "league-of-nations", "american-forces-germany"]
 },
 {
   id: "weimar-constitution", date: "1919-08-11",
@@ -170,7 +170,7 @@ WWH.events([
   summary: "French and Belgian troops occupied the industrial Ruhr after Germany defaulted on reparations. German workers resisted passively, and the currency collapsed. By November one dollar was worth 4.2 trillion marks.",
   why: "The government had printed money since the war, and now printed more to pay the striking workers.",
   result: "Savings were wiped out, and many middle-class Germans lost faith in the republic.",
-  sources: ["state-dawes", "ushmm-weimar"], check: "checked", related: ["reparations", "beer-hall-putsch", "dawes-plan"]
+  sources: ["state-dawes", "ushmm-weimar"], check: "checked", related: ["reparations", "beer-hall-putsch", "dawes-plan", "american-forces-germany"]
 },
 {
   id: "beer-hall-putsch", date: "1923-11-08", end: "1923-11-09",
@@ -433,5 +433,36 @@ WWH.events([
   why: "Patzig had clashed with the SS and the Nazi Party, and the war minister let him go. Canaris had experience of intelligence work, languages and contacts abroad.",
   result: "The Abwehr grew from about 150 people to nearly 1,000 by 1937. Under Canaris it served Hitler's plans, and it also sheltered some of his most determined opponents.",
   sources: ["lemo-canaris", "krausnick-1955", "wiki-canaris", "wiki-abwehr"], check: "partly", uncertain: "Some sources give 2 January 1935. The staff figures rest on Wikipedia, which cites Richard Bassett's biography.", related: ["rearmament", "spanish-civil-war", "canaris-protest", "canaris-execution"]
+},
+{
+  id: "american-forces-france", date: "1919-09-01", end: "1920-01-08",
+  title: "The last Americans leave France",
+  era: "peace", place: "Paris and the French ports", topics: ["Economy"],
+  who: "The American Forces in France, under William D. Connor.",
+  summary: "When Pershing sailed home on 1 September 1919 a small command called American Forces in France took over what was left. In four months it shipped out the last 50,000 men, sent 88,000 German prisoners home, sold or closed the remaining camps, and gathered the American dead into fewer cemeteries.",
+  why: "Two million men had left behind docks, railways, camps, graves, debts and claims. Somebody had to settle all of it with the French.",
+  result: "France bought the American installations and supplies for 400 million dollars. The number of American burial grounds came down from 831 to 512. The last ship, the George Washington, left Brest on 31 December 1919, and the command closed on 8 January 1920.",
+  sources: ["ob-aef", "wiki-connor"], check: "partly",
+  uncertain: "The army's Order of Battle gives two dates, in July and in August 1919, for the sale to France, and 8 or 9 January 1920 for the end of the command. The figures were not compared with a second source.",
+  related: ["services-of-supply", "american-forces-germany", "versailles"]
+},
+{
+  id: "american-forces-germany", date: "1919-07-03", end: "1923-01-27",
+  title: "The American Forces in Germany",
+  era: "peace", place: "Coblenz, Germany", topics: ["Diplomacy"],
+  who: "Henry T. Allen and a garrison that shrank from about 19,000 men to about 1,000.",
+  summary: "On 3 July 1919 the American Forces in Germany replaced the Third Army on the Rhine. Allen took command on 8 July and held the American zone around Coblenz for three and a half years.",
+  why: "The Treaty of Versailles let the Allies occupy the Rhineland for up to 15 years. The United States never ratified the treaty, but it left a garrison there beside the French, British and Belgians.",
+  result: "Allen used his place on the Allied commission for the Rhineland to restrain the French, who hoped to split the region from Germany. When France and Belgium marched into the Ruhr in January 1923, Washington called its last soldiers home. The flag came down over the fortress of Ehrenbreitstein on 24 January, and the French took over the zone at noon on the 27th.",
+  more: [{ h: "How the garrison shrank" }, { table: [
+    ["Date", "Men"],
+    ["June 1920", "15,860"],
+    ["June 1921", "13,729"],
+    ["31 March 1922", "4,564"],
+    ["31 December 1922", "1,165"]
+  ] }],
+  sources: ["ob-aef", "abmc-occupation", "wiki-henry-allen"], check: "checked",
+  uncertain: "Sources count the strength of the garrison differently, above all in 1919. The table follows the army's Order of Battle.",
+  related: ["third-army-rhine", "versailles", "us-german-peace", "ruhr-hyperinflation"]
 }
 ]);

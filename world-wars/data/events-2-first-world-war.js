@@ -555,7 +555,7 @@ WWH.events([
   why: "The French were worn out and wanted to see Americans at once. John J. Pershing, their commander, had reached France earlier that month to prepare the way.",
   result: "It was a promise more than an army. Less than one division had arrived, and it needed months of training. By the summer of 1918, 10,000 men were landing each day.",
   sources: ["abmc-first-ships", "wiki-us-ww1"], check: "checked",
-  related: ["us-enters-ww1", "selective-service", "cantigny"]
+  related: ["us-enters-ww1", "selective-service", "cantigny", "ghq-chaumont", "services-of-supply"]
 },
 {
   id: "passchendaele", date: "1917-07-31", end: "1917-11-10",
@@ -648,7 +648,7 @@ WWH.events([
   result: "The Whites were divided and lost. Admiral Alexander Kolchak was shot in February 1920. The Bolsheviks ruled alone, and the war led to the creation of the Soviet Union.",
   sources: ["wiki-civil-war", "wiki-kolchak"], check: "partly",
   uncertain: "Historians use different end dates. The last main White stronghold, Vladivostok, fell in October 1922, and small groups held out until 1923. The casualty figures are estimates. They were compared with Wikipedia only.",
-  related: ["october-revolution", "romanov-murder", "brest-litovsk"]
+  related: ["october-revolution", "romanov-murder", "brest-litovsk", "north-russia-expedition", "siberia-expedition"]
 },
 {
   id: "fourteen-points", date: "1918-01-08",
@@ -729,7 +729,7 @@ WWH.events([
   ],
   sources: ["na-hello-photo", "na-hello", "congress-hello", "army-hello", "va-hello", "abmc-hello", "vfw-hello", "wiki-banker"], check: "checked",
   uncertain: "Sources differ on some numbers. Between 7,000 and 10,000 women applied, and 18 or 33 lived to receive their papers. The National Archives record of the group photo gives only March 1918 and no place or names, so it is not certain that it shows the first 33.",
-  related: ["aef-arrives", "saint-mihiel", "meuse-argonne", "influenza"]
+  related: ["aef-arrives", "saint-mihiel", "meuse-argonne", "influenza", "ghq-chaumont"]
 },
 {
   id: "romanovs-yekaterinburg", date: "1918-04-30",
@@ -821,7 +821,7 @@ WWH.events([
   summary: "Starting at Amiens, Allied armies used infantry, artillery, tanks and aircraft together and pushed the Germans back until the war ended.",
   why: "Germany's spring attacks had left it overstretched, while the Allies were growing stronger with American help.",
   result: "German commander Erich Ludendorff called the first day the \"black day\" of the German army. The Hindenburg Line was broken on 29 September. Casualties were about 700,000 Allied and 760,000 German.",
-  sources: ["iwm-hundred", "iwm-battles"], check: "checked", related: ["spring-offensive", "armistice"]
+  sources: ["iwm-hundred", "iwm-battles"], check: "checked", related: ["spring-offensive", "armistice", "st-quentin-canal"]
 },
 {
   id: "saint-mihiel", date: "1918-09-12", end: "1918-09-16",
@@ -833,7 +833,7 @@ WWH.events([
   result: "The Germans were already preparing to leave, and the bulge was gone in four days. The Allies lost about 7,000 men and took about 15,000 prisoners and 450 guns.",
   sources: ["wiki-saint-mihiel", "nps-wwi", "wiki-mitchell"], check: "partly",
   uncertain: "Strengths and losses differ between sources. That it was the largest air operation so far, and that the Germans had begun to withdraw, are widely stated but still need their own citations here.",
-  related: ["belleau-wood", "meuse-argonne", "hundred-days"]
+  related: ["belleau-wood", "meuse-argonne", "hundred-days", "first-army-formed", "belfort-ruse"]
 },
 {
   id: "meuse-argonne", date: "1918-09-26", end: "1918-11-11",
@@ -845,7 +845,7 @@ WWH.events([
   result: "The first attacks bogged down in mud, traffic jams and four lines of defences. After fresh divisions came in and Hunter Liggett took over the First Army in October, the front broke open. The Americans were on the heights above Sedan when the Armistice came.",
   sources: ["loc-meuse-argonne", "na-meuse-argonne", "army-meuse-argonne", "nps-wwi", "wiki-meuse-argonne"], check: "checked",
   uncertain: "Total American casualties are given as between 117,000 and 122,000.",
-  related: ["saint-mihiel", "hundred-days", "influenza", "armistice"]
+  related: ["saint-mihiel", "hundred-days", "influenza", "armistice", "heights-of-the-meuse", "first-army-formed", "second-army-formed"]
 },
 {
   id: "megiddo", date: "1918-09-19", end: "1918-09-25",
@@ -867,6 +867,156 @@ WWH.events([
   result: "The fighting ended with German troops still on foreign soil. That made it easier to spread the lie that the army had been \"stabbed in the back\" at home. About 9 to 10 million soldiers had died.",
   sources: ["iwm-armistice", "online-losses"], check: "checked",
   uncertain: "Historians' totals for military deaths run from about 9.2 to 10.1 million. Civilian deaths cannot be counted reliably.",
-  related: ["hundred-days", "versailles", "fall-of-france"]
+  related: ["hundred-days", "versailles", "fall-of-france", "third-army-rhine"]
+},
+{
+  id: "ghq-chaumont", date: "1917-09-01", end: "1919-07-11",
+  title: "General Headquarters of the American Expeditionary Forces at Chaumont",
+  era: "ww1", place: "Chaumont, France", topics: ["Turning point"],
+  who: "John J. Pershing and his staff. His chiefs of staff were James G. Harbord, James W. McAndrew from May 1918, and Harbord again in 1919.",
+  summary: "Pershing sailed from New York on 28 May 1917 with a small staff and reached Paris on 13 June. On 1 September he moved his headquarters to a French barracks at Chaumont in the Haute-Marne. From there General Headquarters, or GHQ, ran every American army, corps, division and supply base in Europe.",
+  why: "Paris was too far from the front and too full of distractions. Chaumont lay on the railways from the Atlantic ports to Lorraine, where Pershing meant to put his own army into the line.",
+  result: "GHQ planned an army on a scale the United States had never tried. The supply staffs moved out to Tours in early 1918. From 16 October 1918 it directed a group of armies. An advance headquarters followed the occupation army to Trier. GHQ left Chaumont on 11 July 1919, and Pershing landed at Hoboken on 8 September. The headquarters was formally closed on 31 August 1920.",
+  more: [{ h: "The people who ran it" }, "The staff was divided into sections, on the French model. Fox Conner ran operations. Charles G. Dawes bought supplies in Europe, William W. Atterbury of the Pennsylvania Railroad ran the trains, and Bishop Charles H. Brent led the chaplains. Mason Patrick had the Air Service from May 1918. The order that set the size of the army, the General Organization Project, was finished on 11 July 1917. It asked for about a million men in France."],
+  sources: ["ob-aef"], check: "checked",
+  related: ["aef-arrives", "services-of-supply", "hello-girls", "first-army-formed"]
+},
+{
+  id: "services-of-supply", date: "1917-07-05", end: "1919-09-01",
+  title: "The Services of Supply behind the American armies",
+  era: "ww1", place: "France, with its headquarters at Tours", topics: ["Economy", "Technology", "Home front and society"],
+  who: "644,540 American soldiers at the Armistice, and 23,772 civilians. Their commanders were Richard M. Blatchford, Francis J. Kernan, James G. Harbord from 29 July 1918, and William D. Connor in 1919.",
+  summary: "The Services of Supply, or SOS, landed, stored and moved everything the American army needed in Europe. It began as the Line of Communications on 5 July 1917 and got its final name on 13 March 1918. It built docks, railways, warehouses, hospitals and bakeries in a chain from the Atlantic ports to the front.",
+  why: "The French ports and railways were already carrying the traffic of other armies. An American army could not fight as one until it could feed and arm itself.",
+  result: "By the end about one American soldier in three in Europe worked in supply. They laid nearly 1,000 miles of standard railway track, put together about 18,000 freight cars and more than 1,500 locomotives, and built 25 million square feet of storage. The SOS then sent the army home, and closed on 1 September 1919.",
+  more: [{ h: "How it was laid out" }, { table: [
+    ["Section", "Where", "What it did"],
+    ["Base Sections 1, 2 and 7", "Saint-Nazaire, Bordeaux and La Rochelle", "The main ports for cargo"],
+    ["Base Section 5", "Brest", "The main port for troops. More than 800,000 landed there"],
+    ["Base Sections 3 and 4", "England and Le Havre", "Troops who came by way of Britain"],
+    ["Base Sections 6, 8 and 9", "Marseille, Italy and Antwerp", "The Mediterranean, the Italian front, and from April 1919 supplies for the Rhine"],
+    ["Intermediate Section", "Central France", "The great depots. Gièvres had about 25,000 men"],
+    ["Advance Section", "Behind the front in the east", "Handed supplies over to the armies"]
+  ] }, "Much of the heavy work fell on Black soldiers, whom the army mostly kept out of combat. They unloaded the ships in shifts, day and night."],
+  sources: ["ob-aef", "abmc-sos", "wiki-kernan"], check: "checked",
+  uncertain: "That Blatchford and Kernan were replaced because supply was not working well is said on their Wikipedia pages. The army's own book gives only the dates.",
+  related: ["aef-arrives", "ghq-chaumont", "american-forces-france"]
+},
+{
+  id: "first-army-formed", date: "1918-08-10", end: "1919-04-20",
+  title: "The American First Army is formed",
+  era: "ww1", place: "Western Front", topics: ["Turning point", "Battle"],
+  who: "John J. Pershing, who commanded it himself until 16 October 1918, then Hunter Liggett. Hugh Drum was chief of staff.",
+  summary: "The First Army came into being on 10 August 1918. On 30 August it took over the front around the Saint-Mihiel salient. For the first time American corps and divisions fought under an American army commander. French corps served under it too.",
+  why: "Pershing had been told in 1917 to keep the American forces together as a separate army. In the emergency of spring 1918 he had lent divisions to the French and British. By August he had enough trained men in France to take a front of his own.",
+  result: "It won at Saint-Mihiel in September and then fought the whole Meuse-Argonne battle. It grew so large that on 12 October part of its front went to a new Second Army, and four days later Pershing handed the First Army to Liggett. It was closed on 20 April 1919.",
+  more: [{ h: "Which corps served under it" }, { table: [
+    ["Battle", "Corps in line"],
+    ["Saint-Mihiel, September 1918", "I, IV and V Corps, and the French II Colonial Corps"],
+    ["Meuse-Argonne, September to November 1918", "I, III and V Corps. The French XVII Corps, and later the II Colonial Corps, east of the Meuse"]
+  ] }],
+  sources: ["ob-aef", "wiki-saint-mihiel"], check: "checked",
+  related: ["saint-mihiel", "meuse-argonne", "second-army-formed", "heights-of-the-meuse"]
+},
+{
+  id: "belfort-ruse", date: "1918-08-19", end: "1918-09-12",
+  title: "The Belfort ruse",
+  era: "ww1", place: "Belfort, France", topics: ["Intelligence"],
+  who: "Omar Bundy and the staff of VI Corps, who did not know that the plan was false. Arthur L. Conger of Pershing's intelligence section carried out the deception. Philippe Pétain had suggested it.",
+  summary: "In late August 1918 Bundy was sent to Belfort, near the Swiss border, to plan an attack by seven divisions toward Mulhouse and the Rhine. The attack was never meant to happen. Staff officers scouted the ground in plain sight. Conger typed an attack order in his hotel and threw the carbon paper into the wastebasket. When he came back it was gone.",
+  why: "The real target was Saint-Mihiel, and word of it was already spreading in Paris. The Allies hoped that the Germans would look south instead.",
+  result: "The Germans took some notice in the south. A German officer later told Conger that three divisions had been sent the wrong way. But the German command also strengthened Saint-Mihiel, and it was preparing to give up the salient when the Americans attacked on 12 September. Bundy learned the truth only when it was over.",
+  sources: ["ob-aef", "army-belfort", "historynet-belfort", "wiki-conger"], check: "checked",
+  uncertain: "How much the ruse achieved is disputed. The army's own article finds its effect limited. The story of the carbon paper and of the three divisions goes back to Conger.",
+  related: ["saint-mihiel", "first-army-formed"]
+},
+{
+  id: "north-russia-expedition", date: "1918-09-04", end: "1919-08-05",
+  title: "Americans in North Russia: the Polar Bear Expedition",
+  era: "ww1", place: "Archangel and Murmansk, Russia", topics: ["Battle", "Revolution and politics"],
+  who: "The 339th Infantry and support troops of the 85th Division, most of them from Michigan and Wisconsin, under George E. Stewart and then Wilds P. Richardson. The British generals Frederick Poole and Edmund Ironside commanded the whole Allied force, against the Red Army.",
+  summary: "On 4 September 1918 about 4,500 American soldiers landed at Archangel, near the Arctic Circle. They were sent at once up the railway and the rivers to fight the Red Army, and stayed at it through an Arctic winter, months after the war with Germany had ended.",
+  why: "President Wilson agreed in July 1918 to a small force that would guard Allied military stores and help the Czechoslovak Legion. The British commanders on the spot used it to push inland against the Bolsheviks.",
+  result: "The Allies won some fights and lost Shenkursk in January 1919. Families at home and soldiers at the front asked what they were fighting for. In February Wilson ordered them out. Most sailed in June, and the headquarters closed on 5 August 1919. An army report counted 553 American casualties, 244 of them dead.",
+  more: [{ h: "The main fights" }, { list: [
+    "Toulgas, on the Dvina, 11 to 14 November 1918. The attack began on the morning of the Armistice. Americans, Royal Scots and Canadian gunners held the village.",
+    "Shenkursk, on the Vaga, 19 to 25 January 1919. A platoon of 47 men at the outpost lost all but seven on the first morning, though some of the missing were brought in later. The garrison slipped out at night along a forest trail.",
+    "Bolshie Ozerki, 31 March to early April 1919. Fewer than 2,000 Allied soldiers held off a larger Red Army force in deep snow."
+  ] }],
+  sources: ["ob-aef", "bentley-polar-bear", "na-russia-army", "wiki-polar-bear", "wiki-tulgas", "wiki-shenkursk", "wiki-bolshie-ozerki"], check: "checked",
+  uncertain: "Accounts give different totals. The figure of 553 (109 killed in battle, 35 dead of wounds, 81 of disease, 19 of accidents and other causes, 305 wounded and 4 prisoners) comes from a report of October 1919, quoted by Wikipedia. It fits the army's own phrase, \"more than 500\". The details of the three fights rest mainly on Wikipedia.",
+  related: ["russian-civil-war", "siberia-expedition", "romanov-murder", "armistice"]
+},
+{
+  id: "siberia-expedition", date: "1918-08-15", end: "1920-04-01",
+  title: "Americans in Siberia",
+  era: "ww1", place: "Vladivostok and the Trans-Siberian Railway", topics: ["Revolution and politics", "Diplomacy"],
+  who: "William S. Graves with the 27th and 31st Infantry, close to 9,000 men. Beside them stood a far larger Japanese army under Otani Kikuzo, the Czechoslovak Legion, the White forces of Alexander Kolchak, and Cossack leaders such as Grigory Semyonov.",
+  summary: "American soldiers from the Philippines landed at Vladivostok on 15 and 16 August 1918. Graves followed at the start of September with men from California. They guarded stretches of the Trans-Siberian Railway and the coal mines at Suchan until 1920.",
+  why: "Wilson wanted to help the Czechoslovak Legion leave Russia, to guard American supplies at Vladivostok, and to keep an eye on Japan. His orders told Graves not to take sides among the Russians.",
+  result: "Graves kept to those orders, which angered the Whites, the British, the French and the Japanese. His men still had to fight. Partisans killed 36 Americans, most of them at Romanovka on 25 June 1919. Kolchak's government fell in January 1920. The last Americans sailed on 1 April 1920. The Japanese stayed until 1922.",
+  more: [{ h: "Caught between the sides" }, "In spring 1919 the Allies split up the railway. The Americans had 316 miles of it. That kept Kolchak's trains running, so the partisans treated the Americans as his allies. At Romanovka they fired from a hill into the tents of a sleeping platoon of the 31st Infantry. At the other end of the line Semyonov, whom Japan paid and armed, robbed trains and murdered travellers. On 10 January 1920 one of his armoured trains attacked an American post at Posolskaya. Two Americans died.",
+    { gallery: [
+      { src: "graves-semyonov-1918.jpg", alt: "About a dozen officers in uniform pose in two rows outside a brick building, two of them seated in front with hats on their knees", caption: "Grigory Semyonov (seated, left) with William S. Graves (seated, right) and American officers, Vladivostok, 1918.", credit: "unknown photographer", url: "https://commons.wikimedia.org/wiki/File:Grigory_Mikhaylovich_Semyonov_1918.jpg" },
+      { src: "khabarovsk-27th-infantry-1918.jpg", alt: "Soldiers in winter coats stand beside a long line of wooden box cars in a railway yard", caption: "Company B of the 27th Infantry waits to unload supplies from Russian box cars at Khabarovsk, 15 November 1918.", credit: "US Army, US National Archives (395-SE-32)", url: "https://catalog.archives.gov/id/404793399" }
+    ] }],
+  sources: ["ob-aef", "na-russia-army", "army-siberia", "ww1museum-siberia", "historynet-romanovka", "wiki-aef-siberia", "wiki-semyonov"], check: "checked",
+  uncertain: "Graves is said to have landed on 1, 2 or 4 September 1918. The number who died from all causes is given as 170, 189 or nearly 200. For Romanovka the sources give between 19 and 24 American dead, and between 200 and 400 attackers.",
+  related: ["russian-civil-war", "north-russia-expedition"]
+},
+{
+  id: "st-quentin-canal", date: "1918-09-27", end: "1918-10-21",
+  title: "The American II Corps at the Saint-Quentin Canal",
+  era: "ww1", place: "Bellicourt, France", topics: ["Battle", "Turning point"],
+  who: "The American 27th and 30th Divisions of II Corps, under George W. Read, attached to the Australian Corps of John Monash in the British Fourth Army, against the German army in the Hindenburg Line.",
+  summary: "On 29 September 1918 two American divisions led the attack on the strongest part of the Hindenburg Line, where the Saint-Quentin Canal runs through a tunnel. The 30th Division broke in at Bellicourt in thick fog. The 27th Division, on its left, was cut to pieces in front of the tunnel's northern end. Australian divisions came up behind and finished the work.",
+  why: "It was one of four great Allied attacks launched within four days. The tunnel was the only place on that stretch where tanks could cross the canal. The Australians were short of men, and the American divisions were twice the size of a British one.",
+  result: "The Hindenburg Line was broken. II Corps then pushed on to the Selle River and was taken out of the line on 21 October. It had lost about 13,000 men. It never served under Pershing's First Army.",
+  more: [{ h: "What went wrong on the left" }, "The 27th Division was sent on 27 September to take the German outposts first, with only 18 officers for its 12 leading companies. It failed. Nobody was sure where its men were, so on the 29th the guns were not allowed to fire close in front of the next wave. The infantry had to cross about 1,000 yards without a barrage. The 107th Infantry of New York lost 337 killed and 658 wounded that day, the worst day of any American regiment in the war."],
+  sources: ["ob-aef", "abmc-ii-corps", "wiki-st-quentin"], check: "checked",
+  uncertain: "Monash praised the Americans' courage and criticized their inexperience. How much of the success was theirs and how much the Australians' has been argued over ever since. The army's figures for the corps' losses and the monuments commission's are close, but cover slightly different dates.",
+  related: ["hundred-days", "meuse-argonne"]
+},
+{
+  id: "heights-of-the-meuse", date: "1918-10-08", end: "1918-11-11",
+  title: "The French XVII Corps and the Americans on the heights of the Meuse",
+  era: "ww1", place: "North of Verdun, France", topics: ["Battle"],
+  who: "The French XVII Corps under Henri Claudel, with the American 29th and 33rd Divisions beside French ones, all under the American First Army. The French II Colonial Corps took over in November.",
+  summary: "On 8 October 1918 the French XVII Corps attacked the hills east of the Meuse, north of Verdun. French and American divisions went forward side by side. On the first day they reached the woods above Brabant and Consenvoye and the outskirts of both. Then they fought for a month to gain a few miles.",
+  why: "German guns on these hills had been firing into the side of the main American attack across the river since 26 September. The First Army could not get forward until they were dealt with.",
+  result: "The attack drew in German reserves and took ground that had been fought over in the battle of Verdun. The guns were not fully silenced until November, when the Americans crossed the Meuse farther north. The corps left American command after the Armistice.",
+  more: [{ h: "The three French corps under American command" }, { table: [
+    ["French corps", "Under American command", "Commander", "Where"],
+    ["II Colonial Corps", "30 August to 21 November 1918", "Ernest Blondlat, then Henri Claudel from 6 November", "The point of the Saint-Mihiel salient, then the heights of the Meuse"],
+    ["XVII Corps", "22 September to 13 November 1918", "Henri Claudel, then Frédéric Hellot from 6 November", "East of the Meuse, north of Verdun"],
+    ["XXXIII Corps", "6 October to 1 November 1918", "Marie Gaston Florent Leconte", "A quiet front south-east of Verdun"]
+  ] }],
+  sources: ["ob-aef", "wiki-claudel"], check: "partly",
+  uncertain: "The account of 8 October follows the army's Order of Battle and was not compared with a second source.",
+  related: ["meuse-argonne", "verdun", "saint-mihiel", "first-army-formed"]
+},
+{
+  id: "second-army-formed", date: "1918-10-12", end: "1919-04-15",
+  title: "The American Second Army takes over its front",
+  era: "ww1", place: "Toul, France", topics: ["Battle"],
+  who: "Robert Lee Bullard, with Stuart Heintzelman as chief of staff.",
+  summary: "The Second Army set up its headquarters at Toul on 20 September 1918. On 12 October it took over the line across the plain of the Woëvre, from Port-sur-Seille to Fresnes-en-Woëvre. On 10 and 11 November it attacked toward the iron district of Briey.",
+  why: "The First Army had become too large for one commander, with well over a million men in and behind its lines. Pershing also wanted a second army ready to strike toward Metz.",
+  result: "The Armistice stopped the attack after a day and a half, with small gains. A larger offensive planned with the French for 14 November never took place. The Second Army then held rear areas in France, Luxembourg and Belgium until it was dissolved on 15 April 1919.",
+  sources: ["ob-aef", "abmc-ii-corps", "wiki-heintzelman"], check: "partly",
+  uncertain: "The dates come from the army's Order of Battle. The strength of the First Army and the plan for 14 November were not compared with a second source.",
+  related: ["first-army-formed", "meuse-argonne", "armistice"]
+},
+{
+  id: "third-army-rhine", date: "1918-11-17", end: "1919-07-02",
+  title: "The American Third Army marches to the Rhine",
+  era: "ww1", place: "Coblenz, Germany", topics: ["Turning point", "Diplomacy"],
+  who: "The Third Army under Joseph T. Dickman, then Hunter Liggett from 2 May 1919. Malin Craig was chief of staff. III, IV and VII Corps served under it.",
+  summary: "The Third Army was formed at the end of the war to occupy part of Germany. It set out on 17 November 1918, marched through Luxembourg, crossed the German border on 1 December and the Rhine on 13 December. Its headquarters opened at Coblenz on 15 December.",
+  why: "The Armistice gave the Allies the left bank of the Rhine and bridgeheads on the far side, in case Germany would not sign a peace treaty. The Americans were given Coblenz and a half circle 30 kilometres deep across the river.",
+  result: "More than 200,000 Americans lived among the Germans that winter, with less trouble than either side expected. In June 1919 the army made ready to march on into Germany if the treaty was refused. Germany signed on 28 June. The Third Army was dissolved on 2 July, and a much smaller American Forces in Germany took its place.",
+  sources: ["ob-aef", "abmc-occupation"], check: "checked",
+  uncertain: "The army's Order of Battle says that the Third Army was ordered into being on 7 November 1918 and that Dickman took command on 15 November. The monuments commission gives 14 November as the day it was chosen for the occupation.",
+  related: ["armistice", "versailles", "american-forces-germany"]
 }
 ]);

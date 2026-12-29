@@ -58,8 +58,10 @@ WWH.maps([
     { name: "Badonviller", at: [6.89, 48.5], side: "b", date: "5 March 1918", text: "The Rainbow Division threw back a German raid with the help of Maryland's trench mortars.", events: ["badonviller-raid"] },
     { name: "Cantigny", at: [2.49, 49.66], side: "l", date: "28 to 31 May 1918", text: "The 1st Division won the first American attack by a whole division.", events: ["cantigny"] },
     { name: "Belleau Wood", at: [3.29, 49.07], side: "l", date: "1 to 26 June 1918", text: "Marines and soldiers cleared the wood near Château-Thierry in three weeks of close fighting.", events: ["belleau-wood"] },
-    { name: "Saint-Mihiel", at: [5.54, 48.89], side: "b", date: "12 to 16 September 1918", text: "The US First Army cut off the German bulge in its first battle.", events: ["saint-mihiel"] },
+    { name: "Saint-Mihiel", at: [5.54, 48.89], side: "l", date: "12 to 16 September 1918", text: "The US First Army cut off the German bulge in its first battle.", events: ["saint-mihiel"] },
+    { name: "Bellicourt", at: [3.23, 49.96], side: "r", date: "29 September 1918", text: "II Corps, fighting with the British and Australians, broke into the Hindenburg Line over the Saint-Quentin Canal.", events: ["st-quentin-canal"] },
     { name: "Meuse-Argonne", at: [5.1, 49.25], side: "l", date: "26 September to 11 November 1918", text: "The largest American battle of the war was fought between the Argonne Forest and the Meuse.", events: ["meuse-argonne"] },
+    { name: "Toul", at: [5.89, 48.68], side: "b", date: "12 October 1918", text: "Headquarters of the new US Second Army, which held the front east of Saint-Mihiel.", events: ["second-army-formed"] },
     { name: "Sedan", at: [4.94, 49.7], side: "r", date: "November 1918", text: "The Americans reached the heights above the town. The French entered it.", events: ["meuse-argonne", "armistice"] }
   ],
   towns: [["Paris", 2.35, 48.86, "l"], ["Compiègne", 2.83, 49.42, "l"], ["Reims", 4.03, 49.26, "b"], ["Verdun", 5.38, 49.16, "r"], ["Chaumont, Pershing's headquarters", 5.14, 48.11, "l"], ["Brussels", 4.35, 50.85, "r"], ["Metz", 6.18, 49.12, "r"]],
