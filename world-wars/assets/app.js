@@ -51,6 +51,7 @@ const nameRe = new RegExp("(?<![\\p{L}\\p{N}-]|Graf )(" + Object.keys(byName).so
 const linked = new Set();
 /* On the ship pages these names mean ships (Bismarck, Hindenburg, Armando Diaz) or another man (the U-boat captain Helmut Patzig), so they are not linked to the person. */
 if (["ship", "fleet", "subs"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz", "patzig", "frank", "schiff"]) linked.add(i);
+if (page === "weapon") for (const i of ["bismarck", "richthofen-wolfram"]) linked.add(i); // here the battleship and Manfred von Richthofen, the pilot of the First World War
 if (["ru-orfey", "ru-leytenant-ilin", "ru-shkval-amur"].includes(q.get("id"))) for (const i of ["stalin", "lenin"]) linked.add(i); // ships named after them
 if (/^gb-hired-trawlers/.test(q.get("id"))) for (const i of ["wilson", "nogi"]) linked.add(i); // fishing boats of these names
 if (page === "subs" || q.get("id") === "jp-type-b1") linked.add("fujita"); // Nobuo Fujita of I-25 is not Iyozo Fujita
@@ -90,7 +91,7 @@ const withFaces = (t, extra, first) => {
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["weapons.html", "Weapons", "weapons"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-29T11:36-06:00";
+const REVISED = "2026-12-29T11:54-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -469,7 +470,7 @@ if (page === "weapon") {
     const near = WWH.we.filter(x => x !== w && x.cat === w.cat && x.war.some(k => w.war.includes(k))).sort((a, b) => Math.abs(a.year - w.year) - Math.abs(b.year - w.year) || (b.kind === w.kind) - (a.kind === w.kind)).slice(0, 6).sort((a, b) => a.year - b.year);
     main.innerHTML = `<div class="band field"><div class="wrap hero"><div><p class="ui"><a href="weapons.html">Weapons</a> / <a href="weapons.html?cat=${w.cat}">${esc(c.name)}</a></p><h1>${esc(w.name.replace(/-(?=\d)/g, "\u2011"))}</h1><p class="ui lead"><b>${esc(w.role)}, ${esc(nation)}, ${w.year}</b></p><p class="lead">${esc(w.text)}</p></div>${photoFig(w.photo)}</div></div>
     <div class="band"><div class="wrap art"><div>
-      <dl class="life wide">${fact("Nation", `<span class="flags">${flagImg(wpFlag(w), "")}</span> ${esc(nation)}`)}${fact("Kind", esc(wpKind(w)))}${fact("Used in", w.war.length > 1 ? "Both wars" : WARS[w.war[0]])}${fact("In service from", w.year)}${fact("First battle", esc(w.first))}${fact("Makers", esc(w.makers))}${fact("Built", esc(w.built))}${fact("Used by", esc(w.users))}</dl>
+      <dl class="life wide">${fact("Nation", `<span class="flags">${flagImg(wpFlag(w), "")}</span> ${esc(nation)}`)}${fact("Kind", esc(wpKind(w)))}${fact("Used in", w.war.length > 1 ? "Both wars" : WARS[w.war[0]])}${fact("In service from", w.year)}${fact(c.first || "First battle", esc(w.first))}${fact("Makers", esc(w.makers))}${fact("Built", esc(w.built))}${fact("Used by", esc(w.users))}</dl>
       <section><h2>Key figures</h2><table class="keyfig"><tbody>${c.specs.map((s, i) => w.specs[i] ? `<tr><th scope="row">${s}</th><td>${esc(w.specs[i])}</td></tr>` : "").join("")}</tbody></table></section>
       <section><h2>In battle</h2><ol class="log">${w.log.map(([d, t]) => `<li><span class="date">${esc(d)}</span><div><p>${rich(t)}</p></div></li>`).join("")}</ol></section>
       ${w.see ? `<section><h2>Where to see one</h2><p>${esc(w.see)}</p></section>` : ""}
@@ -587,7 +588,7 @@ const makeIndex = () => {
     ...WWH.st.map(s => item("Backstories", s.title, stUrl(s), era(s.era).name, [s.topic, s.intro, ERAWORDS[s.era] || ""], sections(s))),
     ...WWH.pe.map(p => item("Biographies", p.name, peUrl(p), p.role, [p.sort, p.role, ...p.names, ...flagsOf(p).map(country), ...branchesOf(p).map(b => b.name)], [...p.bio, p.uncertain, p.flagNote, p.branchNote].filter(Boolean).map(text => ({ text })))).map((x, i) => ({ ...x, names: WWH.pe[i].names.map(plainText) })),
     ...WWH.mp.map(m => item("Maps", m.title, "maps.html#" + m.id, "Map", [...m.places.map(p => p.name), ...m.towns.map(t => t[0]), "map"], [m.intro, ...m.places.map(p => `${p.name}, ${p.date}: ${p.text}`)].map(text => ({ text })))),
-    ...WWH.we.map(w => item("Weapons", w.name, wpUrl(w), `${w.role}, ${WWH.weaponNations[w.nation]}, ${w.year}`, [w.role, wpKind(w), WWH.weaponNations[w.nation], WWH.weaponCats[w.cat].name, ...w.war.map(k => ERAWORDS[k])], [w.text, `First battle: ${w.first}. Made by ${w.makers}.`, ...w.log.map(([d, t]) => `${d}: ${t}`), w.see, ...(w.doubt || [])].filter(Boolean).map(text => ({ text })))),
+    ...WWH.we.map(w => item("Weapons", w.name, wpUrl(w), `${w.role}, ${WWH.weaponNations[w.nation]}, ${w.year}`, [w.role, wpKind(w), WWH.weaponNations[w.nation], WWH.weaponCats[w.cat].name, ...w.war.map(k => ERAWORDS[k])], [w.text, `${WWH.weaponCats[w.cat].first || "First battle"}: ${w.first}. Made by ${w.makers}.`, ...w.log.map(([d, t]) => `${d}: ${t}`), w.see, ...(w.doubt || [])].filter(Boolean).map(text => ({ text })))),
     ...WWH.sh.map(s => item("Ships", s.name, shUrl(s), [shipKind(s), s.fateText].filter(Boolean).join(". "), [s.hull, shipKind(s), WWH.navies[s.navy]?.name, WWH.cls[s.cls]?.name, WWH.shipTypes[s.type], ...(s.boats || []).map(b => b.name)], [s.text, s.carried, ...(s.log || []).map(l => `${shipDate(l)}: ${l.t}`), ...(s.boats || []).map(b => `${b.name}: ${b.text}`), s.captains?.length ? "Commanding officers: " + s.captains.map(c => c.name).join(", ") + "." : "", ...(s.doubt || [])].filter(Boolean).map(text => ({ text }))))
   ];
 };

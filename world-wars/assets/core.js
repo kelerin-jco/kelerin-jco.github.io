@@ -17,7 +17,7 @@ const WWH = {
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
   rosterVersion: 2, // raise when a file in data/rosters/ changes
   shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=2", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=3", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=3", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1", "ships-fr-classes.js?v=1", "ships-it-classes.js?v=1", "ships-gb.js?v=2", "ships-ru-classes.js?v=1", "ships-gb-classes.js?v=1"],
-  weaponFiles: ["weapons-tanks.js?v=1"], // the same, for the weapons that are not ships
+  weaponFiles: ["weapons-tanks.js?v=1", "weapons-aircraft.js?v=1"], // the same, for the weapons that are not ships
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
     us: { name: "US Navy", flag: "us" },
@@ -33,7 +33,9 @@ const WWH = {
   weaponCats: {
     warships: { name: "Warships", url: "ships.html", text: "Battleships, carriers, cruisers, submarines and every smaller type, ship by ship or class by class.", photo: { src: "ships/enterprise-cv6.jpg", alt: "An aircraft carrier at sea" } },
     tanks: { name: "Tanks and armored vehicles", text: "From the first tanks on the Somme to the T-34, the Sherman and the Tiger.", lead: "The tank was a new idea in 1916, made to cross trenches and barbed wire. By 1940 fast columns of tanks decided whole campaigns.", photo: { src: "cambrai-tank-1917.jpg", alt: "A British tank stuck in a trench" },
-      kinds: { light: "Light tanks", medium: "Medium tanks", heavy: "Heavy tanks", gun: "Assault guns and tank destroyers", car: "Armored cars and carriers" }, specs: ["Crew", "Weight", "Weapons", "Armor", "Top speed"] }
+      kinds: { light: "Light tanks", medium: "Medium tanks", heavy: "Heavy tanks", gun: "Assault guns and tank destroyers", car: "Armored cars and carriers" }, specs: ["Crew", "Weight", "Weapons", "Armor", "Top speed"] },
+    aircraft: { name: "Aircraft", text: "Fighters, bombers, naval aircraft, transports and airships, from the B.E.2 to the first jets.", lead: "In 1914 aircraft were unarmed scouts. By 1918 they fought, bombed cities and attacked ships, and by 1945 no army or fleet could win without them.", photo: { src: "weapons/spitfire.jpg", alt: "A Spitfire fighter above the clouds" }, first: "First action",
+      kinds: { fighter: "Fighters", bomber: "Bombers", attack: "Ground attack and dive bombers", naval: "Naval aircraft", transport: "Reconnaissance and transport", airship: "Airships" }, specs: ["Crew", "Wingspan", "Weapons", "Bombs or load", "Top speed"] }
   },
   weaponNations: { gb: "Britain", fr: "France", de: "Germany", it: "Italy", jp: "Japan", ru: "Soviet Union", us: "United States" },
   /* The national flag a ship or a weapon had in each war. A ship that changed flags gives its own "flags" instead. */

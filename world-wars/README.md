@@ -97,11 +97,11 @@ For a new file, add it to `shipFiles` in `assets/core.js` and to the script list
 
 ## Add a weapon
 
-Weapons other than ships are in `data/weapons-<category>.js`, for now `data/weapons-tanks.js`. Copy an entry. `cat` and `kind` are keys of `weaponCats` in `assets/core.js`, `nation` is a key of `weaponNations`, and `year` is when it entered service. `war` lists every war it fought in; it stands under the first one, and one with both is marked "Used in both wars". `specs` holds the key figures in the order that the category lists them. `log` is the "In battle" list of dates and texts. `doubt` says where the sources differ. `events` and `people` are ids. Every weapon needs a `photo` and `sources`. Photos go in `assets/photos/weapons/`, and a photo under a Creative Commons license needs `license`.
+Weapons other than ships are in `data/weapons-<category>.js`, for now `data/weapons-tanks.js` and `data/weapons-aircraft.js`. Copy an entry. `cat` and `kind` are keys of `weaponCats` in `assets/core.js`, `nation` is a key of `weaponNations`, and `year` is when it entered service. `war` lists every war it fought in; it stands under the first one, and one with both is marked "Used in both wars". `specs` holds the key figures in the order that the category lists them. `log` is the "In battle" list of dates and texts. `doubt` says where the sources differ. `events` and `people` are ids. Every weapon needs a `photo` and `sources`. Photos go in `assets/photos/weapons/`, and a photo under a Creative Commons license needs `license`.
 
 Raise the file's number in `weaponFiles` in `assets/core.js` and in the pages that load it: `weapons.html`, `weapon.html`, `search.html` and `log.html`. Other pages fetch it when someone uses the search box. Log new weapons under `weapons` in `data/log.js`.
 
-To add a category, add it to `weaponCats` and `weaponFiles`, make its data file, and take it out of the "Still to come" line in `weapons.html`. Ships keep their own pages.
+To add a category, add it to `weaponCats` and `weaponFiles` (`first` is the label of the first use, "First battle" when left out), make its data file, and take it out of the "Still to come" line in `weapons.html`. Ships keep their own pages.
 
 ## Add a map
 
