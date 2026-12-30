@@ -920,5 +920,12 @@ WWH.log([
   note: "Biographies of Benjamin S. Berry, Berton W. Sibley, John A. Hughes and Frederic M. Wise, partly from Wise's own memoirs and from books that marines printed in 1919. They are linked in the account of the marine brigade and in the battle's day by day table.",
   added: { people: ["benjamin-berry", "sibley", "john-a-hughes", "frederic-wise"] },
   changed: { stories: ["marine-brigade-account"], events: ["belleau-wood"] }
+},
+{
+  at: "2026-12-29T19:26-06:00", from: "2026-12-29T19:25-06:00",
+  title: "The Marine Corps emblem in the biographies",
+  note: "Biographies of US marines now show the eagle, globe and anchor in place of the site's own drawing.",
+  added: {},
+  changed: {}
 }
 ]);

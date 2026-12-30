@@ -112,11 +112,12 @@ const WWH = {
     "arab-revolt": { name: "Arab Revolt, 1916", file: "arab-revolt", country: "Arab lands" }
   },
   /* Service branches for the biographies. "file" is a drawing in assets/emblems/, one for each kind of service.
-     They are this site's own drawings, not official insignia. */
+     They are this site's own drawings, not official insignia, except marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   branches: {
     "us-navy": { name: "US Navy", file: "navy" },
     "us-naval-air": { name: "US Navy, naval aviation", file: "naval-air" },
-    "us-marines": { name: "US Marine Corps", file: "marines" },
+    "us-marines": { name: "US Marine Corps", file: "marines", note: "The eagle, globe and anchor is the modern emblem of the US Marine Corps. The Marine Corps and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-army": { name: "US Army", file: "army" },
     "us-signal-corps": { name: "US Army Signal Corps", file: "army" },
     "us-air-service": { name: "US Army Air Service", file: "air" },

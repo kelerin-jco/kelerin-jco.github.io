@@ -137,7 +137,7 @@ Copy an entry in `data/people.js`. The comment at the top of that file explains 
 
 `flags` lists the flags to show, from the list in `assets/core.js`. Use the country or armed forces the person belonged to at the time. Add `"ss"` after the national flag for anyone a source shows belonged to or worked for the SS; SA members do not get it. To add a flag, put an SVG in `assets/flags/` and a line in that list.
 
-`branch` lists the service the person was in at the time of the action, with keys from `branches` in `assets/core.js`. Add it to everyone who served in an army, navy, air force, marine corps or intelligence service. Leave it out for civilians and for SS men, whose flag already shows it. The six drawings are in `assets/emblems/`; they are original, so do not replace them with official insignia. `branchNote` is an optional line that explains the choice.
+`branch` lists the service the person was in at the time of the action, with keys from `branches` in `assets/core.js`. Add it to everyone who served in an army, navy, air force, marine corps or intelligence service. Leave it out for civilians and for SS men, whose flag already shows it. The six drawings are in `assets/emblems/`; five are original, so do not replace them with official insignia. `marines.svg` is the Marine Corps emblem, by Joe's choice, and needs the disclaimer in its `note`. `branchNote` is an optional line that explains the choice.
 
 `roles` lists what kind of person this is, with keys from `roles` in `assets/core.js`. Together with the countries of the flags, it feeds the filters on the Biographies page.
 
