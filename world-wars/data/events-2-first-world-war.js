@@ -770,6 +770,8 @@ WWH.events([
   why: "The German attack of late May had reached the Marne, about 50 miles from Paris. American divisions were rushed in to help close the gap.",
   result: "The wood was in American hands on 26 June. The marine brigade had lost more than 4,300 men, about half its strength. The whole 2nd Division counted 1,811 battle deaths and 7,252 wounded in the sector by early July. The battle became the founding legend of the modern Marine Corps, and France renamed it the Wood of the Marine Brigade.",
   more: [
+    { h: "The battle on the map" },
+    { map: "belleau-wood-1918" },
     { h: "Day by day" },
     { table: [["June 1918", "What happened"],
       ["1 to 5", "The division blocks the road to Paris. German attacks break down in front of it"],
@@ -784,7 +786,7 @@ WWH.events([
     "The Germans had about 3,500 killed and wounded in and around the wood. One of their intelligence reports called the 2nd Division a very good one, perhaps even fit to be counted as storm troops.",
     { gallery: [{"src": "events/belleau-wood.jpg", "alt": "The American cemetery at Belleau Wood, photographed after the war.", "caption": "The American cemetery at Belleau Wood, photographed after the war.", "credit": "US National Archives 494090573", "url": "https://catalog.archives.gov/id/494090573"}] }
   ],
-  sources: ["mcclellan-marines", "usmcu-belleau", "usni-devil-dogs", "thesis-6th-marines", "wiki-belleau", "nps-wwi"], check: "checked",
+  sources: ["mcclellan-marines", "usmcu-belleau", "usni-devil-dogs", "thesis-6th-marines", "abmc-aabe-1938", "wiki-belleau", "nps-wwi"], check: "checked",
   uncertain: "Counts of the losses differ with the dates and units they cover. The figure of 9,777 that is often printed is for the whole 2nd Division, not for the marines.",
   related: ["marines-6-june-1918", "cantigny", "spring-offensive", "saint-mihiel", "soissons-1918", "marines-verdun-1918"]
 },

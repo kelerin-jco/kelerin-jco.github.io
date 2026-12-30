@@ -4,6 +4,7 @@
    towns: other names for orientation, as [name, longitude, latitude, side].   seas: names set in the water or across a country.
    lines: "attack" (red arrow), "other" (blue arrow), "front" (red dashes), "border" (grey dashes), "route" (blue dots) or "coast" (thick red).
           points: [longitude, latitude] pairs. Lines with the same label share one row in the key.
+   woods, roads: for a close-up map, where Natural Earth has too little detail. Lists of [longitude, latitude] outlines and lines.
    note: what is simplified. Say so honestly: arrows and lines here are drawn by hand from the text, not traced from a survey.
    After you add a map or change a box, run tools/build-map-shapes.js, which draws the coasts and rivers into data/map-shapes.js. */
 WWH.maps([
@@ -136,6 +137,53 @@ WWH.maps([
   note: "The lines were traced from the map that American headquarters printed for Pershing's report of 20 November 1918, and are good to about half a mile. The army's map leaves gaps in the Kriemhilde line, which are joined up here. The arrows are drawn by hand."
 },
 
+{
+  id: "belleau-wood-1918",
+  title: "Belleau Wood, day by day, June 1918",
+  era: "ww1",
+  story: "marine-brigade-account",
+  box: [3.2603, 49.0502, 3.3221, 49.0914],
+  rivers: 9,
+  intro: "The whole battle fits on a square of ground less than three miles across. The wood itself is about a mile and a half from end to end.",
+  places: [
+    {name: "Lucy-le-Bocage", at: [3.2794, 49.058], side: "l", date: "1 to 5 June", text: "The 2nd Division digs in on both sides of the village, across the way to Paris. By 4 June the German advance has been stopped in front of its line.", events: ["belleau-wood"]},
+    {name: "Hill 142", at: [3.2741, 49.0817], side: "l", date: "6 June, 3:45 in the morning", text: "Julius S. Turrill's battalion attacks northward through the wheat and takes the hill. Ernest A. Janson earns the first marine Medal of Honor of the war here.", events: ["belleau-wood", "marines-6-june-1918"]},
+    {name: "The wheat field", at: [3.285, 49.073], side: "t", date: "6 June, 5 in the afternoon", text: "Benjamin S. Berry's battalion crosses about 400 yards of open wheat toward the wood and is shot down. The reporter Floyd Gibbons is hit beside it.", events: ["belleau-wood", "marines-6-june-1918"]},
+    {name: "Bouresches", at: [3.3094, 49.0627], side: "r", date: "6 June, evening", text: "Marines of the 6th Regiment take the village with a few dozen men and keep it against every counterattack.", events: ["belleau-wood", "marines-6-june-1918"]},
+    {name: "The southern end", at: [3.2902, 49.0603], side: "l", date: "6 to 10 June", text: "Berton W. Sibley's battalion gets into the trees on 6 June. An attack on 8 June fails. On 9 June the marines pull back so that the guns can shell the wood, and on the 10th John A. Hughes's battalion goes in again.", events: ["belleau-wood", "marines-6-june-1918"]},
+    {name: "The narrow middle", at: [3.298, 49.0666], side: "r", date: "11 June", text: "Frederic M. Wise's battalion attacks from the west, loses its way in the mist and crosses the waist of the wood instead of turning north. Headquarters reports by mistake that the wood is taken.", events: ["belleau-wood"]},
+    {name: "The northern half", at: [3.2965, 49.0713], side: "r", date: "12 to 22 June", text: "Part of it is taken on 12 June. A gas bombardment follows on the night of the 13th. The army's 7th Infantry then relieves the marines for a week and cannot clear the rest.", events: ["belleau-wood"]},
+    {name: "The last corner", at: [3.2932, 49.0765], side: "l", date: "23 to 26 June", text: "After 14 hours of shelling, Maurice E. Shearer's battalion attacks at five in the afternoon on 25 June. The next morning Shearer reports the wood clear.", events: ["belleau-wood"]}
+  ],
+  towns: [["Torcy", 3.2825, 49.0887, "l"], ["Belleau", 3.2951, 49.0852, "r"], ["Triangle farm", 3.3071, 49.0517, "l"], ["American cemetery today", 3.2935, 49.0799, "r"]],
+  seas: [["Belleau Wood", 3.3081, 49.0684]],
+  woods: [
+    [[3.2913, 49.0787], [3.2931, 49.0783], [3.2951, 49.0771], [3.2976, 49.0765], [3.2989, 49.0751], [3.2992, 49.0739], [3.3017, 49.0726], [3.3006, 49.0716], [3.2989, 49.0713], [3.2992, 49.0695], [3.3003, 49.0681], [3.3011, 49.0659], [3.3017, 49.0643], [3.3017, 49.063], [3.3003, 49.0616], [3.2978, 49.0612], [3.2951, 49.0605], [3.2931, 49.06], [3.2896, 49.0589], [3.2873, 49.0587], [3.2872, 49.0598], [3.2885, 49.0609], [3.2903, 49.0618], [3.2913, 49.063], [3.2931, 49.0641], [3.2937, 49.0654], [3.2944, 49.0668], [3.2948, 49.0687], [3.2931, 49.069], [3.2921, 49.0705], [3.2913, 49.071], [3.289, 49.0708], [3.2873, 49.0717], [3.2876, 49.0735], [3.289, 49.0753], [3.2887, 49.0762], [3.2896, 49.0775]],
+    [[3.2753, 49.0722], [3.2771, 49.0724], [3.2787, 49.0713], [3.2814, 49.0729], [3.2828, 49.0717], [3.2825, 49.0702], [3.2801, 49.0697], [3.2787, 49.0695], [3.2783, 49.0672], [3.2767, 49.0659], [3.2733, 49.0652], [3.2753, 49.0661], [3.2746, 49.0681], [3.2756, 49.0699], [3.275, 49.0714]]
+  ],
+  roads: [
+    [[3.2794, 49.058], [3.2805, 49.0614], [3.2821, 49.0654], [3.2825, 49.0668], [3.281, 49.0686], [3.2831, 49.0704], [3.2835, 49.0722], [3.2821, 49.0735], [3.2797, 49.0784], [3.279, 49.0829], [3.2814, 49.0879], [3.2825, 49.0887], [3.2819, 49.0928]],
+    [[3.2825, 49.0887], [3.289, 49.0872], [3.2931, 49.0858], [3.2951, 49.0852], [3.2948, 49.0829], [3.3019, 49.0798], [3.3074, 49.0753], [3.3108, 49.0741], [3.3131, 49.0757], [3.3156, 49.0738], [3.319, 49.0734], [3.3238, 49.0746], [3.3279, 49.0742]],
+    [[3.3142, 49.0746], [3.3122, 49.0695], [3.3123, 49.0677], [3.3101, 49.065], [3.3094, 49.0627]],
+    [[3.2794, 49.058], [3.2814, 49.0569], [3.2835, 49.056], [3.2869, 49.0572], [3.291, 49.0587], [3.2978, 49.0598], [3.3026, 49.0609], [3.306, 49.0623], [3.3094, 49.0626], [3.3135, 49.0605], [3.3169, 49.0569], [3.3191, 49.0539], [3.3246, 49.0522], [3.3279, 49.0502]],
+    [[3.2821, 49.0636], [3.2876, 49.0663], [3.2903, 49.069], [3.2917, 49.0739]],
+    [[3.2794, 49.058], [3.2801, 49.0569], [3.2794, 49.0542], [3.2814, 49.0524], [3.2801, 49.0493]],
+    [[3.2794, 49.058], [3.2767, 49.0584], [3.2678, 49.0585], [3.2589, 49.0578]]
+  ],
+  lines: [
+    {kind: "border", label: "American line on 4 June", points: [[3.2593, 49.0756], [3.2599, 49.0766], [3.263, 49.0768], [3.2651, 49.0757], [3.2671, 49.0754], [3.2678, 49.0744], [3.2692, 49.0755], [3.2698, 49.0748], [3.2719, 49.0744], [3.273, 49.074], [3.2753, 49.0739], [3.2776, 49.073], [3.2783, 49.0717], [3.2794, 49.0699], [3.2784, 49.0681], [3.2783, 49.067], [3.2769, 49.0664], [3.2784, 49.0653], [3.2789, 49.0641], [3.2804, 49.0612], [3.2828, 49.0594], [3.2839, 49.0576], [3.2855, 49.0569], [3.2896, 49.0569], [3.2951, 49.0567], [3.2967, 49.0564], [3.2976, 49.0569], [3.2999, 49.0565], [3.3022, 49.0571], [3.3033, 49.0562], [3.3063, 49.0555], [3.3081, 49.0565], [3.309, 49.0566], [3.3097, 49.0547], [3.3094, 49.0499]]},
+    {kind: "front", label: "American line on 10 July, reached in the wood by 26 June", points: [[3.2596, 49.0877], [3.2617, 49.0865], [3.2678, 49.0854], [3.273, 49.0845], [3.2743, 49.0838], [3.276, 49.0838], [3.2787, 49.0831], [3.2795, 49.0817], [3.2842, 49.0807], [3.2896, 49.0793], [3.2937, 49.0788], [3.2958, 49.0774], [3.2981, 49.0768], [3.2989, 49.076], [3.3003, 49.0748], [3.2995, 49.0739], [3.3006, 49.0732], [3.3019, 49.0735], [3.303, 49.0723], [3.3006, 49.0713], [3.2992, 49.0707], [3.2995, 49.0698], [3.3006, 49.0693], [3.3019, 49.0659], [3.303, 49.0652], [3.303, 49.0644], [3.3044, 49.0639], [3.3053, 49.0632], [3.3071, 49.0632], [3.3081, 49.0648], [3.3088, 49.0651], [3.3118, 49.0634], [3.3111, 49.0623], [3.3112, 49.0596], [3.312, 49.0582], [3.3101, 49.0533], [3.3098, 49.0515], [3.3122, 49.0499]]},
+    {kind: "route", label: "Ground held in the wood about 12 June, roughly", points: [[3.2875, 49.0722], [3.2913, 49.0716], [3.2951, 49.0723], [3.2984, 49.072], [3.3015, 49.0724]]},
+    {kind: "attack", label: "Attacks of 6 June", points: [[3.2705, 49.0759], [3.2719, 49.0783], [3.2735, 49.0802]]},
+    {kind: "attack", label: "Attacks of 6 June", points: [[3.2782, 49.0705], [3.2821, 49.0705], [3.2864, 49.0716]]},
+    {kind: "attack", label: "Attacks of 6 June", points: [[3.2842, 49.0569], [3.2864, 49.0582], [3.2894, 49.0592]]},
+    {kind: "attack", label: "Attacks of 6 June", points: [[3.3019, 49.0564], [3.3049, 49.0587], [3.3081, 49.0614]]},
+    {kind: "other", label: "Later attacks, 10 to 25 June", points: [[3.2951, 49.0578], [3.2959, 49.0605], [3.2962, 49.0636]]},
+    {kind: "other", label: "Later attacks, 10 to 25 June", points: [[3.2831, 49.0653], [3.2883, 49.0659], [3.2935, 49.0664]]},
+    {kind: "other", label: "Later attacks, 10 to 25 June", points: [[3.2921, 49.0695], [3.2932, 49.0722], [3.2935, 49.0747]]}
+  ],
+  note: "The lines of 4 June and 10 July, the woods, the roads and the villages were traced from the map that the American Battle Monuments Commission printed in 1938. They are good to about 200 yards. The arrows and the dotted line are drawn by hand from written accounts, which do not agree on how far the marines had come on each day."
+},
 {
   id: "western-front", title: "The Western Front, 1914 to 1918", era: "ww1",
   box: [0.6, 47.4, 8.2, 51.7], rivers: 6,

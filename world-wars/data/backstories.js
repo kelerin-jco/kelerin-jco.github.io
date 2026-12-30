@@ -3234,7 +3234,7 @@ WWH.stories([
    ]
   }
  ],
- "sources": [
+ "sources": ["abmc-aabe-1938", 
   "mcclellan-marines",
   "wiki-devil-dog",
   "usmcu-marines-ww1",

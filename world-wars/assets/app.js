@@ -101,7 +101,7 @@ const withFaces = (t, extra, first) => {
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["weapons.html", "Weapons", "weapons"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-29T18:38-06:00";
+const REVISED = "2026-12-29T18:41-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -219,11 +219,12 @@ const mapFig = (m, level = 2) => {
   }, "M" + p[0].map(n).join(" "));
   const line = l => { const p = l.points.map(x => pr(...x)), arrow = l.kind === "attack" || l.kind === "other"; return `<path class="${l.kind}" d="${arrow || l.kind === "route" ? curve(p) : "M" + p.map(x => x.map(n).join(" ")).join("L")}"${arrow ? ` marker-end="url(#${id}-${l.kind})"` : ""}/>`; };
   const head = k => `<marker id="${id}-${k}" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path class="${k}h" d="M0 0L10 5L0 10Z"/></marker>`;
+  const trace = (a, end = "") => (a || []).map(l => "M" + l.map(x => pr(...x).map(n).join(" ")).join("L") + end).join("");
   const key = [...new Map(m.lines.map(l => [l.label, l.kind]))];
   return `<section class="map" id="${esc(m.id)}"><h${level}>${esc(m.title)}</h${level}><p>${esc(m.intro)}</p><div class="mapgrid"><figure><div class="mapbox" style="aspect-ratio:${n(pr.w)}/${n(pr.h)}">
-    <svg viewBox="0 0 ${n(pr.w)} ${n(pr.h)}" role="img" aria-label="Map: ${esc(m.title)}. The numbered places are listed next to it."><defs>${head("attack")}${head("other")}</defs><path class="land" d="${sh.land || ""}"/><path class="river" d="${sh.rivers || ""}"/><path class="lake" d="${sh.lakes || ""}"/>${m.lines.map(line).join("")}</svg>
+    <svg viewBox="0 0 ${n(pr.w)} ${n(pr.h)}" role="img" aria-label="Map: ${esc(m.title)}. The numbered places are listed next to it."><defs>${head("attack")}${head("other")}</defs><path class="land" d="${sh.land || ""}"/><path class="river" d="${sh.rivers || ""}"/><path class="lake" d="${sh.lakes || ""}"/><path class="wood" d="${trace(m.woods, "Z")}"/><path class="road" d="${trace(m.roads)}"/>${m.lines.map(line).join("")}</svg>
     ${m.seas.map(([t, ...at]) => `<span class="area" aria-hidden="true" style="${pos(at)}">${esc(t)}</span>`).join("")}${m.towns.map(([t, lon, lat, side]) => `<span class="town ${side}" aria-hidden="true" style="${pos([lon, lat])}"><b>${esc(t)}</b></span>`).join("")}${m.places.map((p, i) => `<a class="pin ${p.side || "r"}" href="#${id}-${i + 1}" aria-label="${i + 1}, ${esc(p.name)}" style="${pos(p.at)}${p.shift ? `;translate:${p.shift[0]}px ${p.shift[1]}px` : ""}">${i + 1}<b aria-hidden="true">${esc(p.name)}</b></a>`).join("")}</div>
-    <figcaption class="ui">${key.length ? `<ul class="mapkey">${key.map(([t, k]) => `<li><svg viewBox="0 0 36 12" role="img" aria-label="${LINE[k]}"><path class="${k}" d="M2 6H${k === "attack" || k === "other" ? 26 : 34}"/>${k === "attack" || k === "other" ? `<path class="${k}h" d="M24 1L35 6L24 11Z"/>` : ""}</svg>${esc(t)}</li>`).join("")}</ul>` : ""}<span>${esc(m.note)} Coasts and rivers are modern, from <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>, public domain.</span></figcaption></figure>
+    <figcaption class="ui">${key.length ? `<ul class="mapkey">${key.map(([t, k]) => `<li><svg viewBox="0 0 36 12" role="img" aria-label="${LINE[k]}"><path class="${k}" d="M2 6H${k === "attack" || k === "other" ? 26 : 34}"/>${k === "attack" || k === "other" ? `<path class="${k}h" d="M24 1L35 6L24 11Z"/>` : ""}</svg>${esc(t)}</li>`).join("")}</ul>` : ""}<span>${esc(m.note)}${m.woods ? "" : ` Coasts and rivers are modern, from <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>, public domain.`}</span></figcaption></figure>
     <ol class="places">${m.places.map((p, i) => `<li id="${id}-${i + 1}"><span class="num" aria-hidden="true">${i + 1}</span><div><h${level + 1}>${esc(p.name)}</h${level + 1}><span class="date">${esc(p.date)}</span><p>${esc(p.text)}</p>${(p.events || []).map(k => byId[k]).filter(e => e && !(page === "event" && e.id === q.get("id"))).map(e => `<a class="ui more" href="${evUrl(e)}">${esc(e.title)}</a>`).join("")}</div></li>`).join("")}</ol></div></section>`;
 };
 

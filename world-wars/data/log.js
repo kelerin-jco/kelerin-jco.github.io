@@ -906,5 +906,12 @@ WWH.log([
   note: "Her name led to Otto von Bismarck by mistake. It now links to the ship's page.",
   added: {},
   changed: { people: ["lutjens", "lindemann", "kerr-ralph", "holland-lancelot", "leach-john"] }
+},
+{
+  at: "2026-12-29T18:41-06:00",
+  title: "A close-up map of Belleau Wood",
+  note: "The three weeks of fighting in June 1918, day by day, with the woods, roads and front lines traced from the map of 1938 by the American Battle Monuments Commission. It is in the account of the marine brigade, on the page of the battle and on the Maps page.",
+  added: {},
+  changed: { stories: ["marine-brigade-account"], events: ["belleau-wood"] }
 }
 ]);

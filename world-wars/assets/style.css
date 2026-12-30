@@ -134,7 +134,7 @@ mark{background:none;color:inherit;font-weight:800;text-decoration:underline;tex
 .map{--sea:light-dark(#c9dce8,#1a3040);--land:light-dark(#f6f3ea,#33414b);--water:light-dark(#8fb3c9,#4f7690);--blue:light-dark(#1c5583,#8cc4ee);--grey:light-dark(#5d666d,#a9b5bd);margin-bottom:56px}
 .mapgrid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:24px 40px;align-items:start;margin-top:18px}.mapgrid figure{position:sticky;top:16px}.art .mapgrid{grid-template-columns:minmax(0,1fr)}.art .mapgrid figure{position:static}
 .mapbox{position:relative;overflow:hidden;background:var(--sea);border-radius:4px;font-family:"Libre Franklin",Arial,sans-serif}.mapbox svg{position:absolute;inset:0;width:100%;height:100%}
-.land{fill:var(--land);fill-rule:evenodd}.lake{fill:var(--sea);fill-rule:evenodd}.river{fill:none;stroke:var(--water);stroke-width:1.6}
+.land{fill:var(--land);fill-rule:evenodd}.lake{fill:var(--sea);fill-rule:evenodd}.wood{fill:light-dark(#cbd3b8,#4a5a48)}.road{fill:none;stroke:light-dark(#b9ae97,#66747f);stroke-width:3;stroke-linejoin:round}.river{fill:none;stroke:var(--water);stroke-width:1.6}
 .map path.attack,.map path.other,.map path.front,.map path.border,.map path.route,.map path.coast{fill:none;stroke-width:6;stroke-linejoin:round}
 .map path.attack,.map path.front,.map path.coast{stroke:var(--red)}.map path.other,.map path.route{stroke:var(--blue)}.map path.border{stroke:var(--grey);stroke-width:3.5;stroke-dasharray:12 7}.map path.front{stroke-width:4.5;stroke-dasharray:16 7}.map path.route{stroke-width:5;stroke-linecap:round;stroke-dasharray:.1 11}.map path.coast{stroke-width:10;stroke-linecap:round}
 .attackh{fill:var(--red)}.otherh{fill:var(--blue)}
