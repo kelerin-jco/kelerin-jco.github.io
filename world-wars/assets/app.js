@@ -64,6 +64,7 @@ const names = (t, again) => t.split(nameRe).map((x, i) => {
 /* Ships that men died on. The "ships" of an event, backstory or person gives, for each ship id, the words that name her, with the name in [brackets]: { "gb-hood": ["lost with HMS [Hood]"] }.
    Only those words become a link to the ship's page. "plain" is what is done with the text around them. */
 const shipWords = Object.entries(({ event: WWH.ev, story: WWH.st, person: WWH.pe }[page] || []).find(x => x.id === q.get("id"))?.ships || {}).flatMap(([id, l]) => l.map(w => { const [a, name, b] = w.split(/[[\]]/); return { id, name, all: a + name + b, skip: a.length }; }));
+for (const w of shipWords) if (byName[w.name]) linked.add(byName[w.name].id); // here the name means the ship, such as Bismarck, and not the person
 const withShips = (t, plain) => {
   let out = "", from = 0;
   for (const [at, w] of shipWords.map(w => [t.indexOf(w.all), w]).filter(x => x[0] >= 0).map(([i, w]) => [i + w.skip, w]).sort((a, b) => a[0] - b[0])) { out += `${plain(t.slice(from, at))}<a href="${shUrl(w)}">${esc(w.name)}</a>`; from = at + w.name.length; }
@@ -100,7 +101,7 @@ const withFaces = (t, extra, first) => {
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["weapons.html", "Weapons", "weapons"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-29T18:36-06:00";
+const REVISED = "2026-12-29T18:38-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });

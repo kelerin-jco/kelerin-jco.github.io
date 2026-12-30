@@ -899,5 +899,12 @@ WWH.log([
   note: "Where a page says that someone died on a ship in the Weapons section, the ship's name now links to her page, with her picture and her losses.",
   added: {},
   changed: { events: ["midway", "u-559", "barents-sea"], stories: ["tide-turns-1942"], people: ["kitchener", "yamaguchi", "kaku", "yanagimoto", "okada-jisaku", "mullinnix", "wiltsie", "harwood", "kaizuka", "kishi", "jo-eiichiro", "abe-toshio", "hintze", "bergamini", "cattaneo", "toscano", "weddigen", "schwieger", "prien", "schepke", "lemp", "hartenstein", "mush-morton", "dealey", "gilmore", "cromwell", "wanklyn", "linton", "geoffrey-white", "kinashi", "gazzana", "longobardo", "gadzhiyev", "fisanovich", "morillot", "hood-horace", "arbuthnot-robert", "cradock", "jones-loftus", "cookson-edgar", "sanders-william", "blagrove", "kennedy-edward", "roope", "warburton-lee", "doyly-hughes", "fegen", "holland-lancelot", "kerr-ralph", "burnett-joseph", "phillips-tom", "leach-john", "waller-hector", "rankin-robert", "stubbs-john", "rageot-de-la-touche", "senes-victor", "andre-georges", "delage-joseph", "bouan-jean", "birot-roger", "fasson", "grazier"] }
+},
+{
+  at: "2026-12-29T18:38-06:00",
+  title: "The battleship Bismarck linked in five biographies",
+  note: "Her name led to Otto von Bismarck by mistake. It now links to the ship's page.",
+  added: {},
+  changed: { people: ["lutjens", "lindemann", "kerr-ralph", "holland-lancelot", "leach-john"] }
 }
 ]);
