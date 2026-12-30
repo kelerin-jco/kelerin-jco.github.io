@@ -18,6 +18,12 @@ const arms = new Set(); for (const w of WWH.we) {
   for (const e of w.events || []) if (!WWH.ev.some(x => x.id === e)) problems.push(`${w.id} names an unknown event, ${e}`); for (const p of w.people || []) if (!WWH.pe.some(x => x.id === p)) problems.push(`${w.id} names an unknown person, ${p}`);
 }
 const ids = new Set(); for (const s of WWH.sh) { if (ids.has(s.id)) problems.push(`two ships have the id ${s.id}`); ids.add(s.id); if (!WWH.navies[s.navy] || !WWH.shipTypes[s.type] || (s.fate && !WWH.fates[s.fate])) problems.push(`${s.id} has a navy, type or fate that is not in assets/core.js`); if (s.photo && !fs.existsSync(path.join(root, "assets/photos", s.photo.src))) problems.push(`${s.id} has no photo file`); for (const c of s.captains || []) if (c.person && !WWH.pe.some(p => p.id === c.person)) problems.push(`${s.id} names an unknown person, ${c.person}`); }
+/* The words in "ships" must stand exactly once in the texts of their event, backstory or person. */
+const partTexts = x => typeof x === "string" ? [x] : x.list || (x.table || []).slice(1).flat();
+const checkShips = (x, texts) => { for (const [id, l] of Object.entries(x.ships || {})) { if (!ids.has(id)) problems.push(`${x.id} links to an unknown ship, ${id}`); for (const w of l) { const n = texts.join("\n").split(w.replace(/[[\]]/g, "")).length - 1; if (!/^[^[\]]*\[[^[\]]+\][^[\]]*$/.test(w) || n !== 1) problems.push(`${x.id}: the ship words "${w}" are found ${n} times`); } } };
+for (const e of WWH.ev) checkShips(e, [e.who, e.summary, e.why, e.result, e.uncertain, ...(e.more || []).flatMap(partTexts)]);
+for (const s of WWH.st) checkShips(s, [s.intro, ...Object.values(s.five || {}), s.uncertain, s.note, ...s.body.flatMap(partTexts)]);
+for (const p of WWH.pe) checkShips(p, [p.diedAt, ...p.bio, p.uncertain]);
 for (const f of WWH.fl) for (const i of f.ships || []) if (!ids.has(i)) problems.push(`the fleet timeline names an unknown ship, ${i}`);
 for (const e of WWH.ev) for (const k of ["who", "summary", "why", "result"]) if (!e[k]) console.log(`Not yet researched: ${k} of the event ${e.id}`);
 for (const s of WWH.st) for (const k of ["who", "when", "what", "why", "after"]) if (!s.five?.[k]) console.log(`Not yet researched: ${k} of the backstory ${s.id}`);

@@ -564,6 +564,7 @@ WWH.events([
 },
 {
   id: "midway", date: "1942-06-03", end: "1942-06-07",
+  ships: { "yorktown-cv5": ["lost the carrier [Yorktown], the destroyer"], kaga: ["[Kaga]: most of the", "Captain, [Kaga]"], soryu: ["The [Soryu] took 711", "Captain, [Soryu]"], akagi: ["the [Akagi] is sunk by"], hiryu: ["AM: the [Hiryu] sinks", "died on the [Hiryu]", "Captain, [Hiryu]"] },
   title: "The Battle of Midway",
   era: "ww2", place: "Pacific", topics: ["Battle", "Naval", "Air war", "Intelligence", "Turning point"],
   who: "The US Navy under Chester Nimitz, with Frank Jack Fletcher and Raymond Spruance at sea, against the Japanese fleet of Isoroku Yamamoto and Chuichi Nagumo.",
@@ -1297,6 +1298,7 @@ WWH.events([
 },
 {
 id: "u-559", date: "1942-10-30", title: "The code books of U-559", era: "ww2", place: "Off Egypt, Mediterranean Sea", topics: ["Naval", "Intelligence", "Turning point"],
+  ships: { "de-type7c": ["forced [U-559] to"] },
 who: "Lieutenant Tony Fasson, Able Seaman Colin Grazier and canteen assistant Tommy Brown of the British destroyer HMS Petard, and the crew of the German submarine U-559.",
 summary: "British warships forced U-559 to the surface off the coast of Egypt after a long hunt. Three men from HMS Petard boarded her as she filled with water. Fasson and Grazier passed up code books, and Brown carried them to the boat. The submarine went down suddenly, and Fasson and Grazier drowned.",
 why: "Germany had changed the cipher of its Atlantic submarines in February 1942. The Allies called the new one Shark, and for months could not read it. The convoys were sailing half blind.",
@@ -1337,6 +1339,7 @@ related: ["operation-torch", "fall-of-france"]
 },
 {
 id: "barents-sea", date: "1942-12-31", title: "The Battle of the Barents Sea", era: "ww2", place: "Barents Sea, north of Norway", topics: ["Battle", "Naval"],
+  ships: { "gb-a-b": ["destroyer [Achates]"], "gb-halcyon": ["minesweeper [Bramble]"] },
 who: "British destroyers under Captain Robert Sherbrooke, later joined by two cruisers, against the German heavy ships Admiral Hipper and Lützow and six destroyers.",
 summary: "Convoy JW 51B was carrying supplies to Russia with 14 merchant ships when the German force attacked in the Arctic half-light. Sherbrooke's destroyers kept turning toward the bigger ships as if to fire torpedoes, and held them off until the cruisers came up.",
 why: "Germany wanted to cut the Arctic route to the Soviet Union. Its captains had also been told to take no great risks with the big ships, and that made them cautious.",

@@ -892,5 +892,12 @@ WWH.log([
   note: "A backstory on the 4th Marine Brigade, from the first troopship in June 1917 to the last night on the Meuse, with a check of its famous sayings. With it came 7 events and 38 biographies. The Battle of Belleau Wood was rewritten with a day by day table, and its losses were corrected: the old figure was for the whole 2nd Division. The main source is the Marine Corps's own history of 1920.",
   added: { stories: ["marine-brigade-account"], events: ["marine-brigade-formed", "marines-verdun-1918", "marines-6-june-1918", "marine-aviation-1918", "women-marines-1918", "camp-pontanezen", "marine-brigade-home"], people: ["doyen", "neville", "catlin", "feland", "harry-lee", "shearer", "turrill", "holcomb", "daly", "lloyd-williams", "janson", "stockham", "cukela", "kocak", "john-j-kelly", "john-pruitt", "robert-robinson", "ralph-talbot", "cunningham", "geiger", "smedley-butler", "cates", "shepherd", "floyd-gibbons", "weedon-osborne", "joel-boone", "orlando-petty", "hayden", "lyle", "hulbert", "edward-cole", "bearss", "barnett", "opha-johnson", "thomason", "george-hamilton", "earl-ellis", "tunney"] },
   changed: { events: ["belleau-wood"] }
+},
+{
+  at: "2026-12-29T18:36-06:00", from: "2026-12-29T18:30-06:00",
+  title: "Links from the men lost at sea to their ships",
+  note: "Where a page says that someone died on a ship in the Weapons section, the ship's name now links to her page, with her picture and her losses.",
+  added: {},
+  changed: { events: ["midway", "u-559", "barents-sea"], stories: ["tide-turns-1942"], people: ["kitchener", "yamaguchi", "kaku", "yanagimoto", "okada-jisaku", "mullinnix", "wiltsie", "harwood", "kaizuka", "kishi", "jo-eiichiro", "abe-toshio", "hintze", "bergamini", "cattaneo", "toscano", "weddigen", "schwieger", "prien", "schepke", "lemp", "hartenstein", "mush-morton", "dealey", "gilmore", "cromwell", "wanklyn", "linton", "geoffrey-white", "kinashi", "gazzana", "longobardo", "gadzhiyev", "fisanovich", "morillot", "hood-horace", "arbuthnot-robert", "cradock", "jones-loftus", "cookson-edgar", "sanders-william", "blagrove", "kennedy-edward", "roope", "warburton-lee", "doyly-hughes", "fegen", "holland-lancelot", "kerr-ralph", "burnett-joseph", "phillips-tom", "leach-john", "waller-hector", "rankin-robert", "stubbs-john", "rageot-de-la-touche", "senes-victor", "andre-georges", "delage-joseph", "bouan-jean", "birot-roger", "fasson", "grazier"] }
 }
 ]);

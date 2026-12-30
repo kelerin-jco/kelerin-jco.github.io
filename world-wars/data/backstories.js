@@ -1076,6 +1076,7 @@ WWH.stories([
 },
 {
   id: "tide-turns-1942", title: "The tide turns for the Allies: the winter of 1942 to 1943", era: "ww2", topic: "The tide turns, winter 1942",
+  ships: { "de-type7c": ["Petard forced [U-559] to"] },
   intro: "In the summer of 1942 Germany, Italy and Japan were still advancing. By the spring of 1943 they had been stopped in Egypt, in Russia and in the Pacific, and soon after in the Atlantic.",
   five: {
     who: "The armies, navies and air forces of the Soviet Union, the British Empire and Commonwealth, the United States and their allies, against Germany, Italy, Japan and the countries that fought beside Germany in Russia.",

@@ -95,6 +95,8 @@ Submarines have a timeline of their own for each navy, `submarine-timeline.html?
 
 For a new file, add it to `shipFiles` in `assets/core.js` and to the script list of ships.html, ship.html, fleet-timeline.html, search.html and log.html. The sitemap tool checks this. Photos go in `assets/photos/ships/`.
 
+When a text or a "Died" line says that someone died on a listed ship, link her name. Give the event, backstory or person a `ships` field with the ship's id and the words around her name, the name itself in brackets: `ships: { "gb-hood": ["lost with HMS [Hood]", "magazine of the [Hood]"] }`. Only those words become a link, so a ship that shares her name with a person or another ship is safe. The words must stand exactly once in the entry; the sitemap tool checks that. A ship that is only in a list links to the record of her class.
+
 ## Add a weapon
 
 Weapons other than ships are in `data/weapons-<category>.js`, for now `data/weapons-tanks.js` and `data/weapons-aircraft.js`. Copy an entry. `cat` and `kind` are keys of `weaponCats` in `assets/core.js`, `nation` is a key of `weaponNations`, and `year` is when it entered service. `war` lists every war it fought in; it stands under the first one, and one with both is marked "Used in both wars". `specs` holds the key figures in the order that the category lists them. `log` is the "In battle" list of dates and texts. `doubt` says where the sources differ. `events` and `people` are ids. Every weapon needs a `photo` and `sources`. Photos go in `assets/photos/weapons/`, and a photo under a Creative Commons license needs `license`.

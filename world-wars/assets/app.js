@@ -56,11 +56,20 @@ if (["ru-orfey", "ru-leytenant-ilin", "ru-shkval-amur"].includes(q.get("id"))) f
 if (/^gb-hired-trawlers/.test(q.get("id"))) for (const i of ["wilson", "nogi"]) linked.add(i); // fishing boats of these names
 if (page === "subs" || q.get("id") === "jp-type-b1") linked.add("fujita"); // Nobuo Fujita of I-25 is not Iyozo Fujita
 /* Escapes text and links names. "again" links a name even if the page has linked it before, for tables. */
-const rich = (t, again) => String(t ?? "").split(nameRe).map((x, i) => {
+const names = (t, again) => t.split(nameRe).map((x, i) => {
   const p = i % 2 && byName[x];
   if (!p || (linked.has(p.id) && !again)) return esc(x);
   linked.add(p.id); return `<a href="${peUrl(p)}">${esc(x)}</a>`;
 }).join("");
+/* Ships that men died on. The "ships" of an event, backstory or person gives, for each ship id, the words that name her, with the name in [brackets]: { "gb-hood": ["lost with HMS [Hood]"] }.
+   Only those words become a link to the ship's page. "plain" is what is done with the text around them. */
+const shipWords = Object.entries(({ event: WWH.ev, story: WWH.st, person: WWH.pe }[page] || []).find(x => x.id === q.get("id"))?.ships || {}).flatMap(([id, l]) => l.map(w => { const [a, name, b] = w.split(/[[\]]/); return { id, name, all: a + name + b, skip: a.length }; }));
+const withShips = (t, plain) => {
+  let out = "", from = 0;
+  for (const [at, w] of shipWords.map(w => [t.indexOf(w.all), w]).filter(x => x[0] >= 0).map(([i, w]) => [i + w.skip, w]).sort((a, b) => a[0] - b[0])) { out += `${plain(t.slice(from, at))}<a href="${shUrl(w)}">${esc(w.name)}</a>`; from = at + w.name.length; }
+  return out + plain(t.slice(from));
+};
+const rich = (t, again) => withShips(String(t ?? ""), x => names(x, again));
 const mentions = (p, texts) => texts.some(t => [...String(t ?? "").matchAll(nameRe)].some(m => byName[m[0]] === p));
 /* The texts in one part of a backstory's "body" or an event's "more". */
 const partTexts = x => typeof x === "string" ? [x] : x.h ? [x.h] : x.list || x.gallery?.map(p => p.caption) || (x.table || []).flat();
@@ -91,7 +100,7 @@ const withFaces = (t, extra, first) => {
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["weapons.html", "Weapons", "weapons"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-29T18:35-06:00";
+const REVISED = "2026-12-29T18:36-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -318,7 +327,7 @@ if (page === "person") {
     linked.add(p.id);
     const evs = WWH.ev.filter(e => mentions(p, evTexts(e))), sts = WWH.st.filter(s => mentions(p, stTexts(s)));
     const wiki = { title: p.name, publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/" + encodeURI(p.wiki) };
-    const life = (d, at) => esc(fmt(d) + (at ? ", " + at : ""));
+    const life = (d, at) => withShips(fmt(d) + (at ? ", " + at : ""), esc);
     main.innerHTML = `<div class="band field"><div class="wrap hero face"><div><p class="ui"><a href="biographies.html">Biographies</a></p><h1>${esc(p.name)}</h1><p class="lead">${esc(p.role)}</p></div>${p.photo ? photoFig({ alt: "Portrait of " + p.name, ...p.photo }) : `<figure>${silhouette(p.silhouette)}<figcaption class="ui">No photo that is free to use has been found. This silhouette is a general drawing, not a likeness.</figcaption></figure>`}</div></div>
     <div class="band"><div class="wrap art"><div>
       <dl class="life"><div><dt>Born</dt><dd>${life(p.born, p.bornAt)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${life(p.died, p.diedAt)}</dd></div>` : ""}</dl>
