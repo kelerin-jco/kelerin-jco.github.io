@@ -777,7 +777,7 @@ WWH.events([
       ["1 to 5", "The division blocks the road to Paris. German attacks break down in front of it"],
       ["6", "Marines take Hill 142 and Bouresches. The attack across the wheat gets only into the southern edge of the wood"],
       ["8", "Berton W. Sibley's battalion attacks the machine-gun nests again and is thrown back"],
-      ["10 and 11", "Two battalions attack from the south and the west after a day of shelling. They take most of the southern half. Edward B. Cole and Lloyd W. Williams are mortally wounded. Headquarters reports by mistake that the whole wood is taken"],
+      ["10 and 11", "John A. Hughes's battalion attacks from the south after a day of shelling, and Frederic M. Wise's from the west the next day. They take most of the southern half. Edward B. Cole and Lloyd W. Williams are mortally wounded. Headquarters reports by mistake that the whole wood is taken"],
       ["12 to 14", "More of the wood is taken hand to hand. A heavy gas bombardment follows. Fred W. Stockham gives away his mask"],
       ["15 to 22", "The army's 7th Infantry relieves most of the marines and also fails to clear the northern part"],
       ["23 to 26", "Marines go back in. After a long bombardment Maurice E. Shearer's battalion takes the rest on 25 June and reports it clear the next morning"]] },

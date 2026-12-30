@@ -913,5 +913,12 @@ WWH.log([
   note: "The three weeks of fighting in June 1918, day by day, with the woods, roads and front lines traced from the map of 1938 by the American Battle Monuments Commission. It is in the account of the marine brigade, on the page of the battle and on the Maps page.",
   added: {},
   changed: { stories: ["marine-brigade-account"], events: ["belleau-wood"] }
+},
+{
+  at: "2026-12-29T18:49-06:00",
+  title: "Four battalion commanders of Belleau Wood",
+  note: "Biographies of Benjamin S. Berry, Berton W. Sibley, John A. Hughes and Frederic M. Wise, partly from Wise's own memoirs and from books that marines printed in 1919. They are linked in the account of the marine brigade and in the battle's day by day table.",
+  added: { people: ["benjamin-berry", "sibley", "john-a-hughes", "frederic-wise"] },
+  changed: { stories: ["marine-brigade-account"], events: ["belleau-wood"] }
 }
 ]);

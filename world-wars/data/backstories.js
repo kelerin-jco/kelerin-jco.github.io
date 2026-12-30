@@ -3070,7 +3070,7 @@ WWH.stories([
     }
    ]
   },
-  "Then came three weeks inside the wood. Attacks on 8, 10 and 11 June each took a piece of it. Officers lost their way among the trees and reported ground that they did not hold. On 11 June headquarters announced that the wood was taken. It was not. On the night of 13 June the Germans drenched it with mustard gas. Stockham gave his own mask to a wounded man and died of it.",
+  "Then came three weeks inside the wood. Berton W. Sibley's battalion attacked again on 8 June and was thrown back. John A. Hughes went in with his on 10 June and Frederic M. Wise with his on 11 June, and each took a piece of the wood. Officers lost their way among the trees and reported ground that they did not hold. On 11 June headquarters announced that the wood was taken. It was not. On the night of 13 June the Germans drenched it with mustard gas. Stockham gave his own mask to a wounded man and died of it.",
   "By the middle of the month the marines could hardly stand. The army's 7th Infantry took over for a week, and the 2nd Engineers had fought beside them as infantry all along. On 25 June a battalion under Shearer went in behind a heavy bombardment. Next morning he reported: \"Woods now U.S. Marine Corps entirely.\"",
   {
    "events": [
