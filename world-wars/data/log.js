@@ -885,5 +885,12 @@ WWH.log([
   note: "One map shows the twelve places where American divisions fought in 1918. The other is a close-up of the Meuse-Argonne offensive, with its front lines traced from the map that the American army printed in November 1918. The army's map itself is on the event page.",
   added: {},
   changed: { stories: ["aef-divisions-account"], events: ["meuse-argonne"] }
+},
+{
+  at: "2026-12-29T18:35-06:00", from: "2026-12-29T18:18-06:00",
+  title: "The marine brigade in the First World War",
+  note: "A backstory on the 4th Marine Brigade, from the first troopship in June 1917 to the last night on the Meuse, with a check of its famous sayings. With it came 7 events and 38 biographies. The Battle of Belleau Wood was rewritten with a day by day table, and its losses were corrected: the old figure was for the whole 2nd Division. The main source is the Marine Corps's own history of 1920.",
+  added: { stories: ["marine-brigade-account"], events: ["marine-brigade-formed", "marines-verdun-1918", "marines-6-june-1918", "marine-aviation-1918", "women-marines-1918", "camp-pontanezen", "marine-brigade-home"], people: ["doyen", "neville", "catlin", "feland", "harry-lee", "shearer", "turrill", "holcomb", "daly", "lloyd-williams", "janson", "stockham", "cukela", "kocak", "john-j-kelly", "john-pruitt", "robert-robinson", "ralph-talbot", "cunningham", "geiger", "smedley-butler", "cates", "shepherd", "floyd-gibbons", "weedon-osborne", "joel-boone", "orlando-petty", "hayden", "lyle", "hulbert", "edward-cole", "bearss", "barnett", "opha-johnson", "thomason", "george-hamilton", "earl-ellis", "tunney"] },
+  changed: { events: ["belleau-wood"] }
 }
 ]);

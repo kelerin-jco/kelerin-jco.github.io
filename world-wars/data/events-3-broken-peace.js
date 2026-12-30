@@ -444,7 +444,7 @@ WWH.events([
   result: "France bought the American installations and supplies for 400 million dollars. The number of American burial grounds came down from 831 to 512. The last ship, the George Washington, left Brest on 31 December 1919, and the command closed on 8 January 1920.",
   sources: ["ob-aef", "wiki-connor"], check: "partly",
   uncertain: "The army's Order of Battle gives two dates, in July and in August 1919, for the sale to France, and 8 or 9 January 1920 for the end of the command. The figures were not compared with a second source.",
-  related: ["services-of-supply", "american-forces-germany", "versailles"]
+  related: ["services-of-supply", "american-forces-germany", "versailles", "camp-pontanezen"]
 },
 {
   id: "american-forces-germany", date: "1919-07-03", end: "1923-01-27",

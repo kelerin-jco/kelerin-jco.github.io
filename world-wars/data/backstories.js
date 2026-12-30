@@ -2952,5 +2952,304 @@ WWH.stories([
   "wiki-stowers"
  ],
  uncertain: "The figures for dead and wounded were compiled by the army in 1919, and later counts differ a little. Dates of command also differ by a few days between sources. Nicknames and badges were often adopted only at the end of the war or after it. MacArthur's remark about the rainbow is known only from later accounts. Roy Hoffman of the 93rd and some generals who held a division for a short time have no biography here."
+},
+{
+ "id": "marine-brigade-account",
+ "title": "The marine brigade in the First World War",
+ "era": "ww1",
+ "topic": "The marine brigade",
+ "intro": "One brigade of marines fought in the American army in France. It gave the Marine Corps its founding legend, and paid for it with more men than it had when it began. This account follows it from the first troopship to the last night on the Meuse, and tells which of the famous stories are true.",
+ "five": {
+  "who": "The 5th and 6th Marine Regiments and the 6th Machine Gun Battalion, about 8,500 men, led in turn by Charles A. Doyen, James G. Harbord, John A. Lejeune and Wendell C. Neville. Navy doctors, dentists and corpsmen went with them.",
+  "when": "From 14 June 1917, when the first marines sailed, to 13 August 1919, when the brigade was broken up. Its battles ran from June to November 1918.",
+  "what": "The brigade was half the infantry of the army's 2nd Division. It fought at Belleau Wood, Soissons, Saint-Mihiel, Blanc Mont and in the Meuse-Argonne, and was crossing the Meuse when the war ended.",
+  "why": "The Marine Corps was a small force that guarded ships and occupied Caribbean ports. Its commandant wanted it in the great war, to prove that the country needed it.",
+  "after": "Nearly 12,000 of its men were killed or wounded. The name made at Belleau Wood helped the Corps survive the lean years that followed. Its young officers led the landings in the Pacific a generation later."
+ },
+ "photo": {
+  "src": "events/neville-leutesdorf-1919.jpg",
+  "alt": "A general in an overcoat pins a medal on one of a row of young men in caps, while an officer smiles beside them",
+  "caption": "Wendell C. Neville pins the French war cross on men of the marine brigade at Leutesdorf on the Rhine, 4 May 1919. The star and Indian head on his sleeve is the badge of the 2nd Division.",
+  "credit": "Sergeant Hainlin, US Army Signal Corps, US National Archives (111-SC-159838)",
+  "url": "https://catalog.archives.gov/id/313164782"
+ },
+ "faces": {
+  "Doyen": "doyen",
+  "Neville": "neville",
+  "Harbord": "harbord",
+  "Lejeune": "lejeune",
+  "Catlin": "catlin",
+  "Barnett": "barnett",
+  "Feland": "feland",
+  "Shearer": "shearer",
+  "Turrill": "turrill",
+  "Holcomb": "holcomb",
+  "Daly": "daly",
+  "Hamilton": "george-hamilton",
+  "Janson": "janson",
+  "Gibbons": "floyd-gibbons",
+  "Butler": "smedley-butler",
+  "Cates": "cates",
+  "Talbot": "ralph-talbot",
+  "Robinson": "robert-robinson",
+  "Cunningham": "cunningham",
+  "Stockham": "stockham",
+  "Hulbert": "hulbert",
+  "Pershing": "pershing"
+ },
+ "body": [
+  "In April 1917 the United States Marine Corps had 13,725 men. Most Americans knew them, if at all, as the guards on warships. Nineteen months later the Corps had 75,101, and a wood in France had been given its name. One brigade, about 8,500 men at a time, had done that.",
+  "This account rests mainly on the Marine Corps's own history, written by Major Edwin N. McClellan in 1920, on the navy's medical history, and on later work by the Marine Corps University and the US Naval Institute. Where they disagree, it says so.",
+  {
+   "h": "Who they were"
+  },
+  {
+   "table": [
+    [
+     "Unit",
+     "Made up of",
+     "Commanders in 1918"
+    ],
+    [
+     "4th Brigade",
+     "258 officers and 8,211 men at full strength",
+     "Charles A. Doyen to 6 May, James G. Harbord to mid-July, John A. Lejeune for three days in July, Wendell C. Neville to the end"
+    ],
+    [
+     "5th Marine Regiment",
+     "Three battalions. Many old hands. In France from June 1917",
+     "Wendell C. Neville, then Logan Feland from July"
+    ],
+    [
+     "6th Marine Regiment",
+     "Three battalions. New volunteers, many of them from colleges",
+     "Albertus W. Catlin to 6 June, then Harry Lee"
+    ],
+    [
+     "6th Machine Gun Battalion",
+     "Four companies",
+     "Edward B. Cole to 10 June, then others"
+    ],
+    [
+     "Navy medical staff",
+     "Doctors, dentists, corpsmen and chaplains",
+     "Attached to each battalion"
+    ]
+   ]
+  },
+  "The brigade belonged to the 2nd Division of the army. The other half of the division's infantry was the 3rd Brigade, regular soldiers of the 9th and 23rd Infantry. They fought side by side in every battle, and lost about as many men.",
+  {
+   "h": "Getting to the war"
+  },
+  "George Barnett, the commandant, had to argue for a place in the first convoy. The army had not asked for marines. Three transports took the 5th Regiment over in June 1917. In France it was split up to guard docks, and its officers feared that it would stay there. When the 6th Regiment arrived in the winter, Pershing put the two together as a fighting brigade.",
+  "Among the men was Henry L. Hulbert, who was 50 and had a Medal of Honor from 1899. He had been in the Corps for 19 years and did not mean to be left at his desk.",
+  {
+   "events": [
+    "marine-brigade-formed",
+    "marines-verdun-1918"
+   ]
+  },
+  {
+   "h": "The road to Paris"
+  },
+  "On 27 May 1918 the Germans broke the French front on the Aisne, and in three days they were on the Marne. The 2nd Division was driven toward the gap in trucks and marched the rest. On 1 June it lay across the main road to Paris, about 45 miles from the city, while French troops streamed back through it.",
+  "Here the first famous line belongs. A French officer advised the marines to retreat. Captain Lloyd W. Williams of the 5th Marines is said to have replied: \"Retreat, hell! We just got here.\" On 3 and 4 June the Germans came on through the wheat, and the marines stopped them with aimed rifle fire at distances the Germans had not met before.",
+  {
+   "h": "Belleau Wood"
+  },
+  "Belleau Wood is a small place, about a mile long and half a mile wide, full of boulders and ravines. The Germans filled it with machine guns. The first attack, on 6 June, was the worst. Turrill's battalion took Hill 142 at dawn. In the afternoon two battalions crossed open wheat without artillery support, because Harbord believed that the wood was nearly empty. By night 1,087 men were down.",
+  {
+   "gallery": [
+    {
+     "src": "events/wheat-belleau-1919.jpg",
+     "alt": "A dirt road and a wide open field that slopes gently up to a line of small trees under a pale sky",
+     "caption": "The ground that the 3rd Battalion of the 6th Marines had to cross on 6 June 1918, photographed on 8 April 1919 from the middle of its starting line.",
+     "credit": "Sergeant Alfred Richards, US Army Signal Corps, US National Archives (111-SC-160625)",
+     "url": "https://catalog.archives.gov/id/313166156"
+    }
+   ]
+  },
+  "Then came three weeks inside the wood. Attacks on 8, 10 and 11 June each took a piece of it. Officers lost their way among the trees and reported ground that they did not hold. On 11 June headquarters announced that the wood was taken. It was not. On the night of 13 June the Germans drenched it with mustard gas. Stockham gave his own mask to a wounded man and died of it.",
+  "By the middle of the month the marines could hardly stand. The army's 7th Infantry took over for a week, and the 2nd Engineers had fought beside them as infantry all along. On 25 June a battalion under Shearer went in behind a heavy bombardment. Next morning he reported: \"Woods now U.S. Marine Corps entirely.\"",
+  {
+   "events": [
+    "marines-6-june-1918",
+    "belleau-wood"
+   ]
+  },
+  {
+   "h": "Four stories, and what is known"
+  },
+  {
+   "table": [
+    [
+     "The story",
+     "What the sources say"
+    ],
+    [
+     "\"Retreat, hell! We just got here.\"",
+     "Probably said by Lloyd W. Williams, who died nine days later. His commander, Frederic M. Wise, claimed it too"
+    ],
+    [
+     "\"Do you want to live forever?\"",
+     "Printed by Floyd Gibbons, who gave it to an unnamed sergeant. Daniel Daly later said that he had shouted something like it"
+    ],
+    [
+     "The Germans called the marines Devil Dogs",
+     "No German source has been found. American papers printed the name in April 1918, before the battle. \"Teufel Hunden\" is not even good German"
+    ],
+    [
+     "The marines saved Paris",
+     "The German advance was already slowing, and army divisions and the French stood there too. But the fight showed both sides that Americans would attack and keep attacking"
+    ]
+   ]
+  },
+  {
+   "h": "What the wood cost"
+  },
+  "The brigade lost more than 4,300 men in June, about half its strength. The 2nd Division as a whole counted 1,811 battle deaths from 1 June to 10 July, and at least 1,062 of those were marines. The German units facing them lost about 3,500 in the wood and near it. On 30 June the French commander Jean Degoutte ordered that the place should be called the Wood of the Marine Brigade on all maps.",
+  {
+   "gallery": [
+    {
+     "src": "events/belleau-graves-1918.jpg",
+     "alt": "People in long coats stand among rows of wooden crosses in the snow beside a wood",
+     "caption": "Graves of marines who fell at Belleau Wood, in the winter after the battle.",
+     "credit": "Underwood & Underwood, US National Archives (165-WW-177B-51)",
+     "url": "https://catalog.archives.gov/id/31483044"
+    }
+   ]
+  },
+  "The surgeons, dentists and corpsmen of the navy lived through all of it with the marines. Weedon E. Osborne, a dentist, was killed on 6 June, and Orlando H. Petty, a surgeon, went on working in a wrecked and gassed station on 11 June. Both received the Medal of Honor.",
+  {
+   "h": "Soissons: two days in July"
+  },
+  "Three weeks later the brigade was driven to the forest of Retz in trucks, marched through it in rain and total darkness, each man holding on to the one in front, and sent straight into the attack at Soissons on 18 July. Some companies ran the last stretch to be on time. The 5th Marines went forward that day. Louis Cukela and Matej Kocak, two sergeants of the same company, both born in Austria-Hungary, each took machine guns alone.",
+  "On 19 July the 6th Marines attacked by themselves over flat wheat fields, in full daylight, behind slow tanks. Half of them fell. Lieutenant Cates sent back a note from an old trench: he had two men left of his company and twenty others. It ended, \"I will hold.\" The navy surgeon Joel T. Boone twice went through the barrage for bandages. In two days the brigade lost 2,015 men.",
+  "Harbord was then called away to run the supply services. John A. Lejeune took the brigade for three days and then the whole division, the first marine to lead one in battle. Neville got the brigade.",
+  {
+   "events": [
+    "soissons-1918"
+   ]
+  },
+  {
+   "h": "Saint-Mihiel and Blanc Mont"
+  },
+  "Saint-Mihiel in September was easier. The brigade lost about 700 men around Thiaucourt and Jaulny, where the corpsman David E. Hayden won his medal in an open field.",
+  "Then the French asked for help in Champagne. On 27 September General Henri Gouraud put his hand on a relief map, on the ridge of Blanc Mont, and told Lejeune that the Germans would have to fall back to the Aisne if it were taken. Lejeune said that his division could do it. On 3 October the marines and the 3rd Brigade came at the ridge from two sides and were on top in about three hours.",
+  "The next day was among the worst of the war for the 5th Marines. They pushed on toward Saint-Étienne with open flanks and were shelled from three sides. Hulbert and Kocak were killed that day, and John H. Pruitt, who had taken forty prisoners the day before. The brigade lost 2,369 men. The Germans left the ground before Reims that they had held for four years.",
+  {
+   "events": [
+    "saint-mihiel",
+    "blanc-mont"
+   ]
+  },
+  {
+   "h": "The last night on the Meuse"
+  },
+  "On 1 November the 2nd Division broke the German line in the Argonne near Landres-et-Saint-Georges and went about nine kilometers in a day. Ten days later it stood on the Meuse. Everybody knew that German envoys were with Marshal Ferdinand Foch. The order to cross still came.",
+  "On the night of 10 November two crossings were planned, each on footbridges that army engineers had made from planks and floats. Near Mouzon the 6th Marines waited for hours under shellfire. The bridges could not be laid, and they were sent back. At Létanne, farther south, George W. Hamilton sent the 1st and 2nd Battalions of the 5th Marines over in single file. One bridge was already gone. Shells cut the other while men were on it.",
+  "By dawn fewer than a hundred men of the first battalion could be found. They went on fighting in the fog on the far side. A runner brought the news over the bridge, and at eleven o'clock it was over. A few minutes later Germans came out to swap souvenirs. The crossing had cost the 5th Marines 32 dead and 148 wounded. Lejeune called it the most trying night he had ever been through.",
+  {
+   "events": [
+    "meuse-argonne",
+    "meuse-crossing-1918",
+    "armistice"
+   ]
+  },
+  {
+   "h": "Battle by battle"
+  },
+  {
+   "table": [
+    [
+     "Place",
+     "Dates in 1918",
+     "Killed, wounded and missing in the brigade"
+    ],
+    [
+     "Trenches near Verdun",
+     "17 March to 13 May",
+     "872"
+    ],
+    [
+     "Belleau Wood and near it",
+     "1 June to 10 July",
+     "4,598"
+    ],
+    [
+     "Soissons",
+     "18 and 19 July",
+     "2,015"
+    ],
+    [
+     "Saint-Mihiel",
+     "12 to 16 September",
+     "about 700"
+    ],
+    [
+     "Blanc Mont",
+     "1 to 10 October",
+     "2,369"
+    ],
+    [
+     "Meuse-Argonne",
+     "1 to 11 November",
+     "about 1,260"
+    ]
+   ]
+  },
+  "All told that is close to 12,000, in a brigade of 8,500. In the whole American army in France about 2,460 marines were killed in action or died of their wounds. About 30,000 marines were sent to France in all.",
+  {
+   "h": "The other marines"
+  },
+  "The rest did work that is mostly forgotten. A second brigade guarded the ports, and Butler rebuilt the camp at Brest. Cunningham's airmen bombed railways in Belgium, where Talbot and Robinson fought twelve Germans. In Washington 305 women took over desks so that clerks could be sent to France. Black Americans were not allowed to join the Marine Corps at all.",
+  {
+   "gallery": [
+    {
+     "src": "events/women-marines-1919.jpg",
+     "alt": "Four women in uniform jackets, long skirts and boots stand in front of posters with paste buckets and brushes",
+     "caption": "Minette Gaby, May English, Lillian Patterson and Theresa Lake put up recruiting posters for the Marine Corps in New York, January 1919.",
+     "credit": "Underwood & Underwood, US National Archives (165-WW-598A-4)",
+     "url": "https://catalog.archives.gov/id/45567993"
+    }
+   ]
+  },
+  {
+   "events": [
+    "marine-aviation-1918",
+    "women-marines-1918",
+    "camp-pontanezen"
+   ]
+  },
+  {
+   "h": "What came of it"
+  },
+  "The marines guarded the Rhine until the summer of 1919, came home in August and were paid off within days. In the army there was lasting anger that so few marines had got so much of the glory.",
+  "In the Corps the memory held. John W. Thomason drew and wrote it down in Fix Bayonets! in 1926. Holcomb, Cates and Lemuel C. Shepherd Jr. all came to lead the Corps. Earl H. Ellis, who had planned the brigade's last attacks, spent his remaining years on a plan for a war with Japan, from island to island. When it came, men of the old brigade were in charge.",
+  {
+   "events": [
+    "marine-brigade-home",
+    "guadalcanal"
+   ]
+  }
+ ],
+ "sources": [
+  "mcclellan-marines",
+  "wiki-devil-dog",
+  "usmcu-marines-ww1",
+  "usmcu-belleau",
+  "usni-corps-day",
+  "usni-devil-dogs",
+  "usni-soissons",
+  "usni-final-night",
+  "wfa-blanc-mont",
+  "navy-medical-ww1",
+  "thesis-6th-marines",
+  "usmc-6th-marines",
+  "usni-marines-western-front",
+  "hewitt-women-marines",
+  "wiki-belleau"
+ ],
+ "uncertain": "Loss figures differ from source to source. For Belleau Wood they run from about 4,300 to 5,000 for the brigade, depending on the dates and on whether gas cases are counted. The often quoted figure of 9,777 is for the whole 2nd Division, soldiers included. The famous sayings were written down later or by people who were not there. No portraits in the public domain were found of Julius S. Turrill, Lloyd W. Williams, George W. Hamilton and John W. Thomason. Benjamin S. Berry, Berton W. Sibley, John A. Hughes and Frederic M. Wise, who led battalions in the wood, have no biography here yet."
 }
 ]);
