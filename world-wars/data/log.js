@@ -1029,5 +1029,12 @@ WWH.log([
   note: "The Liberty ship Stephen Hopkins and her fight with a German raider, with biographies of Paul Buck, Edwin O'Hara and Hugh Mulzac. They show a patch of the US Merchant Marine.",
   added: { events: ["stephen-hopkins"], people: ["paul-buck", "edwin-ohara", "mulzac"] },
   changed: {}
+},
+{
+  at: "2026-12-30T21:21-06:00", from: "2026-12-30T21:05-06:00",
+  title: "The Merchant Marine in the Second World War",
+  note: "What the merchant ships were for, the dangers, and the losses in ships, tonnage and lives, with the counts that disagree set side by side. With four events and 10 biographies.",
+  added: { stories: ["merchant-marine-ww2"], events: ["liberty-ships", "drumbeat", "pq-17", "bari-raid"], people: ["land", "kaiser-henry", "king", "andrews", "pound", "hardegen", "chappell", "willett", "poon-lim", "stewart-alexander"] },
+  changed: { events: ["battle-of-the-atlantic", "lend-lease", "stephen-hopkins"] }
 }
 ]);

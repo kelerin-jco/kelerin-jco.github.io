@@ -5129,5 +5129,507 @@ WWH.stories([
  ],
  "uncertain": "The German national biography gives 22 April 1966 as the day he died. The Stuttgarter Zeitung and most other accounts say 21 April. The number at his funeral is given as 4,000, 5,000 or 6,000. His first marriage ended in 1937 or in January 1942. He gave himself up on 8 or 9 May 1945, at Kufstein by the German account. His early release is put in October 1955 by most sources and in 1956 by the National WWII Museum. The end of his second sentence is given as February 1958 in some places. The German national biography says February 1959. Wikipedia says that a Soviet court sentenced him to death in his absence in 1943 for the crimes at Kharkov, but the accounts of the Kharkov trial read for this page do not name him. Sources also differ on whether Rundstedt called him decent or capable. The archive's date for the picture with Greek prisoners is wrong.",
  "note": "These points rest on Wikipedia and popular history sites, and the books they cite: the crimes in Poland and near Kharkov with their numbers, the hospital in Kharkov, the factory round-up in Berlin, his words to Rommel, his remarks on Himmler and on the shooting of Jews, the armbands, and the reports of what Hitler, Rundstedt and Mellenthin said about him. The claim that he protested to Hitler comes from a page that draws on Franz Kurowski, a writer known for flattering portraits of German soldiers. Clark's chapter was known here from its published summary only, and the biography of Peiper, by an American writer, from a citation. The verdict of 1957 and the trial record of 1946 were not read."
+},
+{
+ "id": "merchant-marine-ww2",
+ "title": "The Merchant Marine: the men who carried the war",
+ "era": "ww2",
+ "topic": "The Merchant Marine",
+ "intro": "Every gun, tank and tin of food that America sent to war crossed the sea on a ship. Civilians sailed those ships. More than 700 large American merchant ships were sunk, and thousands of their crew died.",
+ "five": {
+  "who": "About 215,000 to 285,000 American civilian seamen, the navy gunners who sailed with them, and the much larger merchant fleets of Britain, Norway and the other Allies.",
+  "when": "From September 1939 to August 1945. For American ships the worst year was 1942.",
+  "what": "They carried 268 million long tons of cargo out of the United States, and most of its army. In return 733 large American merchant ships were sunk. The Allies and neutrals together lost about 5,150 ships of about 21 million tons.",
+  "why": "Britain, the Soviet Union and every American army overseas depended on supplies that could only come by sea. Germany and Japan tried to win by sinking ships faster than the Allies could build them.",
+  "after": "The ships got through. American mariners went home without the benefits given to soldiers. A court case won them veteran status in 1988, and Congress gave them its Gold Medal in 2020."
+ },
+ "photo": {
+  "src": "dixie-arrow-1942.jpg",
+  "alt": "A tanker, broken in the middle, burns fiercely on the sea under a tower of black smoke",
+  "caption": "The American tanker Dixie Arrow burns off Cape Hatteras, North Carolina, on 26 March 1942. Eleven of the 33 men aboard died.",
+  "credit": "US Navy, in the US National Archives, 80-G-2183",
+  "url": "https://catalog.archives.gov/id/221951767"
+ },
+ "faces": {},
+ "body": [
+  "The Merchant Marine is the fleet of civilian ships that carries a country's trade. In wartime it carries the war. Its sailors are not in the navy. In the Second World War they signed on voyage by voyage, wore uniforms only if they wished to, and went back again after being torpedoed.",
+  "This account is mainly about the American Merchant Marine. Britain's Merchant Navy lost far more ships and men, and it has its place in the figures below.",
+  {
+   "h": "What it was for"
+  },
+  "The United States fought its war an ocean away from home. Nearly everything had to go by ship: troops, tanks, aircraft, fuel, ammunition, locomotives and food. By one common estimate it took 7 to 15 tons of supplies a year to keep one soldier in the field.",
+  "On 7 February 1942 President Roosevelt set up the War Shipping Administration under Emory Land, a retired admiral. It took control of the ocean-going ships, decided what each would carry, and had private shipping companies run them. Its order of priority was plain:",
+  {
+   "list": [
+    "First, what the Army and Navy needed.",
+    "Second, Lend-Lease supplies, mainly for Britain and the Soviet Union.",
+    "Third, raw materials for the war factories and goods for people at home.",
+    "Fourth, shipments to Latin America and other countries."
+   ]
+  },
+  {
+   "events": [
+    "lend-lease"
+   ]
+  },
+  {
+   "table": [
+    [
+     "What went by sea, December 1941 to 1945",
+     "Amount"
+    ],
+    [
+     "Dry cargo shipped from the United States",
+     "203,522,000 long tons"
+    ],
+    [
+     "Fuel and other liquids shipped",
+     "64,730,000 long tons"
+    ],
+    [
+     "Total shipped out",
+     "268,252,000 long tons"
+    ],
+    [
+     "Army personnel taken overseas",
+     "7,129,907"
+    ],
+    [
+     "Army personnel brought home, to November 1945",
+     "4,060,888"
+    ]
+   ]
+  },
+  "These are the figures in Land's final report to the president. Ships run by his agency carried about three quarters of that cargo. The rest went in navy, army and foreign ships.",
+  {
+   "gallery": [
+    {
+     "src": "atlantic-convoy-1942.jpg",
+     "alt": "About a dozen cargo ships in loose rows on a dark sea, seen from the air",
+     "caption": "An Atlantic convoy, about 1942. The original caption points out the Liberty ships in it.",
+     "credit": "US Office of War Information, Library of Congress",
+     "url": "https://commons.wikimedia.org/wiki/File:Atlantic_convoy_underway_c1942.jpg"
+    }
+   ]
+  },
+  {
+   "h": "Building ships faster than they sank"
+  },
+  "In 1941 the United States had about 900 dry cargo ships and 440 tankers. Many were old. The answer was the Liberty ship, a plain freighter built from sections and welded together. The first, the Patrick Henry, was launched on 27 September 1941.",
+  "Henry J. Kaiser, who had built dams and roads, ran some of the fastest yards. In November 1942 one of them launched a ship less than five days after laying her keel. American yards finished 2,710 Liberty ships. From 1944 the faster Victory ships followed.",
+  "By the end of the war Land's agency controlled 4,221 ships.",
+  {
+   "gallery": [
+    {
+     "src": "liberty-ship-launch.jpg",
+     "alt": "A cargo ship slides backward down a slipway between tall wooden scaffolding and cranes",
+     "caption": "A Liberty ship is launched, in a photograph from a series that shows how they were built.",
+     "credit": "US Office of War Information, Library of Congress",
+     "url": "https://commons.wikimedia.org/wiki/File:Liberty_ship_construction_13_launch.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "liberty-ships"
+   ]
+  },
+  {
+   "h": "The dangers"
+  },
+  {
+   "list": [
+    "Submarines were the greatest killer. They sank more than half of all the ships lost.",
+    "Aircraft attacked with bombs and torpedoes, above all in the Arctic, in the Mediterranean and off the Philippines.",
+    "Mines lay off the ports of both sides.",
+    "Disguised German raiders caught ships that sailed alone.",
+    "The cargo itself could kill. Tankers burned, and ammunition ships vanished in one flash. A ship full of iron ore could go down in a minute or two.",
+    "Cold killed in minutes in northern waters. In the tropics men died slowly of thirst in open boats.",
+    "Storms, collisions in blacked-out convoys, and cracked hulls sank many more."
+   ]
+  },
+  "Early in the war most ships had no guns. From 1942 the Navy put gunners aboard, the Naval Armed Guard. In all 144,970 men served in it, and 1,810 were dead or missing by the end.",
+  {
+   "h": "1942: ships burning within sight of the beach"
+  },
+  "In January 1942 German submarines reached the American coast. Towns had not put out their lights, and ships sailed alone, dark against the glow. Reinhard Hardegen of U-123 carried tourist guides to find his way around New York. In about eight months 609 ships were sunk in American waters.",
+  "On 22 March Hardegen sank the tanker Muskogee. Seven of her men reached a raft. A German war reporter photographed them as they drifted up to the submarine. Hardegen gave them food and water and left them, because he had no room for prisoners. Nobody ever saw them again. Years later the son of one of the crew learned the story by writing to Hardegen, and spent the rest of his life telling the other families. The picture inspired the American Merchant Mariners' Memorial in New York.",
+  "Four days after the Muskogee, the Dixie Arrow was hit off Cape Hatteras. Oscar Chappell, at the wheel, turned the burning ship into the wind so that seven shipmates on the bow could jump clear. That sent the fire over him.",
+  "Admiral King, the head of the Navy, and Adolphus Andrews, who commanded on the east coast, were slow to start convoys. They had few escorts and thought that a weakly guarded convoy was worse than none. The British had learned the opposite. When coastal convoys began in May, the losses there fell quickly.",
+  {
+   "events": [
+    "drumbeat"
+   ]
+  },
+  {
+   "h": "The run to Murmansk"
+  },
+  "The shortest way to the Soviet Union went around the north of Norway, past German airfields and submarine bases. In 1942 about 12 percent of the ships carrying Lend-Lease goods to Russia were sunk. By the end of 1943 it was about 1 percent. Over the whole war some 1,400 merchant ships sailed in the Arctic convoys and about 85 were lost. They brought about four million tons.",
+  "The worst was PQ 17. On 4 July 1942 Admiral Dudley Pound, in London, believed that the battleship Tirpitz was coming and ordered the convoy to scatter. She was not coming. Aircraft and submarines sank about two thirds of the ships one by one, and 153 men died.",
+  {
+   "gallery": [
+    {
+     "src": "convoy-pq17-explosion.jpg",
+     "alt": "A huge bank of smoke rises over the sea from a burning ship, with a Liberty ship turning away on the right",
+     "caption": "Convoy PQ 17, 1942. The Navy's caption says that a German plane, hit by gunfire, crashed into an American merchant ship and blew her up. The ship on the right is turning away.",
+     "credit": "US Navy, in the US National Archives, 80-G-40319",
+     "url": "https://catalog.archives.gov/id/175539996"
+    }
+   ]
+  },
+  {
+   "events": [
+    "pq-17"
+   ]
+  },
+  {
+   "h": "One gun against six"
+  },
+  "On 27 September 1942 the Liberty ship Stephen Hopkins met the German raider Stier in the South Atlantic. Captain Paul Buck would not surrender. His ship had one large gun and the Stier had six. Navy gunners under Kenneth Willett hit her again and again. When they were dead or wounded, Edwin O'Hara, a cadet of 18, fired the last five shells. Both ships sank. Fifteen Americans reached Brazil after 31 days in a lifeboat.",
+  {
+   "events": [
+    "stephen-hopkins"
+   ]
+  },
+  {
+   "h": "After the ship went down"
+  },
+  "Getting off the ship was often only the start. Poon Lim, a Chinese steward on the British ship Benlomond, was the only survivor when she was torpedoed in November 1942. He was alone on a raft for 133 days. He made a fish hook from the spring of a lamp, drank rain and once killed a shark.",
+  {
+   "gallery": [
+    {
+     "src": "poon-lim-raft.jpg",
+     "alt": "A man sits under a canvas awning on a small wooden raft at sea",
+     "caption": "Poon Lim on a raft like his own. The US Navy asked him to show how he had lived, to teach others.",
+     "credit": "US Navy",
+     "url": "https://commons.wikimedia.org/wiki/File:Poom_i_jego_tratwa.jpg"
+    }
+   ]
+  },
+  "In September 1942 Dönitz told his captains to stop rescuing survivors. At Nuremberg the judges found his orders ambiguous and deserving of \"the strongest censure\", but not proof that he had ordered men in the water to be killed.",
+  "Some Japanese crews did kill them. On 2 July 1944 the submarine I-8 sank the Liberty ship Jean Nicolet in the Indian Ocean. About 95 of the 100 people aboard were taken onto her deck, tied up, beaten and murdered, or left there when she dived. Only 22 or 23 lived.",
+  "About 600 American mariners were made prisoners of war, most by Japan.",
+  {
+   "h": "The secret at Bari"
+  },
+  "On 2 December 1943 German bombers hit the crowded port of Bari in Italy. Five American Liberty ships were among those lost. One, the John Harvey, had mustard gas bombs aboard, and the few people who knew died with her. Men pulled from the oily water went blind and blistered, and nobody could say why until Stewart Alexander, an army doctor, worked it out. The US Navy's history says that about 90 percent of the gas casualties were American, most of them merchant seamen.",
+  {
+   "gallery": [
+    {
+     "src": "bari-harbor-burning.jpg",
+     "alt": "Ships burn under black smoke along a harbor wall, with an anti-aircraft gun in the foreground",
+     "caption": "Ships burn in the harbor of Bari after the raid of 2 December 1943.",
+     "credit": "Photographer unknown, National Digital Archives of Poland",
+     "url": "https://commons.wikimedia.org/wiki/File:Atak_lotniczy_na_flot%C4%99_w_Bari_(2-2443).jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "bari-raid"
+   ]
+  },
+  {
+   "h": "At the beaches"
+  },
+  "Merchant ships also went where the landings were. Off Normandy old ones were sunk on purpose to make breakwaters, 22 of them in the first days and 32 American ships in all. More than 1,000 American seamen volunteered to sail them there. In the Philippines merchant crews lived through months of suicide attacks.",
+  {
+   "events": [
+    "d-day",
+    "mulberry-storm",
+    "leyte"
+   ]
+  },
+  {
+   "h": "Who they were"
+  },
+  "In December 1941 about 55,000 Americans were working as merchant seamen. The peak was about 250,000. Government schools turned out 262,474 graduates between 1938 and 1945. Ages ran from 19 to 72 on a single ship, and a messman shot on the Jean Nicolet was 16.",
+  "Cadets of the new Merchant Marine Academy at Kings Point, New York, trained at sea in the war zones, and 142 of them were killed. No other federal service academy sent its students into battle.",
+  "The Navy kept Black and white sailors apart. The National Maritime Union had a rule against discrimination, and the shortage of seamen opened more jobs to Black sailors. Hugh Mulzac had held a captain's license since about 1920 and nobody would give him a ship because he was Black. In 1942 he was offered the Liberty ship Booker T. Washington with an all-Black crew. He said no until he could have a mixed one. She made 22 round trips under him and carried 18,000 troops.",
+  {
+   "gallery": [
+    {
+     "src": "events/booker-t-washington-1943.jpg",
+     "alt": "Ten ship's officers, Black and white, stand together on the deck of a cargo ship in winter coats",
+     "caption": "Officers of the Booker T. Washington after her first voyage to England, 8 February 1943. Captain Hugh Mulzac is fourth from the left in the front row.",
+     "credit": "US Army Signal Corps, in the US National Archives",
+     "url": "https://commons.wikimedia.org/wiki/File:Ss-booker-t-washington-1943.jpg"
+    }
+   ]
+  },
+  "Women had worked at sea as stewardesses. After Pearl Harbor they were sent ashore as their ships came home, and Land told those who protested that there was no place for them. Some were torpedoed before that. Winifred Grey of New Orleans died when the Robert E. Lee was sunk on 30 July 1942. Clara Main, a stewardess on the President Harrison, was one of the first American prisoners of Japan.",
+  {
+   "h": "The losses in numbers: American mariners"
+  },
+  "Nobody kept a complete list at the time, so the number of dead depends on who counted.",
+  {
+   "table": [
+    [
+     "Source",
+     "American mariners dead"
+    ],
+    [
+     "War Shipping Administration, 1946 (dead and missing)",
+     "5,638"
+    ],
+    [
+     "US Coast Guard list, 1950",
+     "5,662"
+    ],
+    [
+     "Arthur Moore, 1998",
+     "6,847"
+    ],
+    [
+     "Congressional Research Service estimate, 2017",
+     "8,500"
+    ],
+    [
+     "American Merchant Marine at War, with later deaths from wounds",
+     "9,521"
+    ]
+   ]
+  },
+  "The last number is behind the well-known claim that 1 mariner in 26 died, or 3.9 percent, a higher share than in any of the armed services.",
+  {
+   "table": [
+    [
+     "Service",
+     "War dead",
+     "Share of those who served"
+    ],
+    [
+     "Merchant Marine",
+     "9,521 of about 243,000",
+     "3.9 percent"
+    ],
+    [
+     "Marine Corps",
+     "19,733",
+     "2.9 percent"
+    ],
+    [
+     "Army",
+     "234,874",
+     "2.1 percent"
+    ],
+    [
+     "Navy",
+     "36,958",
+     "0.9 percent"
+    ],
+    [
+     "Coast Guard",
+     "574",
+     "0.2 percent"
+    ]
+   ]
+  },
+  "It depends on the highest count. With the government's 1946 figures, 5,638 dead out of a peak of 250,000, the share is about 1 in 44. That is still far above the Navy and a little above the Army, but below the Marines. In 1942 and early 1943 there was no doubt. Land's report says that up to then seamen were being lost at a higher rate than all the armed forces together.",
+  "About 11,000 to 12,000 mariners were wounded. That is an estimate too.",
+  {
+   "h": "The losses in numbers: American ships"
+  },
+  "The report of 1946 counts 733 American merchant ships of more than 1,000 tons sunk. That was more than half the tonnage the country had owned before the war. An earlier count by the same agency, up to 8 May 1945, gives 570 ships lost directly to the war. It adds 984 lost to storms, collisions and other accidents.",
+  {
+   "table": [
+    [
+     "Year",
+     "American ships lost to enemy action"
+    ],
+    [
+     "Before Pearl Harbor",
+     "7"
+    ],
+    [
+     "December 1941",
+     "8"
+    ],
+    [
+     "1942",
+     "318"
+    ],
+    [
+     "1943",
+     "129"
+    ],
+    [
+     "1944",
+     "59"
+    ],
+    [
+     "1945, to 8 May",
+     "22"
+    ],
+    ["Sunk on purpose off Normandy, 1944", "27"],
+    ["Total", "570"]
+   ]
+  },
+  "The worst month was June 1942, with 49 ships. From March to July that year 204 went down. A Navy count of 1947 gives 538 ships of 3.3 million gross tons from Pearl Harbor to the end, 440 of them sunk by submarines.",
+  {
+   "h": "The losses in numbers: all the Allies"
+  },
+  {
+   "table": [
+    [
+     "Year",
+     "Allied and neutral merchant ships sunk"
+    ],
+    [
+     "1939, from September",
+     "221"
+    ],
+    [
+     "1940",
+     "1,059"
+    ],
+    [
+     "1941",
+     "1,299"
+    ],
+    [
+     "1942",
+     "1,664"
+    ],
+    [
+     "1943",
+     "597"
+    ],
+    [
+     "1944",
+     "205"
+    ],
+    [
+     "1945",
+     "105"
+    ],
+    [
+     "Total",
+     "5,150"
+    ]
+   ]
+  },
+  "The US Navy's count of 1947 gives the total as 21.1 million gross tons, of which submarines sank about 14.5 million. The British official history shows how 1942 was lost:",
+  {
+   "table": [
+    [
+     "Cause of loss in 1942",
+     "Ships",
+     "Gross tons"
+    ],
+    [
+     "Submarines",
+     "1,160",
+     "6,266,215"
+    ],
+    [
+     "Aircraft",
+     "146",
+     "700,020"
+    ],
+    [
+     "Disguised raiders",
+     "30",
+     "194,625"
+    ],
+    [
+     "Warships",
+     "31",
+     "130,461"
+    ],
+    [
+     "Mines",
+     "51",
+     "104,588"
+    ],
+    [
+     "Fast motorboats",
+     "23",
+     "71,156"
+    ],
+    [
+     "Other and unknown",
+     "223",
+     "323,632"
+    ],
+    [
+     "Total",
+     "1,664",
+     "7,790,697"
+    ]
+   ]
+  },
+  "The British paid the most. By a count of 1947 Britain lost 2,426 merchant ships of 11.3 million tons. About 30,000 to 36,700 seamen of its Merchant Navy died, many of them from India and China. Norway, a small country with a great fleet, lost 706 ships, 3,670 Norwegian seamen and 977 foreign crewmen.",
+  {
+   "h": "How the shipping war was won"
+  },
+  "For much of 1942 the Axis sank ships faster than the Allies could replace them. In 1943 that ended. Convoys had more escorts, long-range aircraft closed the gap in the middle of the ocean, and codebreakers could read the submarines' orders again. Meanwhile new ships poured out of the yards. American losses fell from 318 ships in 1942 to 22 in the last months of the war in Europe.",
+  {
+   "events": [
+    "battle-of-the-atlantic",
+    "convoy-battles-1943"
+   ]
+  },
+  {
+   "h": "The quarrel over pay"
+  },
+  "Many soldiers believed that merchant seamen dodged the draft and got rich on bonuses. In 1943 Land's agency compared the pay of men in similar jobs, after taxes. A navy seaman first class had 1,886 dollars a year and an ordinary seaman in the Merchant Marine 1,897. A navy petty officer had 2,308 and an able seaman 2,132. The navy man also had a pension for his widow, medical care and later the GI Bill.",
+  "It is often said that a mariner's pay stopped when his ship was sunk. For American seamen that is disputed. The maritime historian Charles Dana Gibson, who served in the war, showed that base pay ran on until a man was brought home. For British seamen it was true until May 1941.",
+  {
+   "h": "Forty-three years to be called veterans"
+  },
+  "General MacArthur said, \"I hold no branch in higher esteem than the Merchant Marine.\" But when the GI Bill was passed, mariners were left out. They were civilians.",
+  "In 1987 a federal court ruled that the Air Force, which decided such cases, had been wrong to turn them down. In January 1988 men who had served at sea between 7 December 1941 and 15 August 1945 were recognized as veterans. By then many were dead, and the college money and home loans came too late for the rest.",
+  "Congress voted them its Gold Medal in 2020. It was presented at the Capitol on 18 May 2022. Dave Yoho, a mariner of 94, spoke for them: \"We gave up our yesterdays for your better tomorrow.\""
+ ],
+ "sources": [
+  "land-report-1946",
+  "wsa-1944",
+  "wsa-casualties",
+  "usmm-casualties",
+  "usmm-ww2",
+  "usmm-atlantic",
+  "usmm-pay",
+  "usmm-women",
+  "gibson-pay",
+  "smithsonian-mariners",
+  "wwii-merchant-marine",
+  "proceedings-1947",
+  "roskill-o",
+  "roskill-4",
+  "armed-guard-stats",
+  "nara-muskogee",
+  "uboat-chappell",
+  "usni-hopkins",
+  "usmm-hopkins",
+  "iwm-pq17",
+  "wwii-pq17",
+  "iwm-arctic",
+  "nhhc-bari",
+  "smithsonian-bari",
+  "nhhc-atrocities",
+  "usni-nicolet",
+  "nhhc-ag-normandy",
+  "marad-mulzac",
+  "crs-mariners",
+  "navy-gold-medal",
+  {
+   "title": "2426 British Merchant Ships Lost in War, Northern Advocate, 5 July 1947",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/NA19470705.2.62"
+  },
+  "wiki-usmm-ww2",
+  "wiki-liberty-ship",
+  "wiki-second-happy",
+  "wiki-arctic-convoys",
+  "wiki-laconia-order",
+  "wiki-british-seamen",
+  "wiki-nortraship",
+  "wiki-poon-lim",
+  "wiki-mulzac",
+  "wiki-usmma"
+ ],
+ "uncertain": "The number of American mariners who served is given as anything from 215,000 to 285,000, and the number who died as 5,638 to more than 9,500. The highest count comes from a website run by researchers and supporters of the mariners, which added names missing from government lists. Counts of ships differ too: 733, 570 and 538 are all official, and each measures something different. Tonnage is mostly gross tonnage, a measure of a ship's volume and not of the weight of her cargo. Worldwide totals run from about 4,770 to 5,150 ships. The number of people killed on the Jean Nicolet varies with the number thought to be aboard.",
+ "note": "These points rest on Wikipedia or on the mariners' own website and were not checked further: the 609 ships of early 1942, the losses of the Arctic convoys as a whole, the figures for Norway, the supplies needed for each soldier, and the quotation from MacArthur. No year by year list of American mariners killed was found in an official source."
 }
 ]);

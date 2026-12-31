@@ -22,7 +22,7 @@ WWH.events([
     "About 3,500 merchant ships were lost in the Atlantic and 36,000 merchant seamen died. Many were from India, China and other parts of the empire. Germany lost 783 submarines and about 30,000 of their crews, the worst loss rate of any German force."
   ],
   sources: ["iwm-atlantic", "iwm-turing", "wiki-atlantic", { title: "The Second World War: A Complete History, revised edition (1991), chapters 31 and 48, pages 431 and 689", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The totals for ships and lives come from Wikipedia and differ from one history to another, because some count the whole war at sea. Martin Gilbert gives lower figures: 754 of 863 submarines lost, 27,491 of their men killed, and 2,800 Allied merchant ships sunk.",
-  related: ["u-559", "convoy-battles-1943", "convoys-1917", "ultra", "lend-lease", "d-day"]
+  related: ["drumbeat", "pq-17", "liberty-ships", "u-559", "convoy-battles-1943", "convoys-1917", "ultra", "lend-lease", "d-day"]
 },
 {
   id: "rationing-britain", date: "1940-01-08", end: "1954-07-04",
@@ -77,7 +77,7 @@ WWH.events([
   result: "The United States was now openly on Britain's side, nine months before Pearl Harbor. American trucks, boots, tinned meat and aircraft helped the Red Army to move and eat. Most of the debt was later written off or settled for a small part of its value.",
   gallery: [{ src: "lend-lease-food-1941.jpg", alt: "Three men eat at a table with a white cloth in the open, in front of a building gutted by bombs", caption: "A lunch of American eggs and bacon, served beside a bombed building in London in 1941.", credit: "Ministry of Information, Imperial War Museums D 4318", url: "https://commons.wikimedia.org/wiki/File:Aid_From_America-_Lend-lease_Food,_London,_England,_1941_D4318.jpg" }],
   sources: ["state-lend-lease", "na-lend-lease"], check: "checked", uncertain: "How far Lend-Lease decided the war on the Eastern Front is still argued over. Soviet histories played it down for decades.",
-  related: ["atlantic-charter", "battle-of-the-atlantic", "barbarossa", "marshall-plan"]
+  related: ["atlantic-charter", "battle-of-the-atlantic", "liberty-ships", "pq-17", "barbarossa", "marshall-plan"]
 },
 {
   id: "war-bonds", date: "1941-05", end: "1946-01",
@@ -760,9 +760,9 @@ WWH.events([
     "Buck, O'Hara, Cronk and three others received the Merchant Marine Distinguished Service Medal, and Willett the Navy Cross. The ship herself was later given the government's Gallant Ship Award."
   ],
   ships: { "de-stier": ["German raider [Stier] under"] },
-  sources: ["marad-hopkins", "usmm-hopkins", "ah-hopkins", "usni-hopkins", "wiki-hopkins", "wiki-stier"], check: "checked",
+  sources: ["marad-hopkins", "usmm-hopkins", "ah-hopkins", "usni-hopkins", "danfs-willett", "wiki-hopkins", "wiki-stier"], check: "checked",
   uncertain: "The number aboard the Stephen Hopkins is given as anything from 55 to 60, and the dead as 42 to 45. Accounts give two or three German dead. The hour of the fight and the distance between the ships also differ. No free photo of the Stephen Hopkins was found, so another Liberty ship is shown.",
-  related: ["battle-of-the-atlantic"]
+  related: ["liberty-ships", "drumbeat", "battle-of-the-atlantic"]
 },
 {
   id: "el-alamein", date: "1942-10-23", end: "1943-05-13",
@@ -1840,6 +1840,195 @@ related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
   "bulge",
   "berlin",
   "malmedy-massacre"
+ ]
+},
+{
+ "id": "liberty-ships",
+ "date": "1941-09-27",
+ "title": "The first Liberty ship is launched",
+ "era": "ww2",
+ "place": "Baltimore, Maryland",
+ "topics": [
+  "Economy",
+  "Technology",
+  "Naval"
+ ],
+ "who": "The US Maritime Commission under Emory Land, builders such as Henry J. Kaiser, and the men and women of 18 American shipyards.",
+ "summary": "The Patrick Henry slid into the water at Baltimore on 27 September 1941, the first of a new kind of plain, slow cargo ship made to one design. Fourteen emergency ships were launched around the country that day. By 1945 American yards had finished 2,710 Liberty ships.",
+ "why": "German submarines were sinking ships faster than Britain could replace them, and the United States had promised aid through Lend-Lease. A simple design, welded from large sections built elsewhere, could be put together by workers who had never seen a shipyard.",
+ "result": "The Patrick Henry took 244 days to build. By 1943 the usual time was 39 days. A Kaiser yard launched the Robert E. Peary in November 1942 less than five days after laying the keel. New ships came to outnumber the ones lost. About 75 percent of the wartime fleet run by the War Shipping Administration were ships of this type.",
+ "more": [
+  {
+   "h": "What a Liberty ship was"
+  },
+  {
+   "list": [
+    "Cargo: made for 10,000 long tons, and often loaded with more.",
+    "Speed: about 11 knots, slower than a submarine on the surface.",
+    "Price: about 2 million dollars each.",
+    "Weak point: cracks. About 1,500 serious ones were recorded in wartime ships, and three Liberty ships broke in two."
+   ]
+  },
+  "Two still sail as museum ships, the John W. Brown in Baltimore and the Jeremiah O'Brien in San Francisco."
+ ],
+ "sources": [
+  "wiki-liberty-ship",
+  "wwii-merchant-marine",
+  "land-report-1946",
+  "wiki-kaiser-henry",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 18, page 239",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "Martin Gilbert counts 2,742 Liberty ships and the usual figure is 2,710. The figures for building times, price and cracks come from Wikipedia.",
+ "related": [
+  "lend-lease",
+  "battle-of-the-atlantic",
+  "drumbeat",
+  "women-ww2"
+ ]
+},
+{
+ "id": "drumbeat",
+ "date": "1942-01-12",
+ "end": "1942-08-27",
+ "title": "U-boats off the American coast: Operation Drumbeat",
+ "era": "ww2",
+ "place": "East coast of the United States, Gulf of Mexico and Caribbean",
+ "topics": [
+  "Battle",
+  "Naval"
+ ],
+ "who": "German submarine crews sent by Karl Dönitz, among them Reinhard Hardegen's U-123, against merchant ships and the thin American defenses under Ernest King and Adolphus Andrews.",
+ "summary": "Germany sent submarines across the Atlantic as soon as it was at war with the United States. On 12 January U-123 sank the British freighter Cyclops off Nova Scotia. Tankers and freighters sailed alone along a coast that was still lit up at night, and the submarines picked them off against the lights. By late August submarines had sunk 609 ships of about 3.1 million tons in American waters.",
+ "why": "There was no convoy system on the coast, few escorts and no real blackout. Many American warships were in the Pacific. British advice on convoys and lights was followed slowly.",
+ "result": "A partial convoy system began on 1 April and full coastal convoys in the middle of May. Sinkings on the coast fell at once, and the submarines moved to the Gulf and the Caribbean until convoys reached there too. Germany lost 22 submarines. Thousands of people died, most of them merchant seamen.",
+ "more": [
+  {
+   "h": "The Dixie Arrow"
+  },
+  "On 26 March 1942 U-71 hit the tanker Dixie Arrow with three torpedoes off Cape Hatteras. Oscar Chappell, an able seaman, was at the wheel. Seven men were trapped on the bow by burning oil. He turned the ship into the wind, which drove the flames off them and onto himself. The seven got away. He and ten others died."
+ ],
+ "sources": [
+  "wiki-second-happy",
+  "roskill-4",
+  "nara-muskogee",
+  "uboat-chappell",
+  "wiki-dixie-arrow",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 22, page 290",
+   "publisher": "Martin Gilbert"
+  },
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 24, page 330",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The totals of 609 ships and 22 submarines come from Wikipedia. Counts differ with the area and the months included. Martin Gilbert gives 46 ships off the American coast in January and 377 by the end of May. How far Admiral King was to blame is still argued over. His defenders point to the lack of escorts.",
+ "related": [
+  "germany-declares-war-us",
+  "battle-of-the-atlantic",
+  "liberty-ships",
+  "stephen-hopkins"
+ ]
+},
+{
+ "id": "pq-17",
+ "date": "1942-06-27",
+ "end": "1942-07-10",
+ "title": "The destruction of convoy PQ 17",
+ "era": "ww2",
+ "place": "Barents Sea, Arctic Ocean",
+ "topics": [
+  "Battle",
+  "Naval",
+  "Air war"
+ ],
+ "who": "About 35 merchant ships, 22 of them American, with British and American escorts, against German aircraft and submarines. Admiral Dudley Pound gave the order to scatter from London.",
+ "summary": "PQ 17 left Iceland on 27 June 1942 with tanks, aircraft and trucks for the Soviet Union. On the evening of 4 July the Admiralty in London ordered the escorts to withdraw and the merchant ships to scatter. Alone and almost unarmed, they were hunted for days. About two thirds of the convoy was sunk, and 11 ships got through.",
+ "why": "Pound feared that the battleship Tirpitz was about to attack. She was still in her Norwegian anchorage. German warships did put to sea the next day, but turned back within hours. Aircraft and submarines had already found the scattered ships.",
+ "result": "The convoy lost 430 tanks, 210 aircraft, 3,350 vehicles and more than 99,000 tons of other cargo, and 153 men died. The next convoy did not sail until September. Stalin was furious, and trust between the Allies suffered. Churchill called it \"one of the most melancholy naval episodes in the whole of the war\".",
+ "more": [
+  {
+   "h": "What was loaded and what was lost"
+  },
+  {
+   "table": [
+    [
+     "Cargo",
+     "Loaded",
+     "Lost"
+    ],
+    [
+     "Tanks",
+     "594",
+     "430"
+    ],
+    [
+     "Aircraft",
+     "297",
+     "210"
+    ],
+    [
+     "Vehicles",
+     "4,246",
+     "3,350"
+    ],
+    [
+     "General cargo, in tons",
+     "156,492",
+     "99,316"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "iwm-pq17",
+  "wwii-pq17",
+  "nhhc-pq17",
+  "wiki-pq17",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 25, pages 339 to 340",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The convoy is counted as 33, 34, 35 or 36 merchant ships, because two turned back and some lists include support ships. The number sunk is given as 22, 23 or 24. Gilbert argues that if the convoy had not scattered, Tirpitz might have come out and sunk all of it.",
+ "related": [
+  "battle-of-the-atlantic",
+  "lend-lease",
+  "barents-sea",
+  "convoy-battles-1943"
+ ]
+},
+{
+ "id": "bari-raid",
+ "date": "1943-12-02",
+ "title": "The air raid on Bari and the hidden mustard gas",
+ "era": "ww2",
+ "place": "Bari, Italy",
+ "topics": [
+  "Air war",
+  "Naval"
+ ],
+ "who": "About 105 German Ju 88 bombers, and the crews of some 30 Allied ships in a crowded port. Lieutenant Colonel Stewart Alexander, an army doctor, worked out what had poisoned the survivors.",
+ "summary": "On the evening of 2 December 1943 German bombers surprised the port of Bari, which supplied the Allied armies in Italy. At least 17 ships were sunk. One was the American Liberty ship John Harvey. She carried a secret load of about 2,000 mustard gas bombs, and she blew up with nearly everyone who knew about it.",
+ "why": "The port was brightly lit and badly defended, because the Allies thought that the German air force in Italy was beaten. The gas was there in case Germany used gas first.",
+ "result": "More than 1,000 people were killed. Hundreds of men had swum through oil mixed with mustard, and the hospitals did not know it. Of 628 gas patients, 69 to 83 died. Many were merchant seamen. Alexander found the cause within days, but Allied leaders kept it secret. What he saw in the victims' blood helped to lead to the first chemotherapy.",
+ "sources": [
+  "nhhc-bari",
+  "smithsonian-bari",
+  "wiki-bari",
+  "wiki-stewart-alexander"
+ ],
+ "check": "checked",
+ "uncertain": "The number of ships sunk is given as 17 by the US Navy and as up to 29 on Wikipedia. The length of the raid is given as under 20 minutes or over an hour. The number of civilian dead, often put at about 1,000, was never established.",
+ "related": [
+  "italy-surrenders",
+  "liberty-ships"
  ]
 }
 ]);
