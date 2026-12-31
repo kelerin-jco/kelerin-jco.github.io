@@ -742,7 +742,8 @@ WWH.events([
   summary: "U.S. Marines landed to capture a Japanese airfield and held it through six months of fighting on land, at sea and in the air.",
   why: "The airfield threatened the sea route between America and Australia.",
   result: "Japan withdrew after losing about 31,000 men. The Allies lost about 7,100. It was the first major Allied land offensive against Japan.",
-  sources: ["wwii-guadalcanal", { title: "The Second World War: A Complete History, revised edition (1991), chapters 26 and 29, pages 350 and 391", publisher: "Martin Gilbert" }], check: "checked", related: ["new-guinea-1942", "naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
+  more: ["The largest Japanese attack on the airfield began on the night of 24 October 1942. John Basilone, a machine gunner of the 7th Marines, earned the Medal of Honor in that fighting."],
+  sources: [{"title": "The Legend of Suicide Charley (Marine Corps History, Summer 2017)", "publisher": "Marine Corps University Press", "url": "https://www.usmcu.edu/Outreach/Marine-Corps-University-Press/MCH/Marine-Corps-History-Summer-2017/The-Legend-of-Suicide-Charley/"}, "wwii-guadalcanal", { title: "The Second World War: A Complete History, revised edition (1991), chapters 26 and 29, pages 350 and 391", publisher: "Martin Gilbert" }], check: "checked", related: ["new-guinea-1942", "naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
 },
 {
   id: "stephen-hopkins", date: "1942-09-27",
@@ -1345,7 +1346,8 @@ WWH.events([
   summary: "U.S. Marines fought for more than five weeks to take a small volcanic island from 20,000 dug-in defenders. The battle killed 6,821 Americans and wounded 19,217.",
   why: "The island lay on the bombers' route to Japan.",
   result: "Only a few hundred Japanese were captured in the battle. The losses shaped fears about invading Japan itself.",
-  sources: ["wwii-iwo", { title: "The Second World War: A Complete History, revised edition (1991), chapter 45, pages 642 to 643", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The exact end date still needs a source. The linked page says only that the fighting lasted more than five weeks, and Martin Gilbert puts the victory at the end of March. He counts 1,083 Japanese prisoners.", related: ["leyte", "okinawa"]
+  more: ["About 500 Americans were killed on the first day. One was John Basilone, who had received the Medal of Honor for Guadalcanal and had asked to go back to the fighting."],
+  sources: [{"title": "Iwo Jima: Amphibious Epic, chapter 3", "publisher": "US Marine Corps, 1954, at HyperWar", "url": "https://ibiblio.org/hyperwar/USMC/USMC-M-IwoJima/USMC-M-IwoJima-3.html"}, "wwii-iwo", { title: "The Second World War: A Complete History, revised edition (1991), chapter 45, pages 642 to 643", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The exact end date still needs a source. The linked page says only that the fighting lasted more than five weeks, and Martin Gilbert puts the victory at the end of March. He counts 1,083 Japanese prisoners.", related: ["leyte", "okinawa"]
 },
 {
   id: "okinawa", date: "1945-04-01", end: "1945-06-22",

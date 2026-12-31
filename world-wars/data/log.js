@@ -1050,5 +1050,12 @@ WWH.log([
   note: "From the hills of Sidi Bou Zid to the stand at Thala, with the command quarrels on both sides, the telegrams in Iowa, a map, ten photographs, one new event and thirteen biographies.",
   added: { stories: ["kasserine-account"], events: ["sidi-bou-zid"], people: ["kenneth-anderson", "orlando-ward", "robinett", "ernest-harmon", "john-waters", "thomas-drake", "terry-allen", "leroy-irwin", "cameron-nicholson", "dunphie", "heinz-ziegler", "bulowius", "broich"] },
   changed: { events: ["kasserine"], people: ["fredendall", "kesselring"] }
+},
+{
+  at: "2026-12-30T21:32-06:00",
+  title: "John Basilone, a fuller biography",
+  note: "His family and army years, the night on Guadalcanal partly from his own account, the war bond tour, his marriage, Iwo Jima and what is disputed about his death. With four photos.",
+  added: {},
+  changed: { events: ["guadalcanal", "iwo-jima"], people: ["basilone"] }
 }
 ]);
