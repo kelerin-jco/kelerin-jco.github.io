@@ -948,5 +948,12 @@ WWH.log([
   note: "Billy Mitchell, Mason Patrick and Charles T. Menoher now show the blue disc with a white star and red center as the emblem of the Air Service.",
   added: {},
   changed: { people: ["mitchell", "mason-patrick", "menoher"] }
+},
+{
+  at: "2026-12-30T20:31-06:00",
+  title: "The patch of the 29th Infantry Division",
+  note: "Norman Cota, its deputy commander on Omaha Beach, now shows the division's blue and gray patch beside the army emblem.",
+  added: {},
+  changed: { people: ["cota"] }
 }
 ]);
