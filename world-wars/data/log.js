@@ -955,5 +955,12 @@ WWH.log([
   note: "Norman Cota, its deputy commander on Omaha Beach, now shows the division's blue and gray patch beside the army emblem.",
   added: {},
   changed: { people: ["cota"] }
+},
+{
+  at: "2026-12-30T20:32-06:00", from: "2026-12-30T20:19-06:00",
+  title: "Ernst Röhm and the Night of the Long Knives",
+  note: "The life of the SA leader, from the trenches to the cell in Stadelheim prison, and the murders of 30 June to 2 July 1934, with an event page and ten biographies of victims and killers.",
+  added: { stories: ["ernst-rohm-account"], events: ["night-of-the-long-knives"], people: ["heines", "karl-ernst", "gregor-strasser", "schleicher", "kahr", "klausener", "edgar-jung", "blomberg", "eicke", "lippert"] },
+  changed: { events: ["beer-hall-putsch"], people: ["rohm"] }
 }
 ]);

@@ -180,7 +180,7 @@ WWH.events([
   summary: "Hitler tried to seize power in Munich, starting from a beer hall. Police stopped his march. Sixteen Nazis and four police officers died.",
   why: "Hitler hoped to use the crisis of 1923 and copy Mussolini's success.",
   result: "He was given five years for treason but was free by December 1924. In prison he worked on Mein Kampf and decided to win power through elections instead.",
-  sources: ["ushmm-putsch"], check: "checked", related: ["march-on-rome", "hitler-chancellor"]
+  sources: ["ushmm-putsch"], check: "checked", related: ["march-on-rome", "hitler-chancellor", "night-of-the-long-knives"]
 },
 {
   id: "dawes-plan", date: "1924-04",
@@ -280,6 +280,18 @@ WWH.events([
   why: "Hitler wanted dictatorship to look legal. He mixed threats with promises to win over other parties.",
   result: "By 14 July the Nazi Party was the only legal party in Germany.",
   sources: ["ushmm-1933"], check: "checked", related: ["reichstag-fire", "hitler-chancellor"]
+},
+{
+  id: "night-of-the-long-knives", date: "1934-06-30", end: "1934-07-02",
+  title: "The Night of the Long Knives",
+  era: "peace", place: "Germany", topics: ["Revolution and politics", "Turning point"],
+  who: "Hitler, Göring, Himmler and the SS, with help from the army, against Ernst Röhm, other leaders of the SA and old opponents.",
+  summary: "Hitler arrested Röhm at Bad Wiessee and had him and about ninety other people shot without trial. Among the dead were former chancellor Kurt von Schleicher, Gregor Strasser and Gustav von Kahr.",
+  why: "Röhm wanted his three million SA men to become the new army. The generals objected, the SS wanted his power, and Hitler needed the army's support to succeed the dying President Hindenburg.",
+  result: "A law of 3 July declared the murders legal. The SA lost its power, the SS became independent of it, and in August the army swore an oath to Hitler in person.",
+  sources: ["ushmm-rohm", "avalon-law-1934", "longerich-purge", "ghi-kempka", "wiki-long-knives-victims"], check: "checked",
+  uncertain: "The regime admitted 77 deaths. Researchers have found about 90 names, and older estimates run to 150 or 200.",
+  related: ["beer-hall-putsch", "hitler-chancellor", "dachau", "rearmament"]
 },
 {
   id: "rearmament", date: "1935-03-16",

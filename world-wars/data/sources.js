@@ -1029,5 +1029,20 @@ WWH.sources({
   "wiki-ellis": { title: "Earl Hancock Ellis", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Earl_Hancock_Ellis" },
   "wiki-tunney": { title: "Gene Tunney", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Gene_Tunney" },
   "wiki-john-kelly": { title: "John J. Kelly", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/John_J._Kelly" },
-  "wiki-lloyd-williams": { title: "Lloyd W. Williams", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Lloyd_W._Williams" }
+  "wiki-lloyd-williams": { title: "Lloyd W. Williams", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Lloyd_W._Williams" },
+  "ndb-rohm": { title: "Röhm, Ernst, in the Neue Deutsche Biographie, volume 21, 2003, pages 713 to 715 (in German)", publisher: "Franz Menges, Deutsche Biographie", url: "https://www.deutsche-biographie.de/118745700.html" },
+  "wiki-rohm": { title: "Ernst Röhm", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Ernst_R%C3%B6hm" },
+  "wiki-rohm-scandal": { title: "Röhm scandal", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/R%C3%B6hm_scandal" },
+  "wiki-long-knives": { title: "Night of the Long Knives", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Night_of_the_Long_Knives" },
+  "wiki-long-knives-victims": { title: "Victims of the Night of the Long Knives", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Victims_of_the_Night_of_the_Long_Knives" },
+  "ushmm-rohm": { title: "Röhm Purge", publisher: "Holocaust Encyclopedia, USHMM", url: "https://encyclopedia.ushmm.org/content/en/article/roehm-purge" },
+  "ushmm-175": { title: "Paragraph 175 and the Nazi Campaign against Homosexuality", publisher: "Holocaust Encyclopedia, USHMM", url: "https://encyclopedia.ushmm.org/content/en/article/paragraph-175-and-the-nazi-campaign-against-homosexuality" },
+  "ghi-kempka": { title: "Erich Kempka's eyewitness description of the arrests of 30 June 1934 (published 1954)", publisher: "German History in Documents and Images, German Historical Institute", url: "https://germanhistorydocs.org/en/nazi-germany-1933-1945/erich-kempkas-eyewitness-description-of-operation-hummingbird-on-june-30-1934-retrospective-account-1954" },
+  "longerich-purge": { title: "Abrechnung: Hitler, Röhm und die Morde vom 30. Juni 1934, introduction, pages 5 to 9 (in German)", publisher: "Peter Longerich, Federal Agency for Civic Education (bpb)", url: "https://www.bpb.de/system/files/dokument_pdf/Longerich_Abrechnung_Leseprobe.pdf" },
+  "avalon-law-1934": { title: "Law Relating to National Emergency Defense Measures of 3 July 1934 (text, document 2057-PS)", publisher: "Avalon Project, Yale Law School", url: "https://avalon.law.yale.edu/imt/2057-ps.asp" },
+  "frick-affidavit": { title: "Affidavit of Wilhelm Frick on the killings of 1934, 19 November 1945 (document 2950-PS)", publisher: "Nuremberg Trials Project, Harvard Law School Library", url: "https://nuremberg.law.harvard.edu/documents/1349-affidavit-on-the-killing?mode=text" },
+  "imt-goring-1946": { title: "Trial proceedings, 14 March 1946: testimony of Hermann Göring (transcript)", publisher: "Avalon Project, Yale Law School", url: "https://avalon.law.yale.edu/imt/03-14-46.asp" },
+  "frus-dodd-1934": { title: "Ambassador William E. Dodd to the Secretary of State, received 3 August 1934", publisher: "Foreign Relations of the United States, Office of the Historian", url: "https://history.state.gov/historicaldocuments/frus1934v02/d205" },
+  "hancock-2011": { title: "The Purge of the SA Reconsidered: \"An Old Putschist Trick\"? (only the abstract is free to read)", publisher: "Eleanor Hancock, Central European History, 2011", url: "https://www.cambridge.org/core/journals/central-european-history/article/abs/purge-of-the-sa-reconsidered-an-old-putschist-trick/CB9A53B3DA1A9A84D47F696F6FE4198B" },
+  "wiki-lippert": { title: "Michael Lippert", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Michael_Lippert" }
 });

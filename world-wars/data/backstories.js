@@ -722,6 +722,277 @@ WWH.stories([
   note: "The quarrel with the professor, the vote of 533 to 1, the price of the newspaper and the origin of the word \"Nazi\" rest on Wikipedia only. The section on whether the party was socialist is partly a summary from general knowledge."
 },
 {
+ "id": "ernst-rohm-account",
+ "title": "Ernst Röhm and the Night of the Long Knives",
+ "era": "peace",
+ "topic": "Ernst Röhm",
+ "intro": "He gave Hitler guns, contacts and an army of brown shirts. In the summer of 1934 Hitler had him shot in a prison cell, and then made a law that called it self-defence.",
+ "five": {
+  "who": "Ernst Röhm, chief of staff of the SA, and the men who brought him down: Hitler, Göring, Himmler, Heydrich and the leaders of the army.",
+  "when": "28 November 1887 to 1 July 1934. The killings ran from 30 June to 2 July 1934.",
+  "what": "A wounded army captain helped to make Hitler, built the SA into a force of about three million men, and was murdered with about ninety others.",
+  "why": "Röhm wanted the SA to become the new German army. The generals would not have it, the SS wanted his place, and Hitler needed the generals more than he needed Röhm.",
+  "after": "The killings were declared legal after the fact. The SA lost its power, the SS became independent, and the army swore an oath to Hitler in person."
+ },
+ "photo": {
+  "src": "rohm-hess-1932.jpg",
+  "alt": "Two men in long uniform coats and caps stand on the steps of a palace, with a servant in tails beside them",
+  "caption": "Ernst Röhm, left, and Rudolf Hess on the steps of the president's palace in Berlin, about December 1932.",
+  "credit": "Robert Sennecke agency, National Digital Archives of Poland",
+  "url": "https://commons.wikimedia.org/wiki/File:3_1_0_17_12262_33680_Adolf_Hitler%E2%80%99s_deputy_Rudolf_Hess_and_SA_Chief_of_Staff_Ernst_R%C3%B6hm_on_the_stairs_of_the_Presidential_Palace_1932-12_(Robert_Sennecke)_Narodowe_Archiwum_Cyfrowe_PDM.jpg"
+ },
+ "body": [
+  {
+   "h": "A captain from Munich"
+  },
+  "Ernst Röhm was born in Munich on 28 November 1887, the youngest of three children of a railway official. He joined the 10th Bavarian Infantry Regiment as a cadet in 1906 and became a lieutenant in 1908.",
+  "He went to war in August 1914 as a battalion adjutant. In September a wound tore up his face and left the scars that show in every later photograph. In June 1916 he was hit in the chest at Thiaumont, near Verdun. He won the Iron Cross, First Class, became a captain in 1917 and ended the war as a staff officer.",
+  {
+   "h": "The man with the guns"
+  },
+  "In the spring of 1919 he joined the volunteers of Franz Ritter von Epp, who helped to crush the soviet republic in Munich. The new army kept him on its staff there. The Treaty of Versailles limited German arms, so Röhm collected weapons from units that were going home, hid them, and supplied the private armies of the Bavarian right.",
+  "That year he met Hitler and joined the German Workers' Party. He was a patron worth having. He opened doors to officers and politicians, and he helped with men, contacts and weapons for the party's strong-arm squad, which became the SA in 1921.",
+  {
+   "events": [
+    "hitler-joins-dap",
+    "nazi-party-named",
+    "hitler-party-leader"
+   ]
+  },
+  "In September 1923 he left the army. On 8 November, when Hitler tried to seize power from a beer hall, Röhm and his own force, the Reichskriegsflagge, occupied the army's headquarters in Munich and held it for about sixteen hours. The putsch collapsed the next day. A court found him guilty of high treason and gave him fifteen months, but let him go on probation on 1 April 1924.",
+  {
+   "gallery": [
+    {
+     "src": "rohm-putsch-trial-1924.jpg",
+     "alt": "Four officers in uniform, two with swords, stand in a row in front of a building with guards behind them",
+     "caption": "Defendants in the Hitler trial, Munich 1924. From left: Robert Wagner, Heinz Pernet, Wilhelm Brückner and Ernst Röhm.",
+     "credit": "US National Archives, 242-HF-1012",
+     "url": "https://commons.wikimedia.org/wiki/File:242-HF-1012_001_Hitler_Prozess_trial_Munich_1924_R_Wagner._H_Pernet,_W_Br%C3%BCckner._E_Roehm._US_National_Archives_NARA_(US_seized_WW2_enemy_property)_Unrestricted_No_known_copyright_Cropped.jpg",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "events": [
+    "beer-hall-putsch"
+   ]
+  },
+  {
+   "h": "The quarrel, and Bolivia"
+  },
+  "While Hitler was in prison, Röhm sat briefly in the Reichstag and gathered the banned SA and similar groups in a new league, the Frontbann, of about 30,000 men. He wanted it to stand beside the party as a military force of its own. Hitler, back at the head of the party, wanted no force that he did not control. On 1 May 1925 Röhm resigned from everything.",
+  "The next years were poor ones. He wrote his memoirs, and in 1928 he gave them a title that was meant as a boast: The Story of a High Traitor. That year he took a post as a military adviser in Bolivia, with the rank of lieutenant colonel. His contract ran for 1929 and 1930.",
+  {
+   "h": "Chief of staff of the SA"
+  },
+  "In the autumn of 1930 the SA in Berlin mutinied against the party, and Hitler called him back. Röhm took over as chief of staff of the SA on 5 January 1931. Hitler kept the title of supreme leader for himself.",
+  "The Depression sent him recruits by the hundred thousand: men without work, and old soldiers who had never settled. By the end of 1933, with other right-wing leagues absorbed, about three million men wore the brown shirt. The treaty army had 100,000.",
+  "They were not a parade force. They broke up meetings, fought in the streets and beat and killed opponents. In 1933, when the Nazis had the police as well, the SA was let loose on Communists, Social Democrats, trade unionists and Jews, and ran prisons and camps of its own. The judges at Nuremberg later wrote of a reign of terror. Röhm commanded the men who carried it out.",
+  {
+   "gallery": [
+    {
+     "src": "rohm-tempelhof-1933.jpg",
+     "alt": "Men in SA uniform on horseback ride past long ranks of standing men on an open field",
+     "caption": "Röhm, on the horse in front, inspects the Berlin SA with Edmund Heines at Tempelhof, 6 August 1933.",
+     "credit": "Robert Sennecke agency, National Digital Archives of Poland",
+     "url": "https://commons.wikimedia.org/wiki/File:3_1_0_17_12795_40111_SA_leaders_Ernst_R%C3%B6hm_(on_horse_in_front)_and_Edmund_Heines_inspects_Sturmabteilung_units_Tempelhof_Berlin_August_1933_Nazi_Germany_Robert_Sennecke_Narodowe_Archiwum_Cyfrowe_szukajwarchiwach.gov._Public_domain.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "hitler-chancellor",
+    "reichstag-fire",
+    "enabling-act"
+   ]
+  },
+  {
+   "h": "The letters"
+  },
+  "Röhm was homosexual, and he hid it less than most men dared to. Paragraph 175 of the criminal code made sex between men a crime. He thought that the law was wrong and said so in letters to a doctor, Karl-Günther Heimsoth.",
+  "From April 1931 a Social Democratic newspaper in Munich, the Münchener Post, ran stories about homosexuality in the SA leadership. Some of its first material was forged. The letters to Heimsoth were real. In March 1932, before the presidential election, Helmuth Klotz, who had once been a Nazi himself, printed them in a pamphlet, and some 300,000 copies went out. Röhm was put on trial five times in 1931 and 1932 and was never convicted.",
+  "Hitler had known for years. On 6 April 1932 he declared in public that Röhm would stay. Others in the party thought differently: that spring a plot to murder Röhm, set up under the party judge Walter Buch, failed because the hired killer warned him. On 12 May Edmund Heines, Röhm's deputy, led Nazi deputies who beat Klotz up in the Reichstag building.",
+  {
+   "gallery": [
+    {
+     "src": "heines-strasser-trial-1932.jpg",
+     "alt": "Men in raincoats walk along a street between policemen in tall helmets",
+     "caption": "Edmund Heines, Gregor Strasser, Wilhelm Stegmann and Fritz Weitzel on the way to the criminal court in Berlin, May 1932. Heines, Stegmann and Weitzel got three months for the attack on Klotz.",
+     "credit": "Photographer unknown, National Digital Archives of Poland",
+     "url": "https://commons.wikimedia.org/wiki/File:3_1_0_17_12960_1_1_45927_Trial_against_Nazis_Edmund_Heines,_Gregor_Strasser,_Wilhelm_Stegmann,_Fritz_Weitzel_Berlin_May_1932_On_their_way_to_the_Criminal_court_Narodowe_Archiwum_Cyfrowe_szukajwarchiwach.gov.pl_Public_domain.jpg"
+    }
+   ]
+  },
+  {
+   "h": "A second revolution"
+  },
+  "In December 1933 Röhm became a minister of the Reich, without a department. It was not what he wanted. His men had been promised a new Germany, and many still had no jobs. He talked of a second revolution. Above all he wanted the SA to become a people's army, with the old officers reduced to training it.",
+  "The officers were appalled. Early in 1934 he put his demand on paper to Werner von Blomberg, the minister of defence. On 28 February Hitler made the two men sign an agreement that only the army would bear arms for the nation. Röhm signed. When the others had left, he is said to have called Hitler a ridiculous corporal.",
+  "Hitler had reasons to choose the generals. He meant to rearm Germany, and for that he needed professionals. President Hindenburg was dying, and Hitler could take his place only if the army agreed.",
+  {
+   "gallery": [
+    {
+     "src": "rohm-mother-1934.jpg",
+     "alt": "A heavy man in uniform and an elderly woman in black sit in carved chairs, and two dogs reach up to him",
+     "caption": "Röhm with his mother, Emilie, and two dogs, about January 1934. She outlived him by a year.",
+     "credit": "Wide World Photos, National Digital Archives of Poland",
+     "url": "https://commons.wikimedia.org/wiki/File:3_1_0_17_11354_21666_Ernst_R%C3%B6hm_(German_NSDAP_politician_SA_Sturmabteilung_leader_1887-1934)_with_mother_Emilie_Baltheiser_R%C3%B6hm_(1857-1935)_and_two_dogs_1934-01_(Wide_World_Photos_Berlin_)_Narodowe_Archiwum_Cyfrowe_PDM.jpg"
+    }
+   ]
+  },
+  {
+   "h": "The trap"
+  },
+  "Röhm had made powerful enemies. Hermann Göring saw a rival. Heinrich Himmler and Reinhard Heydrich ran the SS, which was still a part of the SA on paper. In April 1934 they gained control of the secret police in Prussia. They collected evidence against Röhm, and where there was none they made it. The story was that he planned to overthrow Hitler with French money.",
+  "On 17 June Franz von Papen, the vice-chancellor, gave a speech at Marburg against Nazi terror and against talk of a second revolution. Edgar Jung had written it. On 21 June, at Hindenburg's estate, Blomberg told Hitler that the president would declare martial law unless order was restored.",
+  "The army put itself on alert and supplied the SS with help. The league of German officers expelled Röhm. He seems to have noticed nothing. He had sent the whole SA on leave for July and was taking a cure at Bad Wiessee, a lake resort south of Munich. On 28 June Hitler told him to gather the SA leaders there for a meeting on the 30th.",
+  {
+   "h": "30 June 1934"
+  },
+  "Hitler did not wait for the meeting. He flew to Munich and landed at dawn. At the interior ministry he tore the badges off the shoulders of August Schneidhuber, the SA man who ran the Munich police. Then three cars set off for the lake. His driver, Erich Kempka, described the morning twenty years later.",
+  "It was between six and seven. The Hotel Hanselbauer was still asleep. Hitler went in with a few men, among them Joseph Goebbels and Viktor Lutze, and detectives followed. By Kempka's account Hitler went into Röhm's room with a whip in his hand and told him that he was under arrest. Röhm, half awake, answered: \"Heil, my Führer.\"",
+  "Edmund Heines was found in bed with a young SA man, which the propaganda later made the most of. The prisoners were locked in the laundry room and then driven to Munich in a hired bus. A truck of armed SA men arrived in the middle of it. Hitler ordered them home, and they went. Röhm sat in the hall and drank coffee.",
+  "At ten o'clock Goebbels telephoned Göring in Berlin and gave the code word, Kolibri, which means hummingbird. The killing began there and in Silesia too.",
+  {
+   "h": "Who was killed"
+  },
+  "In Munich the prisoners were taken to Stadelheim prison. Hitler went through the list. That evening an SS squad under Sepp Dietrich shot six SA leaders in the yard: Heines, Schneidhuber, Hans Hayn, Peter von Heydebreck, Wilhelm Schmid and Hans Erwin von Spreti. Karl Ernst, who led the SA in Berlin, was arrested on the coast as he was leaving on his honeymoon, flown back and shot.",
+  {
+   "gallery": [
+    {
+     "src": "karl-ernst-wedding-1934.jpg",
+     "alt": "A bride, a young man in uniform and an older, heavy man in uniform stand side by side behind flowers",
+     "caption": "Karl Ernst at his wedding in May 1934, with Röhm, right, as a guest. Both were shot a few weeks later.",
+     "credit": "Photographer unknown, Berlin Document Center",
+     "url": "https://commons.wikimedia.org/wiki/File:RoehmErnstwedding.jpg"
+    }
+   ]
+  },
+  "Many of the dead had nothing to do with the SA. It was a chance to settle old scores.",
+  {
+   "table": [
+    [
+     "Victim",
+     "Who that was",
+     "What happened"
+    ],
+    [
+     "Kurt von Schleicher",
+     "Hitler's predecessor as chancellor",
+     "Shot at home near Potsdam, with his wife Elisabeth"
+    ],
+    [
+     "Ferdinand von Bredow",
+     "General, close to Schleicher",
+     "Shot in Berlin"
+    ],
+    [
+     "Gregor Strasser",
+     "Once second only to Hitler in the party",
+     "Shot in a cell of the secret police in Berlin"
+    ],
+    [
+     "Herbert von Bose",
+     "Papen's press chief",
+     "Shot in Papen's own offices"
+    ],
+    [
+     "Edgar Jung",
+     "Writer of the Marburg speech",
+     "Shot, and left in a ditch near Oranienburg"
+    ],
+    [
+     "Erich Klausener",
+     "Leader of Catholic Action in Berlin",
+     "Shot in his office in the transport ministry"
+    ],
+    [
+     "Gustav von Kahr",
+     "The man who had stopped Hitler in 1923, aged 71",
+     "Shot at Dachau"
+    ],
+    [
+     "Fritz Gerlich",
+     "Catholic journalist and opponent of the Nazis",
+     "Killed at Dachau"
+    ],
+    [
+     "Willi Schmid",
+     "Music critic",
+     "Killed at Dachau because he was mistaken for someone else"
+    ]
+   ]
+  },
+  {
+   "events": [
+    "night-of-the-long-knives",
+    "dachau"
+   ]
+  },
+  {
+   "h": "Ten minutes in a cell"
+  },
+  "Röhm was not among the first six. Hitler hesitated for a day. On 1 July he gave in, but wanted Röhm to do it himself. Theodor Eicke, the commandant of Dachau, and his adjutant Michael Lippert went to the cell with a pistol and a single bullet, and gave him ten minutes.",
+  "No shot came. According to William L. Shirer, Röhm had said that if he was to be killed, Adolf should do it himself. The two SS men went back in and shot him. He was 46. He is buried in the Westfriedhof in Munich.",
+  {
+   "gallery": [
+    {
+     "src": "rohm-death-record-1934.jpg",
+     "alt": "A printed form filled in with old German handwriting and signed by an official",
+     "caption": "The entry for Röhm in the Munich register of deaths, 4 July 1934. It gives his age, the prison's address and the hour, six in the afternoon. The printed form says only that he died. A pencil note in the corner adds: shot.",
+     "credit": "Munich registry office",
+     "url": "https://commons.wikimedia.org/wiki/File:SUR%C3%B6hm.jpg",
+     "label": "Document"
+    }
+   ]
+  },
+  {
+   "h": "Murder made legal"
+  },
+  "On 3 July the cabinet passed a law of a single sentence. It declared that the measures of 30 June, 1 July and 2 July were lawful, as defence of the state in an emergency. Hitler, Wilhelm Frick and the minister of justice, Franz Gürtner, signed it. Göring ordered the police to burn the files.",
+  "On 13 July Hitler told the Reichstag that 77 people had died and that in that hour he had been the supreme judge of the German people. He offered no proof of a plot. The American ambassador, William E. Dodd, reported to Washington that the evidence did not support his claims.",
+  "In 1945 Frick, by then a prisoner at Nuremberg, swore that about a hundred people had been killed without any trial, and that some of them had nothing to do with a putsch. In the dock Göring said that he took full responsibility for what was done.",
+  {
+   "h": "What came of it"
+  },
+  {
+   "list": [
+    "The SA, now under Viktor Lutze, never mattered in politics again. The Nuremberg judges decided not to call it a criminal organization, partly for that reason.",
+    "The SS was made independent of the SA on 20 July 1934. It took over the concentration camps, and Eicke became their inspector.",
+    "The army had helped, and had kept silent when two of its generals were murdered. When Hindenburg died on 2 August, Hitler took over his office, and Blomberg had every soldier swear loyalty to Hitler by name.",
+    "The regime had used Röhm's private life as an excuse. In 1935 it made Paragraph 175 much harsher. Convictions rose from 948 in 1934 to about 8,500 in 1938, and thousands of men were sent to concentration camps.",
+    "In 1957 a court in Munich gave Sepp Dietrich and Michael Lippert eighteen months each for their part in the killings. Eicke had died in the war."
+   ]
+  },
+  "Röhm was cut out of the record as well. The party film of 1933, which showed him beside Hitler, was withdrawn. There was no putsch in June 1934 for anyone to put down. The historian Peter Longerich calls the story a brazen and badly made lie.",
+  {
+   "events": [
+    "rearmament"
+   ]
+  }
+ ],
+ "sources": [
+  "ndb-rohm",
+  "lemo-rohm",
+  "wiki-rohm",
+  "wiki-rohm-scandal",
+  "ushmm-rohm",
+  "ghi-kempka",
+  "longerich-purge",
+  "hancock-2011",
+  "wiki-long-knives",
+  "wiki-long-knives-victims",
+  "avalon-law-1934",
+  "frick-affidavit",
+  "imt-goring-1946",
+  "frus-dodd-1934",
+  "imt-organizations",
+  "ushmm-175",
+  "wiki-lippert"
+ ],
+ "uncertain": "The number of dead is not settled. The regime admitted 77, researchers have found about 90 names, and older estimates run to 150 or 200. The size of the SA in 1934 is given as three million by the Holocaust museum in Washington and 4.5 million by the German Historical Museum. The hour of Röhm's death differs too: histories say shortly before three in the afternoon, the register of deaths says six. Kempka told his story twenty years later and heard about the scene in Röhm's room from a detective. Röhm's last words come from Shirer, who was not there, and the wording varies. Much about the letters and the plot of 1932 rests on Wikipedia, which cites specialist studies. So does the remark about the ridiculous corporal."
+},
+{
   id: "versailles-to-hitler", title: "Did Versailles cause the Second World War?", era: "peace", topic: "From Versailles to Hitler",
   intro: "The treaty left a grievance. It took the Depression, and a series of choices, to turn that into a dictatorship.",
   five: {
