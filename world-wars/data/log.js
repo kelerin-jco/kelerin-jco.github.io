@@ -941,5 +941,12 @@ WWH.log([
   note: "The 1st Division's shoulder patch is in the account of the American divisions. American soldiers of the First World War now show a bronze US collar disc, drawn for this site, as their service emblem. The \"I Want You\" poster is now in color.",
   added: {},
   changed: { stories: ["aef-divisions-account"] }
+},
+{
+  at: "2026-12-30T20:03-06:00",
+  title: "The aircraft star for the US Army Air Service",
+  note: "Billy Mitchell, Mason Patrick and Charles T. Menoher now show the blue disc with a white star and red center as the emblem of the Air Service.",
+  added: {},
+  changed: { people: ["mitchell", "mason-patrick", "menoher"] }
 }
 ]);

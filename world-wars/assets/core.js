@@ -112,7 +112,8 @@ const WWH = {
     "arab-revolt": { name: "Arab Revolt, 1916", file: "arab-revolt", country: "Arab lands" }
   },
   /* Service branches for the biographies. "file" is a drawing in assets/emblems/, one for each kind of service.
-     They are this site's own drawings, not official insignia, except marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     They are this site's own drawings, not official insignia, except us-army-ww1.svg and air-service.svg, drawn after the real
+     collar disc and aircraft star (Joe's choice), and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   branches: {
     "us-navy": { name: "US Navy", file: "navy" },
@@ -121,7 +122,7 @@ const WWH = {
     "us-army": { name: "US Army", file: "army" },
     "us-army-ww1": { name: "US Army, First World War", file: "us-army-ww1" },
     "us-signal-corps": { name: "US Army Signal Corps", file: "us-army-ww1" },
-    "us-air-service": { name: "US Army Air Service", file: "air" },
+    "us-air-service": { name: "US Army Air Service", file: "air-service" },
     "us-army-air-forces": { name: "US Army Air Forces (Air Corps)", file: "air" },
     "us-navy-intelligence": { name: "US Navy intelligence", file: "intelligence" },
     "uk-army": { name: "British Army", file: "army" },
