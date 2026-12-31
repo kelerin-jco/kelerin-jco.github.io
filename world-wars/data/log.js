@@ -1008,5 +1008,12 @@ WWH.log([
   note: "The landing in Provence, the army from Africa, Toulon and Marseille, the Vercors, and the sieges of Saint-Malo and Brest, with two maps, six events and seventeen biographies. It follows on from the Battle for Normandy.",
   added: { stories: ["southern-france-brest-account"], events: ["vercors", "saint-malo-1944", "operation-dragoon", "toulon-marseille-1944", "montelimar", "battle-for-brest"], people: ["patch", "truscott", "devers", "maitland-wilson", "hewitt", "frederick", "audie-murphy", "de-lattre", "monsabert", "cammaerts", "granville", "wiese", "middleton", "walter-robertson", "simpson-william", "aulock", "ramcke"] },
   changed: { events: ["overlord", "operation-cobra", "falaise-pocket", "paris-liberated"] }
+},
+{
+  at: "2026-12-30T20:47-06:00",
+  title: "The US Navy emblem in the biographies",
+  note: "55 people who served in the US Navy in the Second World War now show the Navy's official emblem. Naval airmen keep their wings beside it.",
+  added: {},
+  changed: {}
 }
 ]);

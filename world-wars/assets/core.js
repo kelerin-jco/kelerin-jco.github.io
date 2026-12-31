@@ -115,10 +115,12 @@ const WWH = {
   /* Service branches for the biographies. "file" is a drawing in assets/emblems/, one for each kind of service.
      They are this site's own drawings, not official insignia, except us-army-ww1.svg, air-service.svg and us-29th-division.svg,
      drawn after the real collar disc, aircraft star and shoulder patch (Joe's choice), us-4th-armored.svg, the shoulder patch
-     from Wikimedia Commons ("shape" keeps a patch from being cut to a circle), and marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     from Wikimedia Commons ("shape" keeps a patch from being cut to a circle), us-navy-ww2.svg, the Navy's emblem from Wikimedia
+     Commons for its people of the Second World War, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   branches: {
     "us-navy": { name: "US Navy", file: "navy" },
+    "us-navy-ww2": { name: "US Navy", file: "us-navy-ww2", note: "The eagle, anchor and shield is the official emblem of the US Navy. The Navy and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-naval-air": { name: "US Navy, naval aviation", file: "naval-air" },
     "us-marines": { name: "US Marine Corps", file: "marines", note: "The eagle, globe and anchor is the modern emblem of the US Marine Corps. The Marine Corps and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-army": { name: "US Army", file: "army" },
