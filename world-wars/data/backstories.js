@@ -5129,5 +5129,397 @@ WWH.stories([
  ],
  "uncertain": "The German national biography gives 22 April 1966 as the day he died. The Stuttgarter Zeitung and most other accounts say 21 April. The number at his funeral is given as 4,000, 5,000 or 6,000. His first marriage ended in 1937 or in January 1942. He gave himself up on 8 or 9 May 1945, at Kufstein by the German account. His early release is put in October 1955 by most sources and in 1956 by the National WWII Museum. The end of his second sentence is given as February 1958 in some places. The German national biography says February 1959. Wikipedia says that a Soviet court sentenced him to death in his absence in 1943 for the crimes at Kharkov, but the accounts of the Kharkov trial read for this page do not name him. Sources also differ on whether Rundstedt called him decent or capable. The archive's date for the picture with Greek prisoners is wrong.",
  "note": "These points rest on Wikipedia and popular history sites, and the books they cite: the crimes in Poland and near Kharkov with their numbers, the hospital in Kharkov, the factory round-up in Berlin, his words to Rommel, his remarks on Himmler and on the shooting of Jews, the armbands, and the reports of what Hitler, Rundstedt and Mellenthin said about him. The claim that he protested to Hitler comes from a page that draws on Franz Kurowski, a writer known for flattering portraits of German soldiers. Clark's chapter was known here from its published summary only, and the biography of Peiper, by an American writer, from a citation. The verdict of 1957 and the trial record of 1946 were not read."
+},
+{
+ "id": "battle-of-britain-account",
+ "title": "The Battle of Britain: the airmen who stopped an invasion",
+ "era": "ww2",
+ "topic": "The Battle of Britain",
+ "intro": "In the summer of 1940 fewer than 3,000 airmen stood between Hitler and Britain. Many were barely 20, and one in five came from abroad. This is what they did, day after day, and what it cost them.",
+ "five": {
+  "who": "2,937 airmen of RAF Fighter Command, from Britain and 14 other countries, and the ground crews, plotters and observers behind them, against three German air fleets under Hermann Göring.",
+  "when": "10 July to 31 October 1940. The hardest fighting was from 12 August to 15 September.",
+  "what": "The German air force tried to destroy the RAF so that an invasion fleet could cross the Channel. It attacked ships, radar stations, airfields and then London, and was beaten back each time.",
+  "why": "Britain refused to make peace after the fall of France. Hitler needed control of the air before he could land an army.",
+  "after": "Hitler put off the invasion on 17 September 1940 and never came back to it. 544 of the airmen died in the battle and 795 more before the war ended. Night bombing of British cities went on until May 1941."
+ },
+ "photo": {
+  "src": "bob-scramble.jpg",
+  "alt": "Seven airmen in flying gear run across an airfield toward their parked fighters",
+  "caption": "Pilots run to their aircraft during the Battle of Britain, 25 July 1940.",
+  "credit": "Official photographer, Imperial War Museums HU 49253",
+  "url": "https://commons.wikimedia.org/wiki/File:Pilot_seen_running_to_fighter.jpg"
+ },
+ "faces": {
+  "Park": "park",
+  "Bader": "bader",
+  "Malan": "malan",
+  "Lacey": "lacey",
+  "Lock": "lock",
+  "Nicolson": "nicolson",
+  "Deere": "deere",
+  "Hillary": "hillary",
+  "Holmes": "ray-holmes",
+  "Fiske": "fiske",
+  "Frantisek": "frantisek",
+  "Urbanowicz": "urbanowicz",
+  "Paszkiewicz": "paszkiewicz",
+  "Hannah": "john-hannah",
+  "Beaverbrook": "beaverbrook",
+  "Hemingway": "hemingway",
+  "Kesselring": "kesselring",
+  "Sperrle": "sperrle",
+  "Townsend": "townsend",
+  "Galland": "galland",
+  "Hughes": "pat-hughes",
+  "Henderson": "elspeth-henderson"
+ },
+ "body": [
+  "By the end of June 1940 Germany held the coast of Europe from Norway to Spain. The British army had come home from Dunkirk without most of its guns. Hitler expected Britain to ask for terms. When it did not, he ordered his forces on 16 July to prepare a landing in southern England.",
+  "The landing had one condition. The Royal Air Force had to be beaten first, or its bombers and the Royal Navy would wreck the crossing. Göring promised to do it. The men who had to stop him flew alone in single-seat fighters, usually outnumbered, and often several times a day.",
+  {
+   "events": [
+    "fall-of-france",
+    "dunkirk",
+    "sea-lion"
+   ]
+  },
+  {
+   "h": "The Few"
+  },
+  "The RAF later gave a special clasp to every airman who flew at least one authorized fighter sortie between 10 July and 31 October 1940. The Battle of Britain Monument in London lists 2,937 of them. 2,342 were from Great Britain. The other 595, one in five, came from 14 other countries.",
+  {
+   "table": [
+    [
+     "Country",
+     "Airmen",
+     "Country",
+     "Airmen"
+    ],
+    [
+     "Great Britain",
+     "2,342",
+     "South Africa",
+     "25"
+    ],
+    [
+     "Poland",
+     "145",
+     "France",
+     "13"
+    ],
+    [
+     "New Zealand",
+     "127",
+     "Ireland",
+     "10"
+    ],
+    [
+     "Canada",
+     "112",
+     "United States",
+     "9"
+    ],
+    [
+     "Czechoslovakia",
+     "88",
+     "Rhodesia",
+     "3"
+    ],
+    [
+     "Australia",
+     "32",
+     "Barbados, Jamaica and Newfoundland",
+     "1 each"
+    ],
+    [
+     "Belgium",
+     "28",
+     "",
+     ""
+    ]
+   ]
+  },
+  "Popular memory has made them all young gentlemen from good schools. Some were. Many others were sergeants. George Unwin, one of the best shots in 19 Squadron, was a miner's son. Bob Doe, the son of a gardener and a cook, had been an office boy at a newspaper. James \"Ginger\" Lacey had been a pharmacist's apprentice, and Ray Holmes a crime reporter.",
+  "Many were in their teens or early twenties. The oldest was Sydney Carlin, an air gunner of 51. Not all were pilots, since some aircraft carried gunners and radio operators.",
+  {
+   "h": "Spitfires, Hurricanes and the men who made them"
+  },
+  "Two fighters carried the battle. The Hurricane, designed by Sydney Camm, was the more numerous. The Spitfire was faster and the equal of the best German fighter, the Messerschmitt 109. Its designer, R. J. Mitchell, had worked on it through cancer and died in 1937 at 42, before it entered service.",
+  "Geoffrey Page flew both. To him they were both delightful aircraft. The Hurricane was the \"bulldog\" and the Spitfire the \"greyhound\".",
+  "Losses had to be made good at once. Lord Beaverbrook, a newspaper owner whom Churchill put in charge of aircraft production in May, pushed the factories and repair shops without mercy. In July they delivered 496 fighters, when the plan had been 329. Production was already rising when he arrived, and how much credit he deserves is still argued over. Dowding had no doubts: he wrote that Beaverbrook \"gave us those machines\".",
+  {
+   "h": "The system"
+  },
+  "The airmen had help that the Germans never fully understood. Hugh Dowding, the head of Fighter Command, had spent four years building a warning network. A chain of radar stations, grown out of an experiment by Robert Watson-Watt in 1935, saw aircraft coming over the sea. Some 30,000 volunteers of the Observer Corps followed them over land.",
+  {
+   "gallery": [
+    {
+     "src": "bob-poling-radar.jpg",
+     "alt": "Tall steel and wooden radar masts stand in a row above flat fields",
+     "caption": "The radar station at Poling in Sussex, photographed in 1945. Dive bombers knocked it out on 18 August 1940.",
+     "credit": "Royal Air Force official photographer, Imperial War Museums CH 15173",
+     "url": "https://commons.wikimedia.org/wiki/File:Chain_Home_radar_installation_at_Poling,_Sussex,_1945._CH15173.jpg"
+    },
+    {
+     "src": "bob-ops-room.jpg",
+     "alt": "Men and a woman in uniform sit at telephones on two levels above a map table",
+     "caption": "The operations room at Duxford, September 1940. From rooms like this the controllers spoke to the pilots.",
+     "credit": "Stanley Arthur Devon, Imperial War Museums CH 1401",
+     "url": "https://commons.wikimedia.org/wiki/File:Interior_of_RAF_Fighter_Command%27s_Sector_%27G%27_Operations_Room_at_Duxford,_Cambridgeshire,_September_1940._CH1401.jpg"
+    }
+   ]
+  },
+  "Reports ran by telephone to Dowding's headquarters at Bentley Priory and out again to the groups and sector stations. There, women of the Women's Auxiliary Air Force, the WAAF, pushed markers across a map table to show each raid. A controller then talked the fighters toward it by radio. Because of this the RAF did not have to fly standing patrols. It could wait, and send the few aircraft it had to the right place.",
+  "The southeast, where most raids came, belonged to 11 Group under Keith Park, a New Zealander who had fought at Gallipoli. He flew his own Hurricane from airfield to airfield to see his squadrons. Across the Channel stood the air fleets of Albert Kesselring and Hugo Sperrle, with a smaller one in Norway. Together they had about 2,500 aircraft.",
+  {
+   "h": "Over the Channel"
+  },
+  "In July the Germans attacked ships in the Channel to draw the fighters out. Pilots who came down in the sea had little chance. They had life jackets that they had to blow up themselves, and there was no proper rescue service yet. About 200 airmen were lost at sea during the battle.",
+  "The British still flew in tight threes, watching each other's wings instead of the sky. German pilots, taught by Werner Mölders and others in Spain, flew in loose pairs and fours. Adolph \"Sailor\" Malan, a South African who led 74 Squadron, was among the first to drop the old way. He boiled his experience down to ten rules, which spread through Fighter Command. They came to this: get close, shoot in short bursts, never fly straight for more than half a minute, and get out.",
+  {
+   "h": "Eagle Day"
+  },
+  "The main attack was called Eagle Day. On 12 August bombers hit the radar stations, and Ventnor, on the Isle of Wight, went off the air. On the 13th the Germans flew 1,485 sorties. It began in confusion, because an order to wait for better weather did not reach everyone. They lost 45 aircraft and the RAF 13 fighters. Much of the bombing fell on airfields that had nothing to do with Fighter Command.",
+  "On 15 August came the biggest day yet, with about 1,790 German sorties. Aircraft from Norway made for the northeast, sure that every fighter had gone south. They ran into squadrons resting there and lost 15 aircraft without shooting down one. The day cost the Germans 75 aircraft and Fighter Command 34. The official history calls it one of the turning points of the war.",
+  "Göring then made a mistake that helped to decide the battle. The attacks on the radar stations, which Germany's own commanders thought were doing little, soon stopped.",
+  {
+   "events": [
+    "eagle-day"
+   ]
+  },
+  {
+   "h": "Fire in the cockpit"
+  },
+  "What pilots feared most was fire. The fuel was in front of them, and a hit could fill the cockpit with flame in seconds. On 12 August Geoffrey Page, 20 years old, was shot down in flames over the Channel and came down in the sea with terrible burns to his hands and face.",
+  "On 16 August James Nicolson was on his first combat patrol, near Southampton, when four cannon shells hit his Hurricane. He was wounded in the eye and foot, and the aircraft caught fire. He was about to jump when a German fighter flew into his sights. He stayed in the burning cockpit and kept shooting until it went down. As he hung from his parachute, badly burned, Home Guard men below shot at him by mistake and hit him. He received the Victoria Cross, the only one given to a man of Fighter Command in the whole war.",
+  "The same day Billy Fiske, an American, brought his crippled Hurricane back to Tangmere while dive bombers were wrecking the airfield. It burst into flames as it landed. Fiske had won two Olympic gold medals in the bobsled and had passed himself off as a Canadian to join the RAF. Two ground crewmen pulled him out under the bombs. He died the next day. His plaque in St. Paul's Cathedral reads: \"An American citizen who died that England might live.\"",
+  {
+   "gallery": [
+    {
+     "src": "bob-americans.jpg",
+     "alt": "Three smiling airmen in uniform look at a badge on the sleeve of the shortest of them",
+     "caption": "Three Americans who flew in the battle: Eugene Tobin, Vernon \"Shorty\" Keough and Andrew Mamedoff, by then in the new Eagle Squadron, October 1940. None of them lived to see the end of 1941.",
+     "credit": "B. J. Daventry, Royal Air Force, Imperial War Museums CH 1442",
+     "url": "https://commons.wikimedia.org/wiki/File:Three_American_pilots_of_No._71_(Eagle)_Squadron_RAF,_Pilot_Officers_A_Mamedoff,_V_C_%27Shorty%27_Keough_and_G_Tobin,_show_off_their_new_squadron_badge_at_Church_Fenton,_Yorkshire,_October_1940._CH1442.jpg"
+    }
+   ]
+  },
+  "The burned went to Archibald McIndoe, a New Zealand surgeon at East Grinstead. He noticed that men who had come down in the sea healed better than those who fell on land, and began to use salt baths. He rebuilt faces and hands over many operations. He also threw out the hospital uniforms and asked the town to invite his patients in. They called themselves the Guinea Pig Club. By the end of the war it had 649 members.",
+  {
+   "gallery": [
+    {
+     "src": "bob-mcindoe-theatre.jpg",
+     "label": "Picture",
+     "alt": "A painting of a surgeon and his team in masks around a patient on an operating table",
+     "caption": "Archibald McIndoe operating at East Grinstead. Painting by Anna Zinkeisen, 1944, shown here in black and white.",
+     "credit": "Anna Zinkeisen, Imperial War Museums, Art.IWM ART LD 6001",
+     "url": "https://commons.wikimedia.org/wiki/File:Archibald_Mcindoe_-_Consultant_in_Plastic_Surgery_to_the_Royal_Air_Force,_operating_at_the_Queen_Victoria_Plastic_and_Jaw_Injury_centre,_East_Grinstead_Art.IWMARTLD6001.jpg"
+    }
+   ]
+  },
+  "One injury changed medicine. On 15 August Gordon Cleaver of 601 Squadron was hit, and splinters of his plastic canopy flew into his eyes. He lost one eye. His doctor, Harold Ridley, saw that the eye that was left did not reject the plastic. In November 1949 Ridley put the first artificial lens into a patient with a cataract.",
+  {
+   "h": "The hardest day, and the speech"
+  },
+  "On 18 August the two sides together lost more aircraft than on any other day of the battle, counting those destroyed on the ground. Bombers came in at rooftop height over Kenley. The Stuka dive bombers, the terror of Poland and France, were cut to pieces along the south coast and were soon withdrawn from the battle.",
+  "Two days later Churchill spoke in the House of Commons. He praised the airmen as \"undaunted by odds, unwearied in their constant challenge and mortal danger\". Then he said: \"Never in the field of human conflict was so much owed by so many to so few.\" The men have been the Few ever since. In the next breath he asked people not to forget the bomber crews, who flew to Germany night after night.",
+  {
+   "events": [
+    "hardest-day"
+   ]
+  },
+  {
+   "h": "The worst two weeks"
+  },
+  "From 24 August the Germans turned on the airfields around London. Biggin Hill, Hornchurch, North Weald, Debden and Kenley were bombed again and again. Alan Deere, a New Zealander, was moving off for takeoff at Hornchurch on 31 August when a bomb threw his Spitfire onto its back. Another pilot dragged him out of the wreck. He called his memoirs Nine Lives.",
+  {
+   "gallery": [
+    {
+     "src": "bob-station-attack.jpg",
+     "alt": "Smoke rises from bomb bursts beside an earth wall that shelters a fighter",
+     "caption": "An RAF station under attack, 1940. A Spitfire stands inside the earth walls on the left.",
+     "credit": "Photographer unknown, Royal Air Force campaign diaries",
+     "url": "https://commons.wikimedia.org/wiki/File:RAF_station_under_attack_during_Battle_of_Britain_1940.jpg"
+    },
+    {
+     "src": "bob-waaf-duxford.jpg",
+     "alt": "Four women in uniform with headsets sit in wicker chairs at a telephone board while an airman stands beside them",
+     "caption": "Women of the WAAF take reports of enemy aircraft at Duxford, September 1940.",
+     "credit": "Stanley Arthur Devon, Imperial War Museums CH 1404",
+     "url": "https://commons.wikimedia.org/wiki/File:WAAF_telephone_operators_in_RAF_Fighter_Command%27s_Sector_%27G%27_Operations_Room_at_Duxford,_Cambridgeshire,_receiving_reports_of_enemy_aircraft_plots_from_Observer_Corps_posts,_September_1940._CH1404.jpg"
+    }
+   ]
+  },
+  "At Biggin Hill 39 people died on 30 August. As the raids went on, Elspeth Henderson and Helen Turner stayed at their telephones while their building was hit and left only when it was on fire. Joan Mortimer ran out among unexploded bombs to mark them with red flags. All three received the Military Medal. Only six went to women of the WAAF in the whole war.",
+  "Park's group lost 295 aircraft between 23 August and 6 September. 103 of its pilots were killed and 128 wounded. Fighters could be replaced. Pilots could not. Of about 1,000 who had started, only some 250 were left by early September, according to a study in the RAF's own journal. Training was cut from four weeks to two, and some new men came to their squadrons after as few as nine hours in the kind of aircraft they would fight in.",
+  "\"We were desperately short of pilots,\" Deere remembered. Two young New Zealanders sent to his squadron did not last long.",
+  {
+   "h": "Tired men"
+  },
+  "The day began before dawn at a hut beside the aircraft. Then came the waiting, until the telephone rang and they ran. A fight lasted minutes. They landed, reported, and waited again while the ground crews filled the tanks and guns.",
+  "Denys Gillam of 616 Squadron fell asleep at the controls. \"I realised I was upside down and diving hard to the ground,\" he said. Harold Bird-Wilson recalled that pilots prayed for bad weather. George Bennions, badly burned, felt \"just as though half my life had been taken\".",
+  {
+   "gallery": [
+    {
+     "src": "bob-debrief.jpg",
+     "alt": "Three pilots in life jackets talk to an officer who has his back to the camera, beside a car and a Spitfire",
+     "caption": "Pilots of 19 Squadron, Brian Lane among them, report to their intelligence officer at Fowlmere, September 1940.",
+     "credit": "Stanley Arthur Devon, Imperial War Museums CH 1371",
+     "url": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Fighter_Command,_1939-1945._CH1371.jpg"
+    },
+    {
+     "src": "bob-camera-gun.jpg",
+     "alt": "Blurred view of two bombers with lines of tracer bullets streaming toward one of them",
+     "caption": "Seen through the gun camera of a Spitfire: bullets hit a Heinkel 111 bomber, 25 September 1940.",
+     "credit": "609 Squadron RAF, Imperial War Museums CH 1823",
+     "url": "https://commons.wikimedia.org/wiki/File:Spitfires_camera_gun_film_shows_tracer_ammunition.jpg"
+    }
+   ]
+  },
+  "Brian Lane, who took over 19 Squadron in September, was 23. His men said that he knew everyone under his command by first name. John Hemingway, an Irishman of 21, was shot down twice in eight days in August and went back to his squadron both times. His commander, Peter Townsend, was shot down on 31 August and lost a toe.",
+  {
+   "h": "The Poles and Czechs"
+  },
+  "Some of the best pilots had already lost one or two countries. Poles and Czechoslovaks had escaped through Romania and France, and many had more fighting behind them than their British teachers. The RAF doubted them at first and kept them on training flights.",
+  "On 30 August Ludwik Paszkiewicz of 303 Squadron, a Polish unit at Northolt, broke away from such a flight to attack a German aircraft and shot it down. He was told off, and then congratulated. The squadron went into action the next day. It claimed 126 victories in 42 days, more than any other in the battle. Later research puts the real figure nearer 79. Its pilots had their guns set to meet at 200 yards, half the usual distance, and went in close.",
+  {
+   "gallery": [
+    {
+     "src": "bob-303-squadron.jpg",
+     "alt": "A line of pilots in life jackets walks toward the camera from a Hurricane",
+     "caption": "Pilots of 303 Polish Squadron with one of their Hurricanes, October 1940.",
+     "credit": "Stanley Arthur Devon, Imperial War Museums CH 1535",
+     "url": "https://commons.wikimedia.org/wiki/File:Pilots_of_No._303_(Polish)_Squadron_RAF_with_one_of_their_Hawker_Hurricanes,_October_1940._CH1535.jpg"
+    }
+   ]
+  },
+  "Witold Urbanowicz, who led it for much of September, claimed 15. Josef Frantisek, a Czech who had joined the Poles, claimed 17 in four weeks. He would not keep formation, so his commanders let him hunt alone. He died in a crash on 8 October that nobody has explained. 29 Poles died in the battle. Dowding wrote that without the Polish squadrons he hesitated to say that the outcome would have been the same.",
+  {
+   "h": "London"
+  },
+  "On the afternoon of 7 September about 300 bombers and 600 fighters flew to London and set the docks on fire. 448 Londoners were killed. It was a disaster for the city. It was also a relief for the airfields, which could now repair their runways and telephone lines. Kesselring had pressed for the attack because he thought that the RAF was almost finished. Sperrle did not believe it.",
+  "That day Pat Hughes, the most successful Australian of the battle, went down with the bomber he was attacking. He was 22 and had been married for five weeks.",
+  {
+   "gallery": [
+    {
+     "src": "bob-wapping.jpg",
+     "alt": "A twin-engine bomber seen from above over a bend in the river and dense streets",
+     "caption": "A Heinkel 111 over Wapping and the London docks, 7 September 1940, photographed from another German aircraft.",
+     "credit": "German Air Force photographer",
+     "url": "https://commons.wikimedia.org/wiki/File:Heinkel_He_111_over_Wapping,_East_London.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "blitz"
+   ]
+  },
+  {
+   "h": "15 September"
+  },
+  "The Germans believed that the RAF was down to its last fighters. On Sunday 15 September they came for London twice. Squadrons met them all the way in. German crews, told that there was almost no one left, saw five British squadrons arrive together over the city.",
+  "Churchill was in Park's operations room at Uxbridge. He watched the lights on the wall show squadron after squadron in action and asked what reserves there were. \"There are none,\" Park said.",
+  "Over London that morning Ray Holmes attacked a Dornier bomber and found that he had no bullets left. He flew his Hurricane into its tail. The bomber broke up and crashed at Victoria Station. Holmes jumped and came down by parachute in a dustbin.",
+  "The British announced 185 German aircraft shot down. The true number was between 56 and 58. It was enough. Two days later Hitler postponed the invasion until further notice. The day is still kept in Britain as Battle of Britain Day.",
+  {
+   "events": [
+    "battle-of-britain-day"
+   ]
+  },
+  {
+   "h": "The other crews"
+  },
+  "Fighters were not the whole story. Bombers attacked the invasion barges in the Channel ports night after night. On 15 September a Hampden bomber was hit over Antwerp and caught fire. Its radio operator, John Hannah, was 18. He fought the flames with extinguishers, then with his logbook and his hands, and the pilot got the aircraft home. Hannah received the Victoria Cross. His health never recovered, and he died in 1947 at 25.",
+  "The roll of honor in Westminster Abbey names 1,497 airmen who died in those months. 732 were from Bomber Command, 449 from Fighter Command and 268 from Coastal Command.",
+  "Ground crews worked through the raids and through the night. At one depot men worked two shifts of twelve hours and turned out Spitfires in 48 hours, and some of these flew into battle the same day.",
+  {
+   "h": "The quarrel over tactics"
+  },
+  "Park sent up squadrons singly or in pairs, to hit bombers before they reached their targets. His neighbor in 12 Group, Trafford Leigh-Mallory, wanted to gather three to five squadrons in a \"Big Wing\". Its champion was Douglas Bader, who had lost both legs in a crash in 1931 and talked his way back into the RAF. The wing took too long to form and claimed far more victories than it had won. Most historians side with Park.",
+  "At the time he lost. Dowding was replaced on 24 November and Park in December, by Leigh-Mallory. Arthur Tedder, later head of the RAF, said of Park: \"If ever any one man won the Battle of Britain, he did.\"",
+  {
+   "h": "The cost"
+  },
+  {
+   "table": [
+    [
+     "Day",
+     "German aircraft lost",
+     "Fighter Command aircraft lost"
+    ],
+    [
+     "13 August, Eagle Day",
+     "45",
+     "13"
+    ],
+    [
+     "15 August",
+     "75",
+     "34"
+    ],
+    [
+     "18 August, the hardest day",
+     "71",
+     "27"
+    ],
+    [
+     "15 September",
+     "56 to 58",
+     "23 to 29"
+    ]
+   ]
+  },
+  "544 of the 2,937 airmen were killed in the battle. Another 795 died before the war was over, so almost half did not live to see peace. Eric Lock, the most successful British pilot of the battle, disappeared over France in August 1941. He was 22. Richard Hillary wrote one of the finest books of the war, The Last Enemy, after McIndoe had rebuilt his face and hands. He went back to flying and was killed in January 1943.",
+  "The Germans lost more. One count gives 1,977 aircraft and more than 2,500 men dead for the whole battle. Nearly a thousand more were taken prisoner, because they came down in Britain or off its coast.",
+  {
+   "h": "What they achieved"
+  },
+  "The RAF did not destroy the German air force. It stayed in the fight, and that was all it had to do. Hitler had lost for the first time. Britain stayed in the war, and four years later it was the base for the invasion of Normandy.",
+  "Historians share out the credit differently. Radar and Dowding's system, the factories, the Royal Navy, the bomber crews and German mistakes all had a part. None of it would have been enough without people willing to run to their aircraft again.",
+  "The last of them was John Hemingway, the Irishman who had been shot down twice in eight days. He died in Dublin on 17 March 2025. He was 105.",
+  {
+   "events": [
+    "battle-of-britain",
+    "sea-lion",
+    "barbarossa",
+    "d-day"
+   ]
+  }
+ ],
+ "uncertain": "The numbers depend on who counts. The Monument lists 2,937 airmen and 544 dead. The Memorial Trust at Capel-le-Ferne has 2,941 names on its wall and lists 534 dead. The Abbey's roll has 449 from Fighter Command. Both sides claimed far more victories than they won, so every pilot's score is approximate, and the Memorial Trust says that no table of top scorers can be fully trusted. Daily losses differ from book to book. The table uses the official history for August, and Gilbert and Wikipedia for 15 September. The figure of 250 experienced pilots left in September comes from one study. Sources date the bravery of the three women at Biggin Hill to 30 or 31 August or 1 September. The number of airmen lost at sea, the total German losses and the details of the Big Wing rest mainly on Wikipedia. Pilots' words come from interviews recorded long afterward.",
+ "sources": [
+  "bob-monument",
+  "bob-memorial",
+  "bob-collier-12",
+  "bob-collier-13",
+  "bob-richards",
+  "bob-airpower",
+  "bob-bracknell",
+  "bob-iwm-voices",
+  "bob-iwm-dowding",
+  "bob-iwm-poles",
+  "bob-iwm-bravery",
+  "bob-iwm-seven",
+  "bob-rafm-poles",
+  "bob-rafm-nicolson",
+  "bob-bbm-nicolson",
+  "bob-rafm-holmes",
+  "bob-rafbf-waaf",
+  "bob-abbey",
+  "bob-hansard",
+  "bob-nzhistory",
+  "bob-smithsonian",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapters 8 and 9, pages 110 to 125",
+   "publisher": "Martin Gilbert"
+  },
+  "bob-wiki",
+  "bob-wiki-15sep",
+  "bob-wiki-18aug",
+  "bob-wiki-adlertag",
+  "bob-wiki-rules"
+ ]
 }
 ]);

@@ -333,9 +333,9 @@ WWH.events([
   who: "Nearly 3,000 airmen of the RAF, many of them Poles, Czechs and others from abroad, against the German air force.",
   summary: "The German air force tried to destroy the Royal Air Force and failed. Nearly 3,000 airmen flew for the RAF, including many Poles, Czechs and others from abroad.",
   why: "Germany needed control of the air before it could invade.",
-  result: "Hitler postponed the invasion. In September the Germans switched to bombing London, which began the Blitz.",
+  result: "Hitler postponed the invasion. In September the Germans switched to bombing London, which began the Blitz. 544 airmen of Fighter Command died in the battle, and 795 more before the war ended.",
   more: ["Britain had little to spare when France was falling. The historian Martin Gilbert records that 453 aircraft were built between 19 May and 1 June 1940 and 436 were lost. Only 39 of the new ones were Spitfires, while 75 Spitfires were lost. On 2 June Hugh Dowding, the head of Fighter Command, told the War Cabinet that if Germany attacked he \"could not guarantee air superiority for more than forty-eight hours\"."],
-  sources: ["iwm-britain", "ushmm-dates", "gilbert-p85"], check: "checked", related: ["dunkirk", "sea-lion", "barbarossa"]
+  sources: ["iwm-britain", "ushmm-dates", "gilbert-p85", "bob-monument", "bob-collier-12", "bob-abbey"], check: "checked", related: ["dunkirk", "sea-lion", "eagle-day", "hardest-day", "battle-of-britain-day", "blitz", "barbarossa"]
 },
 {
   id: "sea-lion", date: "1940-07-16", end: "1940-10-12",
@@ -1820,6 +1820,111 @@ related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
   "bulge",
   "berlin",
   "malmedy-massacre"
+ ]
+},
+{
+ "id": "eagle-day",
+ "date": "1940-08-13",
+ "title": "Eagle Day: the main attack on the RAF begins",
+ "era": "ww2",
+ "place": "Southern England",
+ "topics": [
+  "Battle",
+  "Air war"
+ ],
+ "who": "The air fleets of Albert Kesselring and Hugo Sperrle under Hermann Göring, against RAF Fighter Command under Hugh Dowding.",
+ "summary": "The German air force opened its great attack on the RAF with 1,485 sorties in one day. It lost 45 aircraft. Fighter Command lost 13 fighters. The airfields that were hardest hit, Eastchurch and Detling, were not fighter stations at all.",
+ "why": "Hitler had ordered the air war stepped up from 5 August to clear the way for an invasion. Bad weather put it off until the 13th.",
+ "result": "The attack failed to weaken Fighter Command. Two days later, on 15 August, the Germans flew about 1,790 sorties and lost 75 aircraft, and after that they gave up large daylight raids on the northeast.",
+ "more": [
+  "The day began badly for the attackers. Göring postponed the morning raids because of cloud, but the order did not reach every unit. A bomber group led by Johannes Fink flew on to Eastchurch without its fighter escort, although an escort leader tried to turn it back by flying across its nose.",
+  "German intelligence was poor. It did not know which airfields mattered, and it did not understand how radar and the control rooms worked together."
+ ],
+ "sources": [
+  "bob-collier-12",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapters 8 and 9, pages 116 and 117",
+   "publisher": "Martin Gilbert"
+  },
+  "bob-wiki-adlertag"
+ ],
+ "check": "checked",
+ "uncertain": "The confusion of the morning and the details of Eastchurch and Detling rest on Wikipedia.",
+ "related": [
+  "battle-of-britain",
+  "hardest-day",
+  "sea-lion"
+ ]
+},
+{
+ "id": "hardest-day",
+ "date": "1940-08-18",
+ "title": "The hardest day of the Battle of Britain",
+ "era": "ww2",
+ "place": "Southern England",
+ "topics": [
+  "Battle",
+  "Air war"
+ ],
+ "who": "German bombers, dive bombers and fighters, against the pilots, gunners and ground staff of the RAF.",
+ "summary": "Three large attacks struck Kenley, Biggin Hill and the airfields and radar of the south coast. Counting aircraft destroyed on the ground, the two sides together lost more than on any other day of the battle. The Germans lost about 70 and the RAF up to 68, among them 27 to 34 fighters lost in the air.",
+ "why": "Göring wanted to break Fighter Command by destroying its bases.",
+ "result": "Kenley was out of action for about two hours, and the radar at Poling for the rest of the month. The Stuka dive bombers lost so heavily that they were taken out of the battle. Two days later Churchill paid tribute to \"the few\".",
+ "more": [
+  "Avis Hearn of the WAAF was alone at the plots at Poling as the bombs fell. She stayed at her telephone and kept reporting. She received the Military Medal.",
+  "At Ford, a naval air station, 28 people were killed and 75 wounded."
+ ],
+ "sources": [
+  "bob-collier-12",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 9, pages 118 and 119",
+   "publisher": "Martin Gilbert"
+  },
+  "bob-wiki-18aug"
+ ],
+ "check": "partly",
+ "uncertain": "Losses differ by source, mostly because some count aircraft destroyed on the ground and trainers, and some do not. The story of Avis Hearn and the figures for Ford rest on Wikipedia.",
+ "related": [
+  "battle-of-britain",
+  "eagle-day",
+  "battle-of-britain-day"
+ ]
+},
+{
+ "id": "battle-of-britain-day",
+ "date": "1940-09-15",
+ "title": "Battle of Britain Day",
+ "era": "ww2",
+ "place": "London and southeast England",
+ "topics": [
+  "Battle",
+  "Air war",
+  "Turning point"
+ ],
+ "who": "The fighter squadrons of Keith Park and Trafford Leigh-Mallory, against the bombers and fighters of Albert Kesselring.",
+ "summary": "The German air force attacked London twice in daylight, expecting little resistance. RAF squadrons met both raids in strength. The Germans lost 56 to 58 aircraft, and the RAF 23 to 29.",
+ "why": "German commanders thought that Fighter Command was almost beaten and that one more blow would finish it.",
+ "result": "On 17 September Hitler postponed the invasion of Britain until further notice. The Germans turned more and more to bombing by night. The day is remembered every year in Britain.",
+ "more": [
+  "Winston Churchill watched from the operations room at Uxbridge. When he asked what reserves there were, he was told that there were none. That was true of 11 Group, but the groups beside it still had some.",
+  "Ray Holmes, out of ammunition, flew his Hurricane into a Dornier bomber, which crashed at Victoria Station. The German pilot, Robert Zehbe, came down by parachute near the Oval, was attacked by a crowd and died of his injuries.",
+  "The Air Ministry announced 185 German aircraft destroyed, about three times the true number."
+ ],
+ "sources": [
+  "bob-wiki-15sep",
+  "bob-rafm-holmes",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 9, page 125",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "Loss figures for the day vary. Gilbert gives 56 German and 23 British aircraft, and Wikipedia 58 and 29.",
+ "related": [
+  "battle-of-britain",
+  "hardest-day",
+  "blitz",
+  "sea-lion"
  ]
 }
 ]);

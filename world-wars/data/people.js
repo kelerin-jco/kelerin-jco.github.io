@@ -683,7 +683,7 @@ WWH.people([
   flags: ["uk"], roles: ["military"], branch: ["raf"],
   photo: { src: "people/dowding.jpg", credit: "Ministry of Information, about 1935", url: "https://commons.wikimedia.org/wiki/File:Hugh_Dowding.jpg" },
   role: "Head of RAF Fighter Command in the Battle of Britain", names: ["Sir Hugh Dowding", "Hugh Dowding", "Dowding"], wiki: "Hugh_Dowding", sources: ["gilbert-p85"],
-  bio: ["Dowding took charge of the new Fighter Command in July 1936. He built the defence network that joined radar, observers and control rooms to the fighter squadrons.", "In May 1940 he resisted sending more of his fighters to the losing battle in France. He led Fighter Command through the Battle of Britain and was replaced on 24 November 1940."] },
+  bio: ["Dowding took charge of the new Fighter Command in July 1936. He built the defence network that joined radar, observers and control rooms to the fighter squadrons.", "In May 1940 he resisted sending more of his fighters to the losing battle in France. He led Fighter Command through the Battle of Britain and was replaced on 24 November 1940. He is buried in Westminster Abbey, in the chapel that remembers the battle."] },
 { id: "haakon", name: "King Haakon VII", sort: "Haakon VII, King", born: "1872-08-03", bornAt: "Charlottenlund, Denmark", died: "1957-09-21", diedAt: "Oslo",
   flags: ["norway"], roles: ["leader", "royal"],
   photo: { src: "people/haakon.jpg", credit: "Photographer unknown, about 1940", url: "https://commons.wikimedia.org/wiki/File:King_Haakon_VII_of_Norway.jpg" },
@@ -2947,5 +2947,1112 @@ WWH.people([
 { id: "ramcke", name: "Bernhard Ramcke", sort: "Ramcke, Bernhard", born: "1889-01-24", died: "1968-07-04", flags: ["nazi", "wehrmacht"], roles: ["military"], branch: ["luftwaffe"], photo: {"src": "people/ramcke.jpg", "credit": "German Federal Archives, Bild 101I-548-0725-28 (cropped)", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-548-0725-28,_Nordafrika,_Bernhard-Hermann_Ramcke_(cropped).jpg", "license": "CC BY-SA 3.0 DE"}, role: "German paratroop general who held Brest", names: ["Bernhard Ramcke", "Ramcke"], wiki: "Hermann-Bernhard_Ramcke", sources: ["drg-breakout30", "drg-wiki-brest"], bio: ["Ramcke joined the navy as a ship's boy and fought in the First World War in the marines. In the Second he led paratroopers on Crete, where he ordered attacks on civilians, and in the desert at El Alamein.", "He held Brest for six weeks in 1944 and had much of the city destroyed. He was captured on the Crozon peninsula on 19 September. In 1951 a French court convicted him of crimes against civilians in Brest. He was free again after three months, because the years he had been held were counted. He stayed loyal to Nazi ideas and spoke in public for former SS men."] },
 {"id": "mohnke", "name": "Wilhelm Mohnke", "sort": "Mohnke, Wilhelm", "born": "1911-03-15", "bornAt": "Lübeck, Germany", "died": "2001-08-06", "diedAt": "Barsbüttel, Germany", "flags": ["nazi", "ss"], "roles": ["ss", "military"], "role": "SS commander investigated for the murders at Wormhout", "names": ["Wilhelm Mohnke", "Mohnke"], "wiki": "Wilhelm_Mohnke", "sources": ["wiki-mohnke", "historyhit-wormhout"], "bio": ["Mohnke was one of the first members of the guard that Sepp Dietrich set up for Hitler in 1933. On 28 May 1940 he took over a battalion near Wormhout, and his men murdered about 80 British and French prisoners that day. He was later also investigated over the killing of Canadian prisoners in Normandy. In the Battle of the Bulge he led the Leibstandarte division, to which Peiper's battle group belonged.", "In April 1945 Hitler put him in charge of the defense of the government quarter in Berlin. He was a Soviet prisoner until 1955 and then sold trucks and trailers in West Germany. He denied the charges and was never put on trial."], "uncertain": "Much here rests on Wikipedia. The British investigator thought that Mohnke had ordered the killings at Wormhout but did not have the evidence for a court."},
 {"id": "tsolakoglou", "name": "Georgios Tsolakoglou", "sort": "Tsolakoglou, Georgios", "born": "1886-04", "bornAt": "Rentina, Greece", "died": "1948-05-22", "diedAt": "Athens, in prison", "flags": ["greece"], "roles": ["military", "leader"], "branch": ["greek-army"], "role": "Greek general who surrendered in 1941 and led the first puppet government", "names": ["Georgios Tsolakoglou", "Tsolakoglou"], "wiki": "Georgios_Tsolakoglou", "sources": ["wiki-tsolakoglou", "wiki-greece-1941"], "bio": ["Tsolakoglou fought in the Balkan Wars, the First World War and the war with Turkey. In April 1941 the Germans cut off the Greek army in the northwest. He removed his superior and surrendered to Sepp Dietrich on 20 April, against the orders of the commander-in-chief.", "The occupiers made him prime minister on 30 April. He could not stop the plunder of the country or the famine that killed about 300,000 people, and he stepped down in December 1942. A Greek court sentenced him to death in 1945. The sentence was changed to life in prison, where he died of leukemia."], "uncertain": "This biography rests on Wikipedia."},
-{"id": "christian-weber", "name": "Christian Weber", "sort": "Weber, Christian", "born": "1883-08-25", "bornAt": "Polsingen, Bavaria", "died": "1945-05-11", "diedAt": "Southern Germany, in a truck accident as a prisoner", "flags": ["nazi", "ss"], "roles": ["politics"], "photo": {"src": "people/christian-weber.jpg", "credit": "Photographer unknown, 1934, German Federal Archives, Bild 119-5590", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-5590,_Christian_Weber.jpg", "license": "CC BY-SA 3.0 DE"}, "role": "Early friend of Hitler and corrupt party boss in Munich", "names": ["Christian Weber"], "wiki": "Christian_Weber_(SS_general)", "sources": ["wiki-christian-weber", "ndb-dietrich"], "bio": ["Weber was a horse dealer and bouncer who joined Hitler in the party's first years. In the 1920s Sepp Dietrich worked at his petrol station, which led to Dietrich's place as Hitler's bodyguard.", "After 1933 Weber was one of the most powerful men in Munich. He gathered hotels, villas, petrol stations and a racecourse, and his name stood for corruption. He held a high honorary rank in the SS. The US Army arrested him in 1945, and he died when the truck carrying him overturned."], "uncertain": "His life here rests on Wikipedia, which gives two different places for his death."}
+{"id": "christian-weber", "name": "Christian Weber", "sort": "Weber, Christian", "born": "1883-08-25", "bornAt": "Polsingen, Bavaria", "died": "1945-05-11", "diedAt": "Southern Germany, in a truck accident as a prisoner", "flags": ["nazi", "ss"], "roles": ["politics"], "photo": {"src": "people/christian-weber.jpg", "credit": "Photographer unknown, 1934, German Federal Archives, Bild 119-5590", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-5590,_Christian_Weber.jpg", "license": "CC BY-SA 3.0 DE"}, "role": "Early friend of Hitler and corrupt party boss in Munich", "names": ["Christian Weber"], "wiki": "Christian_Weber_(SS_general)", "sources": ["wiki-christian-weber", "ndb-dietrich"], "bio": ["Weber was a horse dealer and bouncer who joined Hitler in the party's first years. In the 1920s Sepp Dietrich worked at his petrol station, which led to Dietrich's place as Hitler's bodyguard.", "After 1933 Weber was one of the most powerful men in Munich. He gathered hotels, villas, petrol stations and a racecourse, and his name stood for corruption. He held a high honorary rank in the SS. The US Army arrested him in 1945, and he died when the truck carrying him overturned."], "uncertain": "His life here rests on Wikipedia, which gives two different places for his death."},
+{
+ "id": "park",
+ "name": "Keith Park",
+ "sort": "Park, Keith",
+ "born": "1892-06-15",
+ "bornAt": "Thames, New Zealand",
+ "died": "1975-02-06",
+ "diedAt": "Auckland, New Zealand",
+ "flags": [
+  "uk",
+  "new-zealand"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "flagNote": "A New Zealander who made his career in the RAF.",
+ "photo": {
+  "src": "people/park.jpg",
+  "credit": "Royal Air Force official photographer, Imperial War Museums CM 5631",
+  "url": "https://commons.wikimedia.org/wiki/File:Air_Marshal_Sir_Keith_Park.jpg"
+ },
+ "role": "Commander of the fighters over southeast England in the Battle of Britain",
+ "names": [
+  "Air Vice-Marshal Keith Park",
+  "Sir Keith Park",
+  "Keith Park"
+ ],
+ "wiki": "Keith_Park",
+ "sources": [
+  "bob-nzhistory",
+  "bob-bracknell",
+  "bob-collier-13"
+ ],
+ "bio": [
+  "Park fought at Gallipoli and on the Somme as a gunner, was wounded, and joined the Royal Flying Corps. He ended the First World War as a fighter ace in command of a squadron. In April 1940 he took over 11 Group, which guarded London and the southeast.",
+  "In the Battle of Britain he decided hour by hour which squadrons would fly. He sent them up early and in small numbers, to reach the bombers before they dropped their bombs and to keep his own force alive. He flew his Hurricane from airfield to airfield in white overalls to see his pilots.",
+  "After a quarrel over the tactics of the neighboring 12 Group he was replaced in December 1940. In 1942 he led the air defense of Malta. Arthur Tedder said: \"If ever any one man won the Battle of Britain, he did.\" A statue of him has stood in Waterloo Place in London since 2010."
+ ]
+},
+{
+ "id": "watson-watt",
+ "name": "Robert Watson-Watt",
+ "sort": "Watson-Watt, Robert",
+ "born": "1892-04-13",
+ "bornAt": "Brechin, Scotland",
+ "died": "1973-12-05",
+ "diedAt": "Inverness, Scotland",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "other"
+ ],
+ "photo": {
+  "src": "people/watson-watt.jpg",
+  "credit": "Photographer unknown, published 1955",
+  "url": "https://commons.wikimedia.org/wiki/File:Robert_Watson-Watt.jpg"
+ },
+ "role": "Scientist who led the making of British radar",
+ "names": [
+  "Sir Robert Watson-Watt",
+  "Robert Watson-Watt",
+  "Watson-Watt"
+ ],
+ "wiki": "Robert_Watson-Watt",
+ "sources": [
+  "bob-iwm-dowding"
+ ],
+ "bio": [
+  "In early 1935 the Air Ministry asked Watson-Watt whether a radio \"death ray\" was possible. His colleague Arnold Wilkins worked out that it was not, but that radio waves could find an aircraft. On 26 February 1935 they proved it with a bomber flying near a BBC transmitter at Daventry.",
+  "The Chain Home radar stations that followed watched the coast in the Battle of Britain. He was knighted in 1942. In 1956 a policeman in Canada stopped him for speeding, with a radar gun."
+ ]
+},
+{
+ "id": "r-j-mitchell",
+ "name": "R. J. Mitchell",
+ "sort": "Mitchell, R. J.",
+ "born": "1895-05-20",
+ "bornAt": "Butt Lane, Staffordshire, England",
+ "died": "1937-06-11",
+ "diedAt": "Southampton, England",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "other"
+ ],
+ "photo": {
+  "src": "people/r-j-mitchell.jpg",
+  "credit": "Photographer and date unknown",
+  "url": "https://commons.wikimedia.org/wiki/File:Reginald_Mitchell_Spitfire_designer.jpg"
+ },
+ "role": "Designer of the Spitfire",
+ "names": [
+  "Reginald Mitchell",
+  "R. J. Mitchell"
+ ],
+ "wiki": "R._J._Mitchell",
+ "bio": [
+  "Mitchell was chief designer at Supermarine in Southampton. He led the team that made the Spitfire, which first flew on 6 March 1936. Beverley Shenstone drew its thin curved wing. Mitchell did not choose the name, and is said to have called it \"the sort of bloody silly name they would choose\".",
+  "He had an operation for cancer in 1933 and went on working. The disease came back in 1936, and he died the next year at 42. Joseph Smith took over and developed the aircraft through the war. Mitchell never saw it in service."
+ ],
+ "uncertain": "This biography rests on Wikipedia."
+},
+{
+ "id": "camm",
+ "name": "Sydney Camm",
+ "sort": "Camm, Sydney",
+ "born": "1893-08-05",
+ "bornAt": "Windsor, England",
+ "died": "1966-03-12",
+ "diedAt": "Richmond, London",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "other"
+ ],
+ "photo": {
+  "src": "people/camm.jpg",
+  "credit": "Photographer unknown, about 1915, with a model aircraft",
+  "url": "https://commons.wikimedia.org/wiki/File:Sydney_Camm_1915.jpg"
+ },
+ "role": "Designer of the Hurricane",
+ "names": [
+  "Sir Sydney Camm",
+  "Sydney Camm"
+ ],
+ "wiki": "Sydney_Camm",
+ "bio": [
+  "Camm built model aircraft as a young man in Windsor and became chief designer at Hawker. His Hurricane was the most numerous British fighter in the Battle of Britain.",
+  "He went on to the Typhoon and Tempest of the later war years, the Hunter jet, and the experimental aircraft that led to the Harrier. He died playing golf."
+ ],
+ "uncertain": "This biography rests on Wikipedia."
+},
+{
+ "id": "beaverbrook",
+ "name": "Max Aitken, Lord Beaverbrook",
+ "sort": "Beaverbrook, Max Aitken, Lord",
+ "born": "1879-05-25",
+ "bornAt": "Maple, Ontario, Canada",
+ "died": "1964-06-09",
+ "diedAt": "Leatherhead, England",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "politics",
+  "other"
+ ],
+ "photo": {
+  "src": "people/beaverbrook.jpg",
+  "credit": "M. S. Kay, about 1918",
+  "url": "https://commons.wikimedia.org/wiki/File:Max_Aitken,_Lord_Beaverbrook_cropped.jpg"
+ },
+ "role": "Newspaper owner and minister of aircraft production in 1940",
+ "names": [
+  "Lord Beaverbrook",
+  "Beaverbrook"
+ ],
+ "wiki": "Max_Aitken,_1st_Baron_Beaverbrook",
+ "sources": [
+  "bob-richards"
+ ],
+ "bio": [
+  "Beaverbrook was a Canadian who had made a fortune and bought the Daily Express. In May 1940 Churchill put him in charge of aircraft production. He set higher targets, took control of repairs, had wrecks stripped for parts, and asked housewives to give their pots and pans for Spitfires.",
+  "His son, also named Max, was a fighter pilot in 601 Squadron. Beaverbrook left the ministry in May 1941 and held other posts in the war."
+ ],
+ "uncertain": "How much he did is disputed. Fighter production was already rising when he took over, and critics say that his methods caused trouble later."
+},
+{
+ "id": "nicolson",
+ "name": "James Nicolson",
+ "sort": "Nicolson, James",
+ "born": "1917-04-29",
+ "bornAt": "Hampstead, London",
+ "died": "1945-05-02",
+ "diedAt": "Bay of Bengal, in an air crash",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/nicolson.jpg",
+  "credit": "Stanley Arthur Devon, November 1940, Imperial War Museums CH 1700",
+  "url": "https://commons.wikimedia.org/wiki/File:Eric_Nicolson_VC_IWM_CH_1700.jpg"
+ },
+ "role": "The only man of Fighter Command to receive the Victoria Cross",
+ "names": [
+  "James Brindley Nicolson",
+  "James Nicolson"
+ ],
+ "wiki": "James_Brindley_Nicolson",
+ "sources": [
+  "bob-rafm-nicolson",
+  "bob-bbm-nicolson"
+ ],
+ "bio": [
+  "On 16 August 1940 Nicolson was a flight commander in 249 Squadron, on his first combat patrol. German fighters surprised him near Southampton. Shells wounded him and set his Hurricane on fire. He was about to jump when an enemy aircraft came into view, and he stayed in the flames to shoot at it. He came down by parachute with severe burns, and was hit by shotgun pellets from local volunteers who took him for a German.",
+  "The Victoria Cross was announced on 15 November 1940. He returned to flying and led a squadron in Burma. On 2 May 1945 he was aboard a Liberator bomber as an observer when an engine caught fire and it crashed in the sea. He was 28. His body was never found."
+ ]
+},
+{
+ "id": "bader",
+ "name": "Douglas Bader",
+ "sort": "Bader, Douglas",
+ "born": "1910-02-21",
+ "bornAt": "St John's Wood, London",
+ "died": "1982-09-05",
+ "diedAt": "Chiswick, London",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/bader.jpg",
+  "credit": "Ragge Strand, 1955, National Archives of Norway",
+  "url": "https://commons.wikimedia.org/wiki/File:Douglas_Bader_1955.jpg",
+  "license": "CC BY 4.0"
+ },
+ "role": "Fighter leader who flew with two artificial legs",
+ "names": [
+  "Douglas Bader",
+  "Bader"
+ ],
+ "wiki": "Douglas_Bader",
+ "sources": [
+  "bob-bbm-bader",
+  "bob-iwm-seven"
+ ],
+ "bio": [
+  "Bader crashed on 14 December 1931 while showing off low over an airfield, and lost both legs. The RAF retired him. When war came he passed a flying test and was taken back. In June 1940 he was given 242 Squadron, a mostly Canadian unit worn out in France, and pulled it together.",
+  "He argued loudly for the Big Wing, which sent several squadrons up together. On 9 August 1941 he was brought down over France and captured. He tried to escape so often that he was sent to Colditz. He is credited with 22 victories.",
+  "After the war he worked for Shell and gave much of his time to disabled people, for which he was knighted in 1976. He was also known as a harsh and overbearing man, and he defended white rule in Rhodesia and apartheid in South Africa."
+ ],
+ "uncertain": "Bader believed that he had collided with a German fighter in 1941. Later research suggests that another British pilot may have shot him down by mistake. It has not been proved."
+},
+{
+ "id": "malan",
+ "name": "Adolph \"Sailor\" Malan",
+ "sort": "Malan, Adolph",
+ "born": "1910-10-03",
+ "bornAt": "Wellington, South Africa",
+ "died": "1963-09-17",
+ "diedAt": "Kimberley, South Africa",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "flagNote": "A South African who served in the RAF.",
+ "photo": {
+  "src": "people/malan.jpg",
+  "credit": "Stannus, Royal Air Force official photographer, Imperial War Museums CH 12661",
+  "url": "https://commons.wikimedia.org/wiki/File:Group_Captain_A_G_Malan_WWII_IWM_CH_12661.jpg"
+ },
+ "role": "South African ace whose ten rules taught the RAF how to fight",
+ "names": [
+  "Adolph \"Sailor\" Malan",
+  "Sailor Malan",
+  "Adolph Malan"
+ ],
+ "wiki": "Sailor_Malan",
+ "sources": [
+  "bob-bbm-malan",
+  "bob-wiki-rules",
+  "bob-iwm-seven"
+ ],
+ "bio": [
+  "Malan had been an officer on merchant ships, and so became \"Sailor\". He took over 74 Squadron on 8 August 1940. Three days later it claimed 38 aircraft in one day. He dropped the stiff formations of the RAF for looser ones and wrote ten rules for air fighting. With 27 aircraft destroyed and 7 shared he was the RAF's leading ace in 1941.",
+  "Back in South Africa he led the Torch Commando, a movement of war veterans against the apartheid government. It claimed 250,000 members at its height. When he died of Parkinson's disease the government refused him a military funeral."
+ ],
+ "uncertain": "In September 1939 his squadron shot down two British Hurricanes by mistake. Malan gave evidence against his own pilots, and accounts of what he ordered that day differ."
+},
+{
+ "id": "lacey",
+ "name": "James \"Ginger\" Lacey",
+ "sort": "Lacey, James",
+ "born": "1917-02-01",
+ "bornAt": "Wetherby, England",
+ "died": "1989-05-30",
+ "diedAt": "Bridlington, England",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/lacey.jpg",
+  "credit": "Royal Air Force official photographer, 30 May 1941, Imperial War Museums CH 2814",
+  "url": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_1939-1945-_Fighter_Command_CH2814.jpg"
+ },
+ "role": "Sergeant pilot, one of the top British scorers of the battle",
+ "names": [
+  "James \"Ginger\" Lacey",
+  "Ginger Lacey",
+  "James Lacey"
+ ],
+ "wiki": "James_Harry_Lacey",
+ "bio": [
+  "Lacey was training as a pharmacist when he joined the RAF Volunteer Reserve in 1937. He flew Hurricanes with 501 Squadron through the Battle of Britain as a sergeant. In France and Britain he was shot down or forced to land nine times.",
+  "On 13 September 1940 he found and shot down a Heinkel that had just bombed Buckingham Palace, then lost his way in cloud and had to jump. He also flew in Burma, where he scored his last victory in February 1945. Later he worked as a flying instructor and advised the makers of the 1969 film Battle of Britain."
+ ],
+ "uncertain": "This biography rests on Wikipedia."
+},
+{
+ "id": "lock",
+ "name": "Eric Lock",
+ "sort": "Lock, Eric",
+ "born": "1919-04-19",
+ "bornAt": "Bayston Hill, England",
+ "died": "1941-08-03",
+ "diedAt": "Near Calais, missing in action",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/lock.jpg",
+  "credit": "Photographer unknown, summer 1941",
+  "url": "https://commons.wikimedia.org/wiki/File:Eric.S.Lock.jpg"
+ },
+ "role": "The most successful British pilot of the Battle of Britain",
+ "names": [
+  "Eric Lock"
+ ],
+ "wiki": "Eric_Lock",
+ "sources": [
+  "bob-bbm-lock",
+  "bob-iwm-bravery"
+ ],
+ "bio": [
+  "Lock was a farmer's son from Shropshire. He was so short that friends called him \"Sawn Off Lockie\". He flew Spitfires with 41 Squadron and is credited with 21 victories in the battle, most of them in five weeks.",
+  "On 17 November 1940 he was badly wounded and crash-landed. He lay trapped in his cockpit for about two hours and needed fifteen operations. He was flying again by the summer of 1941. On 3 August he went down to attack German troops near Calais and was never seen again."
+ ],
+ "uncertain": "The number of his victories varies a little by source, as with every pilot of the battle."
+},
+{
+ "id": "brian-lane",
+ "name": "Brian Lane",
+ "sort": "Lane, Brian",
+ "born": "1917-06-18",
+ "bornAt": "Harrogate, England",
+ "died": "1942-12-13",
+ "diedAt": "Off the Dutch coast, missing in action",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/brian-lane.jpg",
+  "credit": "Stanley Arthur Devon, 1940, Imperial War Museums CH 1391",
+  "url": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Fighter_Command,_1939-1945._CH1391.jpg"
+ },
+ "role": "Leader of 19 Squadron, and author of a book about it",
+ "names": [
+  "Brian \"Sandy\" Lane",
+  "Brian Lane"
+ ],
+ "wiki": "Brian_Lane_(RAF_officer)",
+ "sources": [
+  "bob-iwm-seven"
+ ],
+ "bio": [
+  "Lane led 19 Squadron, the first with Spitfires, after two of its commanders had been killed in 1940. He was 23. His men said that he knew everyone under his command by first name. Photographs of his worn face after a flight in September 1940 are among the best known of the battle.",
+  "He wrote Spitfire!, published in 1942 under another name. He went missing on his first operation with a new squadron that December."
+ ]
+},
+{
+ "id": "doe",
+ "name": "Bob Doe",
+ "sort": "Doe, Bob",
+ "born": "1920-03-10",
+ "bornAt": "Reigate, England",
+ "died": "2010-02-21",
+ "diedAt": "Crowborough, England",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/doe.jpg",
+  "credit": "British armed forces photograph",
+  "url": "https://commons.wikimedia.org/wiki/File:Robert_Doe,_RAF_fighter_pilot_and_ace.jpg"
+ },
+ "role": "Office boy who became one of the leading pilots of the battle",
+ "names": [
+  "Bob Doe"
+ ],
+ "wiki": "Bob_Doe",
+ "sources": [
+  "bob-bbm-doe"
+ ],
+ "bio": [
+  "Doe's father was a gardener and his mother a cook. He left school early and was an office boy at the News of the World. He flew Spitfires with 234 Squadron and then Hurricanes with 238 Squadron, and is credited with 14 victories and two shared, nearly all in under two months.",
+  "He was shot down and wounded on 10 October 1940. In January 1941 a crash landing broke his arm and smashed his face, and the surgeon Harold Gillies operated on him 22 times. He later formed and led a squadron of the Indian Air Force in Burma."
+ ],
+ "uncertain": "Wikipedia says that he left school at 12, the Battle of Britain Monument at 14."
+},
+{
+ "id": "tuck",
+ "name": "Robert Stanford Tuck",
+ "sort": "Tuck, Robert Stanford",
+ "born": "1916-07-01",
+ "bornAt": "Catford, London",
+ "died": "1987-05-05",
+ "diedAt": "Canterbury, England",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/tuck.jpg",
+  "credit": "British official photographer, January 1941",
+  "url": "https://commons.wikimedia.org/wiki/File:Robert_Stanford_Tuck,_Royal_Air_Force_(RAF)_fighter_pilot_in_a_Hawker_Hurricane_of_No._257_Squadron_RAF,_circa_1941.jpg"
+ },
+ "role": "British ace who became a friend of Adolf Galland",
+ "names": [
+  "Robert Stanford Tuck",
+  "Stanford Tuck"
+ ],
+ "wiki": "Robert_Stanford_Tuck",
+ "bio": [
+  "Tuck flew Spitfires with 92 Squadron and jumped from a burning aircraft on 18 August 1940. In September he took over 257 Squadron, which flew Hurricanes. He had claimed 29 victories when ground fire brought him down near Boulogne in January 1942. He escaped from the Germans in February 1945.",
+  "After the war he became a close friend of Adolf Galland, who had been one of his opponents, and godfather to Galland's son. Both men advised the makers of the 1969 film Battle of Britain."
+ ],
+ "uncertain": "This biography rests on Wikipedia."
+},
+{
+ "id": "townsend",
+ "name": "Peter Townsend",
+ "sort": "Townsend, Peter",
+ "born": "1914-11-22",
+ "bornAt": "Rangoon, Burma",
+ "died": "1995-06-19",
+ "diedAt": "Saint-Léger-en-Yvelines, France",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military",
+  "royal",
+  "writers"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/townsend.jpg",
+  "credit": "B. J. Daventry, Royal Air Force, 1940, Imperial War Museums",
+  "url": "https://commons.wikimedia.org/wiki/File:Peter_Townsend_(1914-1995).jpg"
+ },
+ "role": "Leader of 85 Squadron, later known for his romance with Princess Margaret",
+ "names": [
+  "Peter Townsend"
+ ],
+ "wiki": "Peter_Townsend_(RAF_officer)",
+ "bio": [
+  "In February 1940 Townsend and two others shot down a Heinkel near Whitby, the first enemy aircraft of the war to crash on English soil. He led 85 Squadron through the Battle of Britain. He was shot down into the sea on 11 July, and again on 31 August, when he was wounded in the foot.",
+  "From 1944 he served King George VI at court. He and Princess Margaret wanted to marry, but he was divorced, and in 1955 she announced that she would not marry him. He became a writer. Duel of Eagles is his book about the battle."
+ ],
+ "uncertain": "This biography rests on Wikipedia."
+},
+{
+ "id": "hemingway",
+ "name": "John Hemingway",
+ "sort": "Hemingway, John",
+ "born": "1919-07-17",
+ "bornAt": "Dublin, Ireland",
+ "died": "2025-03-17",
+ "diedAt": "Dublin, Ireland",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "flagNote": "An Irishman who served in the RAF.",
+ "photo": {
+  "src": "people/hemingway.jpg",
+  "credit": "Royal Air Force, 2024, on his 105th birthday",
+  "url": "https://commons.wikimedia.org/wiki/File:Group_Captain_John_Allman_Paddy_Hemingway_(cropped).jpg",
+  "license": "OGL 3.0"
+ },
+ "role": "The last surviving airman of the Battle of Britain",
+ "names": [
+  "John \"Paddy\" Hemingway",
+  "John Hemingway",
+  "Paddy Hemingway"
+ ],
+ "wiki": "John_Hemingway_(RAF_officer)",
+ "sources": [
+  "bob-irishtimes"
+ ],
+ "bio": [
+  "Hemingway flew Hurricanes with 85 Squadron in France and Britain. He was shot down on 18 August 1940 over the Thames Estuary and again on 26 August, and went back to his squadron both times. He was forced out of an aircraft again in 1941, and was shot down over Italy in 1945.",
+  "He stayed in the RAF until 1969. From May 2020 he was the last of the Few. He was said to call himself the \"Lucky Irishman\". He died at 105."
+ ]
+},
+{
+ "id": "ray-holmes",
+ "name": "Ray Holmes",
+ "sort": "Holmes, Ray",
+ "born": "1914-08-20",
+ "bornAt": "Wallasey, England",
+ "died": "2005-06-27",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military",
+  "writers"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "role": "Pilot who rammed a bomber over London",
+ "names": [
+  "Ray Holmes"
+ ],
+ "wiki": "Ray_Holmes",
+ "sources": [
+  "bob-rafm-holmes",
+  "bob-bbm-holmes"
+ ],
+ "bio": [
+  "Holmes was a crime reporter who had learned to fly in the RAF Volunteer Reserve. On 15 September 1940 he was in the bath when his squadron was called up, and ran out barefoot. Over London he ran out of bullets and flew his Hurricane into the tail of a Dornier bomber, which crashed at Victoria Station.",
+  "The newspapers said that he had saved Buckingham Palace. In 1941 he flew in northern Russia. He went back to reporting after the war. In 2004 the remains of his Hurricane were dug up from under a London street, and he was handed its control column."
+ ],
+ "uncertain": "Bombs fell near the palace, but that the bomber was aiming for it was a claim of the press."
+},
+{
+ "id": "geoffrey-page",
+ "name": "Geoffrey Page",
+ "sort": "Page, Geoffrey",
+ "born": "1920-05-16",
+ "bornAt": "Boxmoor, England",
+ "died": "2000-08-03",
+ "diedAt": "Wokingham, England",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "role": "Burned pilot, a founder of the Guinea Pig Club and of the battle's memorial",
+ "names": [
+  "Geoffrey Page"
+ ],
+ "wiki": "Geoffrey_Page",
+ "sources": [
+  "bob-memorial",
+  "bob-iwm-voices"
+ ],
+ "bio": [
+  "Page was 20 and flew Hurricanes with 56 Squadron. On 12 August 1940 he was hit while attacking bombers over the Channel, and burning fuel filled his cockpit. He parachuted into the sea with terrible burns to his hands and face.",
+  "Archibald McIndoe treated him at East Grinstead, and Page became the first chairman of the Guinea Pig Club. He returned to combat and led a fighter wing in 1944. Late in life he raised the money for the Battle of Britain Memorial on the cliffs at Capel-le-Ferne."
+ ]
+},
+{
+ "id": "hillary",
+ "name": "Richard Hillary",
+ "sort": "Hillary, Richard",
+ "born": "1919-04-20",
+ "bornAt": "Sydney, Australia",
+ "died": "1943-01-08",
+ "diedAt": "Near Greenlaw, Scotland, in an air crash",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military",
+  "writers"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "flagNote": "Born in Australia, raised in England.",
+ "role": "Fighter pilot and author of The Last Enemy",
+ "names": [
+  "Richard Hillary"
+ ],
+ "wiki": "Richard_Hillary",
+ "sources": [
+  "bob-bbm-hillary"
+ ],
+ "bio": [
+  "Hillary left Oxford to fly Spitfires with 603 Squadron. In one week he claimed five German fighters. On 3 September 1940 he was shot down in flames off Margate, and the lifeboat pulled him from the sea. Archibald McIndoe rebuilt his face and hands.",
+  "He wrote The Last Enemy, about the friends he had lost and what the war had made of him. It appeared in 1942. He insisted on flying again, although his hands were damaged, and died when his night fighter crashed in training. His radio operator, Wilfred Fison, died with him."
+ ],
+ "uncertain": "Wikipedia dates his death to 8 January 1943. The Battle of Britain Monument's page gives 18 January."
+},
+{
+ "id": "mcindoe",
+ "name": "Archibald McIndoe",
+ "sort": "McIndoe, Archibald",
+ "born": "1900-05-04",
+ "bornAt": "Dunedin, New Zealand",
+ "died": "1960-04-11",
+ "diedAt": "London",
+ "flags": [
+  "uk",
+  "new-zealand"
+ ],
+ "roles": [
+  "other"
+ ],
+ "role": "Surgeon who rebuilt the faces and hands of burned airmen",
+ "names": [
+  "Sir Archibald McIndoe",
+  "Archibald McIndoe",
+  "McIndoe"
+ ],
+ "wiki": "Archibald_McIndoe",
+ "sources": [
+  "bob-bbm-hillary"
+ ],
+ "bio": [
+  "McIndoe set up a center for plastic surgery at the Queen Victoria Hospital in East Grinstead when war broke out. He used salt baths for burns and worked out new ways to repair faces and hands.",
+  "He cared as much about the men's lives as about their wounds. They wore their own uniforms on the ward, and he asked the people of the town to take them into their homes. His patients formed the Guinea Pig Club, which had 649 members by the end of the war. He was knighted in 1947."
+ ],
+ "uncertain": "This biography rests mainly on Wikipedia."
+},
+{
+ "id": "frantisek",
+ "name": "Josef Frantisek",
+ "sort": "Frantisek, Josef",
+ "born": "1914-10-07",
+ "bornAt": "Otaslavice, Moravia",
+ "died": "1940-10-08",
+ "diedAt": "Ewell, England, in an air crash",
+ "flags": [
+  "poland",
+  "czechoslovakia"
+ ],
+ "flagNote": "A Czech who flew with the Polish Air Force.",
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "polish-air-force",
+  "raf"
+ ],
+ "photo": {
+  "src": "people/frantisek.jpg",
+  "credit": "Polish official photographer, 1940, Imperial War Museums",
+  "url": "https://commons.wikimedia.org/wiki/File:Josef_Franti%C5%A1ek.png"
+ },
+ "role": "Czech pilot of the Polish 303 Squadron, a top scorer of the battle",
+ "names": [
+  "Josef František",
+  "Josef Frantisek"
+ ],
+ "wiki": "Josef_František",
+ "sources": [
+  "bob-bbm-frantisek",
+  "bob-memorial",
+  "bob-iwm-poles"
+ ],
+ "bio": [
+  "Frantisek, spelled František in Czech, was a carpenter's son. When Germany occupied his country in 1939 he slipped over the border and joined the Polish Air Force. After Poland fell he got away through Romania to France, and from there to Britain.",
+  "He flew with 303 Squadron from Northolt. He was a danger to others in formation, so his commanders let him fly as a \"guest\", and he hunted alone for German aircraft on their way home. Between 2 and 30 September 1940 he claimed 17 victories. On 8 October his Hurricane crashed at Ewell on the way back from a patrol. The cause was never found."
+ ],
+ "uncertain": "Wikipedia gives 1914 as his year of birth, the Battle of Britain Monument 1913. Stories that he shot down 10 or 11 aircraft in France were never confirmed."
+},
+{
+ "id": "urbanowicz",
+ "name": "Witold Urbanowicz",
+ "sort": "Urbanowicz, Witold",
+ "born": "1908-03-30",
+ "bornAt": "Olszanka, Poland",
+ "died": "1996-08-17",
+ "diedAt": "New York City",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "polish-air-force",
+  "raf"
+ ],
+ "photo": {
+  "src": "people/urbanowicz.jpg",
+  "credit": "Photographer unknown, National Digital Archives of Poland",
+  "url": "https://commons.wikimedia.org/wiki/File:Witold_Urbanowicz.png"
+ },
+ "role": "Leader of 303 Squadron and the top Polish scorer of the battle",
+ "names": [
+  "Witold Urbanowicz"
+ ],
+ "wiki": "Witold_Urbanowicz",
+ "sources": [
+  "bob-bbm-urbanowicz",
+  "bob-iwm-seven"
+ ],
+ "bio": [
+  "Urbanowicz got fifty flight cadets out of Poland in September 1939, went back, and escaped from Soviet capture. In Britain he joined 303 Squadron and led it from early September 1940, after its commander was badly burned. He claimed 15 victories, eight of them on two days at the end of the month.",
+  "In 1943 he flew with the Americans in China. He went home to Poland in 1946 and was arrested as a suspected spy. When he was let go he left for the United States and worked for airlines. Free Poland made him a general in 1995."
+ ]
+},
+{
+ "id": "paszkiewicz",
+ "name": "Ludwik Paszkiewicz",
+ "sort": "Paszkiewicz, Ludwik",
+ "born": "1907-10-28",
+ "died": "1940-09-27",
+ "diedAt": "Borough Green, England, killed in action",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "polish-air-force",
+  "raf"
+ ],
+ "role": "Polish pilot who scored 303 Squadron's first victory",
+ "names": [
+  "Ludwik Paszkiewicz"
+ ],
+ "wiki": "Ludwik_Witold_Paszkiewicz",
+ "sources": [
+  "bob-bbm-paszkiewicz",
+  "bob-rafm-poles"
+ ],
+ "bio": [
+  "Paszkiewicz had served in the Polish Air Force before the war and flew in France in 1940. On 30 August 1940 he was on a training flight with 303 Squadron when he saw a fight. He left the formation, joined in, and shot down a German aircraft. He was reprimanded and congratulated on the same day, and the squadron was sent into battle.",
+  "He claimed five more aircraft in September. On the 27th he was shot down and killed. He is buried at Northwood, near his old airfield."
+ ],
+ "uncertain": "The aircraft of 30 August is called a Messerschmitt 110 by the RAF Museum and a bomber by the Imperial War Museums."
+},
+{
+ "id": "fiske",
+ "name": "Billy Fiske",
+ "sort": "Fiske, Billy",
+ "born": "1911-06-04",
+ "bornAt": "Chicago",
+ "died": "1940-08-17",
+ "diedAt": "Chichester, England, of burns",
+ "flags": [
+  "uk",
+  "us"
+ ],
+ "flagNote": "An American who served in the RAF.",
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/fiske.jpg",
+  "credit": "British government photograph, 1940",
+  "url": "https://commons.wikimedia.org/wiki/File:Billy_Fiske.JPG"
+ },
+ "role": "American Olympic champion who died flying for Britain",
+ "names": [
+  "Billy Fiske",
+  "William Fiske"
+ ],
+ "wiki": "Billy_Fiske",
+ "sources": [
+  "bob-bbm-fiske",
+  "bob-iwm-seven"
+ ],
+ "bio": [
+  "Fiske steered the American bobsled to Olympic gold in 1928, when he was 16, and again in 1932. He did not go to the 1936 Games in Hitler's Germany. When war came the United States was neutral, so he told the RAF that he was a Canadian.",
+  "He flew Hurricanes with 601 Squadron from July 1940. On 16 August a gunner in a Stuka hit his aircraft. He glided back to Tangmere and landed under bombs, and the Hurricane burst into flames. Corporal G. W. Jones and Aircraftman C. G. Faulkner pulled him out. He died the next day, at 29."
+ ]
+},
+{
+ "id": "pat-hughes",
+ "name": "Pat Hughes",
+ "sort": "Hughes, Pat",
+ "born": "1917-09-19",
+ "bornAt": "Near Cooma, Australia",
+ "died": "1940-09-07",
+ "diedAt": "Sundridge, England, killed in action",
+ "flags": [
+  "uk",
+  "australia"
+ ],
+ "flagNote": "An Australian who served in the RAF.",
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/pat-hughes.jpg",
+  "credit": "Photographer not named, Australian War Memorial P01171.001",
+  "url": "https://commons.wikimedia.org/wiki/File:Paterson_Clarence_Hughes_1940.jpg"
+ },
+ "role": "The most successful Australian of the battle",
+ "names": [
+  "Pat Hughes",
+  "Paterson Hughes"
+ ],
+ "wiki": "Paterson_Clarence_Hughes",
+ "sources": [
+  "bob-bbm-hughes"
+ ],
+ "bio": [
+  "Hughes was the youngest of twelve children. He was a flight commander in 234 Squadron and its driving force. He liked to get within about 30 yards before he fired. He is credited with 14 victories and three shared.",
+  "He married Kay Brodrick on 1 August 1940. On 7 September he was attacking a Dornier bomber over Kent when both went down. His dog Butch was never seen again, and many believe that it was in the cockpit with him."
+ ],
+ "uncertain": "He was probably struck by pieces of the bomber. Some witnesses thought that he rammed it on purpose."
+},
+{
+ "id": "deere",
+ "name": "Alan Deere",
+ "sort": "Deere, Alan",
+ "born": "1917-12-12",
+ "bornAt": "Westport, New Zealand",
+ "died": "1995-09-21",
+ "diedAt": "Britain",
+ "flags": [
+  "uk",
+  "new-zealand"
+ ],
+ "flagNote": "A New Zealander who served in the RAF.",
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/deere.jpg",
+  "credit": "Stannus, Royal Air Force official photographer, July 1944, Imperial War Museums CH 13619, shown in black and white",
+  "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Wing_Commander_Alan_Christopher_%27Al%27_Deere,_RAF,_July_1944._CH13619_color.png"
+ },
+ "role": "New Zealand ace who survived one crash after another",
+ "names": [
+  "Alan Deere",
+  "Al Deere"
+ ],
+ "wiki": "Alan_Christopher_Deere",
+ "sources": [
+  "bob-iwm-voices"
+ ],
+ "bio": [
+  "Deere flew Spitfires with 54 Squadron. On 9 July 1940 he collided with a German fighter head on and glided down to a crash landing in flames. On 31 August a bomb blew his Spitfire upside down as he was moving off at Hornchurch, and another pilot dragged him out.",
+  "He was credited with 22 victories, one of them shared. He led a wing over the beaches of Normandy and stayed in the RAF until 1967. His memoirs are called Nine Lives."
+ ],
+ "uncertain": "Later research puts his score at 17 and one shared."
+},
+{
+ "id": "john-hannah",
+ "name": "John Hannah",
+ "sort": "Hannah, John",
+ "born": "1921-11-27",
+ "bornAt": "Paisley, Scotland",
+ "died": "1947-06-07",
+ "diedAt": "Leicester, England, of tuberculosis",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "raf"
+ ],
+ "photo": {
+  "src": "people/john-hannah.jpg",
+  "credit": "Photographer unknown, about 1940",
+  "url": "https://commons.wikimedia.org/wiki/File:JohnHannahVC.jpg"
+ },
+ "role": "Bomber crewman who won the Victoria Cross at 18",
+ "names": [
+  "John Hannah"
+ ],
+ "wiki": "John_Hannah_(VC)",
+ "sources": [
+  "bob-iwm-bravery"
+ ],
+ "bio": [
+  "Hannah was radio operator and gunner of a Hampden bomber that attacked invasion barges at Antwerp on the night of 15 September 1940. It was hit and burst into flames, and two of the crew jumped. He put the fire out with extinguishers, his logbook and his hands. Then he crawled to the pilot, Clare Connor, and helped him find the way home.",
+  "He was the youngest man to receive the Victoria Cross in the Second World War. Weakened by his burns, he caught tuberculosis and had to leave the RAF in 1942. He struggled to support his wife and three daughters, and died at 25."
+ ]
+},
+{
+ "id": "elspeth-henderson",
+ "name": "Elspeth Henderson",
+ "sort": "Henderson, Elspeth",
+ "born": "1913-06-16",
+ "died": "2006-08-24",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "waaf"
+ ],
+ "silhouette": "woman",
+ "role": "WAAF telephone operator decorated for courage at Biggin Hill",
+ "names": [
+  "Elspeth Henderson"
+ ],
+ "wiki": "Elspeth_Green",
+ "sources": [
+  "bob-rafbf-waaf",
+  "bob-iwm-bravery"
+ ],
+ "bio": [
+  "Henderson joined the Women's Auxiliary Air Force in January 1940 and was sent to Biggin Hill. When the airfield was bombed at the end of August she helped to dig out women buried in a shelter trench. A bomb hit the operations room while she was on the line to headquarters. It knocked her down, and she went on working until she was ordered out of the burning building through a window.",
+  "She, Helen Turner and Joan Mortimer received the Military Medal. She married Alastair McWatt Green in 1949 and lived in Edinburgh, where she helped to run the first festival."
+ ],
+ "uncertain": "Sources date the direct hit to 31 August or 1 September 1940."
+},
+{
+ "id": "daphne-pearson",
+ "name": "Daphne Pearson",
+ "sort": "Pearson, Daphne",
+ "born": "1911-05-25",
+ "bornAt": "Christchurch, England",
+ "died": "2000-07-25",
+ "diedAt": "Melbourne, Australia",
+ "flags": [
+  "uk"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "waaf"
+ ],
+ "photo": {
+  "src": "people/daphne-pearson.jpg",
+  "credit": "Photographer not named, 1940, Imperial War Museums HU 68992",
+  "url": "https://commons.wikimedia.org/wiki/File:Daphne_Pearson_GC.jpg"
+ },
+ "role": "WAAF corporal who shielded a wounded pilot with her body",
+ "names": [
+  "Daphne Pearson"
+ ],
+ "wiki": "Daphne_Pearson",
+ "bio": [
+  "On the night of 31 May 1940, weeks before the battle, a bomber crashed near the women's quarters at Detling in Kent. Corporal Pearson pulled the injured pilot out of the wreck. When a bomb went off she threw herself over him.",
+  "Her medal was announced in July 1940 and was exchanged for the new George Cross in 1941. After the war she worked in a prison for young women and at Kew Gardens, and moved to Australia."
+ ],
+ "uncertain": "This biography rests on Wikipedia."
+},
+{
+ "id": "kesselring",
+ "name": "Albert Kesselring",
+ "sort": "Kesselring, Albert",
+ "born": "1885-11-30",
+ "bornAt": "Marktsteft, Bavaria",
+ "died": "1960-07-15",
+ "diedAt": "Bad Nauheim, West Germany",
+ "flags": [
+  "nazi",
+  "wehrmacht"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "luftwaffe"
+ ],
+ "photo": {
+  "src": "people/kesselring.jpg",
+  "credit": "Photographer unknown, 1940, German Federal Archives, Bild 183-R93434",
+  "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R93434,_Albert_Kesselring.jpg",
+  "license": "CC BY-SA 3.0 DE"
+ },
+ "role": "Commander of Air Fleet 2 in 1940 and later of the German forces in Italy",
+ "names": [
+  "Albert Kesselring",
+  "Kesselring"
+ ],
+ "wiki": "Albert_Kesselring",
+ "sources": [
+  "bob-bracknell"
+ ],
+ "bio": [
+  "Kesselring led Air Fleet 2, which flew against southeast England in 1940. In early September he argued for an all-out attack on London, because he believed that the RAF's fighters were nearly finished. They were not.",
+  "From late 1941 he commanded in the Mediterranean, and later all German forces in Italy, where he fought a long retreat. A British court sentenced him to death in 1947 for the murder of 335 Italians in the Ardeatine Caves and for ordering the killing of civilians. The sentence was changed to life in prison, and he was released in 1952."
+ ]
+},
+{
+ "id": "sperrle",
+ "name": "Hugo Sperrle",
+ "sort": "Sperrle, Hugo",
+ "born": "1885-02-07",
+ "bornAt": "Ludwigsburg, Germany",
+ "died": "1953-04-02",
+ "diedAt": "Munich",
+ "flags": [
+  "nazi",
+  "wehrmacht"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "luftwaffe"
+ ],
+ "photo": {
+  "src": "people/sperrle.jpg",
+  "credit": "Photographer unknown, 1940, German Federal Archives, Bild 146-1987-121-30A",
+  "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1987-121-30A,_Hugo_Sperrle.jpg",
+  "license": "CC BY-SA 3.0 DE"
+ },
+ "role": "Commander of Air Fleet 3 in the Battle of Britain",
+ "names": [
+  "Hugo Sperrle",
+  "Sperrle"
+ ],
+ "wiki": "Hugo_Sperrle",
+ "bio": [
+  "Sperrle was the first commander of the Condor Legion in Spain, whose aircraft bombed Guernica in April 1937. In 1940 he led Air Fleet 3 from western France. He thought that the RAF still had about 1,000 fighters and was against turning on London, but Göring and Kesselring had their way.",
+  "His bombers did much of the night bombing of British cities. An American court at Nuremberg acquitted him of war crimes in 1948."
+ ],
+ "uncertain": "This biography rests on Wikipedia."
+},
+{
+ "id": "molders",
+ "name": "Werner Mölders",
+ "sort": "Mölders, Werner",
+ "born": "1913-03-18",
+ "bornAt": "Gelsenkirchen, Germany",
+ "died": "1941-11-22",
+ "diedAt": "Breslau, Germany, in an air crash",
+ "flags": [
+  "nazi",
+  "wehrmacht"
+ ],
+ "roles": [
+  "military"
+ ],
+ "branch": [
+  "luftwaffe"
+ ],
+ "photo": {
+  "src": "people/molders.jpg",
+  "credit": "Photographer unknown, 27 November 1940, German Federal Archives, Bild 146-1971-116-29",
+  "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-116-29,_Werner_M%C3%B6lders.jpg",
+  "license": "CC BY-SA 3.0 DE"
+ },
+ "role": "German ace who changed how fighters flew",
+ "names": [
+  "Werner Mölders",
+  "Mölders"
+ ],
+ "wiki": "Werner_Mölders",
+ "bio": [
+  "Mölders flew for Franco's side in the Spanish Civil War and helped to work out the loose formation of four, which other air forces later copied. In late July 1940 he took over fighter wing JG 51. Two days later he was wounded over the Channel in a fight with Spitfires.",
+  "In July 1941 he became the first pilot to claim 100 victories in the Second World War. He died as a passenger in a crash that November. In 2005 the German defense ministry took his name off a fighter wing because of his service in Spain. That decision is still disputed."
+ ],
+ "uncertain": "This biography rests on Wikipedia."
+}
 ]);

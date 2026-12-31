@@ -534,4 +534,277 @@ WWH.maps([
   ],
   note: "The arrows are approximate, drawn by hand."
 },
+{
+ "id": "battle-of-britain",
+ "title": "The Battle of Britain, 1940",
+ "era": "ww2",
+ "story": "battle-of-britain-account",
+ "box": [
+  -3.6,
+  49.2,
+  3.4,
+  52.5
+ ],
+ "rivers": 6,
+ "intro": "Most of the fighting was over the southeast, within reach of German fighters.",
+ "places": [
+  {
+   "name": "Bentley Priory",
+   "at": [
+    -0.33,
+    51.61
+   ],
+   "side": "t",
+   "date": "Headquarters of Fighter Command",
+   "text": "Reports from radar and observers came here to Hugh Dowding's staff and went out to the groups.",
+   "shift": [
+    0,
+    -10
+   ]
+  },
+  {
+   "name": "Uxbridge",
+   "at": [
+    -0.46,
+    51.54
+   ],
+   "side": "l",
+   "date": "15 September 1940",
+   "text": "Keith Park ran 11 Group from an underground room here. Churchill watched the climax of the battle in it.",
+   "events": [
+    "battle-of-britain-day"
+   ],
+   "shift": [
+    -14,
+    2
+   ]
+  },
+  {
+   "name": "Duxford",
+   "at": [
+    0.13,
+    52.09
+   ],
+   "side": "r",
+   "date": "September 1940",
+   "text": "Base of the Big Wing of 12 Group, led by Douglas Bader."
+  },
+  {
+   "name": "Ventnor",
+   "at": [
+    -1.2,
+    50.6
+   ],
+   "side": "l",
+   "date": "12 August 1940",
+   "text": "The radar station was bombed and went off the air.",
+   "events": [
+    "eagle-day"
+   ]
+  },
+  {
+   "name": "Southampton",
+   "at": [
+    -1.4,
+    50.91
+   ],
+   "side": "l",
+   "date": "16 August 1940",
+   "text": "James Nicolson won the Victoria Cross in a burning Hurricane near here."
+  },
+  {
+   "name": "Tangmere",
+   "at": [
+    -0.71,
+    50.85
+   ],
+   "side": "t",
+   "date": "16 August 1940",
+   "text": "Dive bombers wrecked the airfield. Billy Fiske crash-landed his Hurricane here.",
+   "shift": [
+    -8,
+    0
+   ]
+  },
+  {
+   "name": "Poling",
+   "at": [
+    -0.51,
+    50.83
+   ],
+   "side": "r",
+   "date": "18 August 1940",
+   "text": "The radar station was knocked out for the rest of the month.",
+   "events": [
+    "hardest-day"
+   ],
+   "shift": [
+    10,
+    2
+   ]
+  },
+  {
+   "name": "Biggin Hill",
+   "at": [
+    0.03,
+    51.33
+   ],
+   "side": "r",
+   "date": "30 August to 1 September 1940",
+   "text": "Bombed day after day. Three women won the Military Medal here.",
+   "shift": [
+    12,
+    14
+   ]
+  },
+  {
+   "name": "Hornchurch",
+   "at": [
+    0.2,
+    51.54
+   ],
+   "side": "r",
+   "date": "31 August 1940",
+   "text": "Alan Deere's Spitfire was blown over by a bomb as he moved off for takeoff.",
+   "shift": [
+    8,
+    -2
+   ]
+  },
+  {
+   "name": "London docks",
+   "at": [
+    -0.03,
+    51.5
+   ],
+   "side": "l",
+   "shift": [
+    -8,
+    16
+   ],
+   "date": "7 September 1940",
+   "text": "About 300 bombers set the docks on fire. The attacks moved from the airfields to the city.",
+   "events": [
+    "blitz"
+   ]
+  }
+ ],
+ "towns": [
+  [
+   "Portland",
+   -2.44,
+   50.55,
+   "b"
+  ],
+  [
+   "Dover",
+   1.31,
+   51.13,
+   "r"
+  ],
+  [
+   "Calais",
+   1.86,
+   50.95,
+   "r"
+  ],
+  [
+   "Cherbourg",
+   -1.62,
+   49.64,
+   "b"
+  ],
+  [
+   "Le Havre",
+   0.11,
+   49.49,
+   "r"
+  ],
+  [
+   "Dieppe",
+   1.08,
+   49.92,
+   "r"
+  ]
+ ],
+ "seas": [
+  [
+   "England",
+   -1.9,
+   51.7
+  ],
+  [
+   "France",
+   2.4,
+   49.7
+  ],
+  [
+   "English Channel",
+   -0.9,
+   50.15
+  ],
+  [
+   "North Sea",
+   2.6,
+   51.9
+  ]
+ ],
+ "lines": [
+  {
+   "kind": "attack",
+   "label": "Main directions of the German air attacks",
+   "points": [
+    [
+     1.8,
+     50.85
+    ],
+    [
+     1.1,
+     51
+    ],
+    [
+     0.5,
+     51.2
+    ]
+   ]
+  },
+  {
+   "kind": "attack",
+   "label": "Main directions of the German air attacks",
+   "points": [
+    [
+     0.6,
+     49.75
+    ],
+    [
+     0.15,
+     50.2
+    ],
+    [
+     -0.2,
+     50.65
+    ]
+   ]
+  },
+  {
+   "kind": "attack",
+   "label": "Main directions of the German air attacks",
+   "points": [
+    [
+     -1.45,
+     49.75
+    ],
+    [
+     -1.4,
+     50.2
+    ],
+    [
+     -1.35,
+     50.5
+    ]
+   ]
+  }
+ ],
+ "note": "The arrows are hand drawn and only show general directions. Raids came on many different courses, and one on 15 August crossed the North Sea from Norway to the northeast, off this map."
+}
 ]);
