@@ -778,10 +778,16 @@ WWH.stories([
    ]
   },
   {
-   "h": "The quarrel, and Bolivia"
+   "h": "The quarrel with Hitler"
   },
   "While Hitler was in prison, Röhm sat briefly in the Reichstag and gathered the banned SA and similar groups in a new league, the Frontbann, of about 30,000 men. He wanted it to stand beside the party as a military force of its own. Hitler, back at the head of the party, wanted no force that he did not control. On 1 May 1925 Röhm resigned from everything.",
-  "The next years were poor ones. He wrote his memoirs, and in 1928 he gave them a title that was meant as a boast: The Story of a High Traitor. That year he took a post as a military adviser in Bolivia, with the rank of lieutenant colonel. His contract ran for 1929 and 1930.",
+  "The next years were poor ones. He wrote his memoirs, and in 1928 he gave them a title that was meant as a boast: The Story of a High Traitor.",
+  {"h": "Two years in Bolivia"},
+  "In December 1928 Bolivian and Paraguayan troops clashed at a frontier fort in the Chaco, and Bolivia looked for officers in a hurry. Its army had long been trained by Germans. The best known was General Hans Kundt, who had first come in 1908 and was now on his way back. Röhm had about two days to pack. He reached La Paz with Kundt on 5 January 1929 as a lieutenant colonel on 1,000 bolivianos a month.",
+  "The war that he had come for was already off, and he complained about it. He was set to learning Spanish and teaching at the military college, then worked in the general staff and inspected troops. A nineteen-year-old painter from Munich had come with him. He found the city lonely, and wrote to Heimsoth, a doctor in Berlin, about the kind of love that he missed there. Those letters would follow him home.",
+  "He and Kundt did not get on. Röhm wanted more say than Kundt would give him, and was posted away from the capital. By 1930 he was chief of staff of the division at Oruro, on the high plain.",
+  "On 25 June 1930 that division rose against President Hernando Siles. Cadets followed in La Paz, there was shooting in the streets, and within days a junta of officers held the country. Kundt had stood by the president. His house was sacked, and he hid in the German legation. Whether Röhm had a hand in it is disputed. Robert Brockmann, a Bolivian writer, argues that the division could not have moved without its chief of staff. Eleanor Hancock, Röhm's biographer, finds no credible evidence that he drove the coup, and says that the claim rests on a misreading of his politics in Germany.",
+  "In September a telegram came from Hitler. Röhm left in the middle of October and was in Munich on 6 November.",
   {
    "h": "Chief of staff of the SA"
   },
@@ -809,7 +815,7 @@ WWH.stories([
   {
    "h": "The letters"
   },
-  "Röhm was homosexual, and he hid it less than most men dared to. Paragraph 175 of the criminal code made sex between men a crime. He thought that the law was wrong and said so in letters to a doctor, Karl-Günther Heimsoth.",
+  "Röhm was homosexual, and he hid it less than most men dared to. Paragraph 175 of the criminal code made sex between men a crime. He thought that the law was wrong and said so in his letters to the doctor, Karl-Günther Heimsoth.",
   "From April 1931 a Social Democratic newspaper in Munich, the Münchener Post, ran stories about homosexuality in the SA leadership. Some of its first material was forged. The letters to Heimsoth were real. In March 1932, before the presidential election, Helmuth Klotz, who had once been a Nazi himself, printed them in a pamphlet, and some 300,000 copies went out. Röhm was put on trial five times in 1931 and 1932 and was never convicted.",
   "Hitler had known for years. On 6 April 1932 he declared in public that Röhm would stay. Others in the party thought differently: that spring a plot to murder Röhm, set up under the party judge Walter Buch, failed because the hired killer warned him. On 12 May Edmund Heines, Röhm's deputy, led Nazi deputies who beat Klotz up in the Reichstag building.",
   {
@@ -973,6 +979,10 @@ WWH.stories([
  ],
  "sources": [
   "ndb-rohm",
+  "bieber-bolivia",
+  "brockmann-rohm",
+  "hancock-2012",
+  "frus-bolivia-1930",
   "lemo-rohm",
   "wiki-rohm",
   "wiki-rohm-scandal",
@@ -990,7 +1000,7 @@ WWH.stories([
   "ushmm-175",
   "wiki-lippert"
  ],
- "uncertain": "The number of dead is not settled. The regime admitted 77, researchers have found about 90 names, and older estimates run to 150 or 200. The size of the SA in 1934 is given as three million by the Holocaust museum in Washington and 4.5 million by the German Historical Museum. The hour of Röhm's death differs too: histories say shortly before three in the afternoon, the register of deaths says six. Kempka told his story twenty years later and heard about the scene in Röhm's room from a detective. Röhm's last words come from Shirer, who was not there, and the wording varies. Much about the letters and the plot of 1932 rests on Wikipedia, which cites specialist studies. So does the remark about the ridiculous corporal."
+ "uncertain": "The number of dead is not settled. The regime admitted 77, researchers have found about 90 names, and older estimates run to 150 or 200. The size of the SA in 1934 is given as three million by the Holocaust museum in Washington and 4.5 million by the German Historical Museum. The hour of Röhm's death differs too: histories say shortly before three in the afternoon, the register of deaths says six. Kempka told his story twenty years later and heard about the scene in Röhm's room from a detective. Röhm's last words come from Shirer, who was not there, and the wording varies. Much about the letters and the plot of 1932 rests on Wikipedia, which cites specialist studies. So does the remark about the ridiculous corporal. Accounts of Röhm's posts in Bolivia differ in detail, and Hancock's study of those years was read only in its abstract."
 },
 {
   id: "sa-brownshirts", title: "The Brownshirts: the SA and the violence that carried Hitler to power", era: "peace", topic: "The SA Brownshirts",

@@ -1064,5 +1064,12 @@ WWH.log([
   note: "The route from Augsburg to Scotland, and a closer map of the last hour over Scotland, in the backstory of Rudolf Hess and on the Maps page.",
   added: {},
   changed: { stories: ["rudolf-hess-account"], events: ["hess-flight"] }
+},
+{
+  at: "2026-12-30T21:43-06:00", from: "2026-12-30T21:35-06:00",
+  title: "Ernst Röhm in Bolivia, Hans Kundt and Bernhard Stempfle",
+  note: "Röhm's two years in Bolivia now have their own section in his account, with the argument over his part in the revolution of June 1930. There are new biographies of General Kundt and of Father Stempfle, and Willi Schmid's has the sworn statement of his widow.",
+  added: { people: ["kundt", "stempfle"] },
+  changed: { stories: ["ernst-rohm-account"], people: ["willi-schmid"] }
 }
 ]);

@@ -109,6 +109,7 @@ const WWH = {
     "new-zealand": { name: "New Zealand", file: "new-zealand" },
     "canada": { name: "Canada, Red Ensign, plain version", file: "canada-red-ensign", country: "Canada" },
     "ottoman": { name: "Ottoman Empire", file: "turkey", country: "Ottoman Empire and Turkey" },
+    "bolivia": { name: "Bolivia", file: "bolivia" },
     "turkey": { name: "Turkey", file: "turkey", country: "Ottoman Empire and Turkey" },
     "irish-republic": { name: "Irish Republic, tricolour", file: "ireland", country: "Ireland" },
     "arab-revolt": { name: "Arab Revolt, 1916", file: "arab-revolt", country: "Arab lands" }
@@ -145,6 +146,7 @@ const WWH = {
     "gccs": { name: "British codebreakers, Bletchley Park", file: "intelligence" },
     "uk-intelligence": { name: "British intelligence", file: "intelligence" },
     "prussian-army": { name: "Prussian Army", file: "army" },
+    "bolivian-army": { name: "Bolivian Army", file: "army" },
     "imperial-german-army": { name: "Imperial German Army", file: "army" },
     "schutztruppe": { name: "German colonial force in East Africa", file: "army" },
     "imperial-german-navy": { name: "Imperial German Navy", file: "navy" },

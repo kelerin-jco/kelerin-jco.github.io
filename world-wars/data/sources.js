@@ -1344,5 +1344,13 @@ WWH.sources({
   "kas-abmc": {"title": "5 things you may not know about North Africa American Cemetery", "publisher": "American Battle Monuments Commission", "url": "https://www.abmc.gov/news-events/news/5-things-you-may-not-know-about-north-africa-american-cemetery"},
   "kas-wiki": {"title": "Battle of Kasserine Pass", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Kasserine_Pass"},
   "kas-wiki-sidi": {"title": "Battle of Sidi Bou Zid", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Sidi_Bou_Zid"},
-  "kas-wiki-fredendall": {"title": "Lloyd Fredendall", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lloyd_Fredendall"}
+  "kas-wiki-fredendall": {"title": "Lloyd Fredendall", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lloyd_Fredendall"},
+  "bieber-bolivia": { title: "La política militar alemana en Bolivia, 1900-1935, pages 85 to 106 (in Spanish)", publisher: "Leon E. Bieber, Latin American Research Review", url: "https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/E4EBFE7BEB78B3BE5BC5D0464C76CBE4/S0023879100035330a.pdf/la-politica-militar-alemana-en-bolivia-19001935.pdf" },
+  "brockmann-rohm": { title: "Ernst Röhm en Bolivia (in Spanish, 3 June 2012)", publisher: "Robert Brockmann, Página Siete, on eju.tv", url: "https://eju.tv/2012/06/ernst-rhm-en-bolivia/" },
+  "hancock-2012": { title: "Ernst Röhm versus General Hans Kundt in Bolivia, 1929-30? The Curious Incident (only the abstract is free to read)", publisher: "Eleanor Hancock, Journal of Contemporary History, 2012", url: "https://journals.sagepub.com/doi/10.1177/0022009412451287" },
+  "frus-bolivia-1930": { title: "Press release on the revolution in Bolivia, 30 June 1930", publisher: "Foreign Relations of the United States, Office of the Historian", url: "https://history.state.gov/historicaldocuments/frus1930v01/d419" },
+  "wiki-kundt": { title: "Hans Kundt", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Hans_Kundt" },
+  "hoerlin-affidavit": { title: "Affidavit of Kate Eva Hoerlin on the killing of Willi Schmid, 7 July 1945, with letters (document L-135)", publisher: "Nuremberg Trials Project, Harvard Law School Library", url: "https://nuremberg.law.harvard.edu/documents/2273-cover-note-correspondence-and-affidavit?mode=text" },
+  "wiki-stempfle": { title: "Bernhard Stempfle (in German)", publisher: "Wikipedia", url: "https://de.wikipedia.org/wiki/Bernhard_Stempfle" },
+  "db-stempfle": { title: "Stempfle, Bernhard Rudolf (in German)", publisher: "Deutsche Biographie", url: "https://www.deutsche-biographie.de/127374264.html" }
 });
