@@ -1352,5 +1352,6 @@ WWH.sources({
   "wiki-kundt": { title: "Hans Kundt", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/Hans_Kundt" },
   "hoerlin-affidavit": { title: "Affidavit of Kate Eva Hoerlin on the killing of Willi Schmid, 7 July 1945, with letters (document L-135)", publisher: "Nuremberg Trials Project, Harvard Law School Library", url: "https://nuremberg.law.harvard.edu/documents/2273-cover-note-correspondence-and-affidavit?mode=text" },
   "wiki-stempfle": { title: "Bernhard Stempfle (in German)", publisher: "Wikipedia", url: "https://de.wikipedia.org/wiki/Bernhard_Stempfle" },
-  "db-stempfle": { title: "Stempfle, Bernhard Rudolf (in German)", publisher: "Deutsche Biographie", url: "https://www.deutsche-biographie.de/127374264.html" }
+  "db-stempfle": { title: "Stempfle, Bernhard Rudolf (in German)", publisher: "Deutsche Biographie", url: "https://www.deutsche-biographie.de/127374264.html" },
+  "hlb-rohm-putsch": {"title": "Röhm-Putsch, 30. Juni 1934 (in German)", "publisher": "Bernhard Sauer, Historisches Lexikon Bayerns", "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/R%C3%B6hm-Putsch_(30._Juni_1934)"}
 });

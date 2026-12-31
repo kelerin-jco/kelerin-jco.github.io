@@ -1071,5 +1071,12 @@ WWH.log([
   note: "Röhm's two years in Bolivia now have their own section in his account, with the argument over his part in the revolution of June 1930. There are new biographies of General Kundt and of Father Stempfle, and Willi Schmid's has the sworn statement of his widow.",
   added: { people: ["kundt", "stempfle"] },
   changed: { stories: ["ernst-rohm-account"], people: ["willi-schmid"] }
+},
+{
+  at: "2026-12-30T21:43-06:00", from: "2026-12-30T21:34-06:00",
+  title: "The four other SA leaders shot at Stadelheim",
+  note: "Biographies, with portraits, of Wilhelm Schmid, Hans Hayn, Peter von Heydebreck and Hans Erwin von Spreti, who died there on the evening of 30 June 1934.",
+  added: { people: ["wilhelm-schmid", "hayn", "heydebreck", "spreti"] },
+  changed: { stories: ["night-of-the-long-knives"] }
 }
 ]);

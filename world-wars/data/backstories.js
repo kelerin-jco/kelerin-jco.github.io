@@ -4206,7 +4206,7 @@ WWH.stories([
   photo: { src: "hitler-rohm-blomberg-1933.jpg", alt: "Hitler, in uniform, bends to take flowers from a small child while uniformed men around him smile, the stout Ernst Röhm just behind him",
     caption: "Hitler takes flowers from a child in Hanover, 23 or 24 September 1933. Ernst Röhm is the stout man just to the right of him. Nine months later Hitler had him shot.",
     credit: "Press photograph distributed by Atlantic Photo, National Digital Archives of Poland", url: "https://commons.wikimedia.org/wiki/File:3_1_0_17_12363_2_1_34353_Stahlhelm-Bund_Rally_Reichsf%C3%BChrertagung_Hannover_23-24_Sept_1933_March_through_the_city_Hitler,_R%C3%B6hm,_Franz_Seldte,_R_Hess,_General_v_Blomberg_Flowers_to_Hitler_(Atlantic_Photo)_Narodowe_Archiwum_Cyfrowe_PD.jpg" },
-  faces: { "Jung": "edgar-jung", "Bose": "bose", "Strasser": "gregor-strasser", "Willi Schmid": "willi-schmid", "Wilhelm Schmid": "" },
+  faces: { "Jung": "edgar-jung", "Bose": "bose", "Strasser": "gregor-strasser", "Willi Schmid": "willi-schmid" },
   body: [
     "Early on 30 June 1934 a line of cars drew up outside a lakeside hotel in Bavaria. Hitler got out, went upstairs and arrested one of his oldest allies in his bedroom. By the evening of the next day Ernst Röhm was dead, and so were dozens of others who had never been near the place.",
     "The regime called it the \"Röhm Putsch\", as if it had put down a revolt. There was no revolt. The historian Peter Longerich calls the putsch a badly made lie and argues that the name should be dropped.",
@@ -4249,6 +4249,10 @@ WWH.stories([
       ["Ernst Röhm", "Chief of the SA", "Stadelheim prison, Munich"],
       ["Edmund Heines", "SA leader and police chief in Breslau", "Stadelheim prison"],
       ["August Schneidhuber", "SA leader and police chief in Munich", "Stadelheim prison"],
+      ["Wilhelm Schmid", "SA leader in Upper Bavaria", "Stadelheim prison"],
+      ["Hans Hayn", "SA leader in Saxony", "Stadelheim prison"],
+      ["Peter von Heydebreck", "SA leader in Pomerania", "Stadelheim prison"],
+      ["Hans Erwin von Spreti", "Röhm's adjutant", "Stadelheim prison"],
       ["Karl Ernst", "SA leader in Berlin", "Lichterfelde barracks, Berlin"],
       ["Kurt von Schleicher", "General, chancellor in 1932 and 1933", "At home near Potsdam"],
       ["Elisabeth von Schleicher", "His wife", "The same house. She died on the way to hospital"],
@@ -4296,7 +4300,7 @@ WWH.stories([
     { h: "Where the name comes from" },
     "\"Long knives\" goes back to an old British legend of a treacherous feast, at which Saxons drew hidden knives and killed their hosts. The Nazis had used the phrase themselves before 1934. A marching song told SA men to sharpen the long knives, and The Times reported in 1932 that Nazi speakers promised a \"night of the long knives\". The name stuck, although the killing lasted three days and was done with guns."
   ],
-  sources: ["ushmm-rohm", "krausnick-1934", "longerich-purge", "hancock-2011", "ghi-kempka", "frus-1934-193", "frus-1934-200", "frus-dodd-1934", "avalon-law-1934", "hitler-speech-1934", "frick-affidavit", "imt-sa", "eberstein-1946", "lemo-rohm-putsch", "lemo-rohm", "barch-marburg", "ushmm-77", "ushmm-oath", "ushmm-head-of-state", "ndb-dietrich", "yv-posen", "rohm-death-record", "wiki-long-knives", "wiki-long-knives-victims"],
+  sources: ["ushmm-rohm", "krausnick-1934", "longerich-purge", "hancock-2011", "ghi-kempka", "frus-1934-193", "frus-1934-200", "frus-dodd-1934", "avalon-law-1934", "hitler-speech-1934", "frick-affidavit", "imt-sa", "eberstein-1946", "lemo-rohm-putsch", "lemo-rohm", "barch-marburg", "ushmm-77", "ushmm-oath", "ushmm-head-of-state", "ndb-dietrich", "yv-posen", "rohm-death-record", "hlb-rohm-putsch", "wiki-long-knives", "wiki-long-knives-victims"],
   uncertain: "The hour of Röhm's death differs. His death record and the historian Helmut Krausnick say six in the evening, while other accounts say ten to three in the afternoon. Schleicher's murder is put at half past ten or at half past twelve. The day and place of Jung's death are also not certain: 30 June in Berlin, or 1 July at Oranienburg. Shirer wrote that Heines was shot outside the hotel, but the prison's list shows that he was brought to Stadelheim. Kempka told his story twenty years later, was a loyal follower of Hitler, and gave unreliable statements after the war. How far Hitler himself believed in the plot is still debated.",
   note: "These points rest on Wikipedia and the books it cites: the agreement's aftermath, Blomberg's warning at Neudeck, the killings of Bredow, Bose, Strasser, Kahr and Willi Schmid in detail, the Hindenburg telegram, the SA's later numbers, Carl Schmitt's article, the trial of Gildisch, Hitler's words of January 1935 and the history of the name. Longerich's, Hancock's and Orth's studies were known here only from extracts, an abstract and citations, not read in full."
 },
