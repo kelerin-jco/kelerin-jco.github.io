@@ -927,5 +927,12 @@ WWH.log([
   note: "Biographies of US marines now show the eagle, globe and anchor in place of the site's own drawing.",
   added: {},
   changed: {}
+},
+{
+  at: "2026-12-30T19:49-06:00", from: "2026-12-30T19:49-06:00",
+  title: "The \"I Want You\" recruiting poster",
+  note: "James Montgomery Flagg's Uncle Sam poster of 1917, with a paragraph on where it came from, in the account of America's entry into the First World War. It is also the picture for the draft of 1917.",
+  added: {},
+  changed: { stories: ["america-enters-ww1-account"], events: ["selective-service"] }
 }
 ]);
