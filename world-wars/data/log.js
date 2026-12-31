@@ -1024,7 +1024,21 @@ WWH.log([
   changed: { events: ["dunkirk", "bulge"], people: ["sepp-dietrich"] }
 },
 {
-  at: "2026-12-30T21:24-06:00", from: "2026-12-30T21:06-06:00",
+  at: "2026-12-30T21:18-06:00",
+  title: "American merchant mariners",
+  note: "The Liberty ship Stephen Hopkins and her fight with a German raider, with biographies of Paul Buck, Edwin O'Hara and Hugh Mulzac. They show a patch of the US Merchant Marine.",
+  added: { events: ["stephen-hopkins"], people: ["paul-buck", "edwin-ohara", "mulzac"] },
+  changed: {}
+},
+{
+  at: "2026-12-30T21:21-06:00", from: "2026-12-30T21:05-06:00",
+  title: "The Merchant Marine in the Second World War",
+  note: "What the merchant ships were for, the dangers, and the losses in ships, tonnage and lives, with the counts that disagree set side by side. With four events and 10 biographies.",
+  added: { stories: ["merchant-marine-ww2"], events: ["liberty-ships", "drumbeat", "pq-17", "bari-raid"], people: ["land", "kaiser-henry", "king", "andrews", "pound", "hardegen", "chappell", "willett", "poon-lim", "stewart-alexander"] },
+  changed: { events: ["battle-of-the-atlantic", "lend-lease", "stephen-hopkins"] }
+},
+{
+  at: "2026-12-30T21:25-06:00", from: "2026-12-30T21:06-06:00",
   title: "The Battle of Britain and its airmen",
   note: "The summer of 1940 through the people who flew in it: the Few, the burned, the Poles and Czechs, the women in the control rooms, and what it cost them. With a map, three event pages and 31 biographies.",
   added: { stories: ["battle-of-britain-account"], events: ["eagle-day", "hardest-day", "battle-of-britain-day"], people: ["park", "watson-watt", "r-j-mitchell", "camm", "beaverbrook", "nicolson", "bader", "malan", "lacey", "lock", "brian-lane", "doe", "tuck", "townsend", "hemingway", "ray-holmes", "geoffrey-page", "hillary", "mcindoe", "frantisek", "urbanowicz", "paszkiewicz", "fiske", "pat-hughes", "deere", "john-hannah", "elspeth-henderson", "daphne-pearson", "kesselring", "sperrle", "molders"] },
