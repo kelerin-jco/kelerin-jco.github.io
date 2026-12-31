@@ -3527,5 +3527,466 @@ WWH.stories([
   "wiki-belleau"
  ],
  "uncertain": "Loss figures differ from source to source. For Belleau Wood they run from about 4,300 to 5,000 for the brigade, depending on the dates and on whether gas cases are counted. The often quoted figure of 9,777 is for the whole 2nd Division, soldiers included. The famous sayings were written down later or by people who were not there. No portraits in the public domain were found of Julius S. Turrill, Lloyd W. Williams, George W. Hamilton and John W. Thomason. Benjamin S. Berry, Berton W. Sibley, John A. Hughes and Frederic M. Wise, who led battalions in the wood, have no biography here yet."
+},
+{
+ "id": "rudolf-hess-account",
+ "title": "Rudolf Hess, Hitler's deputy: from Munich to Spandau",
+ "era": "ww2",
+ "topic": "Rudolf Hess",
+ "intro": "He was one of Hitler's first followers, his prison companion and his deputy. In May 1941 he flew alone to Scotland and never returned to power. He spent the remaining 46 years of his life as a prisoner.",
+ "five": {
+  "who": "Rudolf Hess, with Adolf Hitler, his teacher Karl Haushofer, the Duke of Hamilton, and the judges at Nuremberg.",
+  "when": "Born on 26 April 1894. He was Hitler's deputy from April 1933, flew to Scotland on 10 May 1941 and died on 17 August 1987.",
+  "what": "Hess helped to build the Nazi Party and ran it for Hitler. He then flew to Britain to offer peace on German terms, was locked up, and was sentenced to life in prison at Nuremberg.",
+  "why": "He was devoted to Hitler and shared his ideas. The best supported reasons for the flight are that he wanted to spare Germany a war on two fronts and to win back his lost influence.",
+  "after": "Martin Bormann took over his work. Hess was the last prisoner at Spandau, and his grave drew neo-Nazis until it was removed in 2011."
+ },
+ "photo": {
+  "src": "hess-interrogation-1945.jpg",
+  "alt": "A man in a coat and tall boots sits in a chair facing two American officers and a woman taking notes at a long desk",
+  "caption": "Rudolf Hess, right, is questioned at Nuremberg by Colonel John Amen.",
+  "credit": "US National Archives, 238-NT-663",
+  "url": "https://catalog.archives.gov/id/570036394"
+ },
+ "faces": {
+  "Albrecht Haushofer": "albrecht-haushofer",
+  "Haushofer": "karl-haushofer",
+  "Albrecht": "albrecht-haushofer",
+  "Hamilton": "hamilton",
+  "Kirkpatrick": "kirkpatrick",
+  "Simon": "simon",
+  "Kelley": "kelley",
+  "Seidl": "seidl",
+  "Pintsch": "pintsch",
+  "Gustave Gilbert": "",
+  "Griffith-Jones": "griffith-jones"
+ },
+ "body": [
+  "Rudolf Hess spent about twenty years at Hitler's side and more than twice as long behind bars. His story touches the birth of the Nazi Party, the writing of Mein Kampf, the laws of the dictatorship, one of the strangest flights of the war, and the trial at Nuremberg.",
+  "Much of it has been covered by legend. This page sets out what the records show, and marks the points that are still disputed.",
+  {
+   "events": [
+    "hess-deputy",
+    "hess-flight",
+    "spandau"
+   ]
+  },
+  {
+   "h": "Early life and the First World War"
+  },
+  "Hess was born on 26 April 1894 in Alexandria, Egypt, where his father ran a trading business. He was sent to school in Germany and then trained for commerce in Switzerland and Hamburg.",
+  "He volunteered in August 1914 and fought at Ypres and Verdun. Shrapnel wounded him near Verdun in June 1916, and a bullet hit him in the chest in Romania in August 1917. He then trained as a pilot. He joined a fighter squadron in October 1918, too late to see combat.",
+  {
+   "h": "Joining Hitler, 1919 to 1923"
+  },
+  "Hess came to Munich bitter about the defeat. He joined the Thule Society, a nationalist and antisemitic group, and a volunteer unit that helped to crush the socialist government in Bavaria. At the university he studied under Karl Haushofer, a retired general who taught that nations need Lebensraum, or living space.",
+  "In 1920 he heard Hitler speak and joined the Nazi Party as member number 16. In 1921, when Hitler walked out of the party, Hess helped to bring him back as leader with sweeping powers. That November he was injured while protecting Hitler at a meeting in the Hofbräuhaus.",
+  {
+   "gallery": [
+    {
+     "src": "hess-haushofer-1920.jpg",
+     "alt": "Two men stand side by side in front of a hedge, the older one in a long coat",
+     "caption": "Karl Haushofer, left, and his student Rudolf Hess, about 1920.",
+     "credit": "Friedrich V. Hauser, via Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:KarlHaushofer_RudolfHess.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "hitler-joins-dap",
+    "nazi-party-named",
+    "hitler-party-leader"
+   ]
+  },
+  {
+   "h": "The Beer Hall Putsch"
+  },
+  "On 8 November 1923 Hess was with Hitler at the Bürgerbräukeller in Munich, when the Nazis tried to seize power by taking the leaders of Bavaria prisoner. The march the next day ended in gunfire. Hess fled the country, came back of his own accord in 1924, and was sentenced to 18 months.",
+  "He served about seven and a half months of it in Landsberg prison, in the same building as Hitler. Haushofer came from Munich to teach them both.",
+  {
+   "events": [
+    "beer-hall-putsch"
+   ]
+  },
+  {
+   "h": "Did Hess write Mein Kampf?"
+  },
+  "For decades the answer was that Hitler dictated the book to Hess in his cell. The Nuremberg prosecutors said so in 1946, and Time magazine repeated it in 1987. Later research does not support this.",
+  {
+   "list": [
+    "The historian Othmar Plöckinger, an editor of the critical edition of 2016, calls the story of Hess's large part in the book a legend. Hess's own letters from Landsberg give no hint of it.",
+    "Drafts that survive show Hitler working at the typewriter himself. Most of the first volume was written that way in 1924.",
+    "Hess did help to correct the text. The Historical Lexicon of Bavaria says that Ilse Pröhl, his future wife, edited the first volume with the journalist Josef Stolzing-Cerny, and that Hess revised the second.",
+    "The idea of Lebensraum in the book may owe something to Haushofer, through Hess. Haushofer denied it, and historians disagree on how much."
+   ]
+  },
+  "The first volume appeared on 18 July 1925 and the second in December 1926. About 12 million copies had been printed by 1945.",
+  {
+   "gallery": [
+    {
+     "src": "landsberg-1924.jpg",
+     "alt": "Five men pose around a table with a vase of flowers in a prison room",
+     "caption": "Prisoners at Landsberg, 1924. From left: Adolf Hitler, Emil Maurice, Hermann Kriebel, Rudolf Hess and Friedrich Weber.",
+     "credit": "unknown photographer, via Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Hitler,_Maurice,_Kriebel,_Hess,_Weber,_prison_de_Landsberg_en_1924.jpg"
+    }
+   ]
+  },
+  {
+   "h": "Rise to deputy, 1925 to 1933"
+  },
+  "From 1925 Hess was Hitler's private secretary. He later opened the party's rallies at Nuremberg and introduced Hitler to the crowds. In December 1927 he married Ilse Pröhl, with Hitler as a witness. In December 1932 Hitler put him at the head of the party's new central political commission.",
+  "Hitler became chancellor on 30 January 1933. On 21 April he made Hess Deputy Führer, with full power to decide party matters in his name. Hess became a minister in December.",
+  {
+   "gallery": [
+    {
+     "src": "hess-rohm-1932.jpg",
+     "alt": "Two men in long uniform coats stand on the steps of a building beside a doorman",
+     "caption": "Ernst Röhm, left, and Hess, center, outside the presidential palace in Berlin, about December 1932.",
+     "credit": "press agency Robert Sennecke, Polish National Digital Archives",
+     "url": "https://commons.wikimedia.org/wiki/File:3_1_0_17_12262_33680_Adolf_Hitler%E2%80%99s_deputy_Rudolf_Hess_and_SA_Chief_of_Staff_Ernst_R%C3%B6hm_on_the_stairs_of_the_Presidential_Palace_1932-12_(Robert_Sennecke)_Narodowe_Archiwum_Cyfrowe_PDM.jpg"
+    },
+    {
+     "src": "hess-party-portrait.jpg",
+     "alt": "Studio portrait of a dark-haired man in a black uniform with oak leaves on the collar",
+     "caption": "Hess in uniform, a studio portrait for the party by Heinrich Hoffmann, undated.",
+     "credit": "Heinrich Hoffmann, US National Archives, 242-HF-0044",
+     "url": "https://catalog.archives.gov/id/162121255"
+    }
+   ]
+  },
+  {
+   "events": [
+    "hitler-chancellor",
+    "hess-deputy"
+   ]
+  },
+  {
+   "h": "What the deputy did"
+  },
+  {
+   "list": [
+    "Laws: from July 1934 he took part in drafting all legislation, and from 1935 he had a say in the appointment of senior officials.",
+    "War: he signed the conscription law of March 1935 and told Germans to accept \"guns instead of butter\".",
+    "Persecution: prosecutors named him with Wilhelm Frick as in charge of carrying out the Nuremberg Laws of 1935. He privately protected Haushofer's wife, whose father was Jewish, and their sons.",
+    "Conquest: he signed decrees on the Sudetenland and on the annexation of Polish land. The judges found that he had proposed laws discriminating against Jews and Poles.",
+    "Succession: on 1 September 1939 Hitler named him next in line after Hermann Göring."
+   ]
+  },
+  "How powerful was he? Albert Speer described a weak man on the margins, and many writers followed him. The biographer Manfred Görtemaker, who used Hess's own papers, argues that he was a key figure who ran the party while Hitler ran the government.",
+  "His influence did shrink once the war began. Hitler was busy with his generals, and Bormann, Hess's own chief of staff, handled the daily business.",
+  {
+   "events": [
+    "night-of-the-long-knives",
+    "rearmament",
+    "nuremberg-laws",
+    "munich",
+    "invasion-of-poland"
+   ]
+  },
+  {
+   "h": "Planning the flight"
+  },
+  "By the summer of 1940 France was beaten but Britain fought on. On 31 August Hess talked with Karl Haushofer about reaching peace. On 8 September he questioned Haushofer's son Albrecht, an expert on Britain, for two hours. Albrecht suggested a contact he knew: the Duke of Hamilton.",
+  "Albrecht wrote to the duke on 23 September and proposed a meeting in Lisbon. British intelligence intercepted the letter, and Hamilton did not learn of it until March 1941. No answer came.",
+  "In October Hess began to practice on a Messerschmitt Bf 110 at the factory airfield in Augsburg. He had extra fuel tanks and radio equipment fitted. He later said that he had set out three times before May 1941, first in December 1940, and had to turn back.",
+  {
+   "events": [
+    "fall-of-france",
+    "battle-of-britain",
+    "sea-lion"
+   ]
+  },
+  {
+   "h": "The night of 10 May 1941"
+  },
+  {
+   "table": [
+    [
+     "Time",
+     "What happened"
+    ],
+    [
+     "About 5:45 PM",
+     "Hess takes off alone from Augsburg. He carries maps, a camera and medicines. A letter is left behind for Hitler."
+    ],
+    [
+     "About 9:00 PM",
+     "He is over the North Sea. He flies back and forth to wait for darkness."
+    ],
+    [
+     "10:08 PM",
+     "British radar picks him up off the coast of Northumberland. Fighters are sent up but do not catch him."
+    ],
+    [
+     "About 11:00 PM",
+     "He misses Dungavel House, the duke's home, in the dark, bails out by parachute and injures his foot."
+    ],
+    [
+     "About 11:09 PM",
+     "The empty aircraft crashes at Bonnyton Moor, near Eaglesham, south of Glasgow."
+    ]
+   ]
+  },
+  "The same night German bombers killed 1,436 people in London, more than in any other single raid on Britain.",
+  {
+   "gallery": [
+    {
+     "src": "hess-wreck-field-1941.jpg",
+     "alt": "Soldiers and police stand around the broken tail and fuselage of an aircraft in a field",
+     "caption": "The wreck of Hess's Messerschmitt at Bonnyton Moor, near Eaglesham, May 1941.",
+     "credit": "Imperial War Museums, via Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Rudolf_Hess_-_Bf_110D_Werk_Nr_3869_-_Wreckage_-_Bonnyton_Moor.jpg"
+    },
+    {
+     "src": "hess-wreck-1941.jpg",
+     "alt": "A British officer stands in a heap of twisted aircraft wreckage; a German cross shows on the fuselage",
+     "caption": "A British officer looks over the wreck of Hess's aircraft at a Royal Air Force depot, 13 May 1941.",
+     "credit": "War Office official photographer, Imperial War Museums, H 9553",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Flight_of_Rudolf_Hess_To_Britain_1941_H9553.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "hess-flight",
+    "blitz"
+   ]
+  },
+  {
+   "h": "Capture"
+  },
+  "David McLean, the head ploughman of Floors Farm, found a man struggling with his parachute. The stranger gave his name as Captain Alfred Horn and said that he had a message for the Duke of Hamilton. The Home Guard came for him, and he was taken to Maryhill Barracks in Glasgow.",
+  "Hamilton, who commanded the air base at Turnhouse, visited him on the morning of 11 May. The prisoner said: \"I am on a mission of humanity.\" He gave his real name and claimed that they had met during the Berlin Olympics of 1936. Hamilton did not recognize him. He reported at once to Winston Churchill.",
+  "The Foreign Office sent Ivone Kirkpatrick, who had known Hess when he worked at the embassy in Berlin. He confirmed who the man was and questioned him on 13, 14 and 15 May.",
+  {
+   "h": "The offer"
+  },
+  "Anthony Eden, the foreign secretary, set out the terms in a statement to Parliament on 22 September 1943:",
+  {
+   "list": [
+    "Germany would have a free hand in Europe.",
+    "Britain would have a free hand in its empire, but would return Germany's former colonies.",
+    "Russia counted as part of Asia. Germany had demands there, to be met by negotiation or by war.",
+    "Britain would leave Iraq, where a revolt against it was under way.",
+    "Citizens on both sides would be paid for property lost in the war.",
+    "None of this could be agreed with Churchill's government."
+   ]
+  },
+  "Hess denied the rumors of an early attack on Russia. He repeated his terms in June to the Lord Chancellor, Lord Simon, and signed them on 10 June. The answer was that there would be no talks with Hitler or his government.",
+  {
+   "h": "Why did he fly?"
+  },
+  "Hess always said that he wanted to end the bloodshed between two related peoples. The explanations below are not equally strong.",
+  {
+   "table": [
+    [
+     "Explanation",
+     "For and against"
+    ],
+    [
+     "To avoid a war on two fronts",
+     "The judges at Nuremberg noted that he flew ten days after Hitler had fixed 22 June 1941 for the attack on the Soviet Union. Görtemaker takes the same view. Hess told the British that the rumors were baseless, so he gave no warning."
+    ],
+    [
+     "To win back Hitler's favor",
+     "He had lost ground to Bormann and to the generals. A peace with Britain would have restored him. This is an inference from his position, not something he stated."
+    ],
+    [
+     "Real belief in a peace party",
+     "Haushofer had told him that powerful people in Britain wanted peace. Hess badly misread the country. Hamilton belonged to no such group."
+    ],
+    [
+     "Illness of mind",
+     "Hitler's press said that he was deluded. British army doctors found him unstable but not insane. The months of careful planning speak against a sudden fit."
+    ],
+    [
+     "Hitler sent him",
+     "Hess denied it, and so did Hitler. His adjutant, Karlheinz Pintsch, wrote in 1948 that Hitler knew. He wrote it as a prisoner of the Soviets and may have been telling them what they wanted to hear."
+    ],
+    [
+     "British intelligence lured him",
+     "MI5 had read Albrecht's letter and thought of using it. No document has been found that shows a trap that worked."
+    ]
+   ]
+  },
+  "The most cautious answer joins the first three. Hess acted alone, in the belief that he was serving Hitler's aims.",
+  {
+   "events": [
+    "barbarossa"
+   ]
+  },
+  {
+   "h": "Hitler's reaction"
+  },
+  "Pintsch brought Hess's letter to Hitler's mountain house on 11 May. Hitler was furious, and afraid that his allies would think he was seeking a separate peace. German radio said that Hess suffered from a mental disorder.",
+  "On 13 May Joachim von Ribbentrop told Benito Mussolini in Rome that Hitler thought it \"the action of a lunatic\", and that Hess would be shot if he returned. The post of deputy was abolished. Bormann became head of the party office and grew into one of the most powerful men in Germany. Pintsch and Albrecht Haushofer were among those arrested.",
+  "In Moscow, Stalin suspected that Britain and Germany were making a deal behind his back.",
+  {
+   "h": "Prisoner in Britain, 1941 to 1945"
+  },
+  "Hess spent three nights in the Tower of London in May 1941. He was then held at Mytchett Place in Surrey, code-named Camp Z. He grew convinced that his guards were poisoning him.",
+  "On 16 June 1941 he threw himself over a staircase railing and broke his thigh. A year later, on 26 June 1942, he was moved to Maindiff Court, a hospital at Abergavenny in Wales. He was sometimes driven out into the countryside. He claimed to have lost his memory, and in February 1945 he stabbed himself with a bread knife, without serious harm.",
+  {
+   "h": "Nuremberg"
+  },
+  "Hess was flown to Germany in October 1945. He carried packets of food sealed with wax, which he wanted tested for poison. He told the American interrogators that he had lost his memory. Douglas Kelley, the prison psychiatrist, judged that the loss of memory was partly real and partly acted.",
+  "On 30 November 1945 the court debated whether he was fit for trial. Hess then announced: \"Henceforth my memory will again respond to the outside world.\" He said that he had pretended for tactical reasons. The trial went on.",
+  {
+   "gallery": [
+    {
+     "src": "hess-cell-door.jpg",
+     "alt": "A helmeted American soldier looks through the hatch of a heavy cell door",
+     "caption": "A guard watches Hess through the hatch of his cell door in the Nuremberg jail. The watch was meant to prevent suicides.",
+     "credit": "US National Archives, 238-NT-093",
+     "url": "https://catalog.archives.gov/id/570035332"
+    },
+    {
+     "src": "hess-dock.jpg",
+     "alt": "Men in suits sit in a wooden dock while an American officer stands facing them with folded arms",
+     "caption": "Hess in the dock at Nuremberg. The officer at the right is the prison psychologist, Gustave Gilbert.",
+     "credit": "US National Archives, 238-NT-664",
+     "url": "https://catalog.archives.gov/id/570036396"
+    }
+   ]
+  },
+  "Mervyn Griffith-Jones presented the case against him on 7 February 1946. Hess refused to testify, and his lawyer, Alfred Seidl, told the court that he did not accept its authority. In his last statement, on 31 August, Hess praised Hitler and ended: \"I do not regret anything.\"",
+  {
+   "table": [
+    [
+     "Charge",
+     "Verdict on 1 October 1946"
+    ],
+    [
+     "Conspiracy",
+     "Guilty"
+    ],
+    [
+     "Crimes against peace",
+     "Guilty. He had supported the preparations for war against Austria, Czechoslovakia and Poland."
+    ],
+    [
+     "War crimes",
+     "Not guilty. His office had passed on criminal orders, but the judges did not find him closely enough connected."
+    ],
+    [
+     "Crimes against humanity",
+     "Not guilty, for the same reason."
+    ]
+   ]
+  },
+  "The sentence was life in prison. The Soviet judge, Iona Nikitchenko, wanted him hanged.",
+  {
+   "events": [
+    "nuremberg-opens",
+    "nuremberg-verdicts"
+   ]
+  },
+  {
+   "h": "Forty years in Spandau"
+  },
+  "On 18 July 1947 Hess and six others were taken to Spandau Prison in Berlin, where he was prisoner number 7. The four Allied powers guarded it in turn, a month at a time. The rules allowed few letters and short visits. Hess refused to let his family see him until 1969.",
+  "The others left one by one. After Albert Speer and Baldur von Schirach walked out in 1966, Hess was alone in a prison of 147 cells. His son, Wolf Rüdiger Hess, led a campaign for his release, and Western governments were willing. The Soviet Union refused every time.",
+  {
+   "gallery": [
+    {
+     "src": "spandau-1951.jpg",
+     "alt": "The turreted brick gatehouse of a prison",
+     "caption": "The gate of Spandau Prison, 1951.",
+     "credit": "US Army, via Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:6th_Inf_Regt_Spandau_Prison_1951.jpg"
+    },
+    {
+     "src": "spandau-guard-1983.jpg",
+     "alt": "A platoon of American soldiers in dress uniform stands at attention in front of brick prison buildings",
+     "caption": "American soldiers of the Berlin Brigade at Spandau, 1983. Hess was then the only prisoner.",
+     "credit": "US Army, via Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Berlin_Brigade,_Spandau_Prison_(1983).jpg"
+    }
+   ]
+  },
+  {
+   "h": "Death, 17 August 1987"
+  },
+  "Hess was found in the small summer house in the prison garden with an electrical extension cord around his neck. He was 93. He was pronounced dead at the British Military Hospital at 4:10 PM. A note to his family was in his pocket.",
+  "The four powers held an autopsy and an inquiry by the Royal Military Police. They concluded that he had hanged himself. His son and Seidl did not accept this and spoke of murder. The British reports were released to the public in 2013.",
+  "The prison was demolished so that it could not become a place of pilgrimage. The family buried him at Wunsiedel in Bavaria, and neo-Nazis gathered there each August. In July 2011 the parish ended the lease. With the family's agreement, the grave was removed, and the remains were cremated and scattered at sea.",
+  {
+   "events": [
+    "spandau"
+   ]
+  },
+  {
+   "h": "Myths and open questions"
+  },
+  {
+   "table": [
+    [
+     "Claim",
+     "What is known"
+    ],
+    [
+     "The prisoner was a double",
+     "Disproved. In 2019 scientists compared a blood sample taken from the prisoner in 1982 with a living male relative. They concluded that the prisoner was Hess."
+    ],
+    [
+     "He was murdered in 1987",
+     "The inquiry of 1987 found suicide, and a second British inquiry in 1989 found no grounds for the claim. Critics point to his frailty and say that the note reads like an older one."
+    ],
+    [
+     "He was a martyr for peace",
+     "He offered peace only on terms that left Europe to Hitler. He kept his faith in Hitler and never expressed regret."
+    ],
+    [
+     "All the files are open",
+     "No. Some British papers were weeded or destroyed, and some are said to be still closed."
+    ]
+   ]
+  },
+  "Part of his aircraft survives. The rear fuselage belongs to the Imperial War Museums, and one engine is shown at the National Museum of Flight in East Lothian, Scotland."
+ ],
+ "sources": [
+  "hansard-hess-1943",
+  "imt-hess",
+  "nca-hess",
+  "imt-hess-case",
+  "avalon-ribbentrop-duce",
+  "imt-hess-memory",
+  "imt-hess-seidl",
+  "imt-hess-last",
+  "imt-dissent",
+  "tna-hess",
+  "tna-haushofer-letter",
+  "rmp-hess",
+  "hansard-hess-1987",
+  "lemo-hess",
+  "ushmm-hess",
+  "hlb-mein-kampf",
+  "plockinger-mein-kampf",
+  "brechtken-mein-kampf",
+  "ja-gortemaker",
+  "hz-gortemaker",
+  "zdf-hess",
+  "smithsonian-hess-flight",
+  "smithsonian-hess-poison",
+  "iwm-hess",
+  "slater-hess",
+  "bmmhs-hess",
+  "beacon-hess",
+  "spartacus-albrecht",
+  "reporter-hess",
+  "time-hess-1987",
+  "lobster-hess-dna",
+  "irishtimes-hess-grave",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 14, page 181",
+   "publisher": "Martin Gilbert"
+  },
+  "wiki-hess",
+  "wiki-pintsch",
+  "wiki-spandau"
+ ],
+ "uncertain": "Many details of his youth, the exact times of the flight and daily life in Spandau rest on Wikipedia, which cites books by Roy Nesbit and Georges van Acker, Roger Manvell and Heinrich Fraenkel, and Norman Goda. Those books, and Manfred Görtemaker's biography, were not read for this page; Görtemaker is cited from reviews. The military police reports are scans that could not be read as text, so their findings are cited from the government's answer to Parliament. Sources differ on where Hess fled in 1923 (Austria or Switzerland), on his sentence (18 or 15 months), and on the day Lord Simon saw him (9 or 10 June 1941)."
 }
 ]);

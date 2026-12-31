@@ -962,5 +962,16 @@ WWH.log([
   note: "The life of the SA leader, from the trenches to the cell in Stadelheim prison, and the murders of 30 June to 2 July 1934, with an event page and ten biographies of victims and killers.",
   added: { stories: ["ernst-rohm-account"], events: ["night-of-the-long-knives"], people: ["heines", "karl-ernst", "gregor-strasser", "schleicher", "kahr", "klausener", "edgar-jung", "blomberg", "eicke", "lippert"] },
   changed: { events: ["beer-hall-putsch"], people: ["rohm"] }
+},
+{
+  at: "2026-12-30T20:34-06:00",
+  title: "Rudolf Hess, from Hitler's deputy to Spandau",
+  note: "A full account of his rise, Mein Kampf, the flight to Scotland, his capture, Nuremberg and his years in prison, with 11 photos, three events and 12 biographies.",
+  added: {
+    events: ["hess-deputy", "hess-flight", "spandau"],
+    stories: ["rudolf-hess-account"],
+    people: ["karl-haushofer", "albrecht-haushofer", "hamilton", "kirkpatrick", "simon", "eden", "pintsch", "ilse-hess", "wolf-hess", "seidl", "kelley", "griffith-jones"]
+  },
+  changed: { people: ["hess"] }
 }
 ]);

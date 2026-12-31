@@ -69,7 +69,7 @@ WWH.events([
   summary: "Ten men were hanged in the early hours. Hermann Göring had killed himself with poison the night before. The ashes were scattered in the Isar River.",
   why: "The Allied Control Council had rejected appeals for mercy.",
   result: "The seven men with prison terms were later held at Spandau in Berlin. The last, Rudolf Hess, died there in 1987.",
-  sources: ["ushmm-imt", "nmb-verdicts", "wiki-spandau", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, page 731", publisher: "Martin Gilbert" }], check: "partly", uncertain: "How Göring got the poison has never been settled. The rejection of the appeals still needs a source. Museums disagree on whether the bodies were cremated at Dachau or in Munich. Martin Gilbert says Dachau.", related: ["nuremberg-verdicts"]
+  sources: ["ushmm-imt", "nmb-verdicts", "wiki-spandau", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, page 731", publisher: "Martin Gilbert" }], check: "partly", uncertain: "How Göring got the poison has never been settled. The rejection of the appeals still needs a source. Museums disagree on whether the bodies were cremated at Dachau or in Munich. Martin Gilbert says Dachau.", related: ["nuremberg-verdicts", "spandau"]
 },
 {
   id: "subsequent-trials", date: "1946-12", end: "1949-04",
@@ -80,5 +80,34 @@ WWH.events([
   why: "The first trial had covered only the top leaders. These trials showed how many professions had taken part.",
   result: "The Doctors' Trial led to the Nuremberg Code on medical experiments. The trials as a whole became a foundation for modern international criminal law.",
   sources: ["ushmm-trials", "ushmm-code", "wwii-nuremberg", { title: "The Second World War: A Complete History, revised edition (1991), chapter 52, page 731", publisher: "Martin Gilbert" }], check: "checked", related: ["nuremberg-verdicts", "babyn-yar"]
+},
+{
+ "id": "spandau",
+ "date": "1947-07-18",
+ "end": "1987-08-17",
+ "title": "Spandau Prison and its last prisoner",
+ "era": "trials",
+ "place": "West Berlin",
+ "topics": [
+  "War crimes trials"
+ ],
+ "who": "Seven men convicted at Nuremberg: Rudolf Hess, Erich Raeder, Walther Funk, Albert Speer, Baldur von Schirach, Konstantin von Neurath and Karl Dönitz. Britain, France, the Soviet Union and the United States took turns to guard them.",
+ "summary": "The seven were moved from Nuremberg to Spandau on 18 July 1947. Three left early because of ill health and three served their full terms. From 1966 Hess was the only prisoner. He hanged himself on 17 August 1987, aged 93.",
+ "why": "The tribunal had given them prison terms instead of death. The three Western powers were willing to free Hess in old age, but the Soviet Union refused.",
+ "result": "The prison was torn down so that it could not become a Nazi shrine. Hess's grave at Wunsiedel became one instead, until it was removed in 2011.",
+ "sources": [
+  "wiki-spandau",
+  "time-hess-1987",
+  "hansard-hess-1987",
+  "rmp-hess",
+  "irishtimes-hess-grave"
+ ],
+ "check": "partly",
+ "uncertain": "Hess's son and his lawyer said that he was murdered. The four powers and British military police found suicide. The dates of the other prisoners' release rest on Wikipedia.",
+ "related": [
+  "nuremberg-verdicts",
+  "nuremberg-executions",
+  "hess-flight"
+ ]
 }
 ]);

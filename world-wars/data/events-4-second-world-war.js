@@ -65,7 +65,7 @@ WWH.events([
   summary: "After failing to beat the Royal Air Force by day, the German air force bombed British cities by night. London was hit first, on 7 September 1940. Coventry, Liverpool, Plymouth, Belfast, Hull and others followed.",
   why: "Hitler hoped to wreck British industry and ports and to break the will to fight on without the risk of an invasion.",
   result: "More than 43,000 civilians were killed. The worst night was the last big raid on London, 10 to 11 May 1941, when 1,436 died. War production went on, and morale did not collapse. The bombers were then moved east for the attack on the Soviet Union.",
-  sources: ["iwm-blitz", "iwm-allied-bombing", { title: "The Second World War: A Complete History, revised edition (1991), chapters 11 and 14, pages 142 and 181", publisher: "Martin Gilbert" }], check: "checked", related: ["battle-of-britain", "sea-lion", "air-raids-ww1", "bombing-of-germany", "barbarossa"]
+  sources: ["iwm-blitz", "iwm-allied-bombing", { title: "The Second World War: A Complete History, revised edition (1991), chapters 11 and 14, pages 142 and 181", publisher: "Martin Gilbert" }], check: "checked", related: ["battle-of-britain", "sea-lion", "air-raids-ww1", "bombing-of-germany", "barbarossa", "hess-flight"]
 },
 {
   id: "lend-lease", date: "1941-03-11",
@@ -388,7 +388,7 @@ WWH.events([
   summary: "Operation Barbarossa sent about 3.5 million German and 700,000 allied troops across the Soviet border. It was the largest invasion in history.",
   why: "Hitler wanted land and resources in the east, and saw the war as a fight to the death against communism and the Jews.",
   result: "By December the Red Army had about four million casualties, three million of them prisoners. Two million Soviet prisoners were dead by February 1942. Most German war deaths came on this front.",
-  sources: ["wwii-barbarossa", "ushmm-eastern", { title: "The Second World War: A Complete History, revised edition (1991), chapter 14, page 197", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Counts of the German force differ. Martin Gilbert gives an estimated 3.2 million men.", related: ["nazi-soviet-pact", "leningrad", "babyn-yar", "moscow-1941"]
+  sources: ["wwii-barbarossa", "ushmm-eastern", { title: "The Second World War: A Complete History, revised edition (1991), chapter 14, page 197", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Counts of the German force differ. Martin Gilbert gives an estimated 3.2 million men.", related: ["nazi-soviet-pact", "hess-flight", "leningrad", "babyn-yar", "moscow-1941"]
 },
 {
   id: "atlantic-charter", date: "1941-08-14",
@@ -1405,5 +1405,41 @@ more: [
 sources: ["milner-papua", "cmh-papua", "nma-kokoda", "wiki-kokoda", "wiki-buna-gona", { title: "The Second World War: A Complete History, revised edition (1991), chapters 25, 26 and 29, pages 345, 361 and 391", publisher: "Martin Gilbert" }], check: "checked",
 uncertain: "Figures differ. The National Museum of Australia puts Japanese deaths at over 13,000. Many Australians feared an invasion in 1942. According to Wikipedia, the Japanese high command had considered one in February and judged it beyond its means. The American dead in the table include 66 missing.",
 related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
+},
+{
+ "id": "hess-flight",
+ "date": "1941-05-10",
+ "title": "Rudolf Hess flies to Scotland",
+ "era": "ww2",
+ "place": "Eaglesham, Scotland",
+ "topics": [
+  "Diplomacy",
+  "Air war"
+ ],
+ "who": "Rudolf Hess, Hitler's deputy, the Duke of Hamilton, whom he wanted to see, and Ivone Kirkpatrick, who identified him.",
+ "summary": "Hess took off alone from Augsburg in a Messerschmitt Bf 110 and parachuted into a field near Eaglesham late that night. A ploughman, David McLean, found him. He gave a false name, Alfred Horn, and told the Duke of Hamilton the next day who he was.",
+ "why": "Hess said he had come without Hitler's knowledge to end the war between Germany and Britain. The invasion of the Soviet Union was six weeks away. Whether he wanted peace, a free hand for that attack, or his old place beside Hitler is still argued over.",
+ "result": "Britain refused to negotiate and held him as a prisoner until 1945. Hitler declared him deluded, stripped him of his offices and gave his work to Martin Bormann. Stalin suspected a secret deal.",
+ "sources": [
+  "hansard-hess-1943",
+  "imt-hess-case",
+  "avalon-ribbentrop-duce",
+  "iwm-hess",
+  "smithsonian-hess-flight",
+  "wiki-hess",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 14, page 181",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "Nearly all evidence points to Hess acting without Hitler's order. His adjutant Karlheinz Pintsch wrote the opposite in 1948, as a prisoner of the Soviets. The exact times of the flight rest on Wikipedia, which cites Roy Nesbit and Georges van Acker.",
+ "related": [
+  "hess-deputy",
+  "blitz",
+  "barbarossa",
+  "nuremberg-verdicts",
+  "spandau"
+ ]
 }
 ]);

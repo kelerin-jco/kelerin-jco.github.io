@@ -476,5 +476,34 @@ WWH.events([
   sources: ["ob-aef", "abmc-occupation", "wiki-henry-allen"], check: "checked",
   uncertain: "Sources count the strength of the garrison differently, above all in 1919. The table follows the army's Order of Battle.",
   related: ["third-army-rhine", "versailles", "us-german-peace", "ruhr-hyperinflation"]
+},
+{
+ "id": "hess-deputy",
+ "date": "1933-04-21",
+ "title": "Rudolf Hess becomes Hitler's deputy",
+ "era": "peace",
+ "place": "Germany",
+ "topics": [
+  "Revolution and politics"
+ ],
+ "who": "Adolf Hitler and Rudolf Hess, his private secretary since 1925.",
+ "summary": "Hitler made Hess his deputy in the leadership of the Nazi Party, with full power to decide party questions in his name. On 1 December 1933 Hess also joined the cabinet as a minister without portfolio.",
+ "why": "Hitler was now chancellor and needed someone he trusted to run the party. Hess had been at his side since 1920 and in prison with him in 1924.",
+ "result": "From July 1934 Hess took part in drafting all laws. He signed the conscription law of 1935, and the Nuremberg prosecutors named him with Wilhelm Frick as in charge of carrying out the racial laws. Martin Bormann, his chief of staff, slowly took over the daily work.",
+ "sources": [
+  "nca-hess",
+  "imt-hess",
+  "lemo-hess",
+  "ja-gortemaker"
+ ],
+ "check": "checked",
+ "uncertain": "Older books call Hess a weak figurehead, largely on Albert Speer's word. His biographer Manfred Görtemaker argues that he had real power, above all from 1933.",
+ "related": [
+  "hitler-chancellor",
+  "beer-hall-putsch",
+  "rearmament",
+  "nuremberg-laws",
+  "hess-flight"
+ ]
 }
 ]);
