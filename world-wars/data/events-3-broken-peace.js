@@ -138,7 +138,7 @@ WWH.events([
   why: "Drexler and others had discussed joining forces with another group. Hitler resigned on 11 July and said that he would come back only as chairman with full power. The party could not afford to lose its best speaker.",
   result: "The Nazi Party became a party with one leader whose word was final. Later that year its strong-arm squad took the name Sturmabteilung, the SA.",
   sources: ["hlb-nsdap", "lemo-nsdap", "lemo-drexler", "wiki-nsdap"], check: "checked",
-  related: ["nazi-party-named", "beer-hall-putsch", "hitler-chancellor"]
+  related: ["nazi-party-named", "beer-hall-putsch", "hitler-chancellor", "sa-founded"]
 },
 {
   id: "us-german-peace", date: "1921-08-25",
@@ -180,7 +180,7 @@ WWH.events([
   summary: "Hitler tried to seize power in Munich, starting from a beer hall. Police stopped his march. Sixteen Nazis and four police officers died.",
   why: "Hitler hoped to use the crisis of 1923 and copy Mussolini's success.",
   result: "He was given five years for treason but was free by December 1924. In prison he worked on Mein Kampf and decided to win power through elections instead.",
-  sources: ["ushmm-putsch"], check: "checked", related: ["march-on-rome", "hitler-chancellor", "night-of-the-long-knives"]
+  sources: ["ushmm-putsch"], check: "checked", related: ["march-on-rome", "hitler-chancellor", "night-of-the-long-knives", "sa-founded"]
 },
 {
   id: "dawes-plan", date: "1924-04",
@@ -246,7 +246,7 @@ WWH.events([
   summary: "President Hindenburg appointed Adolf Hitler to lead a coalition government. The Nazis were the largest party but had never won a majority in a free election.",
   why: "Former chancellor Franz von Papen and other conservatives persuaded Hindenburg that they could use Hitler's popularity and control him.",
   result: "They could not. Within six months Germany was a one-party dictatorship.",
-  sources: ["ushmm-rise", "ushmm-1933"], check: "checked", related: ["great-depression", "reichstag-fire", "enabling-act"]
+  sources: ["ushmm-rise", "ushmm-1933"], check: "checked", related: ["great-depression", "reichstag-fire", "enabling-act", "sa-auxiliary-police"]
 },
 {
   id: "reichstag-fire", date: "1933-02-27", end: "1933-02-28",
@@ -291,7 +291,7 @@ WWH.events([
   result: "A law of 3 July declared the murders legal. The SA lost its power, the SS became independent of it, and in August the army swore an oath to Hitler in person.",
   sources: ["ushmm-rohm", "avalon-law-1934", "longerich-purge", "ghi-kempka", "wiki-long-knives-victims"], check: "checked",
   uncertain: "The regime admitted 77 deaths. Researchers have found about 90 names, and older estimates run to 150 or 200.",
-  related: ["beer-hall-putsch", "hitler-chancellor", "dachau", "rearmament"]
+  related: ["beer-hall-putsch", "hitler-chancellor", "dachau", "rearmament", "stennes-revolt", "kopenick-week"]
 },
 {
   id: "rearmament", date: "1935-03-16",
@@ -411,7 +411,7 @@ WWH.events([
   result: "Jews were fined one billion Reichsmarks for the damage. Many now tried desperately to leave, but few countries would take them.",
   sources: ["ushmm-kristallnacht"], check: "checked",
   uncertain: "Older books give lower figures, such as 91 deaths, which was the Nazis' own count.",
-  related: ["nuremberg-laws", "wannsee"]
+  related: ["nuremberg-laws", "wannsee", "jewish-boycott-1933"]
 },
 {
   id: "prague", date: "1939-03",
@@ -505,5 +505,88 @@ WWH.events([
   "nuremberg-laws",
   "hess-flight"
  ]
+},
+{
+  id: "sa-founded", date: "1921-11-04",
+  title: "The Nazis' brawlers become the SA",
+  era: "peace", place: "Hofbräuhaus, Munich", topics: ["Revolution and politics"],
+  who: "Hitler and his hall guards, against political opponents in the audience.",
+  summary: "Opponents tried to shout Hitler down at a meeting in the Hofbräuhaus, and a small band of his men beat them out of the hall. The party's strong-arm squad then took the name Sturmabteilung, or storm detachment: the SA.",
+  why: "Hitler wanted a force that would protect his own meetings and break up those of others. In August it had been set up as a gymnastics and sports section, which sounded harmless.",
+  result: "The SA had about 3,000 men by March 1923 and joined the Beer Hall Putsch that November. Ten years later it had millions.",
+  sources: ["lemo-sa", "ushmm-sa", "imt-2168", "wiki-sa"], check: "partly",
+  uncertain: "Sources give August, September or November 1921 for the founding and the name. The story of the hall battle comes from the SA itself, which claimed that 46 of its men beat a thousand.",
+  related: ["hitler-party-leader", "nazi-party-named", "beer-hall-putsch", "stennes-revolt"]
+},
+{
+  id: "stennes-revolt", date: "1930-08-30", end: "1930-09-02",
+  title: "The Berlin SA revolts against its own party",
+  era: "peace", place: "Berlin", topics: ["Revolution and politics"],
+  who: "Walter Stennes and the storm troopers of Berlin, against Joseph Goebbels and the party leadership.",
+  summary: "The Berlin SA refused to guard a speech by Goebbels and then stormed the party's office in the city, injuring the SS men on guard. Hitler hurried to Berlin to calm them.",
+  why: "The men wanted more money, seats in parliament for their leaders, and a revolution. Hitler had chosen to seek power through elections. Franz Pfeffer von Salomon, the head of the SA, had resigned when Hitler refused the seats.",
+  result: "Hitler promised money and made himself supreme leader of the SA, and all its men swore loyalty to him. Ernst Röhm came back to run it in January 1931. Stennes rebelled again in the spring of 1931 and was expelled.",
+  sources: ["wiki-stennes-revolt", "wiki-stennes", "lemo-sa"], check: "partly",
+  uncertain: "The course of the revolt was compared with Wikipedia only.",
+  related: ["sa-founded", "great-depression", "sa-ban-1932"]
+},
+{
+  id: "sa-ban-1932", date: "1932-04-13", end: "1932-06",
+  title: "Germany bans the SA, for two months",
+  era: "peace", place: "Germany", topics: ["Revolution and politics"],
+  who: "Chancellor Heinrich Brüning and his minister Wilhelm Groener, against the SA and the SS. Franz von Papen lifted the ban.",
+  summary: "An emergency decree dissolved the SA and the SS throughout Germany.",
+  why: "After the presidential election the police searched Nazi offices and found evidence of plans to seize power. Several German states pressed for a ban.",
+  result: "Groener resigned in May, and Brüning's government fell at the end of the month. His successor Papen lifted the ban in June to win Hitler's support. A wave of killings followed in the election campaign.",
+  sources: ["wrd-april-1932", "ghdi-groener", "lemo-altona", "wiki-groener"], check: "checked",
+  uncertain: "Sources give different days in June for the end of the ban, from 14 to 28 June.",
+  related: ["stennes-revolt", "altona-bloody-sunday", "hitler-chancellor"]
+},
+{
+  id: "altona-bloody-sunday", date: "1932-07-17",
+  title: "Altona Bloody Sunday",
+  era: "peace", place: "Altona, near Hamburg, Germany", topics: ["Revolution and politics"],
+  who: "7,000 SA men on the march, local Communists, and the police. Most of the dead were people who lived there.",
+  summary: "The SA marched through a district where most people voted Communist or Social Democrat. Fighting broke out, two SA men were shot dead, and the police opened fire. Eighteen people died.",
+  why: "The ban on the SA had just been lifted, and an election was two weeks away. The Communists saw the march as a provocation and tried to stop it.",
+  result: "Three days later Chancellor Franz von Papen used the violence as his reason for removing the elected government of Prussia. In 1933 a Nazi court had four men beheaded for it, on false evidence. A Hamburg court cleared them in 1992.",
+  sources: ["lemo-altona", "lemo-sa", "wiki-altona"], check: "checked",
+  uncertain: "Who shot the two SA men has never been settled. The later trials were compared with Wikipedia only.",
+  related: ["sa-ban-1932", "hitler-chancellor"]
+},
+{
+  id: "sa-auxiliary-police", date: "1933-02-22",
+  title: "Göring makes storm troopers policemen",
+  era: "peace", place: "Prussia, Germany", topics: ["Revolution and politics", "Genocide and war crimes"],
+  who: "Hermann Göring, minister in charge of the Prussian police, and men of the SA, the SS and the Stahlhelm, a veterans' league.",
+  summary: "Göring created an auxiliary police force for Prussia, the largest German state, and filled it mostly with SA and SS men. They wore their own uniforms with a white armband.",
+  why: "An election was due on 5 March. Göring had already told the police to help the SA and not to stand in its way. Now its violence had the authority of the state.",
+  result: "After the Reichstag fire a week later the SA hunted down Communists and Social Democrats and tortured them in improvised prisons. An estimated 40,000 to 50,000 people were in \"protective custody\" in March and April. The force was dissolved in August.",
+  sources: ["ushmm-violence-1933", "lemo-sa", "wiki-hilfspolizei"], check: "partly",
+  uncertain: "The exact date and the end of the force were compared with Wikipedia only. The Holocaust Memorial Museum places Göring's orders in mid-February.",
+  related: ["hitler-chancellor", "reichstag-fire", "dachau", "kopenick-week"]
+},
+{
+  id: "jewish-boycott-1933", date: "1933-04-01",
+  title: "The Nazis boycott Jewish businesses",
+  era: "peace", place: "Germany", topics: ["Holocaust"],
+  who: "The Nazi Party and the SA, against Germany's Jews.",
+  summary: "Storm troopers stood in front of Jewish shops, department stores and the offices of Jewish doctors and lawyers, with signs that said \"Don't buy from Jews\". The Star of David was painted on thousands of doors and windows.",
+  why: "The Nazis called it an answer to reports in the foreign press about their violence, which they blamed on Jews. The aim was to frighten Jews and to turn other Germans against them.",
+  result: "The boycott lasted one day, and many Germans went on shopping as before. But it was the first nationwide action against the Jews. A week later a law drove Jews out of government jobs.",
+  sources: ["ushmm-boycott"], check: "checked",
+  related: ["hitler-chancellor", "nuremberg-laws", "kristallnacht"]
+},
+{
+  id: "kopenick-week", date: "1933-06-21", end: "1933-06-26",
+  title: "Köpenick's week of blood",
+  era: "peace", place: "Köpenick, Berlin", topics: ["Genocide and war crimes", "Resistance"],
+  who: "SA units from Köpenick and other parts of Berlin, against Social Democrats, Communists and Jews.",
+  summary: "The SA dragged several hundred people from their homes in this suburb of Berlin and tortured them in taverns and in the local court prison. At least 23 were murdered. One of them was Johannes Stelling, a former head of government of Mecklenburg-Schwerin.",
+  why: "Köpenick was a stronghold of the left, and the regime was crushing the last parties. When SA men came for the young Social Democrat Anton Schmaus, he fired in self-defense, and the violence grew worse.",
+  result: "Goebbels held a state funeral for the SA dead, and the murderers were pardoned. After the war courts in East Berlin tried dozens of them. Six were executed in 1951.",
+  sources: ["kopenick-museum", "ushmm-sa", "wiki-kopenick"], check: "checked",
+  uncertain: "The memorial in Köpenick gives at least 23 or 24 dead, and the U.S. Holocaust Memorial Museum 91. The pardon and the trials were compared with Wikipedia only.",
+  related: ["sa-auxiliary-police", "enabling-act", "dachau", "night-of-the-long-knives"]
 }
 ]);
