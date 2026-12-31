@@ -934,5 +934,12 @@ WWH.log([
   note: "James Montgomery Flagg's Uncle Sam poster of 1917, with a paragraph on where it came from, in the account of America's entry into the First World War. It is also the picture for the draft of 1917.",
   added: {},
   changed: { stories: ["america-enters-ww1-account"], events: ["selective-service"] }
+},
+{
+  at: "2026-12-30T19:53-06:00",
+  title: "The Big Red One patch and a First World War army badge",
+  note: "The 1st Division's shoulder patch is in the account of the American divisions. American soldiers of the First World War now show a bronze US collar disc, drawn for this site, as their service emblem. The \"I Want You\" poster is now in color.",
+  added: {},
+  changed: { stories: ["aef-divisions-account"] }
 }
 ]);

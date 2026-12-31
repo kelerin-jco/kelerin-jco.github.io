@@ -278,7 +278,7 @@ WWH.stories([
     { h: "Building an army from almost nothing" },
     "In April 1917 the regular army had about 127,000 men, with some 67,000 National Guardsmen already called up. It had few modern guns and hardly any aircraft or tanks. The draft began in May. In all, 2.7 million men were called up that way, and Americans went to war largely with French artillery, French planes and French tanks.",
     "The army also called for volunteers. The artist J. M. Flagg's pointing Uncle Sam had first appeared on the cover of Leslie's Weekly on 6 July 1916, over the question \"What Are You Doing for Preparedness?\" With new words it became a recruiting poster, and more than four million copies were printed in 1917 and 1918.",
-    { gallery: [{ src: "i-want-you-1917.jpg", zoom: true, label: "Poster", alt: "Recruiting poster: Uncle Sam, in a top hat with a star, frowns and points at the viewer above the words I want you for U.S. Army, nearest recruiting station", caption: "Uncle Sam wants recruits: the army's poster of 1917. Select it to see it in color.", credit: "James Montgomery Flagg, copyright 1917 by Leslie-Judge Co., New York", url: "https://www.loc.gov/pictures/item/96507165/" }] },
+    { gallery: [{ src: "i-want-you-1917.jpg", color: true, zoom: true, label: "Poster", alt: "Recruiting poster: Uncle Sam, in a top hat with a star, frowns and points at the viewer above the words I want you for U.S. Army, nearest recruiting station", caption: "Uncle Sam wants recruits: the army's poster of 1917.", credit: "James Montgomery Flagg, copyright 1917 by Leslie-Judge Co., New York", url: "https://www.loc.gov/pictures/item/96507165/" }] },
     "Pershing, who had just spent a year chasing a rebel leader through northern Mexico without catching him, was given the command in May 1917. The Allies, desperate for men, wanted to feed American battalions into their own armies. He refused, with Baker's support. He would lend units in a crisis, but he was building one American army under its own flag. The argument lasted for a year.",
     { events: ["selective-service", "aef-arrives", "ghq-chaumont", "services-of-supply"] },
     { h: "Where: the sea came first" },
@@ -2524,6 +2524,8 @@ WWH.stories([
    ]
   },
   "The 1st Division was made up at the docks from regiments that had been on the Mexican border. Pershing found it badly trained that autumn and dismissed its commander, William L. Sibert. It became the division he trusted most. The 2nd was the odd one: half of it were marines, and from July 1918 its commander was a marine too, John A. Lejeune.",
+  "The 1st took its nickname, the Big Red One, from its shoulder patch. The army approved a red figure 1 for it on 31 October 1918, less than two weeks before the Armistice.",
+  { "gallery": [{ "src": "first-division-patch.svg", "color": true, "small": true, "label": "Insignia", "alt": "Shoulder patch: a red figure 1 on an olive green shield that comes to a point at the bottom", "caption": "The patch of the 1st Division. Its official description has included the green shield since 1927.", "credit": "US Army, drawing from Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:1st_Infantry_Division_SSI_(1918-2015).svg" }] },
   "On 15 July 1918 the last German offensive of the war crossed the Marne in front of the 3rd Division. Ulysses G. McAlexander's regiment bent its line into a horseshoe and stayed on the river bank. Three days later the 1st and 2nd Divisions struck at Soissons, and the Germans began the retreat that ended in November.",
   {
    "gallery": [
@@ -2944,7 +2946,7 @@ WWH.stories([
  ],
  sources: [
   "ob-aef-2",
-  "ayres-war-with-germany",
+  "heraldry-1st-division", "ushmm-1st-division", "ayres-war-with-germany",
   "ob-aef",
   "abmc-section2",
   "abmc-section4",

@@ -220,3 +220,5 @@ ul.log li{padding:14px 0;border-top:1px solid var(--line)}ul.log li:has(>img){di
 .tbl td,.tbl th{font-size:16px}.tbl tbody th{font:600 17px/1.35 Newsreader,Georgia,serif}
 .keyfig th{width:34%}
 .life dd .flags{display:inline-flex;vertical-align:middle;margin:0 4px 0 0}
+/* Posters and insignia are shown in color ("color"), and a small one at its own size ("small"). Photos stay black and white. */
+.gallery img.color{filter:none}.gallery.one img.small{width:182px;max-width:100%;background:none}

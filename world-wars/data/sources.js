@@ -71,6 +71,8 @@ WWH.sources({
   "abmc-origin": { title: "Why the American Battle Monuments Commission was created after World War I", publisher: "National WWI Museum and Memorial", url: "https://theworldwar.org/learn/about-wwi/why-american-battle-monuments-commission-was-created-after-world-war-i" },
   "nps-wwi": { title: "The United States and the First World War", publisher: "U.S. National Park Service", url: "https://www.nps.gov/wwim/wwioverview.htm" },
   "nps-truman": { title: "Captain Harry Truman", publisher: "U.S. National Park Service", url: "https://www.nps.gov/articles/captain-harry-truman.htm" },
+  "heraldry-1st-division": { title: "1st Infantry Division Big Red One, US Army", publisher: "Heraldry of the World", url: "https://www.heraldry-wiki.com/wiki/1st_Infantry_Division_Big_Red_One,_US_Army" },
+  "ushmm-1st-division": { title: "Insignia of the 1st Infantry Division", publisher: "United States Holocaust Memorial Museum", url: "https://encyclopedia.ushmm.org/content/en/photo/insignia-of-the-1st-infantry-division" },
   "loc-i-want-you": { title: "I Want You, in World War I: American Experiences", publisher: "Library of Congress", url: "https://www.loc.gov/exhibitions/world-war-i-american-experiences/about-this-exhibition/over-here/raising-an-army/i-want-you/" },
   "loc-meuse-argonne": { title: "Meuse-Argonne, in World War I: American Experiences", publisher: "Library of Congress", url: "https://www.loc.gov/exhibitions/world-war-i-american-experiences/about-this-exhibition/over-there/meuse-argonne/" },
   "army-meuse-argonne": { title: "Final Allied offensive of World War I decided fate of Europe", publisher: "U.S. Army", url: "https://www.army.mil/article/212491" },
