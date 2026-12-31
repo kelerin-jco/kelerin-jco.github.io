@@ -1043,5 +1043,12 @@ WWH.log([
   note: "The summer of 1940 through the people who flew in it: the Few, the burned, the Poles and Czechs, the women in the control rooms, and what it cost them. With a map, three event pages and 31 biographies.",
   added: { stories: ["battle-of-britain-account"], events: ["eagle-day", "hardest-day", "battle-of-britain-day"], people: ["park", "watson-watt", "r-j-mitchell", "camm", "beaverbrook", "nicolson", "bader", "malan", "lacey", "lock", "brian-lane", "doe", "tuck", "townsend", "hemingway", "ray-holmes", "geoffrey-page", "hillary", "mcindoe", "frantisek", "urbanowicz", "paszkiewicz", "fiske", "pat-hughes", "deere", "john-hannah", "elspeth-henderson", "daphne-pearson", "kesselring", "sperrle", "molders"] },
   changed: { events: ["battle-of-britain"], people: ["dowding"], weapons: ["hurricane", "spitfire"] }
+},
+{
+  at: "2026-12-30T21:29-06:00", from: "2026-12-30T21:17-06:00",
+  title: "Kasserine Pass, the American debacle in Tunisia",
+  note: "From the hills of Sidi Bou Zid to the stand at Thala, with the command quarrels on both sides, the telegrams in Iowa, a map, ten photographs, one new event and thirteen biographies.",
+  added: { stories: ["kasserine-account"], events: ["sidi-bou-zid"], people: ["kenneth-anderson", "orlando-ward", "robinett", "ernest-harmon", "john-waters", "thomas-drake", "terry-allen", "leroy-irwin", "cameron-nicholson", "dunphie", "heinz-ziegler", "bulowius", "broich"] },
+  changed: { events: ["kasserine"], people: ["fredendall", "kesselring"] }
 }
 ]);

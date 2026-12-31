@@ -806,5 +806,31 @@ WWH.maps([
   }
  ],
  "note": "The arrows are hand drawn and only show general directions. Raids came on many different courses, and one on 15 August crossed the North Sea from Norway to the northeast, off this map."
+},
+{
+  id: "kasserine-1943", title: "Sidi Bou Zid and the Kasserine Pass, February 1943", era: "ww2", story: "kasserine-account",
+  box: [7.7, 34.2, 10.4, 36.35], rivers: 9,
+  intro: "Nine days in the mountains of western Tunisia: how far the Germans came, and where they were stopped.",
+  places: [
+    { name: "Faid Pass", at: [9.62, 34.99], side: "t", date: "30 January and 14 February 1943", text: "The Germans took the pass from the French, and two weeks later attacked through it.", events: ["sidi-bou-zid"] },
+    { name: "Sidi Bou Zid", at: [9.48, 34.87], side: "b", date: "14 to 15 February", text: "American troops were cut off on the hills around the village, and two tank battalions were destroyed.", events: ["sidi-bou-zid"] },
+    { name: "Sbeitla", at: [9.13, 35.23], side: "r", date: "16 to 17 February", text: "The Americans held the town for a day and then left it.", events: ["sidi-bou-zid"] },
+    { name: "Gafsa", at: [8.78, 34.42], side: "l", date: "15 February", text: "Rommel's troops moved in after the Allies had left.", events: ["kasserine"] },
+    { name: "Kasserine Pass", at: [8.68, 35.25], side: "b", date: "19 to 20 February", text: "The Germans and Italians broke through on the second afternoon.", events: ["kasserine"] },
+    { name: "Djebel el Hamra", at: [8.38, 35.3], side: "l", date: "21 to 22 February", text: "American tanks and guns stopped the advance toward Tébessa.", events: ["kasserine"] },
+    { name: "Thala", at: [8.67, 35.57], side: "l", date: "21 to 22 February", text: "British troops and American artillery stopped the 10th Panzer Division just south of the town.", events: ["kasserine"] },
+    { name: "Sbiba", at: [9.07, 35.55], side: "r", date: "19 to 20 February", text: "British and American troops held off the 21st Panzer Division.", events: ["kasserine"] }
+  ],
+  towns: [["Tébessa", 8.12, 35.4, "t"], ["Feriana", 8.57, 34.95, "l"], ["Le Kef", 8.71, 36.17, "r"], ["Kairouan", 10.1, 35.68, "t"], ["El Guettar", 8.95, 34.34, "b"]],
+  seas: [["Algeria", 7.98, 34.75], ["Tunisia", 9.75, 36.05]],
+  lines: [
+    { kind: "attack", label: "German and Italian attacks", points: [[9.95, 34.97], [9.68, 34.98], [9.52, 34.92]] },
+    { kind: "attack", label: "German and Italian attacks", points: [[9.42, 34.93], [9.3, 35.08], [9.17, 35.19]] },
+    { kind: "attack", label: "German and Italian attacks", points: [[9.25, 34.3], [8.85, 34.4], [8.62, 34.85], [8.72, 35.1], [8.69, 35.21]] },
+    { kind: "attack", label: "German and Italian attacks", points: [[8.67, 35.28], [8.7, 35.4], [8.68, 35.52]] },
+    { kind: "attack", label: "German and Italian attacks", points: [[8.65, 35.27], [8.55, 35.32], [8.42, 35.31]] },
+    { kind: "attack", label: "German and Italian attacks", points: [[9.12, 35.27], [9.12, 35.4], [9.08, 35.51]] }
+  ],
+  note: "The arrows are approximate, drawn by hand, and so are the marks for the passes and hills."
 }
 ]);
