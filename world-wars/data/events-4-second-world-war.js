@@ -893,7 +893,7 @@ WWH.events([
   ],
   sources: ["wwii-overlord", "iwm-falaise", "nam-normandy", "cdm-normandy", "cdm-civilians", "iwm-dday", "iwm-ddaywhy", { title: "The Second World War: A Complete History, revised edition (1991), chapters 38, 39 and 40, pages 534, 548, 561 and 566", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Sources do not agree on when the battle ended. French government pages give 19 or 23 August, others use the liberation of Paris on 25 August or the end of the month. They also differ by a day or so on Cherbourg and Caen. German losses are estimates.",
-  related: ["d-day", "airborne-normandy", "pointe-du-hoc", "mulberry-storm", "cherbourg-1944", "battle-of-caen", "saint-lo", "operation-cobra", "mortain", "falaise-pocket", "tehran", "bagration", "paris-liberated", "bulge"]
+  related: ["d-day", "airborne-normandy", "pointe-du-hoc", "mulberry-storm", "cherbourg-1944", "battle-of-caen", "saint-lo", "operation-cobra", "mortain", "falaise-pocket", "operation-dragoon", "battle-for-brest", "tehran", "bagration", "paris-liberated", "bulge"]
 },
 {
   id: "d-day", date: "1944-06-06",
@@ -1065,7 +1065,7 @@ WWH.events([
     "About 1,000 Germans were killed in the target area, and Bayerlein's division almost ceased to exist. The first day's advance was short, and it looked as if the attack had failed. Collins guessed that nothing solid was left in front of him and sent in his tanks on 26 July without waiting. He was right."
   ],
   sources: ["nor-breakout12", "nor-army-cobra", "iwm-falaise", { title: "The Second World War: A Complete History, revised edition (1991), chapter 40, page 561", publisher: "Martin Gilbert" }], check: "checked",
-  related: ["saint-lo", "mortain", "battle-of-caen", "overlord", "falaise-pocket"]
+  related: ["saint-lo", "mortain", "battle-of-caen", "overlord", "falaise-pocket", "saint-malo-1944", "battle-for-brest"]
 },
 {
   id: "mortain", date: "1944-08-07", end: "1944-08-13",
@@ -1102,7 +1102,134 @@ WWH.events([
   ],
   sources: ["iwm-falaise", "nor-cdm-falaise", "nor-lr-montormel", "nor-mod-normandy", { title: "The Second World War: A Complete History, revised edition (1991), chapters 40 and 41, pages 566 to 574", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Martin Gilbert gives 10,000 Germans killed and more than 50,000 captured. French figures are 10,000 killed and 40,000 to 50,000 captured. Between 40,000 and 50,000 are thought to have escaped. Gilbert has the Canadians entering Falaise on 17 August. Whether the Allies could have shut the gap sooner is one of the long arguments of the war.",
-  related: ["mortain", "operation-cobra", "overlord", "paris-liberated", "battle-of-caen"]
+  related: ["mortain", "operation-cobra", "overlord", "paris-liberated", "battle-of-caen", "operation-dragoon"]
+},
+{
+  id: "vercors", date: "1944-07-21", end: "1944-07-27",
+  title: "The Vercors plateau is crushed",
+  era: "ww2", place: "Western Europe", topics: ["Resistance", "Atrocity"],
+  who: "About 4,000 French resistance fighters and the people of the Vercors villages, against some 10,000 German troops.",
+  summary: "On a plateau in the French Alps the resistance had declared a free republic. German mountain troops and soldiers landed by glider destroyed it and murdered villagers and wounded men.",
+  why: "The fighters had gathered after D-Day in the belief that Allied troops would join them by air. The Germans wanted the uprising behind their lines ended.",
+  result: "More than 600 fighters and 201 civilians were killed, and 573 houses were destroyed. The survivors hid in the forests.",
+  more: [
+    { h: "A republic on a plateau" },
+    "The Vercors is a natural fortress with cliffs around it. In early July 1944 its leaders announced that the laws of the French Republic were in force again there. On 14 July 72 American bombers dropped weapons by parachute, but no heavy guns and no troops came.",
+    { h: "The attack" },
+    "German troops moved up from 19 July. On the 21st gliders landed at Vassieux, behind the defenders. The soldiers killed people of the village in and around their homes. From 23 July the fighters scattered into the forests.",
+    { h: "The cave of La Luire" },
+    "The wounded had been carried to a cave in the south of the plateau. The Germans found it on 27 July. They killed the men who were too badly hurt to flee. In all, 41 people from the plateau were deported."
+  ],
+  sources: ["drg-cdm-vercors", "drg-wiki-vercors", { title: "The Second World War: A Complete History, revised edition (1991), chapter 39, page 557", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The French Ministry of the Armed Forces gives more than 600 fighters and 201 civilians dead, Martin Gilbert 500 and 200. Why no Allied help came was argued over for years after the war.",
+  related: ["operation-dragoon", "d-day"]
+},
+{
+  id: "saint-malo-1944", date: "1944-08-04", end: "1944-08-17",
+  title: "The battle of Saint-Malo",
+  era: "ww2", place: "Western Europe", topics: ["Battle"],
+  who: "The US 83rd Infantry Division and other troops of the VIII Corps under Troy Middleton, against a German garrison under Andreas von Aulock.",
+  summary: "American troops took the walled port of Saint-Malo in Brittany after two weeks of fighting. Fire and shelling destroyed most of the old town.",
+  why: "The Allies wanted the harbors of Brittany to supply their armies. The German commander had orders to hold the town to the end.",
+  result: "The citadel surrendered on 17 August. More than 10,000 Germans were captured. The Germans had wrecked the harbor, and 683 of the 865 buildings inside the walls were gone.",
+  more: [
+    { h: "The town burns" },
+    "The Germans blew up the harbor on 7 August. Fires broke out inside the walls and spread for about a week with little water to fight them. Most of the people were let out in a short truce.",
+    { h: "Fort National" },
+    "The Germans held 382 men of the town in the old fort on the beach. Shells hit it, and 18 of them died.",
+    { h: "The last stone" },
+    "Aulock had promised to fight to the last stone. He held the citadel through days of bombing and direct fire, and came out on 17 August as another air attack was on its way. The island of Cézembre, a few miles offshore, was bombed and shelled until its garrison of about 320 gave up on 2 September.",
+    "The old town was rebuilt by 1960 so that it looks much as it did."
+  ],
+  sources: ["drg-breakout21", "drg-wiki-malo", { title: "The Second World War: A Complete History, revised edition (1991), chapter 40, page 570", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Who started the fires is disputed. American shells, some of them incendiary, and German demolition both played a part.",
+  related: ["operation-cobra", "battle-for-brest", "falaise-pocket"]
+},
+{
+  id: "operation-dragoon", date: "1944-08-15",
+  title: "Operation Dragoon: the landing in southern France",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Naval", "Air war"],
+  who: "The US Seventh Army under Alexander Patch, with Lucian Truscott's corps in front and the French Army B of Jean de Lattre de Tassigny behind it, carried by the ships of Kent Hewitt. Against them stood the German 19th Army under Friedrich Wiese.",
+  summary: "Allied troops landed on the coast of Provence between Cavalaire and Saint-Raphaël. Two days later Hitler ordered his armies out of southern France.",
+  why: "The Allies needed Marseille and Toulon to supply their armies, and a second front that would pull the Germans north. Churchill wanted the troops used in Italy and argued against it to the end.",
+  result: "About 100,000 men landed on the first day, with around 1,000 killed or missing. Within four weeks the Allied fronts from Normandy and Provence had joined.",
+  more: [
+    { h: "Night: commandos and parachutes" },
+    "French commandos and the American and Canadian First Special Service Force landed on the flanks during the night. Before dawn more than 5,000 parachutists of Robert Frederick's airborne force jumped around Le Muy. By evening nearly 10,000 men had come by air.",
+    { h: "Morning: the beaches" },
+    { table: [["Division", "Sector", "Where"], ["3rd Infantry Division", "Alpha", "Cavalaire and Pampelonne"], ["45th Infantry Division", "Delta", "Sainte-Maxime"], ["36th Infantry Division", "Camel", "Saint-Raphaël and Agay"]] },
+    "The first boats touched down at eight o'clock. Most of the coast was thinly held. At Fréjus strong fire and mines kept the boats out, and the troops were put ashore further east. Audie Murphy of the 3rd Division won the Distinguished Service Cross near Ramatuelle.",
+    { h: "The order to retreat" },
+    "On 17 August Hitler ordered his troops to leave southern France, apart from the garrisons of the ports. The Allies read the message, and Patch sent his men inland without waiting."
+  ],
+  sources: ["drg-navy", "drg-cdm-landings", "drg-cdm-anvil", "drg-abmc", "drg-wiki", { title: "The Second World War: A Complete History, revised edition (1991), chapter 40, pages 568, 570 and 571", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Counts for the first day differ. Martin Gilbert gives 94,000 men and 11,000 vehicles, the French Ministry of the Armed Forces about 100,000 men. Figures for the losses that day also differ, and some count only the Americans.",
+  related: ["toulon-marseille-1944", "montelimar", "vercors", "overlord", "ultra"]
+},
+{
+  id: "toulon-marseille-1944", date: "1944-08-20", end: "1944-08-28",
+  title: "French troops free Toulon and Marseille",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Resistance"],
+  who: "The French Army B under Jean de Lattre de Tassigny, with the Algerian division of Joseph de Monsabert, and the resistance in both cities, against the German garrisons.",
+  summary: "The French army freed the two great ports of southern France in nine days, well ahead of the plan. Many of its soldiers came from Algeria, Morocco and West Africa.",
+  why: "The Allied armies needed a large harbor. Hitler had ordered both garrisons to hold out to the last man and to destroy the docks.",
+  result: "Both garrisons gave up by 28 August. In October 1944 the ports of southern France handled 524,894 tons, more than a third of all Allied cargo in Europe.",
+  more: [
+    { h: "Two ports at once" },
+    "The plan was to take first one city and then the other. De Lattre's troops came ashore faster than expected, and he went for both with only part of his army ashore.",
+    { table: [["", "Toulon", "Marseille"], ["French attack", "20 August", "23 August, after a rising on the 21st"], ["Surrender", "28 August", "28 August"], ["French losses", "About 2,700 killed and wounded", "1,825"], ["German prisoners", "About 17,000", "About 11,000"]] },
+    { h: "Mont Faron" },
+    "Forts on the hills ring the harbor of Toulon. Commandos climbed the steep sides of Mont Faron and took the forts on top. The naval garrison made its last stand at Saint-Mandrier, across the bay.",
+    { h: "The people of Marseille" },
+    "The resistance rose in Marseille on 21 August with few weapons. Monsabert sent his men in to help, although he had been told to wait outside. They fought up to the church of Notre-Dame de la Garde above the city.",
+    { h: "Clearing the harbors" },
+    "The Germans had sunk ships in the entrances and blown up the quays. Engineers cleared them during September."
+  ],
+  sources: ["drg-riviera8", "drg-cdm-landings", "drg-faron", "drg-wiki", { title: "The Second World War: A Complete History, revised edition (1991), chapter 41, page 582", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The prisoner figures are those of the American official history. Martin Gilbert gives 47,000 for both cities. Sources put the end at Toulon on 26, 27 or 28 August, because the forts gave up one by one.",
+  related: ["operation-dragoon", "montelimar", "paris-liberated"]
+},
+{
+  id: "montelimar", date: "1944-08-21", end: "1944-08-29",
+  title: "The battle of Montélimar",
+  era: "ww2", place: "Western Europe", topics: ["Battle"],
+  who: "The US VI Corps under Lucian Truscott, mainly the 36th Infantry Division and an armored task force, with French resistance fighters, against the German 19th Army under Friedrich Wiese.",
+  summary: "American troops got in front of the Germans retreating up the Rhône valley and shelled the road for a week. Most of the German army still broke through.",
+  why: "Truscott hoped to cut off the whole German army of southern France in the narrow valley north of Montélimar.",
+  result: "The 19th Army escaped with heavy losses in men, horses and vehicles. About 5,800 Germans were captured in the battle. The Americans had 1,575 casualties.",
+  more: [
+    { h: "Around the flank" },
+    "An armored column under Brigadier General Frederic Butler drove north through the hills by the road to Grenoble, then turned west. On 21 August it could see the Rhône valley road full of German traffic.",
+    { h: "Not enough to close the road" },
+    "Fuel and ammunition had to come from beaches more than 100 miles away. The 36th Division arrived in pieces. The Germans attacked the heights again and again to keep the road open, with the 11th Panzer Division in the lead. The Americans could shell the valley, but they could not hold it.",
+    { h: "What was left" },
+    "About 4,000 burnt vehicles stood along the road, by one count. The official American history calls the battle a partial failure, because the main body got away."
+  ],
+  sources: ["drg-riviera9", "drg-wiki", "drg-cdm-landings"], check: "checked",
+  uncertain: "The end is given as 28, 29 or 31 August. The count of vehicles comes from Wikipedia.",
+  related: ["operation-dragoon", "toulon-marseille-1944", "falaise-pocket"]
+},
+{
+  id: "battle-for-brest", date: "1944-08-07", end: "1944-09-19",
+  title: "The battle for Brest",
+  era: "ww2", place: "Western Europe", topics: ["Battle"],
+  who: "The US VIII Corps under Troy Middleton, with the 2nd, 8th and 29th Infantry Divisions and French resistance fighters, against a garrison of 30,000 to 40,000 Germans under Bernhard Ramcke.",
+  summary: "It took American troops six weeks to capture the port of Brest. By then the city was in ruins and the harbor was useless.",
+  why: "The plan for the invasion counted on Brest, one of the largest harbors in France, to land men and supplies straight from the United States.",
+  result: "The city surrendered on 18 September and Ramcke was captured the next day. The Americans had 9,831 casualties and took about 38,000 prisoners. The port was never used.",
+  more: [
+    { h: "Forts and shells" },
+    "Tanks reached the city on 7 August, but it was too strong to rush. The main attack began on 25 August. It stalled for lack of ammunition until the second week of September. In early September the new Ninth Army of William Simpson took over the campaign.",
+    { h: "Fort Montbarey" },
+    "The old fort on the western side had earth walls and a deep moat. British tanks with flame throwers and American engineers broke it open. About 80 Germans came out on 16 September.",
+    { h: "The Sadi Carnot shelter" },
+    "In the night of 8 to 9 September an explosion and fire in a tunnel shared by civilians and German soldiers killed 375 people of Brest and several hundred Germans.",
+    { h: "A medal" },
+    "Sergeant John McVeigh of the 2nd Infantry Division fought off an attack with a trench knife on 29 August and was killed. He was given the Medal of Honor after his death."
+  ],
+  sources: ["drg-breakout30", "drg-ww2m-brest", "drg-ww2m-simpson", "drg-wiki-brest", "drg-carnot", { title: "The Second World War: A Complete History, revised edition (1991), chapter 42, page 594", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The size of the garrison is given as 30,000 in the American official history and about 40,000 elsewhere. The start of the main attack is dated 25 or 26 August. The cause of the fire in the shelter was never proved.",
+  related: ["saint-malo-1944", "operation-cobra", "cherbourg-1944", "overlord"]
 },
 {
   id: "bagration", date: "1944-06-22", end: "1944-08",
@@ -1142,7 +1269,7 @@ WWH.events([
   summary: "French and American troops entered Paris after its people had risen against the occupiers.",
   why: "The Allies had broken out of Normandy in late July, and the German front in France was collapsing.",
   result: "Charles de Gaulle took charge of a new French government.",
-  sources: ["ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 41, pages 578 and 580", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "d-day", "bulge"]
+  sources: ["ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 41, pages 578 and 580", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "d-day", "operation-dragoon", "bulge"]
 },
 {
   id: "leyte", date: "1944-10-20", end: "1944-10-26",

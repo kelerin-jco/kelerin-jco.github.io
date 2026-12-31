@@ -158,6 +158,7 @@ const WWH = {
     "red-army": { name: "Red Army", file: "army" },
     "gru": { name: "Soviet military intelligence", file: "intelligence" },
     "french-army": { name: "French Army", file: "army" },
+    "soe": { name: "Special Operations Executive (British)", file: "intelligence" },
     "canadian-army": { name: "Canadian Army", file: "army" },
     "australian-army": { name: "Australian Army", file: "army" },
     "australian-navy": { name: "Royal Australian Navy", file: "navy" },

@@ -488,5 +488,50 @@ WWH.maps([
     { kind: "coast", label: "The five landing beaches", points: [[-0.34, 49.327], [-0.24, 49.298]] }
   ],
   note: "The beaches are marked roughly. The Polish cemetery at Urville-Langannerie and the memorial at Montormel lie farther south, off this map. Check opening times before a visit."
-}
+},
+{
+  id: "southern-france-1944", title: "From the Riviera to Burgundy, August and September 1944", era: "ww2", story: "southern-france-brest-account",
+  box: [2.4, 42.75, 8.0, 47.65], rivers: 8,
+  intro: "The landing of 15 August, the two ports, and the pursuit up the Rhône.",
+  places: [
+    { name: "Landing beaches", at: [6.68, 43.27], side: "r", date: "15 August 1944", text: "Three American divisions landed between Cavalaire and Saint-Raphaël. The French army followed from the next day.", events: ["operation-dragoon"] },
+    { name: "Le Muy", at: [6.565, 43.472], side: "t", date: "15 August", text: "Parachutists and gliders came down here before and after dawn to block the roads to the coast.", events: ["operation-dragoon"] },
+    { name: "Toulon", at: [5.93, 43.125], side: "b", date: "20 to 28 August", text: "French troops took the naval base, fort by fort.", events: ["toulon-marseille-1944"] },
+    { name: "Marseille", at: [5.37, 43.296], side: "l", date: "21 to 28 August", text: "The resistance rose on the 21st, and Algerian infantry came in on the 23rd.", events: ["toulon-marseille-1944"] },
+    { name: "Digne", at: [6.236, 44.092], side: "r", date: "17 August", text: "Krystyna Skarbek got Francis Cammaerts and two others out of prison here, hours before they were to be shot.", events: ["operation-dragoon"] },
+    { name: "Montélimar", at: [4.75, 44.558], side: "r", date: "21 to 29 August", text: "American guns shelled the Germans on the river road, but could not close it.", events: ["montelimar"] },
+    { name: "Vercors", at: [5.42, 44.95], side: "t", date: "21 to 27 July", text: "The free republic of the resistance was destroyed three weeks before the landing.", events: ["vercors"] },
+    { name: "Grenoble", at: [5.724, 45.188], side: "r", date: "22 August", text: "Freed a week after the landing, far ahead of the plan.", events: ["operation-dragoon"] },
+    { name: "Lyon", at: [4.835, 45.764], side: "r", date: "3 September", text: "French troops led the way in. The Germans had left and blown up most of the bridges.", events: ["operation-dragoon"] },
+    { name: "Dijon", at: [5.04, 47.322], side: "r", date: "7 to 12 September", text: "The armies from the south and from Normandy met in the country to the west of the city.", events: ["operation-dragoon"] }
+  ],
+  towns: [["Avignon", 4.806, 43.949, "r"], ["Nice", 7.262, 43.71, "t"], ["Vichy", 3.426, 46.128, "r"], ["Geneva", 6.143, 46.204, "r"]],
+  seas: [["Mediterranean Sea", 4.2, 42.95]],
+  lines: [
+    { kind: "attack", label: "Landing, 15 August", points: [[7.1, 42.95], [6.75, 43.22]] },
+    { kind: "attack", label: "American advance through Grenoble", points: [[6.38, 43.72], [5.95, 44.2], [5.8, 44.75], [5.72, 45.1], [5.35, 45.9], [5.6, 46.6]] },
+    { kind: "attack", label: "French advance west of the Rhône", points: [[5.2, 43.5], [4.6, 43.95], [4.55, 44.9], [4.6, 45.6], [4.7, 46.6], [4.85, 47.2]] }
+  ],
+  note: "The arrows are approximate, drawn by hand."
+},
+{
+  id: "brittany-1944", title: "The ports of Brittany, 1944 and 1945", era: "ww2", story: "southern-france-brest-account",
+  box: [-5.25, 47.05, -0.9, 48.95], rivers: 9,
+  intro: "Two harbors taken at great cost, and two surrounded until the end of the war.",
+  places: [
+    { name: "Saint-Malo", at: [-2.02, 48.649], side: "t", date: "4 to 17 August 1944", text: "The walled town burned for a week. The citadel surrendered on 17 August.", events: ["saint-malo-1944"] },
+    { name: "Avranches", at: [-1.357, 48.684], side: "b", date: "End of July 1944", text: "The gap through which Patton's troops drove into Brittany.", events: ["operation-cobra"] },
+    { name: "Brest", at: [-4.486, 48.39], side: "t", date: "7 August to 18 September 1944", text: "Three American divisions took the city in a long siege. The harbor was never used.", events: ["battle-for-brest"] },
+    { name: "Crozon", at: [-4.49, 48.246], side: "r", date: "19 September 1944", text: "Bernhard Ramcke was captured on this peninsula across the bay.", events: ["battle-for-brest"] },
+    { name: "Lorient", at: [-3.366, 47.748], side: "r", date: "Surrounded until May 1945", text: "A submarine base. The Allies did not attack it, and the garrison gave up when Germany did.", events: ["battle-for-brest"] },
+    { name: "Saint-Nazaire", at: [-2.21, 47.274], side: "l", date: "Surrounded until May 1945", text: "Another submarine base left behind the front to the end of the war.", events: ["battle-for-brest"] }
+  ],
+  towns: [["Rennes", -1.677, 48.117, "b"], ["Quimper", -4.1, 47.996, "r"], ["Vannes", -2.76, 47.658, "t"], ["Saint-Brieuc", -2.765, 48.514, "b"]],
+  seas: [["English Channel", -3.4, 48.87], ["Bay of Biscay", -4.3, 47.35]],
+  lines: [
+    { kind: "attack", label: "Drive to Saint-Malo", points: [[-1.4, 48.55], [-1.75, 48.52], [-1.96, 48.6]] },
+    { kind: "attack", label: "Drive to Brest", points: [[-1.45, 48.48], [-2.4, 48.25], [-3.5, 48.3], [-4.3, 48.42]] }
+  ],
+  note: "The arrows are approximate, drawn by hand."
+},
 ]);

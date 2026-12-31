@@ -1001,5 +1001,12 @@ WWH.log([
   note: "How the SS grew from a few guards into the power behind the police, the camps and the Holocaust, how it was judged at Nuremberg, and what became of its leaders, with 8 events and 17 biographies.",
   added: { stories: ["ss-account"], events: ["ss-founded","himmler-leads-ss","himmler-police-chief","heydrich-lidice","posen-speech","oradour","malmedy-massacre","himmler-suicide"], people: ["schreck","berchtold","heiden","daluege","pohl","karl-wolff","gottlob-berger","stroop","globocnik","dirlewanger","peiper","jeckeln","mandl","gerstein","gabcik","kubis","rouffanche"] },
   changed: { events: ["night-of-the-long-knives","wannsee","bulge","ardenne-abbey","ghetto-uprising","berlin","prague","dachau"], people: ["eicke", "sepp-dietrich"] }
+},
+{
+  at: "2026-12-30T20:46-06:00", from: "2026-12-30T20:28-06:00",
+  title: "Southern France and Brest, August 1944",
+  note: "The landing in Provence, the army from Africa, Toulon and Marseille, the Vercors, and the sieges of Saint-Malo and Brest, with two maps, six events and seventeen biographies. It follows on from the Battle for Normandy.",
+  added: { stories: ["southern-france-brest-account"], events: ["vercors", "saint-malo-1944", "operation-dragoon", "toulon-marseille-1944", "montelimar", "battle-for-brest"], people: ["patch", "truscott", "devers", "maitland-wilson", "hewitt", "frederick", "audie-murphy", "de-lattre", "monsabert", "cammaerts", "granville", "wiese", "middleton", "walter-robertson", "simpson-william", "aulock", "ramcke"] },
+  changed: { events: ["overlord", "operation-cobra", "falaise-pocket", "paris-liberated"] }
 }
 ]);
