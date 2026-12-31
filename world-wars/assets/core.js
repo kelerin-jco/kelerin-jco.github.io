@@ -93,6 +93,7 @@ const WWH = {
     "japan": { name: "Japan", file: "japan" },
     "japan-army": { name: "Imperial Japanese Army, war flag", file: "japan-army", country: "Japan" },
     "poland": { name: "Poland", file: "poland" },
+    "czechoslovakia": { name: "Czechoslovakia", file: "czechoslovakia" },
     "hungary": { name: "Kingdom of Hungary, plain version", file: "hungary", country: "Hungary" },
     "norway": { name: "Norway", file: "norway" },
     "denmark": { name: "Denmark", file: "denmark" },
@@ -172,6 +173,7 @@ const WWH = {
     "finnish-army": { name: "Finnish Army", file: "army" },
     "ottoman-army": { name: "Ottoman Army", file: "army" },
     "arab-army": { name: "Arab Revolt forces", file: "army" },
+    "czechoslovak-army": { name: "Czechoslovak Army in exile", file: "army" },
     "danish-army": { name: "Danish Army", file: "army" },
     "danish-intelligence": { name: "Danish military intelligence", file: "intelligence" }
   },

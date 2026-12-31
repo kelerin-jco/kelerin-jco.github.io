@@ -269,7 +269,7 @@ WWH.events([
   result: "Dachau became the model for the SS camp system.",
   sources: ["ushmm-1933", "ushmm-dates"], check: "checked",
   uncertain: "The museum's own pages give two dates, 20 March and 22 March 1933. The first is probably the public announcement and the second the opening.",
-  related: ["reichstag-fire", "auschwitz-liberated"]
+  related: ["reichstag-fire", "auschwitz-liberated", "himmler-police-chief"]
 },
 {
   id: "enabling-act", date: "1933-03-23",
@@ -291,7 +291,7 @@ WWH.events([
   result: "A law of 3 July declared the murders legal. The SA lost its power, the SS became independent of it, and in August the army swore an oath to Hitler in person.",
   sources: ["ushmm-rohm", "avalon-law-1934", "longerich-purge", "ghi-kempka", "wiki-long-knives-victims"], check: "checked",
   uncertain: "The regime admitted 77 deaths. Researchers have found about 90 names, and older estimates run to 150 or 200.",
-  related: ["hitler-fuhrer", "beer-hall-putsch", "hitler-chancellor", "dachau", "rearmament", "stennes-revolt", "kopenick-week"]
+  related: ["hitler-fuhrer", "beer-hall-putsch", "hitler-chancellor", "dachau", "rearmament", "stennes-revolt", "kopenick-week", "himmler-police-chief"]
 },
 {
   id: "rearmament", date: "1935-03-16",
@@ -423,7 +423,7 @@ WWH.events([
   result: "For the first time he had taken a land that was not German-speaking. Britain and France gave up appeasement and promised to defend Poland.",
   sources: ["ushmm-ww2", "ushmm-foreign"], check: "partly",
   uncertain: "The month matches the linked pages. The usual date for the entry into Prague is 15 March, and still needs a source here.",
-  related: ["munich", "invasion-of-poland"]
+  related: ["munich", "invasion-of-poland", "heydrich-lidice"]
 },
 {
   id: "nazi-soviet-pact", date: "1939-08-23",
@@ -599,5 +599,84 @@ WWH.events([
   result: "On 19 August voters were asked to approve. About 95 percent took part and about 90 percent said yes, in a vote that was neither free nor fair. No legal limit on Hitler's power was left.",
   sources: ["ushmm-head-of-state", "ushmm-oath", "ushmm-hindenburg-death", "frus-1934-206"], check: "checked",
   related: ["night-of-the-long-knives", "enabling-act", "rearmament"]
+},
+{
+ "id": "ss-founded",
+ "date": "1925-04-04",
+ "title": "Hitler's bodyguard, the SS, is formed",
+ "era": "peace",
+ "place": "Munich, Germany",
+ "topics": [
+  "Revolution and politics"
+ ],
+ "who": "Adolf Hitler, his driver and bodyguard Julius Schreck, and a few men from the banned bodyguard of 1923.",
+ "summary": "On Hitler's orders Schreck formed a small guard in Munich. It was soon called the Schutzstaffel, or SS. Its men protected Hitler, kept order at meetings and sold subscriptions to the party newspaper.",
+ "why": "Hitler was rebuilding the Nazi Party after prison. He wanted a few tough men who answered to him, and not only the much larger SA.",
+ "result": "The SS stayed small and under the SA for years. It had about 280 men in January 1929, when Heinrich Himmler took over.",
+ "sources": [
+  "ushmm-ss",
+  "lemo-ss",
+  "stz-ss",
+  "wiki-ss",
+  "wiki-schreck"
+ ],
+ "check": "checked",
+ "uncertain": "The day in April comes from a German newspaper and Wikipedia. The SS itself later celebrated 9 November 1925, the anniversary of the putsch, as its founding day.",
+ "related": [
+  "beer-hall-putsch",
+  "himmler-leads-ss"
+ ]
+},
+{
+ "id": "himmler-leads-ss",
+ "date": "1929-01-06",
+ "title": "Himmler becomes head of the SS",
+ "era": "peace",
+ "place": "Munich, Germany",
+ "topics": [
+  "Revolution and politics"
+ ],
+ "who": "Heinrich Himmler, aged 28, who replaced Erhard Heiden.",
+ "summary": "Hitler made Himmler Reichsführer-SS, national leader of the SS. At the time it had about 280 men.",
+ "why": "The SS had shrunk under its first three leaders. The party said that Heiden left for family reasons. Historians have suggested that he was simply not effective.",
+ "result": "Himmler turned the SS into a racial elite with its own secret service. It had about 52,000 members by the end of 1932 and about 209,000 a year later.",
+ "sources": [
+  "ushmm-ss",
+  "ushmm-himmler",
+  "lemo-ss",
+  "wiki-heiden"
+ ],
+ "check": "checked",
+ "related": [
+  "ss-founded",
+  "hitler-chancellor",
+  "night-of-the-long-knives"
+ ]
+},
+{
+ "id": "himmler-police-chief",
+ "date": "1936-06-17",
+ "title": "Himmler takes over the German police",
+ "era": "peace",
+ "place": "Berlin",
+ "topics": [
+  "Revolution and politics"
+ ],
+ "who": "Heinrich Himmler, with Reinhard Heydrich over the Gestapo and detectives and Kurt Daluege over the uniformed police.",
+ "summary": "Hitler made the head of the SS chief of the whole German police as well.",
+ "why": "Himmler had been collecting the political police of the German states since 1933. Hitler wanted a police force that followed his will and not the law.",
+ "result": "Party and state power were joined in one man. On 27 September 1939 the Gestapo, the detectives and the SS secret service became one body, the Reich Security Main Office. It later organized the deportation and murder of Europe's Jews.",
+ "sources": [
+  "ushmm-ss-police",
+  "ushmm-himmler",
+  "lemo-ss"
+ ],
+ "check": "checked",
+ "related": [
+  "night-of-the-long-knives",
+  "dachau",
+  "kristallnacht",
+  "wannsee"
+ ]
 }
 ]);

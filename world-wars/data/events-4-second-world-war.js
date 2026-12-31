@@ -540,7 +540,7 @@ WWH.events([
   summary: "Reinhard Heydrich of the SS met 14 other officials at a villa on the edge of Berlin, Am Großen Wannsee 56-58, to coordinate the murder of Europe's Jews, which the Nazis called the \"Final Solution\".",
   why: "The decision had already been taken in 1941. The SS needed ministries to cooperate and to accept that it was in charge.",
   result: "Deportations from across Europe to killing centres in occupied Poland grew quickly. Six million Jews were murdered in the Holocaust.",
-  sources: ["wannsee-minutes", "ushmm-wannsee", "ushmm-intro", { title: "The Second World War: A Complete History, revised edition (1991), chapter 22, page 292", publisher: "Martin Gilbert" }], check: "checked", related: ["babyn-yar", "treblinka-deportations", "nuremberg-opens"]
+  sources: ["wannsee-minutes", "ushmm-wannsee", "ushmm-intro", { title: "The Second World War: A Complete History, revised edition (1991), chapter 22, page 292", publisher: "Martin Gilbert" }], check: "checked", related: ["babyn-yar", "treblinka-deportations", "nuremberg-opens", "heydrich-lidice", "posen-speech"]
 },
 {
   id: "singapore", date: "1942-02-15",
@@ -784,7 +784,7 @@ WWH.events([
   summary: "When German forces came to empty the ghetto, about 700 poorly armed Jewish fighters resisted for almost a month.",
   why: "By then the people left in the ghetto knew that deportation meant death.",
   result: "At least 7,000 Jews died in the fighting or in hiding, and about 42,000 were deported. It was the largest Jewish uprising of the war.",
-  sources: ["ushmm-warsaw", { title: "The Second World War: A Complete History, revised edition (1991), chapter 31, pages 421 and 428", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Martin Gilbert counts 1,200 Jewish fighters and dates the start to 18 April.", related: ["treblinka-deportations", "warsaw-uprising"]
+  sources: ["ushmm-warsaw", { title: "The Second World War: A Complete History, revised edition (1991), chapter 31, pages 421 and 428", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Martin Gilbert counts 1,200 Jewish fighters and dates the start to 18 April.", related: ["treblinka-deportations", "warsaw-uprising", "posen-speech"]
 },
 {
   id: "kursk", date: "1943-07-05", end: "1943-08-23",
@@ -963,7 +963,7 @@ WWH.events([
   ],
   sources: ["nor-tce-murders", "nor-vac-ardenne", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, pages 535 and 542", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "The total is given as up to 156. Not every killing could be tied to a named officer, and Meyer denied that he had given an order.",
-  related: ["d-day", "battle-of-caen", "overlord"]
+  related: ["d-day", "battle-of-caen", "overlord", "oradour"]
 },
 {
   id: "villers-bocage", date: "1944-06-13",
@@ -1168,7 +1168,7 @@ WWH.events([
     "On 26 December Creighton Abrams sent his last 20 medium tanks at the village of Assenois. Shortly before five in the afternoon Charles P. Boggess, in the leading tank, met engineers of the 101st outside the town. The 4th Armored lost about 1,000 men killed and wounded on the way.",
     { gallery: [{"src": "events/cobra-king-1944.jpg", "alt": "Five soldiers sit and stand on a Sherman tank in the snow. Chalked on its side is First in Bastogne", "caption": "The crew of Cobra King near Bastogne, December 1944: Charles P. Boggess, Milton Dickerman, James G. Murphy, Hubert S. Smith and Harold Hafner.", "credit": "US Army", "url": "https://commons.wikimedia.org/wiki/File:1944_Cobra_King_first_in_Bastogne.jpg"}] }
   ],
-  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "berlin"]
+  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "berlin", "malmedy-massacre"]
 },
 {
   id: "auschwitz-liberated", date: "1945-01-27",
@@ -1218,7 +1218,7 @@ WWH.events([
   summary: "The Red Army surrounded Berlin and fought its way in. Hitler killed himself in his bunker on 30 April, and the city surrendered on 2 May.",
   why: "Stalin wanted to reach Berlin before the Western Allies. American and Soviet troops had met at Torgau on 25 April.",
   result: "Goebbels and Himmler also killed themselves, so the most senior Nazi left to stand trial was Hermann Göring.",
-  sources: ["ushmm-eastern", "ushmm-dates", "ushmm-imt", { title: "The Second World War: A Complete History, revised edition (1991), chapters 47, 48 and 49, pages 673, 681 to 683 and 695", publisher: "Martin Gilbert" }], check: "checked", related: ["bulge", "mussolini-killed", "ve-day", "nuremberg-opens"]
+  sources: ["ushmm-eastern", "ushmm-dates", "ushmm-imt", { title: "The Second World War: A Complete History, revised edition (1991), chapters 47, 48 and 49, pages 673, 681 to 683 and 695", publisher: "Martin Gilbert" }], check: "checked", related: ["bulge", "mussolini-killed", "ve-day", "nuremberg-opens", "himmler-suicide"]
 },
 {
   id: "mussolini-killed", date: "1945-04-27", end: "1945-04-29",
@@ -1446,6 +1446,182 @@ related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
   "barbarossa",
   "nuremberg-verdicts",
   "spandau"
+ ]
+},
+{
+ "id": "heydrich-lidice",
+ "date": "1942-05-27",
+ "end": "1942-06-24",
+ "title": "The attack on Heydrich and the destruction of Lidice",
+ "era": "ww2",
+ "place": "Czechoslovakia",
+ "topics": [
+  "Resistance",
+  "Genocide and war crimes"
+ ],
+ "who": "Jozef Gabčík and Jan Kubiš, soldiers of the Czechoslovak forces in Britain, against Reinhard Heydrich. The victims of the reprisals were the people of Lidice, Ležáky and many others.",
+ "summary": "Gabčík and Kubiš stopped Heydrich's open car at a bend in a Prague street. Gabčík's gun jammed, and Kubiš threw a grenade that wounded Heydrich. He died of infection on 4 June. On the night of 9 to 10 June SS men and police surrounded the village of Lidice and shot 173 men and boys. On 24 June the adults of the hamlet of Ležáky were shot.",
+ "why": "Heydrich ruled the Czech lands by terror and was one of the chief organizers of the Holocaust. The Czechoslovak government in exile and Britain's Special Operations Executive planned the attack. Hitler ordered revenge, although Lidice had nothing to do with it.",
+ "result": "Of the women of Lidice 203 were sent to camps, where 53 died. About 80 children were murdered, probably by gas at Chelmno. Gabčík, Kubiš and other parachutists were found in a Prague church on 18 June and died there. The name of Lidice became a symbol around the world, and the village was rebuilt after the war.",
+ "sources": [
+  "ushmm-lidice",
+  "wiki-anthropoid",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 24, pages 327 and 331 to 334",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The museum counts 173 men and boys shot in the village and more than 20 other villagers shot in Prague. Martin Gilbert gives 199 men, and says that all the women and children were killed, which later research does not bear out.",
+ "related": [
+  "wannsee",
+  "himmler-police-chief",
+  "prague",
+  "oradour"
+ ]
+},
+{
+ "id": "posen-speech",
+ "date": "1943-10-04",
+ "title": "Himmler speaks openly about the murder of the Jews",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Genocide and war crimes"
+ ],
+ "who": "Heinrich Himmler and 92 senior SS officers at Posen, now Poznań.",
+ "summary": "In a speech of several hours Himmler said that by the \"evacuation\" of the Jews he meant their extermination. He praised his men for having seen heaps of corpses and stayed \"decent\". He also said that he did not care in the slightest what happened to a Russian or a Czech. Two days later he spoke in the same way to the regional leaders of the party.",
+ "why": "Germany was losing in the east. One likely purpose was to make every listener share the knowledge, and so the guilt. Officers who had missed the speech were sent a copy and had to confirm that they had received it.",
+ "result": "Himmler said that this page of history would never be written. His notes, a recording and a typed copy of 115 pages were all captured. The typed copy became a document at Nuremberg, and the speech is among the clearest proofs that the leaders of the SS knew what they were doing.",
+ "sources": [
+  "posen-1919ps",
+  "posen-text",
+  "wwii-posen",
+  "wiki-posen",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 33, pages 465 to 466",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The number of listeners and the use of the copies rest on Wikipedia. Sources disagree on whether the speech was given in the town hall or a hotel.",
+ "related": [
+  "wannsee",
+  "treblinka-deportations",
+  "ghetto-uprising",
+  "nuremberg-opens"
+ ]
+},
+{
+ "id": "oradour",
+ "date": "1944-06-10",
+ "title": "The massacre at Oradour-sur-Glane",
+ "era": "ww2",
+ "place": "Western Europe",
+ "topics": [
+  "Genocide and war crimes"
+ ],
+ "who": "A company of the SS division Das Reich under Adolf Diekmann, and the people of a French village. Marguerite Rouffanche was the only one to escape from the church.",
+ "summary": "SS soldiers surrounded the village, near Limoges, and drove everyone together. They shot 197 men in barns and set the barns on fire. They locked 240 women and 205 children in the church and killed them with grenades, bullets and fire. In all 642 people died.",
+ "why": "The division was marching north after D-Day with orders to crush the French Resistance. The day before, it had hanged 99 men at Tulle. Why Oradour was chosen is still disputed. No weapons store or resistance base has been shown to have been there.",
+ "result": "Diekmann was killed in Normandy about three weeks later. In 1953 a French court convicted 20 former soldiers, many of them from Alsace, and an amnesty and pardons freed them all within five years. The ruins were kept as a memorial, and a new village was built beside them.",
+ "sources": [
+  "ushmm-oradour",
+  "wwii-oradour",
+  "wiki-oradour",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 38, page 537",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "Since a further victim was identified in 2020, the number is also given as 643. The Wikipedia account of the sentences of 1953 differs from the museum's, which is used here.",
+ "related": [
+  "d-day",
+  "overlord",
+  "ardenne-abbey",
+  "heydrich-lidice",
+  "malmedy-massacre"
+ ]
+},
+{
+ "id": "malmedy-massacre",
+ "date": "1944-12-17",
+ "title": "The murder of American prisoners near Malmedy",
+ "era": "ww2",
+ "place": "Western Europe",
+ "topics": [
+  "Genocide and war crimes"
+ ],
+ "who": "SS troops led by Joachim Peiper, and captured men of Battery B, 285th Field Artillery Observation Battalion.",
+ "summary": "On the second day of the Battle of the Bulge Peiper's column met a small American convoy at the Baugnez crossroads, south of Malmedy in Belgium. The Americans surrendered and were lined up in a field. The SS men opened fire and killed 84 of them. Just over 40 lived by running or by lying still among the dead.",
+ "why": "Peiper's force had to move fast and had been fighting without mercy in the Soviet Union. Prosecutors argued that its officers had told the men to take no prisoners.",
+ "result": "The news spread quickly and hardened the American troops, and some of them shot German prisoners in return. In 1946 a US military court at Dachau convicted all the SS men on trial over the killings. Peiper and more than 40 others were sentenced to death, but nobody was executed, and all were free by the end of 1956.",
+ "more": [
+  {
+   "h": "The trial and the quarrel over it"
+  },
+  "The court tried 74 men, including Peiper and his army commander, Sepp Dietrich. They said that confessions had been forced out of them with beatings and mock trials. Their American lawyer, Willis Everett, took the case as far as the Supreme Court. A Senate inquiry in 1949 rejected most of the claims but found faults in the way the case had been prepared.",
+  {
+   "gallery": [
+    {
+     "src": "malmedy-trial-1946.jpg",
+     "alt": "Rows of men with numbers hung round their necks sit in a courtroom",
+     "caption": "The Malmedy trial at Dachau, July 1946. Joachim Peiper is third from the left in the first row.",
+     "credit": "US Army Signal Corps",
+     "url": "https://commons.wikimedia.org/wiki/File:Malmedyprocessen.jpg"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "ushmm-malmedy",
+  "wwii-malmedy",
+  "wiki-peiper",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 620 to 621",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The number of death sentences is given as 43 or 46. Martin Gilbert writes of 72 bodies.",
+ "related": [
+  "bulge",
+  "oradour",
+  "ardenne-abbey",
+  "subsequent-trials"
+ ]
+},
+{
+ "id": "himmler-suicide",
+ "date": "1945-05-23",
+ "title": "Himmler is caught and kills himself",
+ "era": "ww2",
+ "place": "Lüneburg, Germany",
+ "topics": [
+  "Genocide and war crimes"
+ ],
+ "who": "Heinrich Himmler, travelling as Sergeant Heinrich Hitzinger, and the British soldiers who held him.",
+ "summary": "Himmler was stopped near Bremervörde with false papers and taken to a British camp. On the evening of 23 May he asked for the commandant and gave his real name. While an army doctor was searching his mouth he bit on a capsule of cyanide, and he died within minutes.",
+ "why": "Hitler had dismissed him in April for offering to surrender to the West, and the new head of state, Karl Dönitz, wanted nothing to do with him. As head of the SS he could expect to hang.",
+ "result": "He was buried in an unmarked grave near Lüneburg. With Himmler and Heydrich dead, Ernst Kaltenbrunner stood for the SS at the Nuremberg trial.",
+ "sources": [
+  "mim-himmler",
+  "ushmm-himmler",
+  "ushmm-ss-decline",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 49, page 695",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The US Holocaust Memorial Museum says that Soviet soldiers stopped him on 20 May and handed him to the British. A British military museum describes a British patrol on 22 May.",
+ "related": [
+  "berlin",
+  "ve-day",
+  "nuremberg-opens",
+  "nuremberg-verdicts"
  ]
 }
 ]);

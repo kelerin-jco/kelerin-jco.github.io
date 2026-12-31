@@ -4192,5 +4192,564 @@ WWH.stories([
   sources: ["ushmm-rohm", "krausnick-1934", "longerich-purge", "hancock-2011", "ghi-kempka", "frus-1934-193", "frus-1934-200", "frus-dodd-1934", "avalon-law-1934", "hitler-speech-1934", "frick-affidavit", "imt-sa", "eberstein-1946", "lemo-rohm-putsch", "lemo-rohm", "barch-marburg", "ushmm-77", "ushmm-oath", "ushmm-head-of-state", "ndb-dietrich", "yv-posen", "rohm-death-record", "wiki-long-knives", "wiki-long-knives-victims"],
   uncertain: "The hour of Röhm's death differs. His death record and the historian Helmut Krausnick say six in the evening, while other accounts say ten to three in the afternoon. Schleicher's murder is put at half past ten or at half past twelve. The day and place of Jung's death are also not certain: 30 June in Berlin, or 1 July at Oranienburg. Shirer wrote that Heines was shot outside the hotel, but the prison's list shows that he was brought to Stadelheim. Kempka told his story twenty years later, was a loyal follower of Hitler, and gave unreliable statements after the war. How far Hitler himself believed in the plot is still debated.",
   note: "These points rest on Wikipedia and the books it cites: the agreement's aftermath, Blomberg's warning at Neudeck, the killings of Bredow, Bose, Strasser, Kahr and Willi Schmid in detail, the Hindenburg telegram, the SA's later numbers, Carl Schmitt's article, the trial of Gildisch, Hitler's words of January 1935 and the history of the name. Longerich's, Hancock's and Orth's studies were known here only from extracts, an abstract and citations, not read in full."
+},
+{
+ "id": "ss-account",
+ "title": "The SS: from Hitler's bodyguard to a criminal organization",
+ "era": "ww2",
+ "topic": "The SS",
+ "intro": "It began in 1925 as a handful of men who protected Hitler at meetings. Twenty years later it had run the police, the camps and the murder of Europe's Jews, and a court at Nuremberg declared it criminal.",
+ "five": {
+  "who": "The Schutzstaffel, or SS, led by Heinrich Himmler from 1929, with men such as Reinhard Heydrich, Theodor Eicke, Oswald Pohl and Sepp Dietrich. Its victims were Jews above all, and also Roma, Poles, Soviet prisoners, political opponents and many others.",
+  "when": "1925 to 1945.",
+  "what": "A small bodyguard became a state within the state. It controlled the police and the concentration camps, organized the murder of six million Jews and built an army of its own.",
+  "why": "Hitler wanted a force that obeyed him personally and was not held back by law. Himmler wanted a racial elite that would rule a conquered Europe.",
+  "after": "The SS was banned in 1945 and declared a criminal organization at Nuremberg in 1946. Some of its leaders were hanged and others killed themselves. Most of its men were never tried."
+ },
+ "photo": {
+  "src": "ss-leaders-1932.jpg",
+  "alt": "About forty men in black uniforms, high boots and swastika armbands stand in rows on steps for a group portrait",
+  "caption": "The leaders of the SS at the Nazi Party headquarters in Munich, about 1932. Heinrich Himmler stands in the front row with Kurt Daluege and Sepp Dietrich. Reinhard Heydrich and Friedrich Jeckeln are behind them.",
+  "credit": "US National Archives, 242-HF-0095",
+  "url": "https://commons.wikimedia.org/wiki/File:242-HF-0095_001_SS_F%C3%BChrergruppe_Munich_ca_1932_NSDAP_Nazi_propaganda_Schutzstaffel_officiers_leaders_group_portrait_Reichsfuhrer_Himmler_Daluege_Heydrich_Dietrich_etc_uniforms_swastika_armbands_Totenkopf_NARA_unrestricted.jpg"
+ },
+ "faces": {
+  "Berger": "gottlob-berger",
+  "Schreck": "schreck",
+  "Berchtold": "berchtold"
+ },
+ "body": [
+  "SS is short for Schutzstaffel, which means protection squad. For most of its first years it was a minor part of the Nazi Party. By the end of the war hardly any part of German rule in Europe worked without it.",
+  "This account follows the whole organization. Separate pages tell the story of the SA, of the Night of the Long Knives, of the Wannsee Conference and of the trials at Nuremberg.",
+  {
+   "h": "A few men around Hitler, 1923 to 1929"
+  },
+  "Hitler had a small bodyguard as early as 1923. Julius Schreck and Joseph Berchtold led it, and its members took part in the failed putsch that November. The unit was banned with the party.",
+  "When Hitler rebuilt the party in 1925 he asked Schreck for a new guard. The first squad was formed in Munich in April. Its men protected Hitler, kept order at meetings and sold subscriptions to the party newspaper. It answered to the leaders of the SA, the much larger brown-shirted storm troops.",
+  {
+   "gallery": [
+    {
+     "src": "hitler-guard-1925.jpg",
+     "alt": "Hitler in a short jacket stands between four men in caps, brown shirts and armbands. The picture is signed in ink",
+     "caption": "Hitler with his bodyguard, probably in the autumn of 1925. Julius Schreck, the first leader of the SS, is second from the left. A sixth man was inked out of the picture.",
+     "credit": "Probably Erhard Heiden, 1925",
+     "url": "https://commons.wikimedia.org/wiki/File:Early_Stabswache.jpg"
+    }
+   ]
+  },
+  "Berchtold took over from Schreck in April 1926. He gave up in March 1927 because the SA would not let the SS stand on its own. The third leader, Erhard Heiden, fared no better. By January 1929, when Heinrich Himmler replaced him, the SS had about 280 men.",
+  {
+   "events": [
+    "beer-hall-putsch",
+    "ss-founded",
+    "himmler-leads-ss"
+   ]
+  },
+  {
+   "h": "Himmler's order"
+  },
+  "Himmler was 28, had a degree in agriculture and had marched in the putsch. He set out to make the SS an elite. Recruits were chosen by supposed racial descent and by loyalty to Hitler. From the end of 1931 a man who wanted to marry needed permission, and his bride had to pass the same racial test. The motto was \"My honour is loyalty\".",
+  "In the summer of 1931 Himmler set up a secret service, the SD, to spy on opponents and on the party itself. He put Reinhard Heydrich in charge of it.",
+  {
+   "table": [
+    [
+     "When",
+     "Members of the SS"
+    ],
+    [
+     "January 1929",
+     "About 280"
+    ],
+    [
+     "End of 1932",
+     "About 52,000"
+    ],
+    [
+     "End of 1933",
+     "About 209,000"
+    ],
+    [
+     "1939",
+     "About 240,000 in the general SS"
+    ],
+    [
+     "Autumn 1944",
+     "More than 900,000 in the Waffen-SS, its army"
+    ]
+   ]
+  },
+  {
+   "h": "The murder of the SA leaders, 1934"
+  },
+  "After Hitler came to power in January 1933 the SA grew to nearly three million men. Its leader, Ernst Röhm, wanted it to replace the army. The generals were alarmed, and Himmler, Heydrich and Hermann Göring worked on Hitler to act against him.",
+  "From 30 June to 2 July 1934 the SS arrested and shot the leaders of the SA, together with old enemies of Hitler such as the former chancellor Kurt von Schleicher. Theodor Eicke, commandant of Dachau, and his adjutant Michael Lippert shot Röhm in his cell. About 100 people died, and 90 of them are known by name.",
+  "The reward came on 20 July 1934. Hitler made the SS independent of the SA and answerable only to himself.",
+  {
+   "gallery": [
+    {
+     "src": "rohm-himmler-1933.jpg",
+     "alt": "Hitler and a line of men in uniform march along a street past a saluting crowd",
+     "caption": "Hitler at a rally in Hanover, September 1933. The archive names Ernst Röhm among the men in the front row and Heinrich Himmler just behind Hitler. Nine months later the SS shot Röhm.",
+     "credit": "Atlantic Photo, Polish National Digital Archives",
+     "url": "https://commons.wikimedia.org/wiki/File:3_1_0_17_12363_1_1_34352_Stahlhelm-Bund_Rally_Reichsf%C3%BChrertagung_Hannover_23-24_Sept_1933_March_through_the_city._Hitler,_E_R%C3%B6hm,_Franz_Seldte,_H_Himmler,_General_von_Blomberg_(Atlantic_Photo)_Narodowe_Archiwum_Cyfrowe_PDM.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "hitler-chancellor",
+    "night-of-the-long-knives"
+   ]
+  },
+  {
+   "h": "The camps"
+  },
+  "The SS opened Dachau in March 1933. Eicke ran it by a code of harsh punishments and trained his guards to feel no pity. In 1934 Himmler made him inspector of all concentration camps, and Dachau became their model. The guards formed their own branch, the Death's Head Units.",
+  "There were seven large camps by 1939 and about 30 main camps with hundreds of branches by 1944. They stood outside the law. The Gestapo decided who went in, and no court could order a release.",
+  {
+   "gallery": [
+    {
+     "src": "himmler-mauthausen-1941.jpg",
+     "alt": "A damaged photograph of Himmler and other officers walking over planks in a stone quarry",
+     "caption": "Himmler, front left, tours the quarry at the Mauthausen camp in Austria, 27 April 1941. Prisoners were worked to death there.",
+     "credit": "SS photograph, US Holocaust Memorial Museum, via Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Heinrich_Himmler_et_al._tour_Wiener_Graben_near_Mauthausen.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "dachau",
+    "kristallnacht"
+   ]
+  },
+  {
+   "h": "Party guard and state police"
+  },
+  "On 17 June 1936 Hitler made Himmler chief of the whole German police. Heydrich took the Gestapo and the detectives, and Kurt Daluege took the uniformed police. An organization of the party now controlled a power of the state.",
+  "On 27 September 1939, weeks after the attack on Poland, Himmler joined the Gestapo, the detectives and the SD in one body, the Reich Security Main Office, under Heydrich. In the occupied countries his senior men, the Higher SS and Police Leaders, could give orders to every branch at once.",
+  {
+   "gallery": [
+    {
+     "src": "himmler-heydrich-1938.jpg",
+     "alt": "Two officers in long pale greatcoats and peaked caps walk side by side out of a doorway",
+     "caption": "Heinrich Himmler, left, and Reinhard Heydrich in Vienna in March 1938, when Germany took over Austria.",
+     "credit": "Photographer unknown",
+     "url": "https://commons.wikimedia.org/wiki/File:HimmlerAndHeydrich_1938.jpeg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "himmler-police-chief"
+   ]
+  },
+  {
+   "h": "How it was organized"
+  },
+  "By the war years the SS was a web of main offices that often competed with one another. These were the most important.",
+  {
+   "table": [
+    [
+     "Office or branch",
+     "What it did",
+     "Led by"
+    ],
+    [
+     "Reich Security Main Office",
+     "Gestapo, detectives and SD. It planned the deportations and sent out the Einsatzgruppen.",
+     "Reinhard Heydrich, then Ernst Kaltenbrunner from January 1943"
+    ],
+    [
+     "Order Police",
+     "Uniformed police. Its battalions took part in mass shootings.",
+     "Kurt Daluege until 1943"
+    ],
+    [
+     "Economic and Administrative Main Office",
+     "Camps, forced labour and SS businesses, from early 1942.",
+     "Oswald Pohl"
+    ],
+    [
+     "SS Main Office",
+     "Recruiting, above all for the Waffen-SS.",
+     "Gottlob Berger"
+    ],
+    [
+     "Race and Settlement Main Office",
+     "Racial tests, marriage permits and settlement.",
+     "Otto Hofmann at the time of Wannsee, and others"
+    ],
+    [
+     "Death's Head Units",
+     "Guards of the concentration camps.",
+     "Theodor Eicke in the 1930s"
+    ],
+    [
+     "Waffen-SS",
+     "The army of the SS.",
+     "Himmler, with generals such as Sepp Dietrich and Paul Hausser"
+    ]
+   ]
+  },
+  {
+   "h": "Race and conquest"
+  },
+  "In October 1939 Hitler put Himmler in charge of settlement in the conquered east. Poles and Jews were driven from their homes to make room for ethnic Germans. The SS also ran the Lebensborn homes, founded in December 1935, where unmarried women it judged racially suitable could give birth. During the war some foreign children who looked \"German\" were taken from their families to be raised as Germans.",
+  {
+   "h": "Mass murder"
+  },
+  "Special units of the security police and SD, the Einsatzgruppen, followed the army into Poland in 1939 and shot thousands of Poles who were seen as leaders of their nation. When Germany invaded the Soviet Union in June 1941 they began to murder whole Jewish communities.",
+  "Friedrich Jeckeln, a Higher SS and Police Leader, organized three very large massacres: Kamianets-Podilskyi in August 1941, Babyn Yar outside Kyiv in September, and Rumbula outside Riga that winter. As many as two million Jews were killed by shooting or in gas vans in lands taken from the Soviets.",
+  {
+   "gallery": [
+    {
+     "src": "himmler-minsk-1941.jpg",
+     "alt": "A shirtless young prisoner stands behind barbed wire and looks at Himmler and a group of officers on the other side",
+     "caption": "Himmler inspects a camp for captured Soviet soldiers, August 1941.",
+     "credit": "Walter Frentz, US National Archives",
+     "url": "https://commons.wikimedia.org/wiki/File:Himmler_besichtigt_die_Gefangenenlager_in_Russland._Heinrich_Himmler_inspects_a_prisoner_of_war_camp_in_Russia,_circa..._-_NARA_-_540164.jpg"
+    }
+   ]
+  },
+  "The SS then built centres for killing by gas. In occupied Poland Odilo Globocnik ran the operation that set up Belzec, Sobibor and Treblinka. Rudolf Höss commanded Auschwitz. Adolf Eichmann's office arranged the trains. About 2.7 million Jews were murdered in the five killing centres.",
+  "When the last Jews of the Warsaw ghetto fought back in April 1943, Jürgen Stroop had the ghetto burned down house by house. He bound his daily reports and photographs in an album for Himmler. It was later used as evidence at Nuremberg.",
+  {
+   "gallery": [
+    {
+     "src": "stroop-warsaw-1943.jpg",
+     "alt": "An SS general in a field cap stands with armed men beside cars and looks up at a burning building",
+     "caption": "Jürgen Stroop, in the field cap, watches the ghetto burn during the Warsaw uprising, spring 1943. The SS took the picture for its own report.",
+     "credit": "From the Stroop Report",
+     "url": "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_03.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "babyn-yar",
+    "wannsee",
+    "treblinka-deportations",
+    "ghetto-uprising",
+    "hungary-deportations"
+   ]
+  },
+  {
+   "h": "What the leaders said among themselves"
+  },
+  "On 4 October 1943 Himmler spoke to 92 senior SS officers at Posen (Poznań). In public the murder was hidden behind words such as \"evacuation\". Here he said that he meant the extermination of the Jewish people. Most of those present, he said, knew what it was to see a hundred corpses lying together, or five hundred, or a thousand, and to have \"remained decent\".",
+  "He called it a page of glory that would never be written. But he spoke from notes, a recording was made, and a typed copy was captured. All three survive.",
+  {
+   "gallery": [
+    {
+     "src": "himmler-notes-1943.jpg",
+     "alt": "A sheet of paper with a few lines of handwriting in pencil and the number 9 in a circle",
+     "caption": "A page of Himmler's own notes for the speech at Posen on 4 October 1943. The word \"Judenevakuierung\", evacuation of the Jews, stands alone in the middle.",
+     "credit": "US National Archives",
+     "url": "https://commons.wikimedia.org/wiki/File:Notes_of_Heinrich_Himmler,_Chief_of_Nazi_Guard_(SS),_for_a_Speech_to_SS_Generals_-_NARA_-_305265.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "posen-speech"
+   ]
+  },
+  {
+   "h": "A business built on prisoners"
+  },
+  "The SS owned quarries, brickworks and factories, and several camps were placed next to stone or clay. From March 1942 all the camps came under Pohl's economic office. Prisoners were hired out to private companies such as IG Farben.",
+  "The clothes, money and even the gold teeth of murdered people were collected and used. In all the SS killed about two million prisoners in its camps during the war, counting the Jews gassed on arrival at Auschwitz and Majdanek.",
+  {
+   "h": "The Waffen-SS"
+  },
+  "The armed SS grew out of Hitler's guard regiment under Sepp Dietrich, a few other regiments and the camp guards. It had about 40,000 men in the summer of 1939. From late 1939 it was called the Waffen-SS. It fought under army command in most of the main campaigns, but it stayed part of Himmler's organization.",
+  "At first it took only volunteers who met its racial rules. Losses soon changed that. Berger recruited ethnic Germans abroad, then Dutch, Danes, Norwegians, Balts, Ukrainians, Bosnian Muslims and many others. Some joined freely and some were forced. According to the Nuremberg judgment, about a third of the men who joined after 1940 were conscripts. In the end the Waffen-SS had 38 divisions on paper, and more than 300,000 of its men died.",
+  {
+   "gallery": [
+    {
+     "src": "himmler-galizien-1943.jpg",
+     "alt": "Himmler in a long leather coat walks along a line of soldiers in steel helmets",
+     "caption": "Himmler inspects men of the SS division Galizien, recruited among Ukrainians, May 1943.",
+     "credit": "Markert, Polish National Digital Archives",
+     "url": "https://commons.wikimedia.org/wiki/File:Reichsfuhrer_Heinrich_Himmler_wizytuje_14._Dywizje_Grenadier%C3%B3w_Waffen_SS_%22Galizien%22_(2-1995).jpg"
+    }
+   ]
+  },
+  "Its units murdered prisoners and civilians in many countries. The table lists only a few cases.",
+  {
+   "table": [
+    [
+     "Place and date",
+     "Unit",
+     "Victims"
+    ],
+    [
+     "Le Paradis, France, 27 May 1940",
+     "Death's Head Division",
+     "97 British prisoners"
+    ],
+    [
+     "Wormhout, France, 28 May 1940",
+     "Leibstandarte",
+     "About 80 British and French prisoners"
+    ],
+    [
+     "Normandy, June 1944",
+     "12th SS Panzer Division Hitler Youth",
+     "Up to 156 Canadian prisoners"
+    ],
+    [
+     "Tulle, France, 9 June 1944",
+     "Das Reich",
+     "99 men hanged"
+    ],
+    [
+     "Oradour-sur-Glane, France, 10 June 1944",
+     "Das Reich",
+     "642 villagers, or 643 by a later count"
+    ],
+    [
+     "Warsaw, August 1944",
+     "Dirlewanger's brigade, with police and other units",
+     "Tens of thousands of civilians"
+    ],
+    [
+     "Near Malmedy, Belgium, 17 December 1944",
+     "Kampfgruppe Peiper",
+     "84 American prisoners"
+    ]
+   ]
+  },
+  "Oskar Dirlewanger's unit was formed from convicted poachers in 1940 and later filled with other criminals and prisoners. It burned villages in Belarus with their people and then took part in the killing in Warsaw.",
+  {
+   "gallery": [
+    {
+     "src": "oradour-ruins.jpg",
+     "alt": "The rusted shell of a car stands in front of roofless stone houses",
+     "caption": "Oradour-sur-Glane in 2006. The ruins were left as they stood in 1944. Shown here in black and white.",
+     "credit": "TwoWings, edited by Calibas",
+     "url": "https://commons.wikimedia.org/wiki/File:Car_in_Oradour-sur-Glane4.jpg",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "src": "malmedy-1944.jpg",
+     "alt": "A soldier in a long coat looks over a snowy field where many bodies lie",
+     "caption": "An American soldier among the murdered prisoners at Baugnez, near Malmedy. The bodies were recovered in January 1945.",
+     "credit": "NOAA, Historic Coast and Geodetic Survey Collection",
+     "url": "https://commons.wikimedia.org/wiki/File:Malmedy_Massacre_b.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "ardenne-abbey",
+    "oradour",
+    "warsaw-uprising",
+    "malmedy-massacre"
+   ]
+  },
+  {
+   "h": "Heydrich and Lidice"
+  },
+  "Heydrich was the only one of the top SS leaders to be killed by the resistance. Jozef Gabčík and Jan Kubiš, soldiers trained in Britain, attacked his car in Prague on 27 May 1942, and he died on 4 June.",
+  "The SS and police answered by destroying the village of Lidice, which had nothing to do with the attack. They shot 173 men and boys there. The women were sent to Ravensbrück, and most of the children were murdered.",
+  {
+   "gallery": [
+    {
+     "src": "lidice-1942.jpg",
+     "alt": "A man in a dark uniform stands on a hill of rubble with broken houses behind him",
+     "caption": "The ruins of Lidice in 1942.",
+     "credit": "Library of Congress, cph 3c03052",
+     "url": "https://commons.wikimedia.org/wiki/File:Lidice.jpg"
+    },
+    {
+     "src": "lidice-witness-1947.jpg",
+     "alt": "A girl in a sailor dress sits in the witness chair of a courtroom beside a soldier with a telephone receiver",
+     "caption": "Marie Doležalová, a child survivor of Lidice, gives evidence at Nuremberg on 30 October 1947, against officials of the SS race and settlement offices. She was 15.",
+     "credit": "US Army",
+     "url": "https://commons.wikimedia.org/wiki/File:Maria_Dole%C5%BEalov%C3%A1_testifies_at_the_RuSHA_trial.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "heydrich-lidice"
+   ]
+  },
+  {
+   "h": "Women in the camps"
+  },
+  "The SS was for men only. But an estimated 3,500 women served as guards in the camps, as employees of the SS and not as members. Most were trained at Ravensbrück. Maria Mandl became head of the women's camp at Birkenau. She was hanged in Kraków in 1948.",
+  {
+   "h": "One man who tried to tell"
+  },
+  "Kurt Gerstein was a mining engineer and a Christian who had been jailed by the Nazis. He joined the SS in 1941 after a relative was murdered in the killing of the sick. His job was disinfection, which included delivering the poison gas Zyklon B.",
+  "In August 1942 he watched a mass gassing at Belzec. Within days he told a Swedish diplomat, Göran von Otter, whom he met on a train. He tried churchmen and others too, but the Allied governments never heard. He went on making deliveries. In 1945 he wrote down what he had seen, and was then found hanged in a French prison. Whether he should be counted among the guilty has been argued over ever since.",
+  {
+   "h": "Collapse, 1945"
+  },
+  "As the front came closer the SS emptied the camps and marched the prisoners away. About 350,000 camp prisoners died in the last five months of the war.",
+  "Meanwhile its leaders looked for a way out. Karl Wolff secretly arranged the surrender of the German forces in Italy, which took effect on 2 May. In late April Himmler offered to surrender to the Western Allies through the Swedish count Folke Bernadotte. Hitler heard of it on the radio and dismissed him from every office.",
+  "Himmler tried to slip away with false papers as a sergeant. The British were holding him when he gave his name on 23 May. That night he bit on a capsule of poison during a medical search.",
+  {
+   "gallery": [
+    {
+     "src": "himmler-dead-1945.jpg",
+     "alt": "The body of Himmler in shirt and glasses lies on a wooden floor under a blanket",
+     "caption": "Himmler's body at the British headquarters in Lüneburg, 24 May 1945. The archive's caption says April by mistake.",
+     "credit": "No 5 Army Film and Photographic Unit, Imperial War Museums BU 6734",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Schutzstaffeln_(ss)_BU6734.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "auschwitz-liberated",
+    "berlin",
+    "himmler-suicide"
+   ]
+  },
+  {
+   "h": "Judgment"
+  },
+  "The Allies banned the SS on 10 October 1945. On 30 September and 1 October 1946 the tribunal at Nuremberg declared it a criminal organization. It found it \"impossible to single out any one portion of the SS which was not involved\" in the crimes, and it included the Waffen-SS and the camp guards by name.",
+  "The judgment had limits. It did not cover men who had been drafted with no choice and had committed no crime, or men who had left before the war. It also left out the riding clubs of the SS.",
+  {
+   "gallery": [
+    {
+     "src": "pohl-sentence-1947.jpg",
+     "alt": "A bald man in a pale jacket stands with headphones between two American military policemen",
+     "caption": "Oswald Pohl hears his death sentence at Nuremberg, 3 November 1947.",
+     "credit": "US Army",
+     "url": "https://commons.wikimedia.org/wiki/File:Pohl_Death_Sentence.jpg"
+    },
+    {
+     "src": "malmedy-trial-1946.jpg",
+     "alt": "Rows of men with numbers hung round their necks sit in a courtroom",
+     "caption": "The Malmedy trial at Dachau, July 1946. Joachim Peiper is third from the left in the first row.",
+     "credit": "US Army Signal Corps",
+     "url": "https://commons.wikimedia.org/wiki/File:Malmedyprocessen.jpg"
+    }
+   ]
+  },
+  {
+   "table": [
+    [
+     "Name",
+     "What became of him"
+    ],
+    [
+     "Heinrich Himmler",
+     "Killed himself in British custody, 23 May 1945."
+    ],
+    [
+     "Reinhard Heydrich",
+     "Died on 4 June 1942 after the attack in Prague."
+    ],
+    [
+     "Ernst Kaltenbrunner",
+     "Hanged at Nuremberg, 16 October 1946."
+    ],
+    [
+     "Odilo Globocnik",
+     "Killed himself after British troops caught him, 31 May 1945."
+    ],
+    [
+     "Theodor Eicke",
+     "Shot down over the Soviet front, 26 February 1943."
+    ],
+    [
+     "Kurt Daluege",
+     "Hanged in Prague, October 1946."
+    ],
+    [
+     "Friedrich Jeckeln",
+     "Hanged in Riga, 3 February 1946."
+    ],
+    [
+     "Rudolf Höss",
+     "Hanged at Auschwitz, 16 April 1947."
+    ],
+    [
+     "Oswald Pohl",
+     "Hanged at Landsberg, June 1951."
+    ],
+    [
+     "Jürgen Stroop",
+     "Hanged in Warsaw, 6 March 1952."
+    ],
+    [
+     "Gottlob Berger",
+     "Sentenced to 25 years in 1949. Free by the end of 1951."
+    ],
+    [
+     "Sepp Dietrich",
+     "Sentenced to life in 1946. Released in 1955. A German court jailed him again over the murders of 1934."
+    ],
+    [
+     "Joachim Peiper",
+     "Sentenced to death in 1946. Released in 1956. Killed when his house in France was set on fire, July 1976."
+    ],
+    [
+     "Karl Wolff",
+     "Convicted in 1964 over the deportation of Jews to Treblinka. Released in 1971."
+    ],
+    [
+     "Adolf Eichmann",
+     "Caught in Argentina in 1960 and hanged in Israel in 1962."
+    ]
+   ]
+  },
+  "Hundreds of others were tried in many countries, but the great majority never were. Of the SS garrison at Auschwitz, the Auschwitz museum says that no more than 15 percent ever faced a court.",
+  {
+   "events": [
+    "nuremberg-verdicts",
+    "subsequent-trials"
+   ]
+  },
+  {
+   "h": "The legend afterwards"
+  },
+  "In 1951 former members in West Germany founded a veterans' group called HIAG. Its first spokesman was Paul Hausser. It claimed that the men of the Waffen-SS had been ordinary soldiers and campaigned for army pensions, which were partly granted in 1961. It broke up as a national body in 1992.",
+  "Historians reject the claim. Men moved between the camps and the fighting units, both served under Himmler, and the record of murdered prisoners and burned villages runs from France in 1940 to Belgium in 1944."
+ ],
+ "uncertain": "The SS counted 9 November 1925 as its birthday, but the first squad was formed that April. Sources differ on several figures. The number shot at Lidice is given as 173 on the spot, or 199 with those shot later in Prague. Oradour's dead are given as 642 by most sources and as 643 since another victim was named in 2020. The death sentences in the Malmedy trial are given as 43 or 46. The Nuremberg judgment puts the Waffen-SS at about 580,000 men at the end of the war, well below its peak. The US Holocaust Memorial Museum says that Soviet soldiers caught Himmler on 20 May 1945 and handed him over, while a British military museum describes a British patrol on 22 May. Many personal dates here rest on Wikipedia only.",
+ "sources": [
+  "ushmm-ss",
+  "ushmm-ss-dates",
+  "ushmm-ss-police",
+  "ushmm-ss-camps",
+  "ushmm-camp-system",
+  "ushmm-ss-policy",
+  "ushmm-waffen-ss",
+  "ushmm-ss-decline",
+  "lemo-ss",
+  "lemo-waffen-ss",
+  "imt-organizations",
+  "ushmm-rohm",
+  "posen-text",
+  "wwii-posen",
+  "wiki-posen",
+  "ushmm-shootings",
+  "ushmm-lidice",
+  "ushmm-oradour",
+  "ushmm-malmedy",
+  "wwii-malmedy",
+  "nor-tce-murders",
+  "ushmm-pohl",
+  "ushmm-gerstein",
+  "auschwitz-unjustice",
+  "wiki-female-guards",
+  "mim-himmler",
+  "stz-ss",
+  "wiki-ss",
+  "wiki-waffen-ss",
+  "wiki-hiag",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), pages 2, 76 to 79, 327, 332, 428, 465 to 466, 537, 564 to 565, 620, 695 and 735",
+   "publisher": "Martin Gilbert"
+  }
+ ]
 }
 ]);

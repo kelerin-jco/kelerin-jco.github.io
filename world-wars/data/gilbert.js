@@ -28,6 +28,7 @@ WWH.gilbert = {
     "battle-of-the-atlantic": [1, 48], "rationing-britain": [4, 4], "ultra": [3, 48], "blitz": [9, 14], "lend-lease": [12, 12], "war-bonds": [14, 14], "sorge-arrest": [18, 18], "women-ww2": [20, 20],
     "japanese-american-internment": [23, 23], "doolittle-raid": [23, 23], "coral-sea": [24, 24], "bombing-of-germany": [24, 45], "propaganda-ww2": [24, 24], "manhattan-project": [26, 50], "mincemeat": [31, 31], "hamburg-1943": [32, 32],
     "fortitude": [37, 38], "dresden": [45, 45], "atomic-spies": [49, 49], "marshall-plan": [52, 52],
-    "canaris-protest": [1, 1], "canaris-execution": [46, 47], "hess-flight": [14, 14]
+    "canaris-protest": [1, 1], "canaris-execution": [46, 47], "hess-flight": [14, 14],
+    "heydrich-lidice": [24, 24], "posen-speech": [33, 33], "oradour": [38, 38], "malmedy-massacre": [43, 43], "himmler-suicide": [49, 49]
   }
 };

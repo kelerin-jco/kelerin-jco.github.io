@@ -994,5 +994,12 @@ WWH.log([
   note: "The three days of murder in 1934 hour by hour, how they were made legal and what they changed, beside the account of Ernst Röhm's life. With an event page for Hitler becoming Führer and 13 more biographies.",
   added: { stories: ["night-of-the-long-knives"], events: ["hitler-fuhrer"], people: ["elisabeth-schleicher", "bredow", "bose", "schneidhuber", "sepp-dietrich", "reichenau", "gerlich", "willi-schmid", "gurtner", "carl-schmitt", "kempka", "gildisch", "dodd"] },
   changed: { events: ["night-of-the-long-knives"] }
+},
+{
+  at: "2026-12-30T20:40-06:00", from: "2026-12-30T20:27-06:00",
+  title: "The SS, from bodyguard to criminal organization",
+  note: "How the SS grew from a few guards into the power behind the police, the camps and the Holocaust, how it was judged at Nuremberg, and what became of its leaders, with 8 events and 17 biographies.",
+  added: { stories: ["ss-account"], events: ["ss-founded","himmler-leads-ss","himmler-police-chief","heydrich-lidice","posen-speech","oradour","malmedy-massacre","himmler-suicide"], people: ["schreck","berchtold","heiden","daluege","pohl","karl-wolff","gottlob-berger","stroop","globocnik","dirlewanger","peiper","jeckeln","mandl","gerstein","gabcik","kubis","rouffanche"] },
+  changed: { events: ["night-of-the-long-knives","wannsee","bulge","ardenne-abbey","ghetto-uprising","berlin","prague","dachau"], people: ["eicke", "sepp-dietrich"] }
 }
 ]);
