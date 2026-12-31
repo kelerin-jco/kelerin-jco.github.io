@@ -980,5 +980,12 @@ WWH.log([
   note: "How a squad of beer hall bouncers became an army of millions, its street war, its camps, its emblem beside that of the SS, and the verdict at Nuremberg, with seven events and thirteen biographies.",
   added: { stories: ["sa-brownshirts"], events: ["sa-founded", "stennes-revolt", "sa-ban-1932", "altona-bloody-sunday", "sa-auxiliary-police", "jewish-boycott-1933", "kopenick-week"], people: ["klintzsch", "pfeffer", "stennes", "horst-wessel", "litten", "bruning", "groener", "stelling", "schmaus", "lutze", "ludin", "schepmann", "juttner"] },
   changed: { stories: ["birth-of-the-nazi-party"], events: ["hitler-party-leader", "beer-hall-putsch", "hitler-chancellor", "kristallnacht", "night-of-the-long-knives"] }
+},
+{
+  at: "2026-12-30T20:37-06:00",
+  title: "Four men of the 4th Armored Division",
+  note: "Biographies of John S. Wood, Hugh Gaffey, Creighton Abrams and Charles P. Boggess, with the division's shoulder patch, and the relief of Bastogne in the Battle of the Bulge.",
+  added: { people: ["john-s-wood", "gaffey", "abrams", "boggess"] },
+  changed: { events: ["bulge"] }
 }
 ]);

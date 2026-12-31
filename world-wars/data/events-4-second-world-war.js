@@ -1162,7 +1162,13 @@ WWH.events([
   summary: "Germany made a surprise attack through the Ardennes. More than 600,000 Americans fought in the battle, and 19,246 died by the Army's count.",
   why: "Hitler gambled that taking Antwerp would split the Allies.",
   result: "The attack failed and used up Germany's last reserves. SS troops murdered more than 80 American prisoners at Malmedy.",
-  sources: ["wwii-bulge", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "berlin"]
+  more: [
+    { h: "The relief of Bastogne" },
+    "By 20 December the Germans had surrounded the Belgian town of Bastogne, held by the 101st Airborne Division and other troops. Patton turned part of his Third Army north. The 4th Armored Division under Hugh Gaffey attacked from Arlon on 22 December. Its former commander, John S. Wood, who had led it across France, had been replaced less than three weeks before.",
+    "On 26 December Creighton Abrams sent his last 20 medium tanks at the village of Assenois. Shortly before five in the afternoon Charles P. Boggess, in the leading tank, met engineers of the 101st outside the town. The 4th Armored lost about 1,000 men killed and wounded on the way.",
+    { gallery: [{"src": "events/cobra-king-1944.jpg", "alt": "Five soldiers sit and stand on a Sherman tank in the snow. Chalked on its side is First in Bastogne", "caption": "The crew of Cobra King near Bastogne, December 1944: Charles P. Boggess, Milton Dickerman, James G. Murphy, Hubert S. Smith and Harold Hafner.", "credit": "US Army", "url": "https://commons.wikimedia.org/wiki/File:1944_Cobra_King_first_in_Bastogne.jpg"}] }
+  ],
+  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "berlin"]
 },
 {
   id: "auschwitz-liberated", date: "1945-01-27",

@@ -101,7 +101,7 @@ const withFaces = (t, extra, first) => {
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["weapons.html", "Weapons", "weapons"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2026-12-30T20:36-06:00";
+const REVISED = "2026-12-30T20:37-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -293,7 +293,7 @@ const flagsOf = p => (p.flags || []).map(k => WWH.flags[k]).filter(Boolean);
 const shipFlags = s => { const f = WWH.shipFlags[s.navy]; return (s.flags || (typeof f === "string" ? [f] : (s.war || []).map(w => f?.[w]))).map(k => WWH.flags[k]).filter(Boolean); };
 const flagImg = (f, alt) => `<img src="assets/flags/${f.file}.svg" alt="${esc(alt)}" title="${esc(f.name)}">`;
 const branchesOf = p => (p.branch || []).map(k => WWH.branches[k]).filter(Boolean);
-const emblemImg = (b, alt) => `<img class="emblem" src="assets/emblems/${b.file}.svg" alt="${esc(alt)}" title="${esc(b.name)}">`;
+const emblemImg = (b, alt) => `<img class="emblem${b.shape ? " " + b.shape : ""}" src="assets/emblems/${b.file}.svg" alt="${esc(alt)}" title="${esc(b.name)}">`;
 
 const country = f => f.country || f.name;
 

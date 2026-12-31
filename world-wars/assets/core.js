@@ -113,13 +113,15 @@ const WWH = {
   },
   /* Service branches for the biographies. "file" is a drawing in assets/emblems/, one for each kind of service.
      They are this site's own drawings, not official insignia, except us-army-ww1.svg, air-service.svg and us-29th-division.svg,
-     drawn after the real collar disc, aircraft star and shoulder patch (Joe's choice), and marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     drawn after the real collar disc, aircraft star and shoulder patch (Joe's choice), us-4th-armored.svg, the shoulder patch
+     from Wikimedia Commons ("shape" keeps a patch from being cut to a circle), and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   branches: {
     "us-navy": { name: "US Navy", file: "navy" },
     "us-naval-air": { name: "US Navy, naval aviation", file: "naval-air" },
     "us-marines": { name: "US Marine Corps", file: "marines", note: "The eagle, globe and anchor is the modern emblem of the US Marine Corps. The Marine Corps and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-army": { name: "US Army", file: "army" },
+    "us-4th-armored": { name: "4th Armored Division", file: "us-4th-armored", shape: "patch" },
     "us-29th-division": { name: "29th Infantry Division", file: "us-29th-division" },
     "us-army-ww1": { name: "US Army, First World War", file: "us-army-ww1" },
     "us-signal-corps": { name: "US Army Signal Corps", file: "us-army-ww1" },
