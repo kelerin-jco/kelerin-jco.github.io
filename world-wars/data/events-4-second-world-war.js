@@ -324,7 +324,7 @@ WWH.events([
   summary: "More than 338,000 British and French soldiers were rescued from the port and beaches of Dunkirk. Planners had hoped to save about 30,000.",
   why: "The German advance to the Channel had cut the Allied armies in two.",
   result: "Britain kept the core of its army and stayed in the war, but lost most of its tanks and heavy guns. About 90,000 men were left behind.",
-  sources: ["iwm-dunkirk", { title: "The Second World War: A Complete History, revised edition (1991), chapter 6, page 83", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Martin Gilbert gives the total as 338,226 men, and counts the last of them at midnight on 2 June. The source used here ends the evacuation on 4 June.", related: ["fall-of-france", "battle-of-britain"]
+  sources: ["iwm-dunkirk", { title: "The Second World War: A Complete History, revised edition (1991), chapter 6, page 83", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Martin Gilbert gives the total as 338,226 men, and counts the last of them at midnight on 2 June. The source used here ends the evacuation on 4 June.", related: ["fall-of-france", "battle-of-britain", "wormhout-massacre"]
 },
 {
   id: "battle-of-britain", date: "1940-07-10", end: "1940-10-31",
@@ -1295,7 +1295,7 @@ WWH.events([
     "On 26 December Creighton Abrams sent his last 20 medium tanks at the village of Assenois. Shortly before five in the afternoon Charles P. Boggess, in the leading tank, met engineers of the 101st outside the town. The 4th Armored lost about 1,000 men killed and wounded on the way.",
     { gallery: [{"src": "events/cobra-king-1944.jpg", "alt": "Five soldiers sit and stand on a Sherman tank in the snow. Chalked on its side is First in Bastogne", "caption": "The crew of Cobra King near Bastogne, December 1944: Charles P. Boggess, Milton Dickerman, James G. Murphy, Hubert S. Smith and Harold Hafner.", "credit": "US Army", "url": "https://commons.wikimedia.org/wiki/File:1944_Cobra_King_first_in_Bastogne.jpg"}] }
   ],
-  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "berlin", "malmedy-massacre"]
+  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "berlin", "malmedy-massacre", "spring-awakening"]
 },
 {
   id: "auschwitz-liberated", date: "1945-01-27",
@@ -1749,6 +1749,77 @@ related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
   "ve-day",
   "nuremberg-opens",
   "nuremberg-verdicts"
+ ]
+},
+{
+ "id": "wormhout-massacre",
+ "date": "1940-05-28",
+ "title": "The murder of prisoners at Wormhout",
+ "era": "ww2",
+ "place": "Western Europe",
+ "topics": [
+  "Genocide and war crimes"
+ ],
+ "who": "Men of the second battalion of the Leibstandarte, Hitler's SS guard regiment under Sepp Dietrich, and captured soldiers of the Royal Warwickshire Regiment, the Cheshire Regiment and the Royal Artillery, with at least one Frenchman.",
+ "summary": "British troops held Wormhout, in the north of France, to cover the retreat to Dunkirk. When they ran out of ammunition the SS drove about 100 prisoners into a barn at La Plaine au Bois, near Esquelbecq. They threw in grenades and shot those who were still alive. About 80 were killed.",
+ "why": "The defenders had held up the regiment for most of the day, put a battalion commander out of action and pinned Dietrich himself in a ditch. The SS men took revenge. It has never been proved who gave the order.",
+ "result": "A few wounded men lived, some helped by local people and later by German army medics. British investigators took up the case after the war, but witnesses were dead or kept silent. A German prosecutor reopened it in 1988 and found too little evidence. Wilhelm Mohnke, who had taken over the battalion, denied everything and died in 2001. Nobody was ever tried.",
+ "more": [
+  {
+   "h": "Lynn-Allen and Evans"
+  },
+  "Two sergeants, Stanley Moore and Augustus Jennings, threw themselves on grenades to shield the others. Captain James Lynn-Allen pulled Private Bert Evans, who was wounded, out of the barn and got him to a pond about 200 yards away. An SS man found them there and shot them both. Lynn-Allen was killed. Evans survived and died in 2013, the last man who had been in the barn.",
+  {
+   "h": "The place today"
+  },
+  "A Franco-British association bought the field in 2000. A copy of the barn stands there now, and the site is open to visitors."
+ ],
+ "sources": [
+  "historynet-wormhout",
+  "historyhit-wormhout",
+  "cdm-wormhout",
+  "wiki-wormhout",
+  "ndb-dietrich",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 6, page 78",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The number of dead is given as 80, 81 or \"more than 80\", and the number of survivors varies from 6 to 13 or more. The village is also spelled Wormhoudt.",
+ "related": [
+  "dunkirk",
+  "fall-of-france",
+  "malmedy-massacre",
+  "ardenne-abbey"
+ ]
+},
+{
+ "id": "spring-awakening",
+ "date": "1945-03-06",
+ "end": "1945-03-15",
+ "title": "Germany's last offensive, at Lake Balaton",
+ "era": "ww2",
+ "place": "Eastern Front",
+ "topics": [
+  "Battle"
+ ],
+ "who": "The Sixth SS Panzer Army under Sepp Dietrich and other German armies, about 260,000 men, against the Soviet 3rd Ukrainian Front under Fyodor Tolbukhin with about 465,000, and its Bulgarian and Yugoslav allies.",
+ "summary": "Hitler sent his best remaining tanks to western Hungary instead of to the Oder, where they might have covered Berlin. The operation was called Spring Awakening. The ground had thawed, and tanks and guns stuck in deep mud. After ten days the attack stopped well short of its goal.",
+ "why": "Hitler wanted to protect the oil fields at Nagykanizsa, the last large ones that Germany had, and to keep the Red Army away from Vienna. Heinz Guderian, the army's chief of staff, and Dietrich both wanted the tanks used in front of Berlin.",
+ "result": "The Red Army struck back on 16 March and by 19 March had retaken everything it had lost. Vienna fell on 13 April. Hitler punished his SS divisions by ordering them to take the honor bands off their sleeves.",
+ "sources": [
+  "whn-balaton",
+  "wiki-spring-awakening",
+  "whn-vienna",
+  "beevor-berlin-12"
+ ],
+ "check": "partly",
+ "uncertain": "The strengths come from Wikipedia. The order about the sleeve bands is told in several versions. Most of the bands had been removed earlier for secrecy, and Dietrich is said not to have passed the order on.",
+ "related": [
+  "bulge",
+  "berlin",
+  "malmedy-massacre"
  ]
 }
 ]);

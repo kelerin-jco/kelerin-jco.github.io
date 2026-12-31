@@ -1015,5 +1015,12 @@ WWH.log([
   note: "55 people who served in the US Navy in the Second World War now show the Navy's official emblem. Naval airmen keep their wings beside it.",
   added: {},
   changed: {}
+},
+{
+  at: "2026-12-30T20:53-06:00", from: "2026-12-30T20:43-06:00",
+  title: "Sepp Dietrich, from bodyguard to panzer general",
+  note: "His whole life: the petrol station in Munich, the executions of 1934, the murders by his men, Normandy, the Bulge, two trials and a funeral that shocked France. With the massacre at Wormhout, the last German offensive in Hungary and three biographies.",
+  added: { stories: ["sepp-dietrich-account"], events: ["wormhout-massacre", "spring-awakening"], people: ["mohnke", "tsolakoglou", "christian-weber"] },
+  changed: { events: ["dunkirk", "bulge"], people: ["sepp-dietrich"] }
 }
 ]);

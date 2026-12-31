@@ -4847,5 +4847,287 @@ WWH.stories([
    "publisher": "Martin Gilbert"
   }
  ]
+},
+{
+ "id": "sepp-dietrich-account",
+ "title": "Sepp Dietrich: from Hitler's bodyguard to panzer general",
+ "era": "ww2",
+ "topic": "Sepp Dietrich",
+ "intro": "He guarded Hitler, killed for him in 1934, and rose to command a tank army without ever training as an officer. Two courts convicted him. Thousands of old SS men came to his funeral.",
+ "five": {
+  "who": "Josef \"Sepp\" Dietrich, 1892 to 1966, commander of the Leibstandarte, Hitler's SS bodyguard, and later of the Sixth Panzer Army.",
+  "when": "From 1928, when he joined the Nazi Party and the SS, to his death in West Germany in 1966.",
+  "what": "He turned a guard of about 120 men into an armored division. His men shot SA leaders in 1934 and murdered civilians and prisoners of war in one country after another. He led the main attack in the Battle of the Bulge.",
+  "why": "Hitler trusted him completely and promoted him for loyalty. Propaganda made him a folk hero, and the generals who thought him out of his depth had little say.",
+  "after": "An American court gave him life in prison in 1946, and he was out in 1955. A Munich court gave him 18 months in 1957 for the killings of 1934. He never stood trial for the murders at Wormhout, in Poland or in the Soviet Union."
+ },
+ "photo": {
+  "src": "dietrich-rommel-1944.jpg",
+  "alt": "Two officers in peaked caps walk side by side along the edge of a field of tall grass, hands behind their backs",
+  "caption": "Erwin Rommel, left, and Sepp Dietrich on a country road in Normandy, July 1944.",
+  "credit": "Kempe, a German war photographer, National Digital Archives of Poland",
+  "url": "https://commons.wikimedia.org/wiki/File:Marsza%C5%82ek_Erwin_Rommel_i_obergruppenfuhrer_Sepp_Dietrich_na_froncie_w_Normandii_(2-361).jpg"
+ },
+ "body": [
+  "Most of Hitler's generals were career officers. Sepp Dietrich had been a sergeant, a policeman and a petrol station attendant. He became one of the highest ranking soldiers of the Waffen-SS because he had stood next to Hitler since the 1920s, and because on a summer evening in 1934 he had shown that he would shoot anyone he was told to.",
+  "Joseph Goebbels remarked that without National Socialism Dietrich would never have risen past sergeant. The historian Christopher Clark, who quotes this, calls it a strange career.",
+  {
+   "h": "A poor start"
+  },
+  "Dietrich was born on 28 May 1892 in Hawangen, a village near Memmingen in Bavaria. His mother came from a farming family and his father was a farm servant. He left school at fourteen, trained for the hotel trade in Zurich and then took laboring jobs. Many books call him a butcher. The German national biography, revised in 2024, does not list that trade.",
+  "In 1911 he volunteered for the Bavarian field artillery and had to leave after a riding accident. He was called up again in August 1914 and served on the Western Front. In 1918 he was in one of Germany's few tank units, Bavarian Assault Tank Detachment 13. He came home in 1919 as a sergeant with the Iron Cross.",
+  "What he did next is partly fog. He joined the Bavarian state police and married in 1921. He later let it be known that he had fought with the Oberland Free Corps and marched in Hitler's putsch of 1923. The regime even gave him medal number 10 of the Blood Order, its decoration for the men of the putsch. His biographer Jens Westemeier found no firm proof of either story, and says that Dietrich's own accounts were partly false and partly polished.",
+  {
+   "events": [
+    "beer-hall-putsch"
+   ]
+  },
+  {
+   "h": "The man beside Hitler"
+  },
+  "In the middle of the 1920s Dietrich worked at a petrol station in Munich. Its owner was Christian Weber, a horse dealer and one of Hitler's oldest friends. That was his way in. From 1927 he was one of Hitler's bodyguards. In 1928 he joined the party and the SS.",
+  "He rose fast. Within three years he led the SS in Munich and Upper Bavaria and held a general's rank. In September 1930 he was elected to parliament. He traveled with Hitler, ate at his table and knew his moods. Hitler called him \"simultaneously cunning, energetic and brutal\".",
+  {
+   "gallery": [
+    {
+     "src": "ss-leaders-1932.jpg",
+     "alt": "About forty men in black uniforms, high boots and swastika armbands stand in rows on steps for a group portrait",
+     "caption": "The leaders of the SS at the Nazi Party headquarters in Munich, about 1932. Dietrich stands in the front row with Heinrich Himmler and Kurt Daluege.",
+     "credit": "US National Archives, 242-HF-0095",
+     "url": "https://commons.wikimedia.org/wiki/File:242-HF-0095_001_SS_F%C3%BChrergruppe_Munich_ca_1932_NSDAP_Nazi_propaganda_Schutzstaffel_officiers_leaders_group_portrait_Reichsfuhrer_Himmler_Daluege_Heydrich_Dietrich_etc_uniforms_swastika_armbands_Totenkopf_NARA_unrestricted.jpg"
+    }
+   ]
+  },
+  "In March 1933, weeks after Hitler became chancellor, Dietrich set up a new guard for him in Berlin. It began with about 120 men. It soon bore the name Leibstandarte SS Adolf Hitler. On paper it belonged to Himmler. In practice Dietrich took his orders from Hitler, and he is said to have mocked Himmler behind his back as the \"Reichsheini\".",
+  {
+   "events": [
+    "hitler-chancellor"
+   ]
+  },
+  {
+   "h": "The executions at Stadelheim"
+  },
+  "On 30 June 1934 Hitler turned on Ernst Röhm and the leaders of the SA. That evening Dietrich took a squad to Stadelheim prison in Munich with a list of names. Six SA leaders were shot in the yard, one after another. August Schneidhuber and Edmund Heines were among them.",
+  "The next day Hitler promoted him. A historian in the German national biography calls the shootings his proof of unconditional loyalty. The full story of those days is in the account of the Night of the Long Knives.",
+  {
+   "events": [
+    "night-of-the-long-knives"
+   ]
+  },
+  {
+   "h": "Poland, 1939"
+  },
+  "The Leibstandarte went to war as a motorized regiment. It burned villages and killed civilians. At Złoczew men of the regiment and of an army unit murdered close to 200 people. At Błonie, near Warsaw, the regiment's bandmaster had 50 civilians shot, Jews among them. By one account the army brought him before a court, Dietrich stepped in, and Hitler pardoned him.",
+  "The army's officers also complained that the regiment took heavier losses than their own units.",
+  {
+   "events": [
+    "invasion-of-poland"
+   ]
+  },
+  {
+   "h": "The ditch at Wormhout"
+  },
+  "On 28 May 1940, his 48th birthday, Dietrich was caught by British fire near Wormhout, inland from Dunkirk, and spent the day hiding in a ditch. The British held up his regiment for hours and put a battalion commander out of action.",
+  "That afternoon men of his second battalion herded about 100 prisoners into a barn near Wormhout. They were British soldiers, mostly of the Royal Warwickshire Regiment, and at least one Frenchman. The SS threw in grenades and then shot the survivors. About 80 died. Captain James Lynn-Allen dragged a wounded private, Bert Evans, out of the barn and was shot at a pond close by. Evans lived until 2013.",
+  "Wilhelm Mohnke had taken over the battalion that day. He always denied giving an order, and nobody was ever tried. Dietrich said that he had been elsewhere. In July Hitler gave him the Knight's Cross.",
+  {
+   "events": [
+    "dunkirk",
+    "wormhout-massacre"
+   ]
+  },
+  {
+   "h": "Greece, 1941"
+  },
+  "In April 1941 the Leibstandarte broke through the mountain passes of northern Greece and cut off the Greek army that had been beating the Italians in Albania. On 20 April, Hitler's birthday, General Georgios Tsolakoglou offered Dietrich the surrender of that army, against the orders of his own commander-in-chief.",
+  "The Greeks would surrender to Germans but not to Italians. Officers kept their side arms, and the soldiers could go home. Mussolini would not accept being left out, and the ceremony was repeated three days later with Italians in the room.",
+  {
+   "gallery": [
+    {
+     "src": "dietrich-greece-1941.jpg",
+     "alt": "An officer stands up in an open car that is hemmed in by a crowd of soldiers on a mountain road",
+     "caption": "Dietrich stands in his car among captured Greek soldiers. The archive dates the picture April 1944, which must be a slip for April 1941.",
+     "credit": "Neumann, National Digital Archives of Poland",
+     "url": "https://commons.wikimedia.org/wiki/File:Obergruppenfuhrer_SS_Sepp_Dietrich_w_samochodzie_(2-490).jpg"
+    },
+    {
+     "src": "dietrich-ioannina-1941.jpg",
+     "alt": "An officer comes out of a hotel door behind a wall of sandbags as a helmeted sentry stands guard",
+     "caption": "Dietrich leaves the German headquarters in the Hotel Acropole in Ioannina, Greece, April 1941.",
+     "credit": "Seuffart, National Digital Archives of Poland",
+     "url": "https://commons.wikimedia.org/wiki/File:Obergruppenfuhrer_SS_Sepp_Dietrich_przed_kwater%C4%85_g%C5%82%C3%B3wn%C4%85_wojsk_niemieckich_w_miejscowo%C5%9Bci_Janina_(2-489).jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "balkans-1941"
+   ]
+  },
+  {
+   "h": "The Soviet Union"
+  },
+  "The Leibstandarte crossed into the Soviet Union in the summer of 1941 and fought through Ukraine to Rostov on the Don. It lost the city within days in a Soviet counterattack. In March 1943, by now a division, it retook Kharkov house by house. Dietrich got the Swords to his Knight's Cross, and the newspapers got their hero.",
+  "Murder went with the fighting. In February 1943 men under Joachim Peiper burned two villages near Kharkov, Yefremovka and Semyonovka. A biography of Peiper counts 872 dead, about 240 of them burned alive in a church. In Kharkov hundreds of wounded Soviet prisoners were killed in a military hospital.",
+  "One often repeated charge is less certain. A former war reporter wrote that the division shot 4,000 Soviet prisoners in August 1941 in revenge for murdered comrades. The unit's war diaries do not show it, and historians have not been able to prove it.",
+  "One later writer says that Dietrich protested twice to Hitler about the shooting of Jews. No document is given for it. It did not stop his men. In February 1943 soldiers of the Leibstandarte helped the Gestapo drag Jewish workers out of Berlin's factories for deportation to Auschwitz.",
+  {
+   "events": [
+    "barbarossa",
+    "kharkov-1943"
+   ]
+  },
+  {
+   "h": "Normandy"
+  },
+  "In July 1943 Dietrich handed over the division and took command of a corps, although he had never had an officer's training. After the landings of June 1944 the corps held the front near Caen for two months against the British and Canadians. Military writers rate this as his best work as a commander.",
+  {
+   "gallery": [
+    {
+     "src": "dietrich-rundstedt-1944.jpg",
+     "alt": "Officers in greatcoats and peaked caps stand together, one with a raised hand",
+     "caption": "An inspection in the west, April 1944. From the left: Gerd von Rundstedt, Kurt Meyer, Sepp Dietrich and, with his hand raised, Fritz Witt.",
+     "credit": "Kurth, National Digital Archives of Poland",
+     "url": "https://commons.wikimedia.org/wiki/File:Marsza%C5%82ek_Gerd_von_Rundstedt_podczas_inspekcji_na_Wale_Atlantyckim_(2-337).jpg"
+    }
+   ]
+  },
+  "He could see that the battle was lost. On 17 July 1944 Rommel came to see him. Dietrich is said to have told him that he would obey Rommel's orders even against Hitler's. Hours later Allied aircraft shot up Rommel's car and put him out of the war. When a bomb failed to kill Hitler three days after that, Dietrich called the attempt cowardly. In August he was given the Diamonds, the 16th man to get them, and the rank of colonel general.",
+  {
+   "events": [
+    "battle-of-caen",
+    "july-20-plot",
+    "falaise-pocket"
+   ]
+  },
+  {
+   "h": "The Battle of the Bulge"
+  },
+  "Hitler picked Dietrich himself to lead the main thrust of his last great attack in the west. The Sixth Panzer Army was to cross the Meuse on both sides of Liège and drive for Antwerp. The US Army's official history describes him as uncouth, not very bright and despised by most senior officers. It adds that he had asked to lead with his tanks, and was overruled.",
+  "The attack began on 16 December 1944. American infantry on the Elsenborn ridge stopped most of his army in the first days, and the main weight shifted to the army on his left.",
+  "Before the battle Dietrich had issued an order. At his trial he admitted that, on Hitler's word, it told the troops to go forward behind a wave of terror and fright, without human inhibitions. On 17 December Peiper's battle group shot 84 captured Americans near Malmedy. By 20 December, the official history says, Peiper's men had murdered about 350 American prisoners and at least 100 Belgian civilians at twelve places along their road.",
+  {
+   "events": [
+    "bulge",
+    "malmedy-massacre"
+   ]
+  },
+  {
+   "h": "Hungary, Vienna and the armbands"
+  },
+  "In March 1945 Hitler sent the same army to Hungary to save the last oil fields. The tanks sank in the mud near Lake Balaton, and the attack was finished in ten days. The Red Army then pushed Dietrich back to Vienna. He was presented to the city on 2 April as its defender. It fell on 13 April.",
+  "Hitler was so angry that he ordered his SS divisions, his own Leibstandarte among them, to take the honor bands with their names off their sleeves. Dietrich did not pass the order on. Most of the bands had already come off weeks before, to hide the move to Hungary.",
+  "Goebbels noted in his diary on 2 March that Dietrich \"quite openly criticised measures taken by the Führer\". He went on obeying them. In the second week of May he and his wife gave themselves up to the Americans in the Tyrol.",
+  {
+   "events": [
+    "spring-awakening"
+   ]
+  },
+  {
+   "h": "How good a general was he?"
+  },
+  {
+   "table": [
+    [
+     "Who",
+     "What they said"
+    ],
+    [
+     "Gerd von Rundstedt, his superior in the west",
+     "\"Decent, but stupid.\""
+    ],
+    [
+     "Hermann Göring",
+     "\"He had at most the ability to command a division.\""
+    ],
+    [
+     "Adolf Hitler, 1943",
+     "One of his best commanders, from whom he expected miracles, as Goebbels recorded it."
+    ],
+    [
+     "Friedrich von Mellenthin, a tank general",
+     "His talk was often disjointed, but he was ready for anything and had a robust sense of humor."
+    ],
+    [
+     "Hugh Cole, US Army historian",
+     "Uncouth, with no great intelligence."
+    ]
+   ]
+  },
+  "The regime's propaganda made him a model of the plain, tough soldier, and used that image more and more as the war went wrong.",
+  {
+   "h": "Dachau and Landsberg"
+  },
+  "In May 1946 Dietrich sat in an American courtroom at Dachau with Peiper and 72 others, charged over the murders in the Ardennes. In July he was sentenced to life in prison, as the commander who had passed on the order.",
+  {
+   "gallery": [
+    {
+     "src": "malmedy-trial-1946.jpg",
+     "alt": "Rows of men with numbers hung round their necks sit in a courtroom",
+     "caption": "The Malmedy trial at Dachau, July 1946. Dietrich was one of the 74 men tried.",
+     "credit": "US Army Signal Corps",
+     "url": "https://commons.wikimedia.org/wiki/File:Malmedyprocessen.jpg"
+    },
+    {
+     "src": "dietrich-landsberg.jpg",
+     "alt": "Prison photograph of a balding man above a board with the name Josef Dietrich and the number WCPL 160",
+     "caption": "Dietrich as prisoner 160 of the war criminals' prison at Landsberg, after 1946.",
+     "credit": "US government, from the US Holocaust Memorial Museum, photograph 66324",
+     "url": "https://commons.wikimedia.org/wiki/File:Sepp_Dietrich.png"
+    }
+   ]
+  },
+  "At Landsberg prison he became head gardener. In 1947 Time reported that he had been excused from testifying at another trial because he was needed for the harvest. The magazine called the job his success story. His sentence was cut to 25 years in 1951. In October 1955 the American commander in Europe, General Anthony McAuliffe, ordered his release on parole. McAuliffe was the man who had answered \"Nuts!\" to the German demand for surrender at Bastogne.",
+  {
+   "events": [
+    "malmedy-massacre",
+    "subsequent-trials"
+   ]
+  },
+  {
+   "h": "A bill from 1934"
+  },
+  "The German courts had not forgotten Stadelheim. In May 1957 Dietrich stood trial in Munich beside Michael Lippert, one of the men who had killed Röhm. The court found Dietrich guilty of helping in manslaughter and gave him 18 months. He went back to Landsberg in August 1958 and was let out sick in February 1959.",
+  "He never stood trial for Poland, Wormhout or Kharkov.",
+  {
+   "h": "A funeral in Ludwigsburg"
+  },
+  "Dietrich settled in Ludwigsburg, where an old SS comrade found him a flat and a job with a timber firm. He sat on the board of HIAG, the veterans' group that wanted the Waffen-SS to be seen as soldiers like any others.",
+  "He died of a heart attack in April 1966. Between 4,000 and 6,000 people came to the burial, most of them former SS men, from Austria, the Netherlands, Denmark and Finland too. They marched through the town singing. A Catholic dean said that a man of history was being laid to rest, and that it was not the day to look for answers.",
+  "The French magazine Paris Match printed the pictures and wrote that for the length of a burial Nazi Germany had risen again. Ludwigsburg's French twin town, Montbéliard, called off a visit. Its mayor had fought in the Resistance and survived a concentration camp. The same small city was, and is, home to the office that investigates Nazi crimes for all Germany.",
+  "His grave has since been removed."
+ ],
+ "sources": [
+  "ndb-dietrich",
+  "clark-dietrich",
+  "krausnick-1934",
+  "cole-bulge-5",
+  "cole-bulge-11",
+  "ushmm-malmedy",
+  "ushmm-malmedy-ahrens",
+  "wwii-malmedy",
+  "time-dietrich-1947",
+  "stz-dietrich-funeral",
+  "how-dietrich",
+  "spartacus-dietrich",
+  "jvl-dietrich",
+  "tow-dietrich",
+  "historyhit-wormhout",
+  "historynet-wormhout",
+  "eucmh-lssah",
+  "whn-balaton",
+  "whn-vienna",
+  "beevor-berlin-12",
+  "wiki-sepp-dietrich",
+  "wiki-lssah",
+  "wiki-malmedy-trial",
+  "wiki-greece-1941",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 6, page 78",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "uncertain": "The German national biography gives 22 April 1966 as the day he died. The Stuttgarter Zeitung and most other accounts say 21 April. The number at his funeral is given as 4,000, 5,000 or 6,000. His first marriage ended in 1937 or in January 1942. He gave himself up on 8 or 9 May 1945, at Kufstein by the German account. His early release is put in October 1955 by most sources and in 1956 by the National WWII Museum. The end of his second sentence is given as February 1958 in some places. The German national biography says February 1959. Wikipedia says that a Soviet court sentenced him to death in his absence in 1943 for the crimes at Kharkov, but the accounts of the Kharkov trial read for this page do not name him. Sources also differ on whether Rundstedt called him decent or capable. The archive's date for the picture with Greek prisoners is wrong.",
+ "note": "These points rest on Wikipedia and popular history sites, and the books they cite: the crimes in Poland and near Kharkov with their numbers, the hospital in Kharkov, the factory round-up in Berlin, his words to Rommel, his remarks on Himmler and on the shooting of Jews, the armbands, and the reports of what Hitler, Rundstedt and Mellenthin said about him. The claim that he protested to Hitler comes from a page that draws on Franz Kurowski, a writer known for flattering portraits of German soldiers. Clark's chapter was known here from its published summary only, and the biography of Peiper, by an American writer, from a citation. The verdict of 1957 and the trial record of 1946 were not read."
 }
 ]);
