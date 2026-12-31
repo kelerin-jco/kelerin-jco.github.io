@@ -1057,5 +1057,12 @@ WWH.log([
   note: "His family and army years, the night on Guadalcanal partly from his own account, the war bond tour, his marriage, Iwo Jima and what is disputed about his death. With four photos.",
   added: {},
   changed: { events: ["guadalcanal", "iwo-jima"], people: ["basilone"] }
+},
+{
+  at: "2026-12-30T21:36-06:00",
+  title: "Two maps of Rudolf Hess's flight",
+  note: "The route from Augsburg to Scotland, and a closer map of the last hour over Scotland, in the backstory of Rudolf Hess and on the Maps page.",
+  added: {},
+  changed: { stories: ["rudolf-hess-account"], events: ["hess-flight"] }
 }
 ]);

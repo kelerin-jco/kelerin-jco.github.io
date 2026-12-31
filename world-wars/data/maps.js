@@ -832,5 +832,45 @@ WWH.maps([
     { kind: "attack", label: "German and Italian attacks", points: [[9.12, 35.27], [9.12, 35.4], [9.08, 35.51]] }
   ],
   note: "The arrows are approximate, drawn by hand, and so are the marks for the passes and hills."
+},
+{
+  id: "hess-flight-1941", title: "The flight of Rudolf Hess, 10 May 1941", era: "ww2", story: "rudolf-hess-account",
+  box: [-7.6, 47.6, 13.2, 58], rivers: 4,
+  intro: "From Augsburg to Scotland in a little over five hours, and the places where Britain then held him.",
+  places: [
+    { name: "Augsburg", at: [10.86, 48.32], side: "l", date: "10 May 1941, 5:45 PM", text: "Hess took off alone in a Messerschmitt Bf 110 from the factory airfield at Haunstetten.", events: ["hess-flight"] },
+    { name: "Bonn", at: [7.1, 50.73], side: "r", date: "Early evening", text: "He set his first course toward Bonn and found his way by landmarks on the ground." },
+    { name: "Frisian Islands", at: [5.3, 53.45], side: "l", date: "Evening", text: "Near the islands he turned east for about 20 minutes to stay out of reach of British radar. Then he headed out over the North Sea." },
+    { name: "Turn for Britain", at: [4.2, 57.15], side: "t", date: "8:58 PM", text: "He turned southwest toward Northumberland. It was still light, so he flew back and forth for about 40 minutes to wait for darkness." },
+    { name: "Floors Farm", at: [-4.28, 55.77], side: "l", date: "Shortly after 11 PM", text: "He came down by parachute near Eaglesham, south of Glasgow. The second map shows this last stretch." },
+    { name: "Mytchett Place, Camp Z", at: [-0.72, 51.29], side: "b", date: "May 1941 to 26 June 1942", text: "After three nights in the Tower of London he was held at this house in Surrey." },
+    { name: "Maindiff Court", at: [-2.99, 51.83], side: "l", date: "26 June 1942 to October 1945", text: "He spent the rest of the war in this hospital at Abergavenny in Wales, and was then taken to Nuremberg." }
+  ],
+  towns: [["London", -0.13, 51.51, "r"], ["Newcastle", -1.61, 54.97, "b"], ["Nuremberg", 11.08, 49.45, "t"], ["Paris", 2.35, 48.86, "r"], ["Amsterdam", 4.9, 52.37, "l"], ["Hamburg", 9.99, 53.55, "b"]],
+  seas: [["North Sea", 2.2, 54.6], ["Germany", 9.6, 51.4], ["Great Britain", -1.6, 52.75], ["Occupied France", 1.9, 49.6]],
+  lines: [
+    { kind: "attack", label: "Hess's flight", points: [[10.86, 48.32], [7.1, 50.73], [5.3, 53.45], [6.9, 53.95], [4.2, 57.15], [-1.72, 55.61], [-4.05, 55.7]] }
+  ],
+  note: "The route is approximate. It was drawn by hand from the headings and places in published accounts, which cite Roy Nesbit and Georges van Acker. The point of the turn over the sea was worked out from two of those headings. The wait for darkness is not drawn."
+},
+{
+  id: "hess-scotland-1941", title: "The last hour of Hess's flight, over Scotland", era: "ww2", story: "rudolf-hess-account",
+  box: [-5.5, 55.25, -1.2, 56.15], rivers: 7,
+  intro: "He crossed the country in the dark, missed the duke's house and turned back from the west coast.",
+  places: [
+    { name: "Bamburgh", at: [-1.72, 55.61], shift: [8, -8], side: "t", date: "After 10 PM", text: "He reached the coast of Northumberland near here. Radar had picked him up at 10:08 PM. Spitfires looked for him and found nothing." },
+    { name: "Chatton", at: [-1.91, 55.55], shift: [-8, 4], side: "b", date: "After 10 PM", text: "A volunteer of the Royal Observer Corps recognized a Messerschmitt Bf 110 and put its height at only 50 feet." },
+    { name: "Dungavel House", at: [-4.13, 55.61], shift: [0, 10], side: "b", date: "His goal", text: "This was the Duke of Hamilton's home. Hess could not find it in the dark and flew on to the west coast." },
+    { name: "West coast", at: [-4.85, 55.66], side: "b", date: "Before 11 PM", text: "He took his bearings over the water and turned back inland. A Defiant night fighter from Ayr was looking for him." },
+    { name: "Floors Farm", at: [-4.27, 55.77], side: "r", date: "11:06 PM", text: "He bailed out. The ploughman David McLean found him here. The empty aircraft crashed close by at Bonnyton Moor three minutes later.", events: ["hess-flight"] },
+    { name: "Maryhill Barracks", at: [-4.29, 55.89], shift: [0, -14], side: "t", date: "11 May 1941", text: "The army held him at these barracks in Glasgow, where he told the Duke of Hamilton his real name." },
+    { name: "Turnhouse", at: [-3.36, 55.95], side: "t", date: "11 May 1941", text: "The duke commanded this air base near Edinburgh. He went from here to see the prisoner in Glasgow." }
+  ],
+  towns: [["Edinburgh", -3.19, 55.95, "r"], ["Ayr", -4.63, 55.46, "r"], ["Berwick", -2.0, 55.77, "l"]],
+  seas: [["Firth of Clyde", -4.98, 55.36], ["North Sea", -1.6, 55.95], ["Scotland", -3.0, 55.75], ["England", -2.2, 55.35]],
+  lines: [
+    { kind: "attack", label: "Hess's flight", points: [[-1.25, 55.73], [-1.72, 55.61], [-1.91, 55.55], [-3, 55.55], [-4.13, 55.64], [-4.88, 55.64], [-4.8, 55.71], [-4.33, 55.77]] }
+  ],
+  note: "The route is approximate, drawn by hand between the places that published accounts name. They do not agree on how he crossed southern Scotland."
 }
 ]);
