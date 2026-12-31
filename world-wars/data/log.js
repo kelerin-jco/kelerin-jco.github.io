@@ -1078,5 +1078,12 @@ WWH.log([
   note: "Biographies, with portraits, of Wilhelm Schmid, Hans Hayn, Peter von Heydebreck and Hans Erwin von Spreti, who died there on the evening of 30 June 1934.",
   added: { people: ["wilhelm-schmid", "hayn", "heydebreck", "spreti"] },
   changed: { stories: ["night-of-the-long-knives"] }
+},
+{
+  at: "2026-12-30T21:46-06:00", from: "2026-12-30T21:33-06:00",
+  title: "Antwerp and the Scheldt, autumn 1944",
+  note: "How the Allies won a great port and could not use it: the mistake of September 1944, the Canadian battle for the river, the flooding of Walcheren, the first convoy and the rockets on Antwerp, with a map, six events and eleven biographies.",
+  added: { stories: ["antwerp-scheldt-account"], events: ["antwerp-liberated", "battle-of-the-scheldt", "walcheren-dykes", "walcheren-landings", "antwerp-v-weapons", "antwerp-port-opens"], people: ["horrocks", "pip-roberts", "colson", "foulkes", "spry", "denis-whitaker", "hakewill-smith", "clare-armstrong", "zangen", "model", "daser"] },
+  changed: { events: ["paris-liberated", "bulge", "vercors"], people: ["terry-allen"] }
 }
 ]);

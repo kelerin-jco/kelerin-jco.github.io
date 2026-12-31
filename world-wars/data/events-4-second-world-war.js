@@ -1128,7 +1128,7 @@ WWH.events([
 {
   id: "vercors", date: "1944-07-21", end: "1944-07-27",
   title: "The Vercors plateau is crushed",
-  era: "ww2", place: "Western Europe", topics: ["Resistance", "Atrocity"],
+  era: "ww2", place: "Western Europe", topics: ["Resistance", "Genocide and war crimes"],
   who: "About 4,000 French resistance fighters and the people of the Vercors villages, against some 10,000 German troops.",
   summary: "On a plateau in the French Alps the resistance had declared a free republic. German mountain troops and soldiers landed by glider destroyed it and murdered villagers and wounded men.",
   why: "The fighters had gathered after D-Day in the belief that Allied troops would join them by air. The Germans wanted the uprising behind their lines ended.",
@@ -1253,6 +1253,123 @@ WWH.events([
   related: ["saint-malo-1944", "operation-cobra", "cherbourg-1944", "overlord"]
 },
 {
+  id: "antwerp-liberated", date: "1944-09-04",
+  title: "Antwerp is freed with its port undamaged",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Resistance"],
+  who: "The British 11th Armoured Division under Pip Roberts, in the corps of Brian Horrocks, and the Belgian resistance, led in the harbor by Eugène Colson.",
+  summary: "British tanks reached Antwerp so fast, and the resistance was so well prepared, that the Germans could not destroy one of the largest ports in Europe. But the river to the sea stayed in German hands.",
+  why: "The Allied armies were living on supplies trucked from Normandy. They needed a big harbor near the front.",
+  result: "The docks were saved. The Allies did not go on to clear the river Scheldt, and more than 86,000 men of the German 15th Army escaped. The port could not be used for 85 days.",
+  more: [
+    { h: "A way round the bridges" },
+    "The Germans had mined the bridges at Boom, south of the city. Robert Vekemans, a Belgian engineer, stopped the first tanks and showed them a small unguarded bridge at Willebroek. They took the Germans at Boom from behind.",
+    { h: "The docks" },
+    "Colson's dock workers seized locks, pumps and cranes. When the British stopped at the Albert Canal, his men held the edge of the port with light weapons until Canadian troops came.",
+    { h: "The road not taken" },
+    "Horrocks wrote later that his eyes were fixed on the Rhine. A short push to the north would have closed the way out for the German army on the coast."
+  ],
+  sources: ["ant-colson", "ant-boom", "ant-blunder", "ant-uk-antwerp", "ant-siegfried9", { title: "The Second World War: A Complete History, revised edition (1991), chapter 41, page 585", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "How much the resistance alone saved, and how much was due to the speed of the tanks, is told differently in Belgian and British accounts.",
+  related: ["battle-of-the-scheldt", "antwerp-port-opens", "paris-liberated", "ultra"]
+},
+{
+  id: "battle-of-the-scheldt", date: "1944-10-02", end: "1944-11-08",
+  title: "The battle of the Scheldt",
+  era: "ww2", place: "Western Europe", topics: ["Battle"],
+  who: "The First Canadian Army under Guy Simonds, with Canadian, British, Polish and American divisions, against the German 15th Army under Gustav-Adolf von Zangen.",
+  summary: "In five weeks of rain and mud the First Canadian Army cleared both banks of the river that leads from the sea to Antwerp.",
+  why: "Antwerp had been in Allied hands since 4 September, but no ship could reach it past the German guns and mines.",
+  result: "The river was open by 8 November. The army had 12,873 killed, wounded and missing, 6,367 of them Canadians, and took 41,043 prisoners.",
+  more: [
+    { table: [["Operation", "Where", "When"], ["Switchback", "The Breskens pocket, on the southern bank", "6 October to 3 November"], ["Vitality", "South Beveland, on the northern bank", "24 to 31 October"], ["Infatuate", "The island of Walcheren", "31 October to 8 November"]] },
+    { h: "Black Friday" },
+    "On 13 October the Black Watch of Canada attacked over open fields near Woensdrecht. It had 145 casualties, and 56 of the men died. Denis Whitaker's battalion took the village three days later.",
+    { h: "The Leopold Canal" },
+    "The 3rd Canadian Division of Daniel Spry crossed the canal behind flamethrowers on 6 October and landed a second force from the water on the 9th. The German division in the pocket fought for four weeks. It lost 12,707 men as prisoners.",
+    { h: "The order that came late" },
+    "Bernard Montgomery put the river first only on 16 October, after repeated pressure from Dwight D. Eisenhower and Bertram Ramsay."
+  ],
+  sources: ["ant-victory16", "ant-cdnenc", "ant-cwgc", "ant-siegfried9", "ant-breskens", "ant-wiki-scheldt"], check: "checked",
+  uncertain: "Some pages give 20,873 Allied casualties. The figure in the Canadian official history is 12,873. The number of German dead is not known.",
+  related: ["antwerp-liberated", "walcheren-dykes", "walcheren-landings", "antwerp-port-opens", "bulge"]
+},
+{
+  id: "walcheren-dykes", date: "1944-10-03",
+  title: "Bombers break the sea wall of Walcheren",
+  era: "ww2", place: "Western Europe", topics: ["Air war", "Civilian bombing"],
+  who: "About 240 bombers of the Royal Air Force, on a plan of Guy Simonds. The people of the island paid for it.",
+  summary: "The Royal Air Force bombed the dyke at Westkapelle and let the sea into the Dutch island of Walcheren, to trap the German guns that closed the way to Antwerp.",
+  why: "The island is lower than the sea inside its ring of dunes and dykes. Under water, the Germans could not move troops, and Allied amphibious vehicles could.",
+  result: "The sea came in through a gap that grew with each tide. After three more attacks four fifths of the island was flooded. More than 150 people died at Westkapelle.",
+  more: [
+    { h: "The mill" },
+    "Leaflets had told people to leave, but there was no way off the island. Many families of Westkapelle hid in a windmill. It was hit, and 47 people died in it.",
+    { h: "A year of tides" },
+    "The breaches could not be closed until the autumn of 1945. Salt spoiled the fields for years. The island was dry early in 1946."
+  ],
+  sources: ["ant-inundation", "ant-uk-walcheren", "ant-wiki-scheldt", { title: "The Second World War: A Complete History, revised edition (1991), chapter 42, page 598", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Martin Gilbert gives 247 aircraft and 125 dead. A Dutch count gives 152 dead at Westkapelle. Totals of about 180 take in those who drowned later.",
+  related: ["battle-of-the-scheldt", "walcheren-landings", "bombing-of-germany"]
+},
+{
+  id: "walcheren-landings", date: "1944-11-01", end: "1944-11-08",
+  title: "The landings on Walcheren",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Naval"],
+  who: "British, French, Dutch, Belgian and Norwegian commandos and the 52nd Lowland Division under Edmund Hakewill-Smith, against a German garrison under Wilhelm Daser.",
+  summary: "Commandos landed at Flushing and at Westkapelle while Canadian and Scottish troops attacked across the mudflats. A week later the last German position on the Scheldt had fallen.",
+  why: "Heavy guns on the island closed the mouth of the river. As long as they could fire, no ship and no minesweeper could get through.",
+  result: "Middelburg surrendered on 6 November and the island was free on the 8th. Minesweeping could begin.",
+  more: [
+    { h: "Flushing" },
+    "No. 4 Commando, which had the French troops of Philippe Kieffer in its ranks, landed before dawn. Scottish infantry followed. They cleared the town in three days.",
+    { h: "Westkapelle" },
+    "The marines came in through the gap in the dyke. A squadron of 27 support craft drew the fire of the batteries. It had more than 370 casualties, 172 of them killed. Seven craft were left undamaged.",
+    { h: "The causeway" },
+    "Three Canadian battalions fought for the causeway from South Beveland between 31 October and 2 November and had 135 casualties. Scottish troops then crossed the mud further south.",
+    { h: "Middelburg" },
+    "Daser had about 2,000 men in a town crowded with refugees. He surrendered to a small British force that had come through the floods."
+  ],
+  sources: ["ant-victory16", "ant-uk-walcheren", "ant-rough", "ant-inundation", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 610 and 611", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Martin Gilbert says that Canadians completed the capture of the island. The Canadian official history gives that part to British troops. Middelburg's surrender is dated 5 or 6 November.",
+  related: ["walcheren-dykes", "battle-of-the-scheldt", "antwerp-port-opens", "d-day"]
+},
+{
+  id: "antwerp-v-weapons", date: "1944-10-13", end: "1945-03-30",
+  title: "Rockets and flying bombs on Antwerp",
+  era: "ww2", place: "Western Europe", topics: ["Air war", "Civilian bombing"],
+  who: "German rocket and flying bomb units, against the people and the port of Antwerp. Clare Armstrong commanded the guns that defended it.",
+  summary: "For five and a half months Germany fired V-1s and V-2s at Antwerp to stop the port. On 16 December 1944 one rocket killed 567 people in a cinema.",
+  why: "Hitler knew that the Allied armies would live on what came through Antwerp. His air force was too weak to bomb it.",
+  result: "Thousands of people were killed, most of them civilians. The port kept working.",
+  more: [
+    { h: "The first day" },
+    "The first V-2 aimed at the city fell on the morning of 13 October 1944 and killed 32 people.",
+    { h: "Antwerp X" },
+    "About 22,000 American, British and Polish gunners stood in rings around the city. Radar and a new fuse that went off near its target made them better week by week. They shot down 2,183 flying bombs. Against the V-2 there was no defense.",
+    { h: "The Rex cinema" },
+    "The rocket hit at about twenty past three on a Saturday afternoon. About 1,100 people were inside. Of the 567 dead, 296 were Allied servicemen. After that the city closed its theaters and allowed no large gatherings."
+  ],
+  sources: ["ant-antwerpx", "ant-rex", "ant-lowcountries", "ant-v2rocket", { title: "The Second World War: A Complete History, revised edition (1991), chapters 42 and 43, pages 601, 612, 620 and 621", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Martin Gilbert counts 3,752 civilians and 731 servicemen killed. A Belgian archive gives 4,229 civilian dead. How many rockets and bombs were fired at the city is also given in different ways.",
+  related: ["antwerp-port-opens", "bulge", "antwerp-liberated"]
+},
+{
+  id: "antwerp-port-opens", date: "1944-11-28",
+  title: "The first convoy reaches Antwerp",
+  era: "ww2", place: "Western Europe", topics: ["Naval", "Economy"],
+  who: "British minesweepers and Allied merchant ships, led by the Canadian-built Fort Cataraqui.",
+  summary: "After three weeks of minesweeping the first convoy of ocean ships came up the Scheldt and unloaded at Antwerp, 85 days after the city was freed.",
+  why: "With both banks of the river in Allied hands, only the mines were left in the way.",
+  result: "Antwerp became the main harbor of the Allied armies. At times it handled more than 20,000 tons a day.",
+  more: [
+    "The sweepers cleared 267 mines from the river. Three small coasters went up on 26 November to test the way. The convoy followed two days later.",
+    "The supplies came just in time. Less than three weeks later the Germans attacked in the Ardennes, with Antwerp as their goal."
+  ],
+  sources: ["ant-victory16", "ant-uk-walcheren", "ant-siegfried9", "ant-cdnenc", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, page 614", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Martin Gilbert gives 26 November, the day the first coasters arrived. Tonnage a day is given as 22,000 or 25,000 at its height.",
+  related: ["battle-of-the-scheldt", "antwerp-v-weapons", "antwerp-liberated", "bulge"]
+},
+{
   id: "bagration", date: "1944-06-22", end: "1944-08",
   title: "Operation Bagration",
   era: "ww2", place: "Eastern Front", topics: ["Battle", "Turning point"],
@@ -1290,7 +1407,7 @@ WWH.events([
   summary: "French and American troops entered Paris after its people had risen against the occupiers.",
   why: "The Allies had broken out of Normandy in late July, and the German front in France was collapsing.",
   result: "Charles de Gaulle took charge of a new French government.",
-  sources: ["ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 41, pages 578 and 580", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "d-day", "operation-dragoon", "bulge"]
+  sources: ["ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 41, pages 578 and 580", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "d-day", "antwerp-liberated", "operation-dragoon", "bulge"]
 },
 {
   id: "leyte", date: "1944-10-20", end: "1944-10-26",
@@ -1316,7 +1433,7 @@ WWH.events([
     "On 26 December Creighton Abrams sent his last 20 medium tanks at the village of Assenois. Shortly before five in the afternoon Charles P. Boggess, in the leading tank, met engineers of the 101st outside the town. The 4th Armored lost about 1,000 men killed and wounded on the way.",
     { gallery: [{"src": "events/cobra-king-1944.jpg", "alt": "Five soldiers sit and stand on a Sherman tank in the snow. Chalked on its side is First in Bastogne", "caption": "The crew of Cobra King near Bastogne, December 1944: Charles P. Boggess, Milton Dickerman, James G. Murphy, Hubert S. Smith and Harold Hafner.", "credit": "US Army", "url": "https://commons.wikimedia.org/wiki/File:1944_Cobra_King_first_in_Bastogne.jpg"}] }
   ],
-  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "berlin", "malmedy-massacre", "spring-awakening"]
+  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "antwerp-port-opens", "battle-of-the-scheldt", "berlin", "malmedy-massacre", "spring-awakening"]
 },
 {
   id: "auschwitz-liberated", date: "1945-01-27",

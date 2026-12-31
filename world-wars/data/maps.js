@@ -872,5 +872,32 @@ WWH.maps([
     { kind: "attack", label: "Hess's flight", points: [[-1.25, 55.73], [-1.72, 55.61], [-1.91, 55.55], [-3, 55.55], [-4.13, 55.64], [-4.88, 55.64], [-4.8, 55.71], [-4.33, 55.77]] }
   ],
   note: "The route is approximate, drawn by hand between the places that published accounts name. They do not agree on how he crossed southern Scotland."
-}
+},
+{
+  id: "scheldt-1944", title: "The river to Antwerp, September to November 1944", era: "ww2", story: "antwerp-scheldt-account",
+  box: [3.15, 51.0, 4.95, 51.75], rivers: 10,
+  intro: "Some 50 miles of river between the harbor and the sea, with the Germans on both banks.",
+  places: [
+    { name: "Boom", at: [4.366, 51.092], side: "r", date: "4 September 1944", text: "Robert Vekemans led British tanks around the mined bridges here.", events: ["antwerp-liberated"] },
+    { name: "Antwerp", at: [4.4, 51.23], side: "r", date: "4 September", text: "The docks were taken almost undamaged. The first convoy came on 28 November.", events: ["antwerp-liberated", "antwerp-port-opens", "antwerp-v-weapons"] },
+    { name: "Woensdrecht", at: [4.302, 51.429], side: "r", date: "13 to 16 October", text: "The neck of land that leads to the islands. The Black Watch of Canada was cut down near here on Black Friday.", events: ["battle-of-the-scheldt"] },
+    { name: "Breskens", at: [3.556, 51.396], side: "r", date: "6 October to 3 November", text: "The pocket on the southern bank, cleared by the 3rd Canadian Division.", events: ["battle-of-the-scheldt"] },
+    { name: "Westkapelle", at: [3.44, 51.53], side: "t", date: "3 October and 1 November", text: "Bombers broke the sea wall, and four weeks later marines landed through the gap.", events: ["walcheren-dykes", "walcheren-landings"] },
+    { name: "Flushing", at: [3.575, 51.445], side: "l", date: "1 to 3 November", text: "British and French commandos landed here before dawn.", events: ["walcheren-landings"] },
+    { name: "Middelburg", at: [3.61, 51.5], side: "t", date: "6 November", text: "The dry town in the middle of the flood, where the German commander surrendered.", events: ["walcheren-landings"] },
+    { name: "Causeway", at: [3.72, 51.503], side: "r", date: "31 October to 2 November", text: "The only way to Walcheren by land.", events: ["walcheren-landings"] },
+    { name: "Bergen op Zoom", at: [4.291, 51.495], side: "t", date: "27 October", text: "Freed by the 4th Canadian Armoured Division. About 1,120 soldiers lie in the Canadian cemetery.", events: ["battle-of-the-scheldt"] },
+    { name: "Breda", at: [4.776, 51.589], side: "t", date: "29 October", text: "Freed by the 1st Polish Armoured Division of Stanisław Maczek.", events: ["battle-of-the-scheldt"] }
+  ],
+  towns: [["Bruges", 3.224, 51.209, "r"], ["Ghent", 3.717, 51.054, "r"], ["Terneuzen", 3.828, 51.335, "r"], ["Roosendaal", 4.465, 51.531, "r"]],
+  seas: [["North Sea", 3.3, 51.65]],
+  lines: [
+    { kind: "attack", label: "Canadian attacks", points: [[4.42, 51.29], [4.37, 51.36], [4.32, 51.41]] },
+    { kind: "attack", label: "Canadian attacks", points: [[3.5, 51.21], [3.51, 51.28], [3.52, 51.36]] },
+    { kind: "attack", label: "Canadian attacks", points: [[4.2, 51.42], [4.05, 51.43], [3.86, 51.47]] },
+    { kind: "attack", label: "Landings of 1 November", points: [[3.25, 51.5], [3.32, 51.52], [3.41, 51.53]] },
+    { kind: "attack", label: "Landings of 1 November", points: [[3.56, 51.41], [3.565, 51.425], [3.572, 51.437]] }
+  ],
+  note: "The arrows are approximate, drawn by hand. The coast has changed since 1944: dams now join several of the islands."
+},
 ]);

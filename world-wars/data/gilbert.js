@@ -23,6 +23,7 @@ WWH.gilbert = {
     "ghetto-uprising": [31, 31], "kursk": [32, 34], "italy-surrenders": [32, 33], "fall-of-mussolini": [32, 32], "gran-sasso-raid": [33, 33], "verona-trial": [35, 35], "mussolini-killed": [47, 47], "moscow-declaration": [33, 33], "tehran": [33, 34], "hungary-deportations": [36, 39], "overlord": [38, 40], "d-day": [38, 38], "bagration": [38, 40],
     "airborne-normandy": [38, 38], "ardenne-abbey": [38, 38], "cherbourg-1944": [38, 39], "battle-of-caen": [39, 39], "operation-cobra": [40, 40], "mortain": [40, 40], "falaise-pocket": [40, 41],
     "vercors": [39, 39], "saint-malo-1944": [40, 40], "operation-dragoon": [40, 40], "toulon-marseille-1944": [41, 41], "battle-for-brest": [42, 42],
+    "antwerp-liberated": [41, 41], "battle-of-the-scheldt": [42, 43], "walcheren-dykes": [42, 42], "walcheren-landings": [43, 43], "antwerp-v-weapons": [42, 45], "antwerp-port-opens": [43, 43],
     "july-20-plot": [39, 39], "warsaw-uprising": [40, 42], "paris-liberated": [41, 41], "leyte": [43, 43], "bulge": [43, 44], "auschwitz-liberated": [44, 44], "yalta": [45, 45], "iwo-jima": [45, 45], "okinawa": [46, 49],
     "berlin": [47, 49], "ve-day": [48, 48], "potsdam": [50, 50], "hiroshima": [50, 50], "nagasaki": [50, 51], "japan-surrenders": [51, 51], "london-charter": [51, 51], "indictment": [52, 52], "nuremberg-opens": [52, 52],
     "tokyo-trial": [52, 52], "nuremberg-verdicts": [52, 52], "nuremberg-executions": [52, 52], "subsequent-trials": [52, 52],
