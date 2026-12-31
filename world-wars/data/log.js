@@ -1022,5 +1022,12 @@ WWH.log([
   note: "His whole life: the petrol station in Munich, the executions of 1934, the murders by his men, Normandy, the Bulge, two trials and a funeral that shocked France. With the massacre at Wormhout, the last German offensive in Hungary and three biographies.",
   added: { stories: ["sepp-dietrich-account"], events: ["wormhout-massacre", "spring-awakening"], people: ["mohnke", "tsolakoglou", "christian-weber"] },
   changed: { events: ["dunkirk", "bulge"], people: ["sepp-dietrich"] }
+},
+{
+  at: "2026-12-30T21:18-06:00",
+  title: "American merchant mariners",
+  note: "The Liberty ship Stephen Hopkins and her fight with a German raider, with biographies of Paul Buck, Edwin O'Hara and Hugh Mulzac. They show a patch of the US Merchant Marine.",
+  added: { events: ["stephen-hopkins"], people: ["paul-buck", "edwin-ohara", "mulzac"] },
+  changed: {}
 }
 ]);

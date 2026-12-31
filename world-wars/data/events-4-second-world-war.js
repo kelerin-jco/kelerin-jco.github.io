@@ -745,6 +745,26 @@ WWH.events([
   sources: ["wwii-guadalcanal", { title: "The Second World War: A Complete History, revised edition (1991), chapters 26 and 29, pages 350 and 391", publisher: "Martin Gilbert" }], check: "checked", related: ["new-guinea-1942", "naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
 },
 {
+  id: "stephen-hopkins", date: "1942-09-27",
+  title: "The Stephen Hopkins sinks a German raider",
+  era: "ww2", place: "South Atlantic", topics: ["Battle", "Naval"],
+  who: "Captain Paul Buck, the merchant crew and the navy gunners of the American Liberty ship Stephen Hopkins, against the German raider Stier under Horst Gerlach and her supply ship Tannenfels.",
+  summary: "The cargo ship was sailing empty from Cape Town to Suriname when she met the two German ships at close range in rain and mist. Told to stop, she turned away and fought with one 4-inch gun and some machine guns. In about half an hour both she and the raider were wrecks, and both sank.",
+  why: "Stier, a converted merchant ship with six 15 cm guns, hunted lone cargo ships far from the convoys. She was drifting beside her supply ship when the Stephen Hopkins came out of the mist. Buck chose to fight instead of giving up his ship.",
+  result: "Only 15 of the Stephen Hopkins' crew lived. Stier could not be saved and her own men scuttled her. Nearly all of them were taken to France by the Tannenfels. No other American merchant ship sank a German surface warship in the war.",
+  more: [
+    { h: "The gun at the stern" },
+    "The navy gunners were led by Lieutenant Kenneth Willett, who was badly wounded at the start and kept directing the fire. When gunners fell, merchant seamen took their places. The last to fire was a cadet of 18, Edwin O'Hara, who found the gun deserted and fired its five remaining shells alone. The raider had been hit 35 times.",
+    { h: "Thirty-one days in a boat" },
+    "One lifeboat got away with 19 men. The second engineer, George Cronk, sailed it about 2,200 miles west with little food or water. Four men died on the way. The other 15 landed on the coast of Brazil on 27 October 1942.",
+    "Buck, O'Hara, Cronk and three others received the Merchant Marine Distinguished Service Medal, and Willett the Navy Cross. The ship herself was later given the government's Gallant Ship Award."
+  ],
+  ships: { "de-stier": ["German raider [Stier] under"] },
+  sources: ["marad-hopkins", "usmm-hopkins", "ah-hopkins", "usni-hopkins", "wiki-hopkins", "wiki-stier"], check: "checked",
+  uncertain: "The number aboard the Stephen Hopkins is given as anything from 55 to 60, and the dead as 42 to 45. Accounts give two or three German dead. The hour of the fight and the distance between the ships also differ. No free photo of the Stephen Hopkins was found, so another Liberty ship is shown.",
+  related: ["battle-of-the-atlantic"]
+},
+{
   id: "el-alamein", date: "1942-10-23", end: "1943-05-13",
   title: "El Alamein and victory in North Africa",
   era: "ww2", place: "North Africa", topics: ["Battle", "Turning point"],
