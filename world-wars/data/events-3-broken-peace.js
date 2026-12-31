@@ -279,7 +279,7 @@ WWH.events([
   summary: "Parliament gave Hitler's government the power to make laws without it. Only the Social Democrats voted against, as Communist members had been arrested or driven out.",
   why: "Hitler wanted dictatorship to look legal. He mixed threats with promises to win over other parties.",
   result: "By 14 July the Nazi Party was the only legal party in Germany.",
-  sources: ["ushmm-1933"], check: "checked", related: ["reichstag-fire", "hitler-chancellor"]
+  sources: ["ushmm-1933"], check: "checked", related: ["hitler-fuhrer", "reichstag-fire", "hitler-chancellor"]
 },
 {
   id: "night-of-the-long-knives", date: "1934-06-30", end: "1934-07-02",
@@ -291,7 +291,7 @@ WWH.events([
   result: "A law of 3 July declared the murders legal. The SA lost its power, the SS became independent of it, and in August the army swore an oath to Hitler in person.",
   sources: ["ushmm-rohm", "avalon-law-1934", "longerich-purge", "ghi-kempka", "wiki-long-knives-victims"], check: "checked",
   uncertain: "The regime admitted 77 deaths. Researchers have found about 90 names, and older estimates run to 150 or 200.",
-  related: ["beer-hall-putsch", "hitler-chancellor", "dachau", "rearmament", "stennes-revolt", "kopenick-week"]
+  related: ["hitler-fuhrer", "beer-hall-putsch", "hitler-chancellor", "dachau", "rearmament", "stennes-revolt", "kopenick-week"]
 },
 {
   id: "rearmament", date: "1935-03-16",
@@ -301,7 +301,7 @@ WWH.events([
   summary: "Hitler announced military conscription in open breach of the Treaty of Versailles.",
   why: "He needed a large army for expansion, and had been rearming in secret since taking power.",
   result: "Britain, France and Italy protested but took no action.",
-  sources: ["ushmm-dates"], check: "checked", related: ["versailles", "rhineland"]
+  sources: ["ushmm-dates"], check: "checked", related: ["hitler-fuhrer", "versailles", "rhineland"]
 },
 {
   id: "nuremberg-laws", date: "1935-09-15",
@@ -588,5 +588,16 @@ WWH.events([
   sources: ["kopenick-museum", "ushmm-sa", "wiki-kopenick"], check: "checked",
   uncertain: "The memorial in Köpenick gives at least 23 or 24 dead, and the U.S. Holocaust Memorial Museum 91. The pardon and the trials were compared with Wikipedia only.",
   related: ["sa-auxiliary-police", "enabling-act", "dachau", "night-of-the-long-knives"]
+},
+{
+  id: "hitler-fuhrer", date: "1934-08-02",
+  title: "Hindenburg dies and Hitler becomes Führer",
+  era: "peace", place: "Germany", topics: ["Revolution and politics", "Turning point"],
+  who: "President Hindenburg, Adolf Hitler, and the defence minister Werner von Blomberg, who had the army swear loyalty.",
+  summary: "President Hindenburg died at nine in the morning. A law passed the day before joined his office to that of chancellor. Hitler now called himself Führer and Reich Chancellor. The same day all soldiers swore \"unconditional obedience\" to him by name.",
+  why: "Hindenburg had been the last person who could dismiss Hitler. The murders of 30 June had won over the generals, who drew up the new oath themselves.",
+  result: "On 19 August voters were asked to approve. About 95 percent took part and about 90 percent said yes, in a vote that was neither free nor fair. No legal limit on Hitler's power was left.",
+  sources: ["ushmm-head-of-state", "ushmm-oath", "ushmm-hindenburg-death", "frus-1934-206"], check: "checked",
+  related: ["night-of-the-long-knives", "enabling-act", "rearmament"]
 }
 ]);

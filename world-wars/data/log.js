@@ -987,5 +987,12 @@ WWH.log([
   note: "Biographies of John S. Wood, Hugh Gaffey, Creighton Abrams and Charles P. Boggess, with the division's shoulder patch, and the relief of Bastogne in the Battle of the Bulge.",
   added: { people: ["john-s-wood", "gaffey", "abrams", "boggess"] },
   changed: { events: ["bulge"] }
+},
+{
+  at: "2026-12-30T20:37-06:00", from: "2026-12-30T20:21-06:00",
+  title: "The Night of the Long Knives, a detailed account",
+  note: "The three days of murder in 1934 hour by hour, how they were made legal and what they changed, beside the account of Ernst Röhm's life. With an event page for Hitler becoming Führer and 13 more biographies.",
+  added: { stories: ["night-of-the-long-knives"], events: ["hitler-fuhrer"], people: ["elisabeth-schleicher", "bredow", "bose", "schneidhuber", "sepp-dietrich", "reichenau", "gerlich", "willi-schmid", "gurtner", "carl-schmitt", "kempka", "gildisch", "dodd"] },
+  changed: { events: ["night-of-the-long-knives"] }
 }
 ]);
