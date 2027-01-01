@@ -1167,5 +1167,11 @@ WWH.log([
   title: "Third Army emblem in the biographies",
   note: "The men who served in Patton's Third Army in the Second World War now show its shoulder patch, the white A in a red ring.",
   changed: { people: ["patton", "john-s-wood", "gaffey", "abrams", "boggess", "bruce-clarke", "leach", "irzyk", "james-fields", "charles-carpenter", "middleton", "walter-robertson", "rudder", "cota", "leroy-irwin"] }
+},
+{
+  at: "2027-01-01T11:42-06:00", from: "2027-01-01T11:34-06:00",
+  title: "Four books that Joseph O'Malley has read, and what the press said",
+  note: "Pages on The 900 Days by Harrison E. Salisbury, Stalingrad to Berlin by Earl F. Ziemke, Hitler and Stalin by Alan Bullock and Patton: A Genius for War by Carlo D'Este, with biographies of three of the authors. The About page lists the books.",
+  added: { stories: ["salisbury-900-days", "ziemke-stalingrad-to-berlin", "bullock-hitler-and-stalin", "deste-patton"], people: ["harrison-salisbury", "earl-ziemke", "carlo-deste"] }
 }
 ]);
