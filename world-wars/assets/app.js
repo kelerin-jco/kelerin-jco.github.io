@@ -51,7 +51,7 @@ const byName = Object.fromEntries(WWH.pe.flatMap(p => p.names.map(n => [n, p])))
 const nameRe = new RegExp("(?<![\\p{L}\\p{N}-]|Graf |Anne (?=Frank\\b)|[Nn]ear (?=Ley\\b))(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:naval dockyard|Line|Offensive|Plan|Telegram|Islands|Sea|and Marshall|and Moncourt)\\b)", "gu");
 const linked = new Set();
 /* On the ship pages these names mean ships (Bismarck, Hindenburg, Armando Diaz) or another man (the U-boat captain Helmut Patzig), so they are not linked to the person. */
-if (["ship", "fleet", "subs"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz", "patzig", "frank", "schiff"]) linked.add(i);
+if (["ship", "fleet", "subs"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz", "patzig", "frank", "schiff", "raskova"]) linked.add(i);
 if (page === "weapon") for (const i of ["bismarck", "richthofen-wolfram"]) linked.add(i); // here the battleship and Manfred von Richthofen, the pilot of the First World War
 if (["ru-orfey", "ru-leytenant-ilin", "ru-shkval-amur"].includes(q.get("id"))) for (const i of ["stalin", "lenin"]) linked.add(i); // ships named after them
 if (/^gb-hired-trawlers/.test(q.get("id"))) for (const i of ["wilson", "nogi"]) linked.add(i); // fishing boats of these names

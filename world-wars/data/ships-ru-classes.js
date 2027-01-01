@@ -1235,7 +1235,7 @@ WWH.ships([
   text: "American minesweepers given under Lend-Lease: 34 large ones of the Admirable class, 43 wooden YMS boats, and trawlers built in Britain. The Arctic ships swept channels and escorted convoys in the Kara Sea. The Pacific ships took part in the landings of August 1945.",
   carried: "Admirable class: one 7.6 cm gun, two 4 cm guns, depth charges.",
   log: [
-    { d: "1944-08-12", k: "f", t: "Submarine U-365 sinks T-114 and T-118 and the transport Marina\u00a0Raskova in the Kara Sea.", one: true },
+    { d: "1944-08-12", k: "f", t: "Submarine U-365 sinks T-114 and T-118 and the transport Marina Raskova in the Kara Sea.", one: true },
     { d: "1944-09-22", k: "b", t: "T-116 sinks the German submarine U-362 in the Kara Sea." },
     { d: "1944-09-24", k: "f", t: "Submarine U-739 sinks T-120 in the Kara Sea." },
     { d: "1945-08-18", k: "b", t: "T-152 is lost in the landing on Shumshu. The others put men ashore in Korea, on Sakhalin and in the Kurils.", one: true },
