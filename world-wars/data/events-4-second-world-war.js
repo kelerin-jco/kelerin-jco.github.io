@@ -286,13 +286,13 @@ WWH.events([
   id: "katyn", date: "1940",
   title: "The Katyn massacre",
   era: "ww2", place: "Soviet Union", topics: ["Genocide and war crimes"],
-  who: "The Soviet secret police, the NKVD, killed thousands of Polish officers and other prisoners. Stalin wanted them removed.",
+  who: "The Soviet secret police, the NKVD, headed by Lavrentiy Beria, killed thousands of Polish officers and other prisoners. Beria proposed it, and Stalin approved.",
   summary: "The Soviet secret police, the NKVD, murdered thousands of Polish officers and other prisoners and buried them in mass graves. German troops found the graves in the Katyn Forest in 1943.",
   why: "Stalin wanted to remove the people most likely to lead a free Poland.",
   result: "Moscow blamed Germany for decades. Soviet prosecutors even raised Katyn at Nuremberg, but the judgment did not mention it. The Soviet Union admitted responsibility in 1990.",
-  sources: ["cia-katyn", "na-katyn", "msu-katyn", "imt-warcrimes", { title: "The Second World War: A Complete History, revised edition (1991), chapter 4, page 53", publisher: "Martin Gilbert" }], check: "checked",
+  sources: ["cia-katyn", "na-katyn", "msu-katyn", "msu-katyn-order", "imt-warcrimes", { title: "The Second World War: A Complete History, revised edition (1991), chapter 4, page 53", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "The order that Stalin approved on 5 March 1940 covered 21,857 people, killed at several sites. Some researchers think the total was higher. Martin Gilbert, writing before the order was published, counted 15,000 officers: 5,000 taken to Katyn and 10,000 whose bodies had not been found.",
-  related: ["soviet-invasion-poland", "nuremberg-opens"]
+  related: ["soviet-invasion-poland", "nuremberg-opens", "beria-nkvd"]
 },
 {
   id: "denmark-norway", date: "1940-04-09", end: "1940-06",
@@ -2608,5 +2608,17 @@ related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
   "sources": ["air-wobbelin","air-ushmm82","air-ushmm101","air-germany"],
   "uncertain": "The numbers of dead are estimates by the soldiers and the Holocaust Memorial Museum.",
   "related": ["auschwitz-liberated","berlin"]
+},
+{
+  id: "chechen-deportation", date: "1944-02-23", end: "1944-03",
+  title: "The Soviet Union deports the Chechens and Ingush",
+  era: "ww2", place: "North Caucasus and Central Asia", topics: ["Genocide and war crimes"],
+  who: "Lavrentiy Beria and the NKVD, on Stalin's authority, against the whole Chechen and Ingush peoples.",
+  summary: "Beria went to Grozny himself to direct the operation. In a few weeks his troops put nearly half a million men, women and children on trains to Kazakhstan and Kyrgyzstan. He reported that 19,000 police operatives and up to 100,000 NKVD soldiers had taken part.",
+  why: "Moscow accused whole peoples of helping the Germans. Beria's report spoke of armed gangs that the Germans had left behind. Collective punishment took in Red Army families, children and the old.",
+  result: "Many died on the way or in the first years of exile, from hunger, cold and typhus. The survivors were not allowed home until 1957. Many scholars call the deportation ethnic cleansing or genocide.",
+  sources: ["msu-beria-march-1944", "msu-beria-july-1944", "wiki-chechen-deportation"], check: "checked",
+  uncertain: "Beria's report of July 1944 gives 496,460 Chechens and Ingush. Estimates of the dead run from about 123,000 to 200,000, and Chechen sources give up to 400,000. The figures of the dead rest on Wikipedia, which cites several historians.",
+  related: ["stalingrad", "beria-nkvd", "beria-fall"]
 }
 ]);

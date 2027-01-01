@@ -52,7 +52,7 @@ const WWH = {
     { id: "ww1", name: "The First World War", years: "1914 to 1918", text: "From Sarajevo to the Armistice, and the empires it destroyed." },
     { id: "peace", name: "The broken peace", years: "1919 to 1939", text: "Versailles, the Depression, dictators and appeasement." },
     { id: "ww2", name: "The Second World War", years: "1939 to 1945", text: "Poland to Hiroshima, and the Holocaust." },
-    { id: "trials", name: "The reckoning", years: "1945 to 1949", text: "Nuremberg, Tokyo and a new kind of law." }
+    { id: "trials", name: "The reckoning", years: "1945 to 1953", text: "Nuremberg, Tokyo and a new kind of law, and the last years of Stalin." }
   ],
   /* Kinds of people, for the filter on the biographies page. Each person in data/people.js has one or more in "roles". */
   roles: {
@@ -171,6 +171,7 @@ const WWH = {
     "soviet-navy": { name: "Soviet Navy", file: "navy" },
     "white-army": { name: "White forces, Russian Civil War", file: "army" },
     "red-army": { name: "Red Army", file: "army" },
+    "nkvd": { name: "NKVD, Soviet secret police", file: "intelligence" },
     "gru": { name: "Soviet military intelligence", file: "intelligence" },
     "french-army": { name: "French Army", file: "army" },
     "soe": { name: "Special Operations Executive (British)", file: "intelligence" },

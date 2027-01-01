@@ -3238,6 +3238,116 @@ WWH.stories([
   uncertain: "Many details of his early career and of the trial rest on Wikipedia, which cites the biographies by Heinz Höhne, Michael Mueller and Richard Bassett. Those books were not read for this page. The only accounts of the trial come from its judge and its prosecutor. The two photos of Canaris are marked public domain on Wikimedia Commons, but their photographers are unknown."
 },
 {
+  id: "beria-account", title: "Lavrentiy Beria, Stalin's police chief", era: "ww2", topic: "Lavrentiy Beria",
+  intro: "Lavrentiy Beria ran Stalin's secret police from 1938, after his predecessor, Nikolai Yezhov, had carried out the Great Purge. He signed for the murder of prisoners and the exile of whole peoples, and he gave Stalin the atomic bomb. Nine months after Stalin died, his own colleagues had him shot.",
+  five: {
+    who: "Lavrentiy Beria, with Joseph Stalin, his predecessor Nikolai Yezhov, and the men who brought him down, Nikita Khrushchev and Georgy Malenkov.",
+    when: "Born on 29 March 1899. He headed the NKVD from 25 November 1938 to December 1945, was arrested on 26 June 1953 and was shot on 23 December 1953.",
+    what: "He ran the Soviet secret police and its labor camps, proposed the shooting of the Polish prisoners in 1940, directed mass deportations and led the atomic bomb project.",
+    why: "Stalin wanted loyal and efficient police chiefs who could carry the blame. Beria won his trust in Georgia. In 1953 the other leaders feared that he would take power and turn the police on them.",
+    after: "The party took back control of the police, and Khrushchev became the leading man. Russia's Supreme Court refused to clear Beria in 2000." },
+  photo: { src: "beria-portrait.jpg", alt: "A balding man with pince-nez glasses in a buttoned police tunic with badges on the collar",
+    caption: "Lavrentiy Beria in police uniform, about 1938 to 1940.", credit: "official portrait, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Lavrentiy_Beria_portrait_2.jpg" },
+  body: [
+    "For most of the Second World War one man controlled the Soviet secret police, the border troops and the labor camps. Lavrentiy Beria was an able organizer and a killer. He replaced a police chief whom Stalin no longer wanted, and had him shot. Fifteen years later the same thing was done to him.",
+    { events: ["great-purge", "beria-nkvd", "stalin-death", "beria-fall"] },
+    { h: "From Georgia to Stalin's notice" },
+    "Beria was born on 29 March 1899 in Merkheuli, a village near Sukhumi on the Black Sea. He said later that he had joined the Bolsheviks in March 1917, while he was a student in Baku. In 1919 he worked in the security service of independent Azerbaijan, which was hostile to them. He explained that he had been a Bolshevik spy there. His enemies used the story against him for the rest of his life.",
+    "He joined the Cheka, the Soviet secret police, in 1920 and rose fast. In 1924 he helped to crush a rising in Georgia. By December 1926 he was head of the political police there.",
+    "In 1931 Stalin came to the Caucasus for his health, and Beria took charge of his safety. That autumn Stalin put him at the head of the Communist Party of Georgia, and in 1932 of the whole Transcaucasus. In 1935 Beria gave a long lecture that rewrote the party's history to make the young Stalin its hero.",
+    { gallery: [
+      { src: "beria-svetlana.jpg", alt: "A man with pince-nez glasses holds a girl on his lap in a garden. Behind them a man with a pipe reads papers at a table and another wears headphones", caption: "Beria with Stalin's daughter Svetlana on his lap, in the early or middle 1930s. Stalin works at the table behind them. The man with headphones is named as Nestor Lakoba.", credit: "photographer unknown, from a Library of Congress exhibition", url: "https://commons.wikimedia.org/wiki/File:Lavrenti_Beria_Stalins_family.jpg" },
+      { src: "beria-metro-1935.jpg", alt: "Four men in caps and overcoats sit in a row in a railway carriage, one of them reading a newspaper", caption: "Nestor Lakoba, Nikita Khrushchev, Beria and the Armenian leader Aghasi Khanjian, from left, in the new Moscow Metro, May 1935.", credit: "Armenian National Archives, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Nestor_Lakoba,_Nikita_Khrushchev,_Lavrenti_Beria_and_Aghasi_Khanjian.jpg" }
+    ] },
+    { h: "The dinner in Tbilisi" },
+    "Nestor Lakoba, the leader of Abkhazia, had helped Beria to rise and had then become his rival for Stalin's favor. On 27 December 1936 he dined with Beria in Tbilisi. He fell ill that evening and died early the next morning.",
+    "The official cause was a heart attack. Historians widely believe that he was poisoned. Beria's biographer Amy Knight argues that he would not have dared to do it without Stalin's consent. Lakoba was then named an enemy of the people. His wife Sariya was tortured and died in prison. His son Rauf was arrested at 15 and later shot.",
+    "In 1937 Beria purged Georgia. He reported to Stalin that 12,000 people had been arrested there. In small Abkhazia alone, at least 2,186 were arrested and 754 shot between July 1937 and October 1938.",
+    { h: "His predecessor: Nikolai Yezhov" },
+    "Stalin had three chiefs of the NKVD between 1934 and 1945, and each of the last two destroyed the man before him.",
+    { table: [
+      ["Chief", "In office", "What became of him"],
+      ["Genrikh Yagoda", "July 1934 to September 1936", "Arrested under Yezhov, tried in public and shot in March 1938"],
+      ["Nikolai Yezhov", "September 1936 to November 1938", "Arrested under Beria, tried in secret and shot in February 1940"],
+      ["Lavrentiy Beria", "November 1938 to December 1945", "Arrested by his colleagues, tried in secret and shot in December 1953"]
+    ] },
+    "Yezhov was a small man, about 151 cm tall, and he had risen through the party's personnel offices. In a telegram of 25 September 1936 Stalin asked for him to take over the NKVD from Yagoda. He was in office the next day.",
+    "On 30 July 1937 Yezhov signed Order 00447. It set each region a number of people to shoot and a number to send to the camps. The first plan was for about 76,000 executions, but the regions asked for more and Stalin approved. Other orders struck at Poles, Germans and other minorities.",
+    "Soviet records count 681,692 people shot in 1937 and 1938. More than 1.5 million were arrested. Beria was not yet in Moscow, but he was one of the regional leaders who carried the purge out.",
+    { gallery: [
+      { src: "events/great-purge.jpg", alt: "Two men in plain tunics lean their heads together in talk", caption: "Nikolai Yezhov, left, with Stalin, 20 December 1937.", credit: "photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Nikolai_Yezhov_conferring_with_Stalin19371220.jpg" }
+    ] },
+    { h: "How Beria replaced him" },
+    "On 22 August 1938 Stalin made Beria the deputy of Yezhov. In a letter that he probably never sent, Yezhov called it the preparation for his own dismissal. He was drinking, and one of his senior men had fled to Japan. Georgy Malenkov and others gathered complaints against him.",
+    "On 17 November the Politburo stopped the mass operations. Yezhov resigned on 23 November, and Beria took his place two days later. Yezhov was arrested on 10 April 1939 and beaten into a confession. On 16 January 1940 Beria sent Stalin a list of 457 names. He proposed death for 346 of them, and Yezhov was one.",
+    "At his secret trial on 2 February Yezhov took his confession back. \"I purged 14,000 Chekists,\" he told the court, \"but my enormous guilt lies in the fact that I purged so few of them.\" He was shot within days, and his face was removed from official photographs.",
+    { h: "A change of methods, not of purpose" },
+    "Beria freed some of the people arrested under Yezhov, and the number of executions fell steeply. He also purged Yezhov's men from the police and put in his own, many of them from the Caucasus. Among them were Vsevolod Merkulov, Bogdan Kobulov, Vladimir Dekanozov and Sergo Goglidze.",
+    "Torture went on. On 10 January 1939 Stalin himself wrote to party officials that the Central Committee had allowed \"physical\" methods in questioning since 1937, and he defended them.",
+    { h: "Katyn" },
+    "On 5 March 1940 Beria sent Stalin a memorandum about the Polish officers, policemen and officials whom the Red Army had captured in 1939. He proposed that about 14,700 men in the camps and 11,000 people in prisons be condemned without being heard or even charged. The sentence was to be \"the supreme penalty: shooting\".",
+    "Stalin, Voroshilov, Molotov and Mikoyan signed it. About 22,000 people were killed that spring, many of them in the Katyn Forest.",
+    { gallery: [
+      { src: "beria-katyn-memo.jpg", alt: "A typed Russian document with large handwritten signatures across the text", caption: "The first page of Beria's memorandum of March 1940, signed across the text by Stalin and others who agreed.", credit: "Russian state archive, RGASPI", url: "https://commons.wikimedia.org/wiki/File:Katyn_-_decision_of_massacre_p1.jpg" }
+    ] },
+    { events: ["soviet-invasion-poland", "katyn"] },
+    { h: "The war" },
+    "When Germany attacked in June 1941, Beria joined the State Defense Committee, the small group that ran the war under Stalin. In the first days he ordered the NKVD to form home guard units known as Destruction Battalions. He used prisoners from the camps in war industry and took a share in the production of weapons and aircraft.",
+    "As the Germans came near, his police killed the prisoners they could not move. Historians estimate that between 10,000 and 40,000 people were killed in the prisons of the western Soviet Union in eight days.",
+    { h: "Whole peoples sent away" },
+    "In 1943 and 1944 Beria directed the deportation of entire peoples whom Stalin accused of helping the Germans. They included the Karachai, Kalmyks, Chechens, Ingush, Balkars and Crimean Tatars. He went to Grozny in person for the operation that began on 23 February 1944.",
+    "On 7 March he reported that 650,000 people had been moved in three operations, by 19,000 police operatives and up to 100,000 NKVD soldiers. In July he gave the number of Chechens and Ingush as 496,460. Estimates of those who died run from about 123,000 to 200,000.",
+    { events: ["barbarossa", "chechen-deportation"] },
+    { h: "The bomb" },
+    "In August 1945, after Hiroshima, Stalin put Beria in charge of building an atomic bomb. Igor Kurchatov led the science. Beria supplied prisoners, money, and the American secrets that Klaus Fuchs and others had passed on. He also kept the scientists under constant watch.",
+    "The physicist Yuli Khariton later called him \"a first class manager\". The first Soviet bomb exploded in Kazakhstan on 29 August 1949, with Beria looking on.",
+    { events: ["hiroshima", "atomic-spies", "soviet-atomic-test"] },
+    { h: "Crimes against women" },
+    "Two of Beria's bodyguards testified that he had women picked up from the streets of Moscow and raped them at his house. The court of 1953 found him guilty of rape, and one of the victims was a schoolgirl of 16. In January 2003 Russian prosecutors showed part of the case file, with a handwritten list, taken from an aide, that is said to hold hundreds of names.",
+    "His wife and son denied it, and the historian Rudolf Pikhoia doubts the list. Amy Knight judged that the rumors were almost certainly founded, though perhaps exaggerated.",
+    { h: "The death of Stalin" },
+    "By 1951 Stalin was turning on Beria too. An investigation in Georgia, the Mingrelian affair, was aimed at his own people. Then, on the night of 28 February 1953, Stalin dined with Beria, Malenkov, Khrushchev and others. Late the next evening he was found helpless on the floor.",
+    "Beria and Malenkov came first. A guard recalled that Beria told him Comrade Stalin was sleeping soundly. Doctors arrived only in the morning. Stalin died on 5 March. Molotov said years later that Beria had boasted to him of killing Stalin. Poison has never been proved.",
+    { gallery: [
+      { src: "events/stalin-death.jpg", alt: "Three men stand in a row in front of palm leaves, with a soldier to the right", caption: "Voroshilov, Beria and Malenkov, from left, beside Stalin's coffin, 6 March 1953.", credit: "Nikolai Sitnikov, TASS", url: "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%89%D0%B0%D0%BD%D0%B8%D0%B5_%D1%81_%D0%98._%D0%92._%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D1%8B%D0%BC_%D0%B2_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B5_(06-03-1953).jpg" }
+    ] },
+    { h: "A hundred days of reform" },
+    "Beria became first deputy premier and head of an interior ministry that now included state security. Then the chief of the terror began to undo it.",
+    { list: [
+      "An amnesty of 27 March 1953 freed about 1.2 million prisoners. It left out people with long sentences for political crimes.",
+      "On 4 April the Kremlin doctors, accused in Stalin's last months of plotting murder, were declared innocent and set free.",
+      "On 21 April he told the leadership that Soviet officials had helped to fake evidence of American germ warfare in Korea.",
+      "He asked for an end to repression in Lithuania and western Ukraine, and for more local people in office there.",
+      "He criticized the rulers of East Germany. Later Soviet accounts say that he would have given up socialism there for a united and neutral Germany. What he really proposed is still unclear."
+    ] },
+    "Historians disagree about his motives. He may have wanted popularity, or to put the blame for the terror on others, or he may have seen that the system could not go on. To his colleagues it looked like a bid for power. On 16 and 17 June workers rose in East Germany, and Soviet tanks put them down.",
+    { h: "The arrest" },
+    "Khrushchev won over Malenkov and the other leaders one by one, and then the army. On 26 June 1953 the Presidium met in the Kremlin. Khrushchev attacked Beria. Malenkov pressed a hidden button, and Georgy Zhukov, Kirill Moskalenko and other armed officers came in. \"Hands up!\" Zhukov ordered, in the account that Khrushchev gave. Beria turned out to be unarmed.",
+    "He was held in an underground bunker at Moskalenko's headquarters. From there he wrote to Malenkov on 1 July, admitted rudeness and mistakes, and reminded him of their friendship. In early July the Central Committee condemned him. Pravda told the public on 10 July.",
+    { gallery: [
+      { src: "events/beria-fall.jpg", alt: "Front page of a Russian newspaper with the title Pravda and a long official notice", caption: "Pravda announces the fall of Beria, 10 July 1953.", credit: "Pravda, 10 July 1953", url: "https://commons.wikimedia.org/wiki/File:Beria_dismissal_officially_reported_with_reasons.jpg" }
+    ] },
+    { h: "Trial and execution" },
+    "Roman Rudenko, who had led the Soviet prosecution at Nuremberg, prepared the case. Marshal Ivan Konev presided over the special court, which sat in secret from 18 to 23 December 1953. There was no defense lawyer and no right of appeal. The procedure dated from a law of December 1934, and the purges had made wide use of it.",
+    "The charges mixed real murders with the claim that he had been a British spy since 1919. Beria, Merkulov, Kobulov, Dekanozov, Goglidze, Pavlo Meshyk and Lev Vlodzimirsky were all condemned and shot on 23 December. General Pavel Batitsky shot Beria. His ashes were buried in a common grave at the Donskoye cemetery in Moscow, where Yezhov's also lie.",
+    { h: "Aftermath" },
+    "In his secret speech of February 1956 Khrushchev called Beria a \"vile enemy\" who had murdered thousands of Communists. It was useful to blame him. It drew attention away from Stalin's other helpers, and from the arrests that Khrushchev had approved himself.",
+    "On 29 May 2000 Russia's Supreme Court turned down a request from his family to clear his name. It said that he had organized repression against his own people and could not count as a victim of it. Two of the men shot with him, Meshyk and Vlodzimirsky, had their sentences changed to 25 years in prison.",
+    { h: "What is disputed" },
+    { table: [
+      ["Question", "What the sources say"],
+      ["How many died in the Great Purge?", "Soviet records count 681,692 people shot in 1937 and 1938. Estimates of all deaths, with those in the camps, run up to 1.2 million."],
+      ["Did Beria end the purge?", "No. Stalin and the Politburo stopped the mass operations on 17 November 1938, eight days before Beria took over. He carried out the new policy."],
+      ["Did he kill Stalin?", "Molotov reported a boast. Jonathan Brent and Vladimir Naumov suspected poison, but thought that it would probably never be more than speculation."],
+      ["Was he a British spy?", "It was charged in 1953. No source found for this page supports it. In 1999 Nikita Petrov of the Memorial society spoke of \"outrageous judicial mistakes\" in the trial."],
+      ["Was he killed in June?", "His son Sergo believed so, and that a double stood trial. Beria's letters from prison, and Batitsky's own claim to have shot him, speak against it."],
+      ["Were bodies found at his house?", "The press has reported bones dug up near his Moscow house since the 1990s. This page found no report that says whose they were."]
+    ] }
+  ],
+  sources: ["getty-beria", "jansen-petrov-fall", "jansen-petrov-enemy", "jansen-yezhov", "hoover-great-terror", "viola-torture", "time-beria-yezhov", "msu-katyn-order", "msu-beria-march-1944", "msu-beria-july-1944", "ww2museum-prisons", { title: "The Second World War: A Complete History, revised edition (1991), chapter 15, page 201", publisher: "Martin Gilbert" }, "ahf-beria", "pbs-soviet-test", "smithsonian-stalin-death", "wilson-beria-korea", "wilson-german-uprising", "wilson-beria-letter", "msu-beria-plenum", "time-khrushchev-1970", "historytoday-beria", "time-beria-trial", "time-beria-death", "khrushchev-secret-speech", "moscowtimes-beria-1999", "voa-beria-2000", "ap-beria-dossier", "gazeta-beria-case", "pikhoia-beria", "wiki-beria", "wiki-yezhov", "wiki-yagoda", "wiki-great-purge", "wiki-lakoba", "wiki-abkhazia-terror", "wiki-chechen-deportation", "wiki-stalin-death", "wiki-amnesty-1953"],
+  uncertain: "His early years, the purge in Georgia, the death of Lakoba and the evidence about women rest mainly on Wikipedia, which cites Amy Knight's Beria: Stalin's First Lieutenant, Simon Sebag Montefiore's Stalin: The Court of the Red Tsar and other books. Those books were not read for this page. The file of his trial is closed, and most accounts of his fall come from the men who brought him down. The photo with Svetlana is dated 1931 on Wikimedia Commons and to the mid-1930s elsewhere."
+},
+{
   id: "aef-units-account", title: "The American Expeditionary Forces, unit by unit", era: "ww1", topic: "The AEF, unit by unit",
   intro: "One headquarters, three armies, nine corps, a vast supply service and four separate forces. This is what each one was, who led it and what it did.",
   five: {

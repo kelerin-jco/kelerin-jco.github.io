@@ -426,6 +426,30 @@ WWH.events([
   related: ["munich", "invasion-of-poland", "heydrich-lidice"]
 },
 {
+  id: "great-purge", date: "1936-08", end: "1938-11-17",
+  title: "Stalin's Great Purge",
+  era: "peace", place: "Soviet Union", topics: ["Revolution and politics", "Genocide and war crimes"],
+  who: "Joseph Stalin and his police chief, Nikolai Yezhov, against Communist leaders, army officers, peasants, national minorities and other Soviet citizens.",
+  summary: "Three show trials in Moscow condemned old leaders of the revolution. Behind them ran secret mass operations. Order 00447 of 30 July 1937 gave each region a number of people to shoot and a number to send to the camps. Soviet records count 681,692 people shot in 1937 and 1938.",
+  why: "Stalin wanted to destroy anyone who might oppose him, and to remove people he thought might help an enemy in a war. Historians still argue about the weight of each reason.",
+  result: "On 17 November 1938 the Politburo stopped the mass operations. Yezhov took the blame and lost his post to Lavrentiy Beria. The Red Army had lost most of its senior commanders less than three years before Germany invaded.",
+  sources: ["hoover-great-terror", "jansen-petrov-fall", "jansen-yezhov", "viola-torture", "wiki-great-purge"], check: "checked",
+  uncertain: "Estimates of all deaths, with those in the camps, run from 700,000 to 1.2 million. Figures for arrests run from 1.3 million to 2.5 million, depending on what is counted. The start and end dates also vary between historians.",
+  related: ["beria-nkvd", "nazi-soviet-pact", "barbarossa"]
+},
+{
+  id: "beria-nkvd", date: "1938-11-25",
+  title: "Beria replaces Yezhov as head of the Soviet secret police",
+  era: "peace", place: "Moscow", topics: ["Revolution and politics", "Intelligence"],
+  who: "Lavrentiy Beria, until then the party chief of Georgia, Nikolai Yezhov, whom he replaced, and Stalin, who chose them both.",
+  summary: "Stalin made Beria deputy head of the NKVD on 22 August 1938. Yezhov resigned on 23 November, and Beria took over on 25 November.",
+  why: "Stalin was ready to end the mass arrests and needed someone to blame. Beria had served him well in Georgia and came from outside Yezhov's circle.",
+  result: "Executions fell sharply and some prisoners were freed, but arrests and torture went on. Yezhov was arrested on 10 April 1939 and shot in February 1940. Beria ran the NKVD until the end of 1945.",
+  sources: ["jansen-petrov-fall", "jansen-petrov-enemy", "jansen-yezhov", "getty-beria", "time-beria-yezhov", "wiki-beria"], check: "checked",
+  uncertain: "One story says that Yezhov signed an order to arrest Beria, who learned of it and went to Stalin. Yezhov's biographers Marc Jansen and Nikita Petrov doubt it. Sources date Yezhov's death to 2, 3 or 4 February 1940.",
+  related: ["great-purge", "katyn", "beria-fall"]
+},
+{
   id: "nazi-soviet-pact", date: "1939-08-23",
   title: "The Nazi-Soviet Pact",
   era: "peace", place: "Moscow", topics: ["Diplomacy", "Treaty", "Turning point"],

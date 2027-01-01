@@ -109,5 +109,41 @@ WWH.events([
   "nuremberg-executions",
   "hess-flight"
  ]
+},
+{
+  id: "soviet-atomic-test", date: "1949-08-29",
+  title: "The first Soviet atomic bomb",
+  era: "trials", place: "Semipalatinsk, Kazakhstan", topics: ["Technology", "Intelligence"],
+  who: "Lavrentiy Beria, who ran the project for Stalin, Igor Kurchatov, its scientific director, and thousands of scientists, soldiers and prisoners.",
+  summary: "Early on 29 August 1949 the Soviet Union set off its first atomic bomb on the steppe of Kazakhstan. Its force was about 20,000 tons of TNT, close to that of the first American test. Beria watched, and then reported to Stalin.",
+  why: "After Hiroshima Stalin wanted a bomb of his own as fast as possible, and put Beria in charge. The design followed the American plutonium bomb, which Klaus Fuchs and others had betrayed.",
+  result: "An American aircraft picked up the fallout on 3 September, and President Truman told the world on 23 September. The United States no longer had the bomb to itself.",
+  sources: ["ahf-beria", "pbs-soviet-test", "wiki-rds1"], check: "checked",
+  uncertain: "The sources give the force as about 20 or 22 kilotons, and the time as 6 or 7 a.m.",
+  related: ["hiroshima", "atomic-spies", "beria-fall"]
+},
+{
+  id: "stalin-death", date: "1953-03-05",
+  title: "The death of Stalin",
+  era: "trials", place: "Kuntsevo, near Moscow", topics: ["Revolution and politics", "Turning point"],
+  who: "Joseph Stalin, and the men around him: Lavrentiy Beria, Georgy Malenkov, Nikita Khrushchev and Vyacheslav Molotov.",
+  summary: "Stalin dined with his inner circle on the night of 28 February. Late on 1 March his staff found him helpless on the floor of his country house. Doctors came only the next morning. He died at 9:50 p.m. on 5 March.",
+  why: "He had suffered a stroke. His staff said that they had been afraid to disturb him, and his colleagues waited for hours before they sent for doctors.",
+  result: "Malenkov became premier, with Beria as first deputy and master of the police. Within four months the others had turned on Beria.",
+  sources: ["smithsonian-stalin-death", "wiki-stalin-death", "time-khrushchev-1970"], check: "checked",
+  uncertain: "Some writers suspect that Beria poisoned Stalin or delayed the doctors on purpose. Jonathan Brent and Vladimir Naumov found that the final report had left out bleeding in the stomach, but they thought that murder would probably remain speculation.",
+  related: ["beria-fall", "great-purge"]
+},
+{
+  id: "beria-fall", date: "1953-06-26", end: "1953-12-23",
+  title: "Beria is arrested, tried and shot",
+  era: "trials", place: "Moscow", topics: ["Revolution and politics"],
+  who: "Lavrentiy Beria, against Nikita Khrushchev, Georgy Malenkov and the other Soviet leaders, with generals led by Georgy Zhukov and Kirill Moskalenko.",
+  summary: "Khrushchev accused Beria at a meeting of the Presidium in the Kremlin on 26 June 1953. Malenkov pressed a hidden button, and armed officers came in and arrested him. A secret court under Marshal Ivan Konev tried him from 18 to 23 December, without a defense lawyer or appeal. He was shot the same day.",
+  why: "He controlled the police and was moving fast on his own account. The others feared that he would take power and destroy them.",
+  result: "Six of his closest aides were shot with him. The party took the police back under its control, and Khrushchev rose to lead the country. In 2000 Russia's Supreme Court refused to clear Beria's name.",
+  sources: ["time-khrushchev-1970", "wilson-beria-letter", "msu-beria-plenum", "time-beria-trial", "time-beria-death", "historytoday-beria", "voa-beria-2000"], check: "checked",
+  uncertain: "Those who took part told the arrest differently, each to his own credit. Beria's son believed that his father was killed on 26 June and that a double stood trial. The charge that he was a British spy is not supported by any source found for this page.",
+  related: ["stalin-death", "beria-nkvd", "katyn", "soviet-atomic-test"]
 }
 ]);
