@@ -1257,5 +1257,11 @@ WWH.log([
   title: "Nimitz signs the Japanese surrender",
   note: "A US Navy photo of Chester Nimitz signing for the United States aboard USS Missouri, sent by Joseph O'Malley, beside the photo of Douglas MacArthur.",
   changed: { events: ["japan-surrenders"] }
+},
+{
+  at: "2027-01-01T15:58-06:00", from: "2027-01-01T15:56-06:00",
+  title: "The Rising Sun flag for Japan's sailors and soldiers",
+  note: "The navy's Rising Sun ensign, drawn after a picture Joseph O'Malley sent, now stands beside the national flag of 25 Japanese sailors and naval airmen of the Second World War. Two generals got the army's war flag, which others already had.",
+  changed: { people: ["yamamoto", "ugaki", "nagumo", "yamaguchi", "kusaka", "genda", "fuchida", "tomonaga", "kaku", "yanagimoto", "okada-jisaku", "egusa", "murata", "fujita", "kondo", "kurita", "tanaka-raizo", "tanabe", "yoshikawa", "sakamaki", "kaizuka", "kishi", "jo-eiichiro", "abe-toshio", "kinashi", "hyakutake", "horii"] }
 }
 ]);

@@ -92,6 +92,7 @@ const WWH = {
     "italian-republic": { name: "Italian Republic", file: "italy-plain", country: "Italy" },
     "japan": { name: "Japan", file: "japan" },
     "japan-army": { name: "Imperial Japanese Army, war flag", file: "japan-army", country: "Japan" },
+    "japan-navy": { name: "Imperial Japanese Navy, Rising Sun ensign", file: "japan-navy", country: "Japan" },
     "poland": { name: "Poland", file: "poland" },
     "belgium": { name: "Belgium", file: "belgium" },
     "czechoslovakia": { name: "Czechoslovakia", file: "czechoslovakia" },
