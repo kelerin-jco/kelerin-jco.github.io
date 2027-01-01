@@ -1138,5 +1138,10 @@ WWH.log([
   at: "2027-01-01T11:22-06:00", from: "2027-01-01T11:21-06:00",
   title: "Emblem names centered",
   note: "On each biography, the names of the flags and service emblems now sit centered under their pictures."
+},
+{
+  at: "2027-01-01T11:23-06:00", from: "2027-01-01T11:23-06:00",
+  title: "Why I started it, at greater length",
+  note: "The section on the About page now tells of the book that began Joseph O'Malley's interest, his photographs of Normandy, and what he wanted the index to be."
 }
 ]);
