@@ -1212,5 +1212,11 @@ WWH.log([
   note: "How Andrew Higgins of New Orleans developed the landing craft of the Second World War, where they were used, why they worked and where they failed. With events on the ramp test of 1941 and the Battle of Tarawa, and five biographies.",
   added: { stories: ["higgins-boats"], events: ["higgins-ramp-test", "tarawa"], people: ["andrew-higgins", "victor-krulak", "holland-smith", "david-shoup", "douglas-munro"] },
   changed: { events: ["guadalcanal", "d-day"] }
+},
+{
+  at: "2027-01-01T12:14-06:00",
+  title: "The Red Army star",
+  note: "The red star with hammer and sickle, the emblem of the Red Army, on the biographies of its 13 soldiers and commanders. It replaces the general army drawing.",
+  changed: { people: ["zhukov", "voroshilov", "govorov", "meretskov", "vlasov", "trotsky", "chuikov", "vasilevsky", "rokossovsky", "zaitsev", "konev", "moskalenko", "batitsky"] }
 }
 ]);

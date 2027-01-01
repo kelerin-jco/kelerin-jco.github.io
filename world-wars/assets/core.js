@@ -123,7 +123,7 @@ const WWH = {
      Commons for its people of the Second World War, us-merchant-marine.svg, our drawing
      after a patch Joe sent, us-army-air-forces.svg, our drawing after the aircraft star and bars he sent (the white edge keeps it
      visible on the dark page), us-third-army.svg, our drawing after the Third Army shoulder patch he sent,
-     us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), and marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), red-army.svg, our drawing after the red star with hammer and sickle he sent, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   branches: {
     "us-navy": { name: "US Navy", file: "navy" },
@@ -174,7 +174,7 @@ const WWH = {
     "russian-navy": { name: "Imperial Russian Navy", file: "navy" },
     "soviet-navy": { name: "Soviet Navy", file: "navy" },
     "white-army": { name: "White forces, Russian Civil War", file: "army" },
-    "red-army": { name: "Red Army", file: "army" },
+    "red-army": { name: "Red Army", file: "red-army", shape: "patch", note: "The red star was the emblem of the Red Army. It carried a hammer and plough from 1918 and the hammer and sickle from 1922. The Red Army was renamed the Soviet Army in February 1946." },
     "nkvd": { name: "NKVD, Soviet secret police", file: "intelligence" },
     "gru": { name: "Soviet military intelligence", file: "intelligence" },
     "french-army": { name: "French Army", file: "army" },
