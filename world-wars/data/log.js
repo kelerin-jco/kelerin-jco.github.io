@@ -1150,5 +1150,10 @@ WWH.log([
   note: "Both American airborne divisions from their first drop to the end of the war: the landings that went wrong, the losses by campaign, the heroism and what could have gone better. With a map, six events and fifteen biographies.",
   added: { stories: ["airborne-divisions-account"], events: ["sicily-airborne","la-fiere","carentan","bastogne-siege","cheneux","wobbelin"], people: ["william-c-lee","mcauliffe","gerald-higgins","don-pratt","robert-sink","howard-johnson","julian-ewell","richard-winters","robert-cole","deglopper","towle","leonard-funk","reuben-tucker","gorham","roy-lindquist"] },
   changed: { events: ["italy-surrenders", "airborne-normandy", "bulge", "hells-highway", "auschwitz-liberated"] }
+},
+{
+  at: "2027-01-01T11:31-06:00", from: "2027-01-01T11:31-06:00",
+  title: "The books behind the site",
+  note: "The About page now names the books that Joseph O'Malley has read: Shirer, Gilbert, D'Este on Patton and Salisbury on Leningrad."
 }
 ]);
