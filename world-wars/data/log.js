@@ -1155,5 +1155,11 @@ WWH.log([
   at: "2027-01-01T11:31-06:00", from: "2027-01-01T11:31-06:00",
   title: "The books behind the site",
   note: "The About page now names the books that Joseph O'Malley has read: Shirer, Gilbert, D'Este on Patton and Salisbury on Leningrad."
+},
+{
+  at: "2027-01-01T11:32-06:00", from: "2027-01-01T11:24-06:00",
+  title: "Descriptions for the pictures in the biographies",
+  note: "Every portrait, silhouette, flag and service emblem in the biographies now has a text description (alt text) for people who use a screen reader.",
+  changed: { people: ["albrecht-haushofer", "elisabeth-schleicher", "rhodes", "conger", "john-j-kelly", "frederick-the-great", "nathan-rothschild", "victor-rothschild", "freisler", "cunningham", "woodfill", "zaitsev", "millin", "chuikov", "lacey", "ley"] }
 }
 ]);
