@@ -101,7 +101,7 @@ const withFaces = (t, extra, first) => {
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["weapons.html", "Weapons", "weapons"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2027-01-01T10:53-06:00";
+const REVISED = "2027-01-01T11:00-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -128,6 +128,8 @@ const rights = p => !p.url ? esc(p.rights) : p.license ? `<a href="${esc(p.url)}
 /* A photo with "zoom" opens the full picture when it is selected. "byline" is a credit line in the photographer's own words. */
 const photoFig = p => `<figure>${p.zoom ? `<a href="assets/photos/${esc(p.src)}">${photoImg(p, p.alt)}</a>` : photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>${p.byline ? esc(p.byline) : `${esc(p.label || "Photo")}: ${esc(p.credit)}. ${rights(p)}`}</span></figcaption></figure>`;
 
+if ($("#totals")) $("#totals").innerHTML = [[WWH.ev.length, "events", "timeline.html"], [WWH.st.length, "backstories", "backstories.html"], [WWH.pe.length, "biographies", "biographies.html"], [WWH.mp.length, "maps", "maps.html"]].map(([n, t, u]) => `<li><a class="ui" href="${u}"><b>${n}</b>${t}</a></li>`).join("");
+
 if (page === "home") {
   const lo = 1870, hi = Math.max(1949, ...WWH.ev.map(e => parts(e.date)[0])), n = {};
   WWH.ev.forEach(e => { const y = parts(e.date)[0]; n[y] = (n[y] || 0) + 1; });
@@ -142,7 +144,6 @@ if (page === "home") {
   const widths = n => n < 5 ? Array(n).fill(n) : n === 5 ? [2, 2, 3, 3, 3] : [...(n % 3 === 1 ? [2, 2, 2, 2] : n % 3 === 2 ? [2, 2] : []), ...Array(n % 3 === 1 ? n - 4 : n % 3 === 2 ? n - 2 : n).fill(3)];
   const subjects = r => { const l = WWH.st.filter(s => s.topic && s.photo && s.era === r.id), w = widths(l.length); return l.map((s, i) => `<li class="w${w[i]}"><a href="${stUrl(s)}"><span class="pic">${photoImg(s.photo, "")}</span><div><h3>${esc(s.topic)}</h3><p>${esc(s.intro)}</p></div></a></li>`).join(""); };
   $("#eras").innerHTML = WWH.eras.map(r => `<section class="period"><header><h2>${r.name}</h2><span class="date">${r.years}</span><p class="ui"><a href="timeline.html?era=${r.id}">${WWH.ev.filter(e => e.era === r.id).length} events on the timeline</a></p></header><ul class="shelf">${subjects(r)}</ul></section>`).join("");
-  $("#totals").innerHTML = [[WWH.ev.length, "events", "timeline.html"], [WWH.st.length, "backstories", "backstories.html"], [WWH.pe.length, "biographies", "biographies.html"], [WWH.mp.length, "maps", "maps.html"]].map(([n, t, u]) => `<li><a class="ui" href="${u}"><b>${n}</b>${t}</a></li>`).join("");
   $("#faces").innerHTML = ["franz-ferdinand", "wilson", "nicholas-ii", "churchill", "zhukov", "savicheva", "wallenberg", "jackson"].map(id => WWH.pe.find(p => p.id === id)).filter(p => p?.photo).map(p => `<li><a href="${peUrl(p)}">${photoImg(p.photo, "")}<b>${esc(p.name)}</b></a></li>`).join("");
   $("#news").innerHTML = [...WWH.lg].sort((a, b) => new Date(b.at) - new Date(a.at)).filter(x => x.added).slice(0, 4).map(x => `<li><b>${esc(x.title)}</b><time class="ui" datetime="${esc(x.at)}">${dayOf(x.at)}</time></li>`).join("");
 }

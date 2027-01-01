@@ -21,7 +21,7 @@ module.exports = (WWH, root) => {
   for (const p of people) (letters[p.sort.normalize("NFD").replace(/[\u0300-\u036f]/g, "")[0].toUpperCase()] ??= []).push(p);
   const years = p => p.died ? `${parts(p.born)[0]}–${parts(p.died)[0]}` : `born ${parts(p.born)[0]}`;
   const newest = WWH.lg.map(l => l.at).sort((a, b) => new Date(a) - new Date(b)).at(-1);
-  const sections = [["timeline", "Timeline", `${events.length} events in date order`], ["events", "Index", "the same events from A to Z"], ["backstories", "Backstories", `${WWH.st.length} longer accounts that connect the events`], ["biographies", "Biographies", `${people.length} people, by country and role`], ["weapons", "Weapons", "tanks, aircraft and warships"], ["maps", "Maps", `${WWH.mp.length} campaign maps`], ["about", "About", "how this index works, and its sources"], ["log", "Log of additions", "what was added, and when"]];
+  const sections = [["timeline", "Timeline", `${events.length} events in date order`], ["events", "Index", "the same events from A to Z"], ["backstories", "Backstories", `${WWH.st.length} longer accounts that connect the events`], ["biographies", "Biographies", `${people.length} people, by country and role`], ["weapons", "Weapons", "tanks, aircraft and warships"], ["maps", "Maps", `${WWH.mp.length} campaign maps`], ["about", "About", "what the index covers, how it works, and its sources"], ["log", "Log of additions", "what was added, and when"]];
   const html = `<noscript>
 <div class="band nojs"><div class="wrap">
 <p><b>JavaScript is turned off in your browser, so this is the plain version of the home page.</b> It lists every backstory, event and biography in the index. The full pages behind the links, and the search, need JavaScript turned on.</p>

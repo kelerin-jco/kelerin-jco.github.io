@@ -1103,5 +1103,10 @@ WWH.log([
   note: "The airborne landings in the Netherlands and the bridges to Arnhem: the plan and the warnings, Hell's Highway, the crossing of the Waal, the stand at the bridge, Oosterbeek, the night escape and the Hunger Winter, with a map, six events, nineteen biographies and Arnhem today.",
   added: { stories: ["market-garden-account"], events: ["market-garden", "hells-highway", "nijmegen-bridge", "arnhem-bridge", "oosterbeek", "dutch-hunger-winter"], people: ["frederick-browning", "brereton", "gavin", "vandervoort", "julian-cook", "joe-mann", "jan-van-hoof", "roy-urquhart", "john-frost", "grayburn", "queripel", "david-lord", "baskeyfield", "robert-cain", "hackett", "sosabowski", "bittrich", "kate-ter-horst", "brian-urquhart"] },
   changed: { events: ["antwerp-liberated", "battle-of-the-scheldt", "bulge"] }
+},
+{
+  at: "2027-01-01T11:00-06:00", from: "2027-01-01T10:59-06:00",
+  title: "A new About page",
+  note: "The World Wars, Explained: what the index covers, section by section, where the facts and photographs come from, and how the checking works."
 }
 ]);
