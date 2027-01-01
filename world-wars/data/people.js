@@ -463,7 +463,7 @@ WWH.people([
   bio: ["Neurath was foreign minister from June 1932 until Ribbentrop replaced him in February 1938. In March 1939 he was sent to govern occupied Bohemia and Moravia. He lost real power there in September 1941.", "At Nuremberg he was found guilty on all four counts and sentenced to 15 years. He was released in 1954 because of ill health."] },
 { id: "ley", name: "Robert Ley", sort: "Ley, Robert", born: "1890-02-15", bornAt: "Niederbreidenbach, Germany", died: "1945-10-25", diedAt: "Nuremberg, by suicide",
   flags: ["nazi"], roles: ["politics", "accused"],
-  photo: { src: "people/ley.jpg", alt: "Robert Ley in a dark coat and hat, with soldiers behind him. The photo is very dark", credit: "SHAEF, 1945", url: "https://commons.wikimedia.org/wiki/File:Robert_Ley_arrested.jpg" },
+  photo: { src: "people/ley.jpg", credit: "Photographer unknown, 1933, German Federal Archives, Bild 183-2008-0922-501 (cropped)", url: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2008-0922-501,_Robert_Ley.jpg", license: "CC BY-SA 3.0 DE" },
   role: "Head of the German Labour Front", names: ["Robert Ley", "Ley"], wiki: "Robert_Ley",
   bio: ["Ley was put in charge of the German Labour Front in May 1933 and was also a senior organizer of the Nazi Party.", "He was charged at Nuremberg but hanged himself in his cell before the trial began."], uncertain: "The linked article gives both 24 and 25 October 1945 for his death." },
 { id: "krupp", name: "Gustav Krupp", sort: "Krupp, Gustav", born: "1870-08-07", bornAt: "The Hague, Netherlands", died: "1950-01-16", diedAt: "near Werfen, Austria",

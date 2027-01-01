@@ -1199,5 +1199,11 @@ WWH.log([
   note: "Eleven public domain photos of Patton from 1912 to his funeral in 1945, more on his life, and a biography of William George Meeks, the orderly shown in the film Patton.",
   added: { people: ["meeks"] },
   changed: { people: ["patton"] }
+},
+{
+  at: "2027-01-01T12:10-06:00", from: "2027-01-01T12:08-06:00",
+  title: "A clearer photo of Robert Ley",
+  note: "A 1933 portrait from the German Federal Archives replaces the dark photo of his arrest. It now also appears in the Nuremberg account.",
+  changed: { stories: ["making-of-nuremberg"], people: ["ley"] }
 }
 ]);

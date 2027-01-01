@@ -2448,7 +2448,6 @@ WWH.stories([
   photo: { src: "nuremberg-dock.jpg", alt: "The accused sit in two rows in the dock, with military police standing behind them",
     caption: "The accused in the dock at Nuremberg, 1945 or 1946.",
     credit: "Ray D'Addario, US National Archives, 540127", url: "https://commons.wikimedia.org/wiki/File:Nuremberg_Trials._Looking_down_on_defendants_dock,_circa_1945-1946._-_NARA_-_540127.jpg" },
-  faces: { "Robert Ley": "" },
   body: [
     "On 20 November 1945, in a repaired courthouse in a ruined German city, 21 men sat down in the dock. They had run the foreign policy, armies, police, economy and propaganda of Nazi Germany. Over the next ten months they were tried for planning a war, for the way it was fought, and for the murder of civilians on a scale that had no legal name when it began.",
     "Hitler, Himmler and Goebbels were not there. All three had killed themselves in the last weeks of the war or just after it.",
