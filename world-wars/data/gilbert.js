@@ -17,7 +17,7 @@ WWH.gilbert = {
   ],
   events: {
     "nazi-soviet-pact": [1, 1], "invasion-of-poland": [1, 2], "soviet-invasion-poland": [1, 1], "winter-war": [3, 4], "katyn": [4, 4], "denmark-norway": [4, 7], "fall-of-france": [5, 8], "dunkirk": [6, 6], "battle-of-britain": [8, 10], "eagle-day": [8, 9], "hardest-day": [9, 9], "battle-of-britain-day": [9, 9], "sea-lion": [8, 10], "tripartite-pact": [10, 10], "warsaw-ghetto": [10, 11],
-    "balkans-1941": [11, 13], "barbarossa": [14, 15], "atlantic-charter": [17, 17], "leningrad": [17, 29], "babyn-yar": [17, 18], "moscow-1941": [20, 20], "pearl-harbor": [21, 21], "germany-declares-war-us": [20, 21],
+    "balkans-1941": [11, 13], "denmark-strait": [14, 14], "bismarck-sunk": [14, 17], "barbarossa": [14, 15], "atlantic-charter": [17, 17], "leningrad": [17, 29], "babyn-yar": [17, 18], "moscow-1941": [20, 20], "pearl-harbor": [21, 21], "germany-declares-war-us": [20, 21],
     "wannsee": [22, 22], "singapore": [22, 23], "bataan": [23, 23], "midway": [24, 24], "treblinka-deportations": [25, 26], "guadalcanal": [26, 29], "el-alamein": [27, 28], "stalingrad": [26, 30], "casablanca": [29, 29],
     "u-559": [27, 28], "operation-torch": [27, 28], "new-guinea-1942": [25, 29], "naval-battle-guadalcanal": [27, 27], "toulon-scuttling": [28, 28], "barents-sea": [28, 29], "sidi-bou-zid": [30, 30], "kasserine": [30, 30], "kharkov-1943": [30, 31], "convoy-battles-1943": [30, 31],
     "ghetto-uprising": [31, 31], "kursk": [32, 34], "italy-surrenders": [32, 33], "fall-of-mussolini": [32, 32], "gran-sasso-raid": [33, 33], "verona-trial": [35, 35], "mussolini-killed": [47, 47], "moscow-declaration": [33, 33], "tehran": [33, 34], "hungary-deportations": [36, 39], "overlord": [38, 40], "d-day": [38, 38], "bagration": [38, 40],

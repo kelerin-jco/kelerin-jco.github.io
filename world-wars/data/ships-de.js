@@ -2030,13 +2030,14 @@ WWH.ships([
     { d: "1941-05-05", k: "s", t: "Adolf Hitler visited the ship at Gotenhafen (Gdynia) with Field Marshal Wilhelm Keitel. Admiral Günther Lütjens showed him around, and he stayed about four hours." },
     { d: "1941-05-19", k: "s", t: "Sailed from Gotenhafen with Prinz Eugen on Operation Rheinübung, to attack Atlantic convoys." },
     { d: "1941-05-24", k: "b", t: "Battle of the Denmark Strait. Sank the battlecruiser HMS Hood, of whose crew three survived, and damaged HMS Prince of Wales. Three hits cost her fuel." },
+    { d: "1941-05-24", k: "d", t: "Swordfish aircraft from HMS Victorious hit her amidships with a torpedo. One man was killed." },
     { d: "1941-05-26", k: "d", t: "Swordfish aircraft from HMS Ark Royal hit her stern with a torpedo and jammed the rudders." },
-    { d: "1941-05-27", k: "f", t: "Shelled by HMS King George V and Rodney until she was a wreck. She sank at 10:39 or 10:40; 114 of more than 2,200 men survived." },
+    { d: "1941-05-27", k: "f", t: "Shelled by HMS King George V and Rodney until she was a wreck. She sank between 10:37 and 10:40; about 115 of more than 2,200 men survived." },
     { d: "1989-06", k: "s", t: "Robert Ballard's expedition found the wreck." }
   ],
   losses: [
-    { d: "1941-05-26", t: "Torpedo hit from Swordfish aircraft", killed: "1", wounded: "5", note: "This was the hit amidships in the first carrier attack.", one: true },
-    { d: "1941-05-27", t: "Sunk west of Brest", killed: "about 2,100", wounded: "not found", note: "Worked out from 114 survivors of more than 2,200 on board. Admiral Günther Lütjens and Captain Ernst Lindemann were among the dead.", one: true }
+    { d: "1941-05-24", t: "Torpedo hit from Swordfish aircraft of HMS Victorious", killed: "1", wounded: "5 or 6", note: "This was the hit amidships in the first carrier attack, about midnight." },
+    { d: "1941-05-27", t: "Sunk west of Brest", killed: "about 2,100", wounded: "not found", note: "Worked out from about 115 survivors of more than 2,200 on board. Sources count 114, 115 or 116, and one man died the day after he was saved. Admiral Günther Lütjens and Captain Ernst Lindemann were among the dead.", one: true }
   ],
   captains: [
     { name: "Ernst Lindemann", from: "1940-08-24", to: "1941-05-27", killed: true, person: "lindemann" }
@@ -4817,7 +4818,7 @@ WWH.fleet([
 { d: "1941-01-22", to: "1941-03-22", navies: ["de"], title: "Operation Berlin", text: "Two months in the Atlantic cost the Allies 22 merchant ships.", ships: ["de-scharnhorst", "de-gneisenau"] },
 { d: "1941-04-04", navies: ["de"], title: "Thor sinks HMS Voltaire", text: "The raider beats a British auxiliary cruiser in the Atlantic, her third such fight.", ships: ["de-thor"] },
 { d: "1941-05-08", navies: ["de"], title: "Pinguin blows up", text: "HMS Cornwall catches her off the Seychelles. Most of her crew and some 200 prisoners die.", ships: ["de-pinguin"] },
-{ d: "1941-05-19", to: "1941-05-27", navies: ["de"], title: "The chase of the Bismarck", text: "Bismarck sinks HMS Hood on 24 May. A torpedo jams her rudders on 26 May, and the British Home Fleet sinks her the next morning.", ships: ["de-bismarck", "de-prinz-eugen"] },
+{ d: "1941-05-19", to: "1941-05-27", navies: ["de"], title: "The chase of the Bismarck", event: "bismarck-sunk", text: "Bismarck sinks HMS Hood on 24 May. A torpedo jams her rudders on 26 May, and the British Home Fleet sinks her the next morning.", ships: ["de-bismarck", "de-prinz-eugen"] },
 { d: "1941-09-07", navies: ["de"], title: "Bremse saves her convoy", text: "Two British cruisers sink the training ship off the Arctic coast. The troopships escape.", ships: ["de-ml-ww2"] },
 { d: "1941-11-19", to: "1941-11-20", navies: ["de"], title: "Kormoran and HMAS Sydney", text: "The raider surprises the Australian cruiser at close range. Sydney is lost with all 645 men, and Kormoran is scuttled.", ships: ["de-kormoran"] },
 { d: "1941-11-22", navies: ["de"], title: "Atlantis is sunk", text: "HMS Devonshire surprises the most successful raider of the war while she refuels a submarine.", ships: ["de-atlantis"] },

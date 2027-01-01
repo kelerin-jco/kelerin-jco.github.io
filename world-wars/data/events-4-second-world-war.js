@@ -22,7 +22,7 @@ WWH.events([
     "About 3,500 merchant ships were lost in the Atlantic and 36,000 merchant seamen died. Many were from India, China and other parts of the empire. Germany lost 783 submarines and about 30,000 of their crews, the worst loss rate of any German force."
   ],
   sources: ["iwm-atlantic", "iwm-turing", "wiki-atlantic", { title: "The Second World War: A Complete History, revised edition (1991), chapters 31 and 48, pages 431 and 689", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The totals for ships and lives come from Wikipedia and differ from one history to another, because some count the whole war at sea. Martin Gilbert gives lower figures: 754 of 863 submarines lost, 27,491 of their men killed, and 2,800 Allied merchant ships sunk.",
-  related: ["drumbeat", "pq-17", "liberty-ships", "u-559", "convoy-battles-1943", "convoys-1917", "ultra", "lend-lease", "d-day"]
+  related: ["denmark-strait", "bismarck-sunk", "drumbeat", "pq-17", "liberty-ships", "u-559", "convoy-battles-1943", "convoys-1917", "ultra", "lend-lease", "d-day"]
 },
 {
   id: "rationing-britain", date: "1940-01-08", end: "1954-07-04",
@@ -379,6 +379,61 @@ WWH.events([
   why: "Hitler wanted to rescue Italy's failed attack on Greece and secure his southern flank before attacking the Soviet Union.",
   result: "Harsh occupation, famine in Greece and a bitter partisan war in Yugoslavia followed.",
   sources: ["ushmm-dates", "ushmm-ww2", { title: "The Second World War: A Complete History, revised edition (1991), chapters 11 and 13, pages 149, 166 and 169 to 170", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The date and countries match the linked pages. Martin Gilbert confirms that Hitler was coming to Mussolini's help. The occupation still needs a closer check.", related: ["barbarossa"]
+},
+{
+  era: "ww2",
+  check: "checked",
+  id: "denmark-strait",
+  date: "1941-05-24",
+  title: "HMS Hood is lost in the Denmark Strait",
+  place: "Denmark Strait, between Greenland and Iceland",
+  topics: ["Battle","Naval"],
+  who: "The battleship Bismarck and the cruiser Prinz Eugen under Günther Lütjens, against HMS Hood and HMS Prince of Wales under Lancelot Holland. The cruisers of Frederic Wake-Walker had found the Germans.",
+  summary: "At dawn two British and two German ships met west of Iceland. After about eight minutes a shell from the Bismarck blew up the magazines of the Hood, and she sank in some three minutes. Prince of Wales was hit seven times and turned away.",
+  why: "The Germans were breaking out to attack convoys. The Denmark Strait was one of the few ways into the Atlantic, and the British were waiting there.",
+  result: "Of 1,418 men in the Hood three were saved. But Prince of Wales had hit the Bismarck three times. The raider lost fuel, left a trail of oil and turned for France, and the whole of the British fleet went after her.",
+  ships: {"de-bismarck":["a shell from the [Bismarck] blew up"],"gb-hood":["1,418 men in the [Hood] three"],"gb-prince-of-wales-1939":["13 men of [Prince of Wales] died"]},
+  more: [
+    {"map":"bismarck-1941"},
+    {"h":"The eight minutes"},
+    {"table":[["Time on 24 May","What happened"],["5:35","Prince of Wales sights the Germans at about 17 miles."],["5:52","Hood opens fire at about 26,500 yards."],["5:53 to 5:55","The Germans reply, and both aim at Hood."],["About 6:00","A salvo hits Hood as she turns. Her after magazines explode."],["6:04 to 6:13","Prince of Wales breaks off behind smoke."]]},
+    {"h":"Why she blew up"},
+    "The Hood was designed in the First World War, before the navy had learned all the lessons of Jutland. Her deck armor was thin. A second board of inquiry, which heard far more witnesses than the first, agreed that a 15-inch shell had set off the magazines near the stern. Her wreck was found in July 2001.",
+    {"h":"The men"},
+    "Ted Briggs, Bob Tilburn and William Dundas were picked up by the destroyer Electra after two or three hours. Lancelot Holland and Captain Ralph Kerr went down with the ship. 13 men of Prince of Wales died, and nine were wounded. No one on the German ships was killed."
+  ],
+  gallery: [{"src":"bismarck-hood-last-photo-1941.jpg","alt":"A large warship in the distance, seen past the raised guns of another ship.","caption":"The last photograph of HMS Hood, taken from HMS Prince of Wales on 24 May 1941 as they went into action.","credit":"Photographer unknown, Imperial War Museums HU 50190","url":"https://commons.wikimedia.org/wiki/File:HOOD023.jpg"},{"src":"bismarck-firing-1941.jpg","alt":"A battleship on a grey sea with two large clouds of gun smoke above her.","caption":"The Bismarck firing at HMS Prince of Wales in the Denmark Strait, 24 May 1941, seen from Prinz Eugen.","credit":"Lagemann, German Federal Archives","url":"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1984-055-13,_Schlachtschiff_Bismarck,_Seegefecht.jpg","license":"CC BY-SA 3.0 DE"}],
+  sources: ["bis-strait","bis-rn-hood","bis-iwm","en-ship-hms-hood","bis-kb-rhein",{"title":"The Second World War: A Complete History, revised edition (1991), chapters 14 and 17, pages 185, 186 and 227","publisher":"Martin Gilbert"}],
+  uncertain: "Most sources give 1,415 dead. Others have 1,419 aboard or 1,428 dead, and Martin Gilbert a crew of 1,500. What path the fatal shell took cannot be known. Accounts give two hours or three for the time the survivors spent in the water.",
+  related: ["bismarck-sunk","battle-of-the-atlantic","jutland"]
+},
+{
+  era: "ww2",
+  check: "checked",
+  id: "bismarck-sunk",
+  date: "1941-05-24",
+  end: "1941-05-27",
+  title: "The hunt for the Bismarck and her sinking",
+  place: "North Atlantic, west of Brest",
+  topics: ["Battle","Naval","Air war","Intelligence"],
+  who: "The Bismarck under Günther Lütjens and Captain Ernst Lindemann, against the Home Fleet of John Tovey, the Force H of James Somerville with the carrier Ark Royal, and the destroyers of Philip Vian.",
+  summary: "For three days the British hunted the ship that had sunk HMS Hood. They lost her, found her again from the air, and crippled her with a torpedo from a Swordfish biplane. On 27 May HMS Rodney and HMS King George V shot her to pieces, and she sank at about 10:40 in the morning.",
+  why: "A battleship loose on the convoy routes could have cut Britain's supplies. After the Hood it was also a matter of pride, and of showing neutral America that Britain could still win.",
+  result: "About 2,100 Germans died and some 115 were saved. The raid had not sunk one merchant ship. Hitler sent no more battleships into the Atlantic, and the sea war was left to the submarines.",
+  ships: {"gb-king-george-v-1939-ship":["Rodney and HMS [King George V] shot"],"de-bismarck":["men died with the [Bismarck] is"],"gb-sheffield":["killed three men of the [Sheffield]."]},
+  more: [
+    {"map":"bismarck-1941"},
+    {"h":"Three days"},
+    {"table":[["When","What happened"],["24 May, evening","Prinz Eugen slips away to the south. Swordfish from HMS Victorious hit the German ship once, with little effect."],["25 May, about 3:00","The shadowing cruisers lose her. Later that morning Lütjens sends a long radio message."],["26 May, 10:10","A Catalina with the American Leonard B. Smith at the controls finds her, about 700 miles from Brest."],["26 May, 15:50","Swordfish from Ark Royal attack HMS Sheffield by mistake."],["26 May, from 20:47","The second attack. One torpedo jams the rudders."],["Night","Destroyers, among them the Polish Piorun, keep her crew awake."],["27 May, 8:47","The battleships open fire."],["27 May, about 9:30","All her main guns are silent. Her crew prepare to scuttle her."],["27 May, 10:37 to 10:40","After torpedoes from HMS Dorsetshire she sinks."]]},
+    {"h":"The rescue"},
+    "Some 800 men were in the sea. Dorsetshire and Maori had taken about 110 aboard when a periscope was reported, and the ships left. U-74 and a German weather ship saved five more.",
+    {"h":"The cost to the British"},
+    "Shell splinters killed three men of the Sheffield. On 28 May German bombers sank the destroyer Mashona, and 46 of her crew died."
+  ],
+  gallery: [{"src":"bismarck-rodney-firing-1941.jpg","alt":"A warship low on the horizon under a cloud of gun smoke, with another smoke cloud far to the left.","caption":"HMS Rodney, right, fires at the Bismarck, whose smoke is on the left, 27 May 1941.","credit":"Royal Navy, Imperial War Museums MH 15931","url":"https://commons.wikimedia.org/wiki/File:Rodney_firing_on_Bismarck.png"},{"src":"bismarck-survivors-1941.jpg","alt":"Looking down a ship's side at dozens of men in the water, holding on to ropes.","caption":"Men of the Bismarck are pulled up the side of HMS Dorsetshire, 27 May 1941.","credit":"Royal Navy, Imperial War Museums ZZZ 3130C","url":"https://commons.wikimedia.org/wiki/File:HMS_Dorsetshire_Bismarck_survivors.jpg"}],
+  sources: ["bis-tovey","bis-tovey-hunt","bis-tovey-end","bis-somerville","bis-last","bis-kb-last","bis-navweaps","bis-iwm","bis-smith","bis-uboat-log",{"title":"The Second World War: A Complete History, revised edition (1991), chapters 14 and 17, pages 185, 186 and 227","publisher":"Martin Gilbert"},{"title":"Transcript of a television documentary on the last 24 hours of the Bismarck, supplied by Joseph O'Malley","publisher":"The program's title is not given in the transcript"}],
+  uncertain: "How many men died with the Bismarck is not known exactly, because no full count of those aboard was kept. Survivors are given as 114, 115 or 116. One man died on HMS Dorsetshire the day after he was saved. Tovey's dispatch gives lower numbers for the two British ships. Her crew said that they scuttled her; British torpedoes struck in the same minutes. Studies of the wreck say that both helped, and that she was lost in any case. Which Swordfish hit the rudders is disputed too: John Moffat is most often named, and Kenneth Pattisson and the crew of Terry Goddard have their supporters.",
+  related: ["denmark-strait","battle-of-the-atlantic","ultra","lend-lease"]
 },
 {
   id: "barbarossa", date: "1941-06-22",

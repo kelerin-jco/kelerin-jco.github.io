@@ -947,5 +947,35 @@ WWH.maps([
     { kind: "other", label: "Advance of Combat Command A, 13 to 14 September", points: [[6.1, 48.845], [6.25, 48.86], [6.4, 48.83], [6.47, 48.77], [6.52, 48.74]] }
   ],
   note: "The arrows are approximate, drawn by hand from the written accounts."
+},
+{
+  id: "bismarck-1941",
+  title: "The voyage of the Bismarck, 18 to 27 May 1941",
+  era: "ww2",
+  story: "sinking-of-the-bismarck",
+  box: [-51,45,23,69.5],
+  rivers: 3,
+  intro: "From the Baltic round Iceland and almost to France. The chase from the Denmark Strait to the last battle took three days.",
+  places: [
+    {"name":"Gotenhafen","at":[18.55,54.53],"side":"b","date":"18 and 19 May","text":"The two German ships left this port, now Gdynia in Poland, within a few hours of each other.","events":["denmark-strait"]},
+    {"name":"Kattegat","at":[11.3,57.6],"side":"r","date":"20 May","text":"The Swedish cruiser Gotland saw them pass."},
+    {"name":"Bergen","at":[5.1,60.3],"side":"r","date":"21 May","text":"Michael Suckling photographed the ships in a fjord nearby. They left that evening."},
+    {"name":"First sighting","at":[-24.5,67.1],"side":"r","date":"23 May, 19:22","text":"HMS Suffolk met them at the edge of the ice."},
+    {"name":"HMS Hood lost","at":[-31.8,63.3],"side":"l","date":"24 May, about 6:00","text":"Hood blew up after about eight minutes of fighting. Three men lived.","events":["denmark-strait"]},
+    {"name":"Contact lost","at":[-35.5,56.6],"side":"l","date":"24 to 25 May","text":"Prinz Eugen slipped away here. Planes from HMS Victorious attacked that night. Then the cruisers lost the trail.","events":["bismarck-sunk"]},
+    {"name":"Found again","at":[-21.8,49.55],"side":"l","date":"26 May, 10:10","text":"A Catalina flying boat with Leonard B. Smith at the controls saw her.","events":["bismarck-sunk"]},
+    {"name":"Sunk","at":[-16.12,48.15],"side":"b","date":"27 May, about 10:40","text":"Her wreck lies near here at about 4,790 meters. The torpedo that jammed her rudders struck the evening before, a little to the west.","events":["bismarck-sunk"]}
+  ],
+  towns: [["Reykjavik",-21.9,64.13,"r"],["Scapa Flow",-3.1,58.9,"r"],["London",-0.12,51.5,"r"],["Brest",-4.49,48.39,"r"],["Hamburg",10,53.55,"b"]],
+  seas: [["Greenland",-41,65],["Denmark Strait",-29.5,65.6],["North Atlantic",-31,51.5],["Norwegian Sea",2,66.5],["North Sea",3.2,56.3]],
+  lines: [
+    {"kind":"attack","label":"Bismarck","points":[[18.55,54.6],[13.4,54.9],[10.8,56],[11.1,57.6],[8,57.9],[4.3,59],[4.6,60.3]]},
+    {"kind":"attack","label":"Bismarck","points":[[4.6,60.5],[2,62.8],[-4,66.2],[-12,68.2],[-20,68],[-25,66.9],[-31.3,63.6]]},
+    {"kind":"attack","label":"Bismarck","points":[[-31.8,63.1],[-35.3,59.5],[-35.5,56.6],[-32,54],[-21.8,49.55],[-16.6,48.25]]},
+    {"kind":"other","label":"British forces","points":[[-3.4,59.1],[-11,62],[-22,62.9],[-30.3,63.1]]},
+    {"kind":"other","label":"British forces","points":[[-4,58.7],[-16,60.3],[-28,58.7],[-32.5,56.8],[-27,55.3],[-17.5,50.5],[-16.4,48.6]]},
+    {"kind":"other","label":"British forces","points":[[-11.5,45.3],[-14,46.9],[-16,47.9]]}
+  ],
+  note: "The routes are approximate, drawn by hand from the accounts. The blue arrows show Hood and Prince of Wales, the Home Fleet, and Force H coming up from Gibraltar."
 }
 ]);

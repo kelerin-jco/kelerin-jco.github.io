@@ -16,7 +16,7 @@ const WWH = {
   /* The ship records are large, so only the pages that show them have them in their script list.
      The other pages load these files when someone starts to use the search box. Raise the numbers here and in the pages together. */
   rosterVersion: 2, // raise when a file in data/rosters/ changes
-  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=5", "ships-it.js?v=2", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=3", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=3", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1", "ships-fr-classes.js?v=1", "ships-it-classes.js?v=1", "ships-gb.js?v=2", "ships-ru-classes.js?v=1", "ships-gb-classes.js?v=1"],
+  shipFiles: ["ships-us-carriers.js?v=2", "ships-jp-carriers.js?v=2", "ships-de.js?v=6", "ships-it.js?v=2", "ships-de-submarines.js?v=1", "ships-us-submarines.js?v=1", "ships-ru.js?v=3", "ships-jp-submarines.js?v=1", "ships-gb-submarines.js?v=1", "ships-it-submarines.js?v=1", "ships-ru-submarines.js?v=1", "ships-fr.js?v=3", "ships-fr-submarines.js?v=1", "ships-de-classes.js?v=1", "ships-fr-classes.js?v=1", "ships-it-classes.js?v=1", "ships-gb.js?v=2", "ships-ru-classes.js?v=1", "ships-gb-classes.js?v=1"],
   weaponFiles: ["weapons-tanks.js?v=2", "weapons-aircraft.js?v=2"], // the same, for the weapons that are not ships
   /* Navies, kinds of ship and what became of them, for the ship pages. "flag" is a key of "flags" below. */
   navies: {
@@ -139,6 +139,7 @@ const WWH = {
     "us-navy-intelligence": { name: "US Navy intelligence", file: "intelligence" },
     "uk-army": { name: "British Army", file: "army" },
     "uk-navy": { name: "Royal Navy", file: "navy" },
+    "uk-naval-air": { name: "Royal Navy, Fleet Air Arm", file: "naval-air" },
     "raf": { name: "Royal Air Force", file: "air" },
     "waaf": { name: "Women's Auxiliary Air Force (British)", file: "air" },
     "polish-air-force": { name: "Polish Air Force", file: "air" },
@@ -179,6 +180,7 @@ const WWH = {
     "free-french": { name: "Free French Forces", file: "army" },
     "italian-navy": { name: "Royal Italian Navy", file: "navy" },
     "italian-army": { name: "Royal Italian Army", file: "army" },
+    "polish-navy": { name: "Polish Navy", file: "navy" },
     "polish-army": { name: "Polish Army", file: "army" },
     "polish-cipher": { name: "Polish Cipher Bureau", file: "intelligence" },
     "spanish-nationalist-army": { name: "Nationalist army, Spain", file: "army" },

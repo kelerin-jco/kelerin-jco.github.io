@@ -1120,5 +1120,12 @@ WWH.log([
   at: "2027-01-01T11:09-06:00", from: "2027-01-01T11:09-06:00",
   title: "Why the site was started",
   note: "Joseph O'Malley's own words, near the top of the About page."
+},
+{
+  at: "2027-01-01T11:15-06:00", from: "2027-01-01T10:53-06:00",
+  title: "The sinking of the Bismarck, May 1941",
+  note: "The loss of HMS Hood, the chase across the Atlantic, the Swordfish attack, the last battle and the men left in the water, with a map, two events and sixteen biographies. The figures on the page of the ship were corrected.",
+  added: { stories: ["sinking-of-the-bismarck"], events: ["denmark-strait", "bismarck-sunk"], people: ["tovey","somerville","dalrymple-hamilton","wake-walker","esmonde","moffat","pattisson","vian","martin-benjamin","plawski","suckling","leonard-smith","jane-fawcett","ted-briggs","wohlfarth","mullenheim-rechberg"] },
+  changed: { events: ["battle-of-the-atlantic"] }
 }
 ]);
