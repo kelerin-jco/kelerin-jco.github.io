@@ -1173,5 +1173,11 @@ WWH.log([
   title: "Four books that Joseph O'Malley has read, and what the press said",
   note: "Pages on The 900 Days by Harrison E. Salisbury, Stalingrad to Berlin by Earl F. Ziemke, Hitler and Stalin by Alan Bullock and Patton: A Genius for War by Carlo D'Este, with biographies of three of the authors. The About page lists the books.",
   added: { stories: ["salisbury-900-days", "ziemke-stalingrad-to-berlin", "bullock-hitler-and-stalin", "deste-patton"], people: ["harrison-salisbury", "earl-ziemke", "carlo-deste"] }
+},
+{
+  at: "2027-01-01T11:45-06:00", from: "2027-01-01T11:44-06:00",
+  title: "Army star in the biographies",
+  note: "American soldiers of the Second World War now show the white star in a broken ring that was painted on army vehicles.",
+  changed: { people: ["eisenhower", "macarthur", "golo-mann", "drum", "marshall", "patton", "robert-gill", "greenglass", "groves", "dewitt", "walter-short", "fredendall", "hurley", "eichelberger", "harding", "malin-craig", "bradley", "collins", "roosevelt-jr", "cota", "rudder", "lomell", "mcnair", "woodson", "ridgway", "maxwell-taylor", "kelley", "john-s-wood", "gaffey", "abrams", "boggess", "patch", "truscott", "devers", "frederick", "audie-murphy", "middleton", "walter-robertson", "simpson-william", "stewart-alexander", "orlando-ward", "robinett", "ernest-harmon", "john-waters", "thomas-drake", "terry-allen", "leroy-irwin", "clare-armstrong", "gavin", "vandervoort", "julian-cook", "joe-mann", "bruce-clarke", "leach", "irzyk", "james-fields", "charles-carpenter", "william-c-lee", "mcauliffe", "gerald-higgins", "don-pratt", "robert-sink", "howard-johnson", "julian-ewell", "richard-winters", "robert-cole", "deglopper", "towle", "leonard-funk", "reuben-tucker", "gorham", "roy-lindquist"] }
 }
 ]);

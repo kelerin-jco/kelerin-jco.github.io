@@ -121,7 +121,8 @@ const WWH = {
      from Wikimedia Commons ("shape" keeps a patch from being cut to a circle), us-navy-ww2.svg, the Navy's emblem from Wikimedia
      Commons for its people of the Second World War, us-merchant-marine.svg, our drawing
      after a patch Joe sent, us-army-air-forces.svg, our drawing after the aircraft star and bars he sent (the white edge keeps it
-     visible on the dark page), us-third-army.svg, our drawing after the Third Army shoulder patch he sent, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     visible on the dark page), us-third-army.svg, our drawing after the Third Army shoulder patch he sent,
+     us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   branches: {
     "us-navy": { name: "US Navy", file: "navy" },
@@ -129,7 +130,8 @@ const WWH = {
     "us-naval-air": { name: "US Navy, naval aviation", file: "naval-air" },
     "us-marines": { name: "US Marine Corps", file: "marines", note: "The eagle, globe and anchor is the modern emblem of the US Marine Corps. The Marine Corps and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-merchant-marine": { name: "US Merchant Marine", file: "us-merchant-marine" },
-    "us-army": { name: "US Army", file: "army" },
+    "us-army": { name: "US Army", file: "us-army-ww2", note: "The white star in a broken ring was painted on American army vehicles in the Second World War, above all from 1943 and 1944. The Army and the Department of Defense have not approved, endorsed or authorized this site." },
+    "us-army-postwar": { name: "US Army", file: "army" },
     "us-third-army": { name: "Third Army", file: "us-third-army", note: "The white A in a red ring on blue is the shoulder patch of the US Third Army. The Army and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-4th-armored": { name: "4th Armored Division", file: "us-4th-armored", shape: "patch" },
     "us-29th-division": { name: "29th Infantry Division", file: "us-29th-division" },
