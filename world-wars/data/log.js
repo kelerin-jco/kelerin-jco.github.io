@@ -1115,5 +1115,10 @@ WWH.log([
   note: "How the 4th Armored Division and the French beat Hitler's new tank brigades in September 1944, from a documentary transcript Joe supplied, checked against the Army's official history. With a map, two events, eight biographies and the M18 Hellcat in Weapons.",
   added: { stories: ["patton-tank-battles-account"], events: ["dompaire", "arracourt"], people: ["bruce-clarke", "leach", "irzyk", "james-fields", "charles-carpenter", "manteuffel", "balck", "langlade"], weapons: ["m18-hellcat"] },
   changed: { events: ["bulge"], people: ["patton", "abrams", "john-s-wood"], weapons: ["m4-sherman", "panther", "panzer-iv"] }
+},
+{
+  at: "2027-01-01T11:09-06:00", from: "2027-01-01T11:09-06:00",
+  title: "Why the site was started",
+  note: "Joseph O'Malley's own words, near the top of the About page."
 }
 ]);
