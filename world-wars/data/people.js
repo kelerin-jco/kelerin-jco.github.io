@@ -4328,5 +4328,1341 @@ WWH.people([
 { id: "eric-bols", name: "Eric Bols", sort: "Bols, Eric", born: "1904-06-08", bornAt: "Camberley, England", died: "1985-06-14", diedAt: "Near Battle, England", flags: ["uk"], roles: ["military"], branch: ["uk-army"], photo: {"src": "people/eric-bols.jpg", "credit": "Paradata", "url": "https://commons.wikimedia.org/wiki/File:MajgenELBols_(cropped)_(cropped).jpg"}, role: "Commander of the British 6th Airborne Division at the Rhine", names: ["Eric Bols", "Bols"], wiki: "Eric_Bols", sources: ["rhn-last14", "rhn-wiki-varsity", {"title": "Eric Bols", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Eric_Bols"}], bio: ["Bols was the son of a general. He led a brigade in Normandy and the Netherlands in 1944. In December he was offered the 6th Airborne Division, although he had never commanded paratroopers. He said that he nearly fell over backward.", "On 24 March 1945 he landed with his division east of the Rhine. It took the villages and bridges it had been sent for and lost some 1,400 men. It then marched across Germany to the Baltic Sea, and met the Red Army there."] },
 { id: "stryker", name: "Stuart Stryker", sort: "Stryker, Stuart", born: "1924-10-30", bornAt: "Portland, Oregon", died: "1945-03-24", diedAt: "Near Wesel, Germany, killed in action", flags: ["us"], roles: ["military"], branch: ["us-army"], photo: {"src": "people/stryker.jpg", "credit": "US Army", "url": "https://commons.wikimedia.org/wiki/File:StuartStryker.jpg"}, role: "American paratrooper who received the Medal of Honor for the Rhine crossing", names: ["Stuart Stryker", "Stryker"], wiki: "Stuart_S._Stryker", sources: ["rhn-wiki-varsity", {"title": "Stuart Stryker", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Stuart_S._Stryker"}], bio: ["Stryker joined the army in Portland in 1943 and was a runner in the 513th Parachute Infantry Regiment.", "On 24 March 1945 a platoon of his company lay pinned down in front of a large building that the Germans used as a headquarters. Stryker left his cover, ran to the front with a carbine, called on the men to get up and charged. He was killed 25 yards from the house. Meanwhile others got around it. They took more than 200 prisoners and freed three American airmen.", "He was 20. The army's Stryker combat vehicle is named for him and for another holder of the Medal of Honor, Robert Stryker, who was no relation."] },
 { id: "george-peters", name: "George Peters", sort: "Peters, George", born: "1924-03-19", bornAt: "Cranston, Rhode Island", died: "1945-03-24", diedAt: "Flüren, near Wesel, Germany, killed in action", flags: ["us"], roles: ["military"], branch: ["us-army"], role: "American paratrooper who attacked a machine gun alone on landing", names: ["George Peters"], wiki: "George_J._Peters", sources: ["rhn-wiki-varsity", {"title": "George Peters", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/George_J._Peters"}], bio: ["Peters carried the radio for a platoon of the 507th Parachute Infantry Regiment. On 24 March 1945 he came down with ten others in a field near Flüren, 75 yards from a German machine gun. They lay under fire, still tangled in their parachutes.", "Without being told to, he stood up and ran at the gun with a rifle and grenades. He was hit and fell, got up, and was hit again. He crawled the rest of the way and destroyed the gun with his grenades before he died. He had turned 21 five days earlier. He received the Medal of Honor and is buried at Margraten in the Netherlands."] },
-{ id: "schlemm", name: "Alfred Schlemm", sort: "Schlemm, Alfred", born: "1894-12-18", died: "1986-01-24", diedAt: "Ahlten, Germany", flags: ["nazi", "wehrmacht"], roles: ["military"], branch: ["luftwaffe"], photo: {"src": "people/schlemm.jpg", "credit": "Photographer Girik, Italy, 1943. German Federal Archive", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-579-1962-23,_Italien,_Alfred_Schlemm.jpg", "license": "CC BY-SA 3.0 DE"}, role: "Commander of the German First Parachute Army at the lower Rhine", names: ["Alfred Schlemm", "Schlemm"], wiki: "Alfred_Schlemm", sources: ["rhn-last14", {"title": "Alfred Schlemm", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Alfred_Schlemm"}], bio: ["Schlemm was an army officer who moved to the air force in 1938. He was chief of staff to Kurt Student when German paratroopers landed on Crete in 1941. He later led troops in Russia and at Anzio in Italy.", "In February 1945 his parachute army held the Canadians and the British for weeks in the woods and mud west of the Rhine. He got what was left of it back over the river at Wesel on 10 March and blew up the bridges. Eleven days later, just before the crossing, an air attack on his headquarters wounded him, and another general had to take over. He was a British prisoner until 1948."] }
+{ id: "schlemm", name: "Alfred Schlemm", sort: "Schlemm, Alfred", born: "1894-12-18", died: "1986-01-24", diedAt: "Ahlten, Germany", flags: ["nazi", "wehrmacht"], roles: ["military"], branch: ["luftwaffe"], photo: {"src": "people/schlemm.jpg", "credit": "Photographer Girik, Italy, 1943. German Federal Archive", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-579-1962-23,_Italien,_Alfred_Schlemm.jpg", "license": "CC BY-SA 3.0 DE"}, role: "Commander of the German First Parachute Army at the lower Rhine", names: ["Alfred Schlemm", "Schlemm"], wiki: "Alfred_Schlemm", sources: ["rhn-last14", {"title": "Alfred Schlemm", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Alfred_Schlemm"}], bio: ["Schlemm was an army officer who moved to the air force in 1938. He was chief of staff to Kurt Student when German paratroopers landed on Crete in 1941. He later led troops in Russia and at Anzio in Italy.", "In February 1945 his parachute army held the Canadians and the British for weeks in the woods and mud west of the Rhine. He got what was left of it back over the river at Wesel on 10 March and blew up the bridges. Eleven days later, just before the crossing, an air attack on his headquarters wounded him, and another general had to take over. He was a British prisoner until 1948."] },
+{
+ "id": "wirth",
+ "name": "Christian Wirth",
+ "sort": "Wirth, Christian",
+ "born": "1885-11-24",
+ "bornAt": "Oberbalzheim, Germany",
+ "died": "1944-05-26",
+ "diedAt": "Near Kozina, now Slovenia, shot by partisans",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/wirth.jpg",
+  "credit": "from a memorial plaque in Berlin, photographed by OTFW, crop by Poeticbent",
+  "url": "https://commons.wikimedia.org/wiki/File:Wirth,_Christian.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "role": "Inspector of the Operation Reinhard camps",
+ "names": [
+  "Christian Wirth",
+  "Wirth"
+ ],
+ "wiki": "Christian_Wirth",
+ "sources": [
+  "camp-belzec",
+  "camp-reinhard"
+ ],
+ "bio": [
+  "Wirth was a police detective from Stuttgart. In 1940 he became one of the chief organizers of the T4 program, in which patients were murdered with gas.",
+  "He set up Belzec and was its first commandant. From August 1942 he was inspector of Belzec, Sobibor and Treblinka, and shaped the way all three worked. He was feared by his own men.",
+  "After the camps closed he was sent to the Trieste area with many of his staff. Yugoslav partisans shot him there in May 1944."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "stangl",
+ "name": "Franz Stangl",
+ "sort": "Stangl, Franz",
+ "born": "1908-03-26",
+ "bornAt": "Altmünster, Austria",
+ "died": "1971-06-28",
+ "diedAt": "Düsseldorf prison, West Germany",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss",
+  "accused"
+ ],
+ "photo": {
+  "src": "people/stangl.jpg",
+  "credit": "unknown photographer, published by Franciszek Ząbecki, 1977",
+  "url": "https://commons.wikimedia.org/wiki/File:Franz_Stangl_Treblinka.jpg"
+ },
+ "role": "Commandant of Sobibor and Treblinka",
+ "names": [
+  "Franz Stangl",
+  "Stangl"
+ ],
+ "wiki": "Franz_Stangl",
+ "sources": [
+  "camp-sobibor",
+  "camp-treblinka"
+ ],
+ "bio": [
+  "Stangl was an Austrian policeman. He worked at the T4 killing site at Hartheim, then became the first commandant of Sobibor in the spring of 1942. From the end of that summer until August 1943 he ran Treblinka.",
+  "He escaped from custody in Austria in 1948, and went by way of Rome and Syria to Brazil, where he worked in a car factory under his own name. Simon Wiesenthal traced him, and he was arrested in 1967.",
+  "A court in Düsseldorf sentenced him to life in prison on 22 December 1970. The journalist Gitta Sereny talked with him for many hours in his cell. He died there of heart failure."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "eberl",
+ "name": "Irmfried Eberl",
+ "sort": "Eberl, Irmfried",
+ "born": "1910-09-08",
+ "bornAt": "Bregenz, Austria",
+ "died": "1948-02-16",
+ "diedAt": "Germany, suicide in custody",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/eberl.jpg",
+  "credit": "unknown photographer, 1930s",
+  "url": "https://commons.wikimedia.org/wiki/File:Irmfried_Eberl.jpg"
+ },
+ "role": "First commandant of Treblinka",
+ "names": [
+  "Irmfried Eberl",
+  "Eberl"
+ ],
+ "wiki": "Irmfried_Eberl",
+ "sources": [
+  "camp-treblinka"
+ ],
+ "bio": [
+  "Eberl was a doctor. He ran the T4 killing sites at Brandenburg and Bernburg, and was the only doctor to command an extermination camp.",
+  "He opened Treblinka in July 1942 and accepted more trains than the camp could take. It fell into chaos, and Globocnik dismissed him on 26 August.",
+  "After the war he practiced medicine in southern Germany. He was arrested in January 1948 and hanged himself the next month."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "kurt-franz",
+ "name": "Kurt Franz",
+ "sort": "Franz, Kurt",
+ "born": "1914-01-17",
+ "bornAt": "Düsseldorf, Germany",
+ "died": "1998-07-04",
+ "diedAt": "Wuppertal, Germany",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss",
+  "accused"
+ ],
+ "photo": {
+  "src": "people/kurt-franz.jpg",
+  "credit": "unknown photographer, published by Franciszek Ząbecki, 1977",
+  "url": "https://commons.wikimedia.org/wiki/File:Kurt_Franz_Treblinka.jpg"
+ },
+ "role": "Deputy and last commandant of Treblinka",
+ "names": [
+  "Kurt Franz"
+ ],
+ "wiki": "Kurt_Franz",
+ "sources": [
+  "camp-treblinka",
+  "camp-wiki-treblinka-trials"
+ ],
+ "bio": [
+  "Franz was a cook who joined the SS and served at Buchenwald and at the T4 sites. He came to Treblinka in the summer of 1942 and became deputy commandant. Prisoners remembered him as the cruelest man in the camp.",
+  "He took command after the uprising of August 1943 and oversaw the destruction of the camp.",
+  "He lived under his own name in Düsseldorf until his arrest in December 1959. The police found a photo album of Treblinka titled \"The Most Beautiful Years of My Life\". He was sentenced to life in prison in 1965 and released in 1993 for his health."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "herbert-lange",
+ "name": "Herbert Lange",
+ "sort": "Lange, Herbert",
+ "born": "1909-09-29",
+ "died": "1945-04-20",
+ "diedAt": "Bernau, near Berlin, killed in action",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/herbert-lange.jpg",
+  "credit": "unknown photographer, District Museum in Konin",
+  "url": "https://commons.wikimedia.org/wiki/File:Herbert_Lange_-_SS_kommando_Kulmhof_(cropped).jpg"
+ },
+ "role": "First commandant of Chelmno",
+ "names": [
+  "Herbert Lange"
+ ],
+ "wiki": "Herbert_Lange",
+ "sources": [
+  "camp-chelmno"
+ ],
+ "bio": [
+  "Lange was a police officer. In 1940 his unit murdered thousands of patients from hospitals in western Poland, using a sealed van and bottled gas.",
+  "In the autumn of 1941 he chose the site at Chelmno, and he commanded it from the first killings on 8 December until the spring of 1942.",
+  "He then worked for the Reich Main Security Office in Berlin and took part in the hunt for the July 1944 plotters. He was reported killed in the battle for Berlin."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "bothmann",
+ "name": "Hans Bothmann",
+ "sort": "Bothmann, Hans",
+ "born": "1911-11-11",
+ "bornAt": "Lohe-Rickelshof, Germany",
+ "died": "1946-04-04",
+ "diedAt": "Heide, Germany, suicide in British custody",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/bothmann.jpg",
+  "credit": "unknown photographer, District Museum in Konin",
+  "url": "https://commons.wikimedia.org/wiki/File:Hans_Bothmann_(1911_-_1946)_(3x4_cropped).jpg"
+ },
+ "role": "Second commandant of Chelmno",
+ "names": [
+  "Hans Bothmann",
+  "Bothmann"
+ ],
+ "wiki": "Hans_Bothmann",
+ "sources": [
+  "camp-chelmno"
+ ],
+ "bio": [
+  "Bothmann took over Chelmno from Herbert Lange in March or April 1942. Most of the camp's victims were murdered under his command.",
+  "In April 1943 he and his men were sent to Yugoslavia. Greiser had them brought back in 1944 to kill thousands more people from the Łódź ghetto, and then to remove the traces of the camp.",
+  "The British captured him after the war. He hanged himself before he could be tried."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "hering",
+ "name": "Gottlieb Hering",
+ "sort": "Hering, Gottlieb",
+ "born": "1887-06-02",
+ "bornAt": "Warmbronn, Germany",
+ "died": "1945-10-09",
+ "diedAt": "Stetten im Remstal, Germany",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/hering.jpg",
+  "credit": "unknown photographer",
+  "url": "https://commons.wikimedia.org/wiki/File:Gottlieb_Hering.jpg",
+  "alt": "Gottlieb Hering in SS uniform drinks from a large beer mug"
+ },
+ "role": "Second commandant of Belzec",
+ "names": [
+  "Gottlieb Hering"
+ ],
+ "wiki": "Gottlieb_Hering",
+ "sources": [
+  "camp-belzec"
+ ],
+ "bio": [
+  "Hering was a policeman from the same region as Christian Wirth, and worked with him in the T4 program.",
+  "He followed Wirth as commandant of Belzec in the summer of 1942 and stayed until the camp was closed in 1943. He then led the Poniatowa labor camp, whose Jewish prisoners were shot in November 1943.",
+  "He died in a hospital a few months after the war, and was never tried."
+ ],
+ "uncertain": "Sources give June or the end of August 1942 for his arrival at Belzec. The personal dates rest on Wikipedia."
+},
+{
+ "id": "reichleitner",
+ "name": "Franz Reichleitner",
+ "sort": "Reichleitner, Franz",
+ "born": "1906-12-02",
+ "bornAt": "Austria",
+ "died": "1944-01-03",
+ "diedAt": "Fiume, now Rijeka, killed by partisans",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/reichleitner.jpg",
+  "credit": "Johann Niemann's collection, 1942, US Holocaust Memorial Museum",
+  "url": "https://commons.wikimedia.org/wiki/File:Kommandant_des_Vernichtungslager_Sobibor_Franz_Reichleitner.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "role": "Second commandant of Sobibor",
+ "names": [
+  "Franz Reichleitner",
+  "Reichleitner"
+ ],
+ "wiki": "Franz_Reichleitner",
+ "sources": [
+  "camp-sobibor"
+ ],
+ "bio": [
+  "Reichleitner, an Austrian policeman, had worked at the T4 killing site at Hartheim. He replaced Franz Stangl at Sobibor in the late summer of 1942.",
+  "He was away on leave when the prisoners rose on 14 October 1943. The camp was closed soon afterwards.",
+  "He was sent to the Adriatic coast with other men of Operation Reinhard, and partisans killed him there."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "gustav-wagner",
+ "name": "Gustav Wagner",
+ "sort": "Wagner, Gustav",
+ "born": "1911-07-18",
+ "bornAt": "Vienna, Austria",
+ "died": "1980-10-03",
+ "diedAt": "Atibaia, Brazil",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/gustav-wagner.jpg",
+  "credit": "unknown photographer",
+  "url": "https://commons.wikimedia.org/wiki/File:Gustav_Franz_Wagner,_young.webp"
+ },
+ "role": "SS sergeant at Sobibor",
+ "names": [
+  "Gustav Wagner"
+ ],
+ "wiki": "Gustav_Wagner",
+ "sources": [
+  "camp-sobibor-uprising"
+ ],
+ "bio": [
+  "Wagner was the senior sergeant at Sobibor. He chose which arrivals would work and ran the prisoners' daily life, and survivors remembered him as the most brutal man in the camp. The leaders of the uprising chose a day when he was away.",
+  "After the war he fled with Franz Stangl to Brazil. He gave himself up in 1978, when he was being sought. Brazil refused to send him to Israel, Austria, Poland or West Germany.",
+  "He told the BBC in 1979 that he had no feelings about his work at the camp. He was found dead in 1980, and his lawyer said that it was suicide."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "hofle",
+ "name": "Hermann Höfle",
+ "sort": "Höfle, Hermann",
+ "born": "1911-06-19",
+ "bornAt": "Salzburg, Austria",
+ "died": "1962-08-21",
+ "diedAt": "Vienna prison, Austria, suicide",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "role": "Organizer of the deportations in Operation Reinhard",
+ "names": [
+  "Hermann Höfle",
+  "Höfle"
+ ],
+ "wiki": "Hermann_Höfle",
+ "sources": [
+  "camp-reinhard",
+  "camp-hofle"
+ ],
+ "bio": [
+  "Höfle was an auto mechanic who joined the SS in 1933. As head of Globocnik's staff for Operation Reinhard he organized the trains to the camps.",
+  "On 22 July 1942 he came to the Jewish Council in Warsaw and dictated the order for the deportation of the ghetto's Jews.",
+  "His radio message of 11 January 1943, which reported 1,274,166 victims, is one of the most important documents of the Holocaust. He was arrested in Austria in 1961 and hanged himself before his trial."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "niemann",
+ "name": "Johann Niemann",
+ "sort": "Niemann, Johann",
+ "born": "1913-08-04",
+ "died": "1943-10-14",
+ "diedAt": "Sobibor, killed in the uprising",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/niemann.jpg",
+  "credit": "unknown photographer, about 1941, Yad Vashem",
+  "url": "https://commons.wikimedia.org/wiki/File:Johann_Niemann.jpg"
+ },
+ "role": "Deputy commandant of Sobibor",
+ "names": [
+  "Johann Niemann"
+ ],
+ "wiki": "Johann_Niemann",
+ "sources": [
+  "camp-sobibor-uprising"
+ ],
+ "bio": [
+  "Niemann served in concentration camps, in the T4 program and at Belzec before he came to Sobibor.",
+  "He was in charge on the day of the uprising. Prisoners killed him in the tailors' workshop, where he had come to try on a leather coat.",
+  "His family kept his photo albums. They were made public in 2020 and are now at the US Holocaust Memorial Museum. They hold almost all the known pictures of Sobibor while it was in use."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "mengele",
+ "name": "Josef Mengele",
+ "sort": "Mengele, Josef",
+ "born": "1911-03-16",
+ "bornAt": "Günzburg, Germany",
+ "died": "1979-02-07",
+ "diedAt": "Bertioga, Brazil, drowned",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/mengele.jpg",
+  "credit": "Karl Höcker's album, 1944, US Holocaust Memorial Museum",
+  "url": "https://commons.wikimedia.org/wiki/File:Josef_Mengele,_Auschwitz._Album_H%C3%B6cker_(cropped)_b(2).jpg"
+ },
+ "role": "SS doctor at Auschwitz",
+ "names": [
+  "Josef Mengele",
+  "Mengele"
+ ],
+ "wiki": "Josef_Mengele",
+ "sources": [
+  "camp-auschwitz"
+ ],
+ "bio": [
+  "Mengele held doctorates in anthropology and medicine, and had studied under Otmar von Verschuer, who worked on twins. He came to Birkenau in May 1943 as the doctor of the Roma camp.",
+  "He took part in the selections on the platform. He also carried out experiments on prisoners, many of them twins and children, without their consent. Many died of them or were killed afterwards.",
+  "He fled to Argentina in 1949 and later lived in Paraguay and Brazil. West Germany and Israel looked for him. He drowned in 1979 and was buried under a false name. His remains were identified in 1985."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "liebehenschel",
+ "name": "Arthur Liebehenschel",
+ "sort": "Liebehenschel, Arthur",
+ "born": "1901-11-25",
+ "bornAt": "Posen, Germany, now Poznań, Poland",
+ "died": "1948-01-24",
+ "diedAt": "Kraków, Poland, hanged",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss",
+  "accused"
+ ],
+ "photo": {
+  "src": "people/liebehenschel.jpg",
+  "credit": "SS portrait, about 1940, Auschwitz-Birkenau State Museum",
+  "url": "https://commons.wikimedia.org/wiki/File:Liebehenschel,_Arthur_(3x4_cropped).jpg"
+ },
+ "role": "Commandant of Auschwitz and Majdanek",
+ "names": [
+  "Arthur Liebehenschel",
+  "Liebehenschel"
+ ],
+ "wiki": "Arthur_Liebehenschel",
+ "sources": [
+  "camp-auschwitz-dates",
+  "camp-majdanek-admin",
+  "camp-wiki-krakow"
+ ],
+ "bio": [
+  "Liebehenschel worked in the office that ran all the concentration camps. In November 1943 he replaced Höss as commandant of Auschwitz. Survivors said that some punishments in the main camp became milder under him, but the gassing at Birkenau went on.",
+  "In May 1944 he was moved to Majdanek, which he left as the Red Army came near.",
+  "He was tried in Kraków with 39 others and hanged."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "baer",
+ "name": "Richard Baer",
+ "sort": "Baer, Richard",
+ "born": "1911-09-09",
+ "bornAt": "Floss, Germany",
+ "died": "1963-06-17",
+ "diedAt": "Frankfurt, West Germany, in custody",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/baer.jpg",
+  "credit": "Karl Höcker's album, 1944, US Holocaust Memorial Museum",
+  "url": "https://commons.wikimedia.org/wiki/File:Richard_Baer,_Auschwitz._Album_H%C3%B6cker_(cropped).jpg"
+ },
+ "role": "Last commandant of Auschwitz",
+ "names": [
+  "Richard Baer"
+ ],
+ "wiki": "Richard_Baer",
+ "sources": [
+  "camp-auschwitz-dates",
+  "camp-wiki-frankfurt"
+ ],
+ "bio": [
+  "Baer had been a pastry cook. He was the aide of Oswald Pohl before he became commandant of the main camp at Auschwitz in May 1944. He stayed until the evacuation in January 1945, and then commanded the Dora camp.",
+  "He lived near Hamburg as a forestry worker under the name Carl Neumann. A fellow worker recognized his picture in a newspaper, and he was arrested in December 1960.",
+  "He was to be the chief defendant at the Frankfurt trial, but died of a heart attack before it opened."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "karl-koch",
+ "name": "Karl Otto Koch",
+ "sort": "Koch, Karl Otto",
+ "born": "1897-08-02",
+ "bornAt": "Darmstadt, Germany",
+ "died": "1945-04-05",
+ "diedAt": "Buchenwald, Germany, shot by the SS",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "roles": [
+  "ss"
+ ],
+ "photo": {
+  "src": "people/karl-koch.jpg",
+  "credit": "from the Koch family album, about 1940, US National Archives",
+  "url": "https://commons.wikimedia.org/wiki/File:Karl_Koch_in_summer_dress_uniform.jpg"
+ },
+ "role": "First commandant of Majdanek",
+ "names": [
+  "Karl Otto Koch",
+  "Karl-Otto Koch",
+  "Karl Koch"
+ ],
+ "wiki": "Karl-Otto_Koch",
+ "sources": [
+  "camp-majdanek-admin"
+ ],
+ "bio": [
+  "Koch commanded Sachsenhausen and then Buchenwald, which he ran from 1937. In the autumn of 1941 he was sent to build and command Majdanek. He was removed in August 1942 after Soviet prisoners escaped.",
+  "An SS court charged him with theft on a large scale and with having prisoners killed who knew too much. He was sentenced to death and shot at Buchenwald a week before American troops came.",
+  "His wife, Ilse Koch, was later tried twice for crimes against prisoners at Buchenwald."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "braunsteiner",
+ "name": "Hermine Braunsteiner",
+ "sort": "Braunsteiner, Hermine",
+ "born": "1919-07-16",
+ "bornAt": "Vienna, Austria",
+ "died": "1999-04-19",
+ "diedAt": "Bochum, Germany",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "flagNote": "Women guards were employees of the SS. They were not full members.",
+ "roles": [
+  "ss",
+  "accused"
+ ],
+ "photo": {
+  "src": "people/braunsteiner.jpg",
+  "credit": "unknown photographer, Majdanek Museum",
+  "url": "https://commons.wikimedia.org/wiki/File:Majdanek_-_Hermine_Braunsteiner.jpg"
+ },
+ "role": "Guard at Ravensbrück and Majdanek",
+ "names": [
+  "Hermine Braunsteiner",
+  "Braunsteiner"
+ ],
+ "wiki": "Hermine_Braunsteiner",
+ "sources": [
+  "camp-majdanek-dates",
+  "camp-wiki-majdanek-trials"
+ ],
+ "bio": [
+  "Braunsteiner became a guard in 1939 and was deputy head of the women's camp at Majdanek in 1943. Prisoners called her the Mare, because she kicked them.",
+  "An Austrian court gave her three years in prison for her conduct at Ravensbrück. She later married an American and lived in Queens, New York. Simon Wiesenthal found her, and The New York Times told her story in 1964.",
+  "In August 1973 she became the first war criminal sent from the United States to West Germany. A court in Düsseldorf sentenced her to life in prison in 1981. She was released in 1996 because of illness."
+ ],
+ "uncertain": "Wikipedia gives both 30 April and 30 June 1981 for the sentence. The place of death and personal dates rest on Wikipedia too."
+},
+{
+ "id": "demjanjuk",
+ "name": "John Demjanjuk",
+ "sort": "Demjanjuk, John",
+ "born": "1920-04-03",
+ "bornAt": "Dubovi Makharyntsi, Soviet Ukraine",
+ "died": "2012-03-17",
+ "diedAt": "Bad Feilnbach, Germany",
+ "flags": [
+  "ussr"
+ ],
+ "flagNote": "Born in Soviet Ukraine. He served the SS as a guard, but was not a member of it. He was later a citizen of the United States, which took his citizenship away.",
+ "roles": [
+  "accused",
+  "other"
+ ],
+ "photo": {
+  "src": "people/demjanjuk.jpg",
+  "credit": "Efi Sharir, 1986, Dan Hadani Collection, National Library of Israel",
+  "url": "https://commons.wikimedia.org/wiki/File:John_Demjanjuk_(1986).jpg",
+  "license": "CC BY 4.0"
+ },
+ "role": "Guard at Sobibor",
+ "names": [
+  "John Demjanjuk",
+  "Demjanjuk"
+ ],
+ "wiki": "John_Demjanjuk",
+ "sources": [
+  "camp-wiki-sobibor-trial"
+ ],
+ "bio": [
+  "Demjanjuk was a Red Army soldier who was captured in 1942. He was trained as a guard at Trawniki and served at Sobibor in 1943. After the war he became an auto worker in Ohio.",
+  "An Israeli court sentenced him to death in 1988 as a guard at Treblinka known as Ivan the Terrible. The Supreme Court of Israel overturned the verdict in 1993, because new evidence pointed to another man.",
+  "In May 2011 a court in Munich found him guilty as an accessory to the murder of 28,060 people at Sobibor, and gave him five years. He died before his appeal was decided, so the verdict never became final."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "greiser",
+ "name": "Arthur Greiser",
+ "sort": "Greiser, Arthur",
+ "born": "1897-01-22",
+ "bornAt": "Schroda, Germany, now Środa Wielkopolska, Poland",
+ "died": "1946-07-21",
+ "diedAt": "Poznań, Poland, hanged",
+ "flags": [
+  "nazi",
+  "ss"
+ ],
+ "flagNote": "Greiser held the SS rank of Obergruppenführer.",
+ "roles": [
+  "politics",
+  "ss",
+  "accused"
+ ],
+ "photo": {
+  "src": "people/greiser.jpg",
+  "credit": "unknown photographer, US Holocaust Memorial Museum pa1056188",
+  "url": "https://commons.wikimedia.org/wiki/File:Arthur_Greiser_portrait_(cropped).jpg"
+ },
+ "role": "Nazi governor of the Warthegau",
+ "names": [
+  "Arthur Greiser",
+  "Greiser"
+ ],
+ "wiki": "Arthur_Greiser",
+ "sources": [
+  "camp-chelmno"
+ ],
+ "bio": [
+  "Greiser led the Senate of Danzig before the war. From 1939 he ruled the Warthegau, the part of western Poland that Germany had annexed, as its governor and party leader.",
+  "He drove out hundreds of thousands of Poles to make room for Germans. He also pressed for the murder of the region's Jews, which began at Chelmno, and later had the camp opened again.",
+  "The Americans handed him to Poland. The Supreme National Tribunal sentenced him to death, and he was hanged in public in Poznań."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "pechersky",
+ "name": "Alexander Pechersky",
+ "sort": "Pechersky, Alexander",
+ "born": "1909-02-22",
+ "bornAt": "Kremenchuk, Russian Empire, now Ukraine",
+ "died": "1990-01-19",
+ "diedAt": "Rostov-on-Don, Soviet Union",
+ "flags": [
+  "ussr"
+ ],
+ "roles": [
+  "resistance",
+  "military"
+ ],
+ "branch": [
+  "red-army"
+ ],
+ "photo": {
+  "src": "people/pechersky.jpg",
+  "credit": "from a display at the Sobibor memorial, crop by Poeticbent",
+  "url": "https://commons.wikimedia.org/wiki/File:Alexander_Pechersky.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "role": "Leader of the Sobibor uprising",
+ "names": [
+  "Alexander Pechersky",
+  "Pechersky"
+ ],
+ "wiki": "Alexander_Pechersky",
+ "sources": [
+  "camp-sobibor-uprising"
+ ],
+ "bio": [
+  "Pechersky was a Jewish lieutenant in the Red Army, captured near Vyazma in October 1941. He was sent to Sobibor from Minsk in September 1943.",
+  "Within three weeks he and Leon Feldhendler had planned the uprising of 14 October. He got away to the partisans and rejoined the Red Army.",
+  "The Soviet state gave him little recognition. He was arrested for a time in 1948, lost his job, and was not allowed to travel to testify at trials abroad. Russia gave him a high decoration in 2016, long after his death."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "feldhendler",
+ "name": "Leon Feldhendler",
+ "sort": "Feldhendler, Leon",
+ "born": "1910-06-01",
+ "bornAt": "Turobin, Poland",
+ "died": "1945-04-06",
+ "diedAt": "Lublin, Poland, shot",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance"
+ ],
+ "photo": {
+  "src": "people/feldhendler.jpg",
+  "credit": "detail of a group photo of 1944, photographed by Azymut (Rafał M. Socha)",
+  "url": "https://commons.wikimedia.org/wiki/File:Sobib%C3%B3r_extermination_camp_(crop).jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "role": "Leader of the Sobibor uprising",
+ "names": [
+  "Leon Feldhendler",
+  "Leon Felhendler",
+  "Feldhendler"
+ ],
+ "wiki": "Leon_Felhendler",
+ "sources": [
+  "camp-sobibor-uprising"
+ ],
+ "bio": [
+  "Feldhendler was a rabbi's son and had led the Jewish Council in Żółkiewka. He came to Sobibor early in 1943 and gathered a small group that planned a revolt.",
+  "When Alexander Pechersky arrived with other Jewish soldiers, the two men joined forces. Feldhendler escaped on 14 October 1943 and hid until the Red Army came.",
+  "He was shot in his flat in Lublin in April 1945 and died four days later."
+ ],
+ "uncertain": "Older books say that Polish nationalists killed him. Newer research by Polish scholars finds no clear proof of who did it, and robbery is also possible."
+},
+{
+ "id": "wiernik",
+ "name": "Jankiel Wiernik",
+ "sort": "Wiernik, Jankiel",
+ "born": "1889",
+ "died": "1972",
+ "diedAt": "Israel",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance",
+  "writers"
+ ],
+ "photo": {
+  "src": "people/wiernik.jpg",
+  "credit": "from a false identity card, Ghetto Fighters' House Archives",
+  "url": "https://commons.wikimedia.org/wiki/File:Jankiel_Wiernik_Underground.jpg"
+ },
+ "role": "Survivor of Treblinka and author of the first account of it",
+ "names": [
+  "Jankiel Wiernik",
+  "Yankel Wiernik",
+  "Wiernik"
+ ],
+ "wiki": "Jankiel_Wiernik",
+ "sources": [
+  "camp-treblinka-museum"
+ ],
+ "bio": [
+  "Wiernik was a carpenter from Warsaw. He was deported to Treblinka in August 1942, and the SS kept him alive because it needed buildings. He could move between the two parts of the camp, and carried messages for the men who planned the revolt.",
+  "He escaped in the uprising of 2 August 1943. The Polish and Jewish underground printed his account, \"A Year in Treblinka\", in secret in 1944 and sent it to London.",
+  "He built a large model of the camp, and testified at the trial of Adolf Eichmann in 1961."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "willenberg",
+ "name": "Samuel Willenberg",
+ "sort": "Willenberg, Samuel",
+ "born": "1923-02-16",
+ "bornAt": "Częstochowa, Poland",
+ "died": "2016-02-19",
+ "diedAt": "Israel",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance",
+  "writers"
+ ],
+ "photo": {
+  "src": "people/willenberg.jpg",
+  "credit": "Adrian Grycuk, 2013",
+  "url": "https://commons.wikimedia.org/wiki/File:Samuel_Willenberg_Treblinka_2_sierpnia_2013.JPG",
+  "license": "CC BY-SA 3.0 PL",
+  "alt": "Samuel Willenberg as an old man, in a beret and medals, at a ceremony at Treblinka"
+ },
+ "role": "Last survivor of the Treblinka uprising",
+ "names": [
+  "Samuel Willenberg"
+ ],
+ "wiki": "Samuel_Willenberg",
+ "sources": [
+  "camp-treblinka"
+ ],
+ "bio": [
+  "Willenberg was sent to Treblinka from Opatów in October 1942. He said on arrival that he was a bricklayer, and was the only person from his train who was not killed. In the camp he recognized the clothes of his two sisters.",
+  "He was shot in the leg during the uprising but reached Warsaw. In 1944 he fought in the Warsaw Uprising.",
+  "He moved to Israel in 1950. In later life he made bronze sculptures of what he had seen. He was the last living survivor of the revolt."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "reder",
+ "name": "Rudolf Reder",
+ "sort": "Reder, Rudolf",
+ "born": "1881-04-04",
+ "died": "1977-10-06",
+ "diedAt": "Toronto, Canada",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "writers",
+  "other"
+ ],
+ "photo": {
+  "src": "people/reder.jpg",
+  "credit": "unknown photographer",
+  "url": "https://commons.wikimedia.org/wiki/File:Rudolf_Reder_przed_1939.jpg"
+ },
+ "role": "Survivor of Belzec",
+ "names": [
+  "Rudolf Reder",
+  "Reder"
+ ],
+ "wiki": "Rudolf_Reder",
+ "sources": [
+  "camp-belzec",
+  "camp-wiki-belzec"
+ ],
+ "bio": [
+  "Reder owned a soap factory in Lwów. He was deported to Belzec in August 1942 and was put to work there.",
+  "He escaped at the end of November 1942, when the SS took him to Lwów to fetch sheet metal and his guard fell asleep. His former housekeeper hid him.",
+  "His short book, \"Bełżec\", came out in Kraków in 1946. It is the only full account of the camp by a survivor."
+ ],
+ "uncertain": "Older sources say that he died in 1968. The US Holocaust Memorial Museum knows of three survivors of Belzec, and other sources count two who were alive after the war, Reder and Chaim Hirszman."
+},
+{
+ "id": "srebrnik",
+ "name": "Szymon Srebrnik",
+ "sort": "Srebrnik, Szymon",
+ "born": "1930-04-10",
+ "bornAt": "Łódź, Poland",
+ "died": "2006-08-16",
+ "diedAt": "Israel",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "other"
+ ],
+ "photo": {
+  "src": "people/srebrnik.jpg",
+  "credit": "Israel Government Press Office, 1961",
+  "url": "https://commons.wikimedia.org/wiki/File:Shimon_Srebrnik_(cropped).jpg"
+ },
+ "role": "Survivor of Chelmno",
+ "names": [
+  "Szymon Srebrnik",
+  "Simon Srebnik",
+  "Srebrnik"
+ ],
+ "wiki": "Simon_Srebnik",
+ "sources": [
+  "camp-chelmno",
+  "camp-wiki-chelmno-trials"
+ ],
+ "bio": [
+  "Srebrnik was 13 or 14 when he was sent from the Łódź ghetto to Chelmno in 1944 and made to work there. The guards had him sing as he rowed on the river.",
+  "On the night of 17 January 1945 the SS shot the last prisoners before it fled. He was shot in the head and left for dead, and a Polish farmer hid him.",
+  "He testified at the trial of Adolf Eichmann in 1961, and is the first person seen in Claude Lanzmann's film \"Shoah\"."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "podchlebnik",
+ "name": "Michał Podchlebnik",
+ "sort": "Podchlebnik, Michał",
+ "born": "1907",
+ "bornAt": "Koło, Poland",
+ "died": "1985",
+ "diedAt": "Israel",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "other"
+ ],
+ "photo": {
+  "src": "people/podchlebnik.jpg",
+  "credit": "Israel Government Press Office, 5 June 1961",
+  "url": "https://commons.wikimedia.org/wiki/File:Michal_Podchlebnik_(cropped).jpg",
+  "alt": "Michał Podchlebnik raises his hand as he gives evidence at the Eichmann trial"
+ },
+ "role": "Survivor of Chelmno",
+ "names": [
+  "Michał Podchlebnik",
+  "Mordechai Podchlebnik",
+  "Podchlebnik"
+ ],
+ "wiki": "Mordechai_Podchlebnik",
+ "sources": [
+  "camp-chelmno",
+  "camp-wiki-chelmno-trials"
+ ],
+ "bio": [
+  "Podchlebnik was taken to Chelmno at the turn of the year 1941 to 1942 and forced to bury the dead. Among them he found his wife and children.",
+  "He escaped in January 1942, as Szlama Ber Winer did.",
+  "He gave evidence to Polish investigators in 1945, at the trial of Adolf Eichmann in 1961, and in the film \"Shoah\"."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "winer",
+ "name": "Szlama Ber Winer",
+ "sort": "Winer, Szlama Ber",
+ "born": "1911-09-23",
+ "bornAt": "Izbica Kujawska, Poland",
+ "died": "1942-04-10",
+ "diedAt": "Belzec, murdered",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance"
+ ],
+ "role": "Escaped from Chelmno and gave the first report on it",
+ "names": [
+  "Szlama Ber Winer"
+ ],
+ "wiki": "Szlama_Ber_Winer",
+ "sources": [
+  "camp-chelmno",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 22, page 292",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "bio": [
+  "Winer was made to dig graves at Chelmno in January 1942. He escaped on 19 January by climbing out of a moving truck.",
+  "He reached the Warsaw ghetto, where Emanuel Ringelblum's secret archive wrote down his story. It is known as the Grojanowski Report, after the false name he used. It was sent to the Polish underground and on to London.",
+  "He went to hide with relatives in Zamość. From there he was deported to Belzec and murdered."
+ ],
+ "uncertain": "The day of his death is given as about 10 April 1942. His name is also spelled Wiener. No free portrait was found."
+},
+{
+ "id": "rajchman",
+ "name": "Chil Rajchman",
+ "sort": "Rajchman, Chil",
+ "born": "1914-06-14",
+ "bornAt": "Łódź, Poland",
+ "died": "2004-05-07",
+ "diedAt": "Montevideo, Uruguay",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance",
+  "writers"
+ ],
+ "photo": {
+  "src": "people/rajchman.jpg",
+  "credit": "unknown photographer, US Holocaust Memorial Museum",
+  "url": "https://commons.wikimedia.org/wiki/File:Chil_Rajchman_(1914-2004).jpg"
+ },
+ "role": "Survivor of Treblinka",
+ "names": [
+  "Chil Rajchman",
+  "Rajchman"
+ ],
+ "wiki": "Chil_Rajchman",
+ "sources": [
+  "camp-treblinka"
+ ],
+ "bio": [
+  "Rajchman was deported to Treblinka in October 1942 with his sister, who was murdered on arrival. He was forced to cut the hair of the victims, and later to carry the dead.",
+  "He escaped in the uprising and hid in Warsaw, where he wrote down what he had seen while the war was still going on.",
+  "He settled in Uruguay and testified against John Demjanjuk. His account came out in Spanish in 1997, and after his death in many other languages."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "blatt",
+ "name": "Thomas Blatt",
+ "sort": "Blatt, Thomas",
+ "born": "1927-04-15",
+ "bornAt": "Izbica, Poland",
+ "died": "2015-10-31",
+ "diedAt": "Santa Barbara, California, USA",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance",
+  "writers"
+ ],
+ "photo": {
+  "src": "people/blatt.jpg",
+  "credit": "unknown photographer, 1940s",
+  "url": "https://commons.wikimedia.org/wiki/File:Thomas_blatt.gif"
+ },
+ "role": "Survivor of the Sobibor uprising and writer",
+ "names": [
+  "Thomas Blatt",
+  "Tomasz Blatt",
+  "Toivi Blatt",
+  "Thomas \"Toivi\" Blatt"
+ ],
+ "wiki": "Thomas_Blatt",
+ "sources": [
+  "camp-sobibor-uprising"
+ ],
+ "bio": [
+  "Blatt had just turned 16 when he came to Sobibor with his family in April 1943. His parents and brother were murdered that day.",
+  "He took part in the uprising and escaped. A farmer who hid him and two others later tried to kill them, and he carried a bullet in his jaw for the rest of his life.",
+  "He moved to the United States, wrote two books about Sobibor, and gave evidence at the trial of John Demjanjuk. In 1983 he interviewed Karl Frenzel, one of the SS men of the camp."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "robota",
+ "name": "Roza Robota",
+ "sort": "Robota, Roza",
+ "born": "1921",
+ "bornAt": "Ciechanów, Poland",
+ "died": "1945-01-06",
+ "diedAt": "Auschwitz, hanged",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance"
+ ],
+ "photo": {
+  "src": "people/robota.jpg",
+  "credit": "unknown photographer, before 1939",
+  "url": "https://commons.wikimedia.org/wiki/File:Roza_Robota_(1921-1945).jpg"
+ },
+ "role": "Smuggled gunpowder for the Sonderkommando revolt",
+ "names": [
+  "Roza Robota",
+  "Róża Robota",
+  "Robota"
+ ],
+ "wiki": "Roza_Robota",
+ "sources": [
+  "camp-auschwitz-revolt",
+  "camp-auschwitz-mutiny"
+ ],
+ "bio": [
+  "Robota belonged to a Zionist youth movement in Ciechanów. She was deported to Auschwitz in November 1942, and her family was murdered on arrival. She worked in the stores of stolen clothing beside the crematoria.",
+  "Women in the Union arms factory stole gunpowder in tiny amounts. She passed it to the men of the Sonderkommando for their revolt of 7 October 1944.",
+  "She was tortured, but refused to name others who had helped. She was hanged with Ala Gertner, Regina Safirsztajn and Ester Wajcblum."
+ ],
+ "uncertain": "Sources give 5 or 6 January 1945 for the day of her death."
+},
+{
+ "id": "gradowski",
+ "name": "Zalman Gradowski",
+ "sort": "Gradowski, Zalman",
+ "born": "1910",
+ "bornAt": "Suwałki, Poland",
+ "died": "1944-10-07",
+ "diedAt": "Auschwitz-Birkenau, killed in the revolt",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance",
+  "writers"
+ ],
+ "photo": {
+  "src": "people/gradowski.jpg",
+  "credit": "unknown photographer, about 1935",
+  "url": "https://commons.wikimedia.org/wiki/File:%D7%96%D7%9C%D7%9E%D7%9F_%D7%92%D7%A8%D7%93%D7%95%D7%91%D7%A1%D7%A7%D7%99.jpg",
+  "alt": "Zalman Gradowski stands behind his wife in a studio portrait"
+ },
+ "role": "Wrote secret notes at Birkenau",
+ "names": [
+  "Zalman Gradowski",
+  "Gradowski"
+ ],
+ "wiki": "Zalman_Gradowski",
+ "sources": [
+  "camp-auschwitz-revolt"
+ ],
+ "bio": [
+  "Gradowski was deported to Auschwitz in December 1942. His wife, mother and sisters were murdered on the day they arrived. He was forced into the Sonderkommando.",
+  "He wrote in Yiddish about what he saw, and buried the pages near the crematoria in a metal flask. They were dug up after the liberation.",
+  "He was one of the leaders of the revolt of 7 October 1944, and was killed that day."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "vrba",
+ "name": "Rudolf Vrba",
+ "sort": "Vrba, Rudolf",
+ "born": "1924-09-11",
+ "bornAt": "Topoľčany, Czechoslovakia",
+ "died": "2006-03-27",
+ "diedAt": "Vancouver, Canada",
+ "flags": [
+  "czechoslovakia"
+ ],
+ "roles": [
+  "resistance",
+  "writers"
+ ],
+ "role": "Escaped from Auschwitz and reported on it",
+ "names": [
+  "Rudolf Vrba",
+  "Vrba"
+ ],
+ "wiki": "Rudolf_Vrba",
+ "sources": [
+  "camp-auschwitz-reports",
+  "camp-wiki-vrba"
+ ],
+ "bio": [
+  "Vrba was born Walter Rosenberg. He was sent from Slovakia to Majdanek in June 1942 and to Auschwitz two weeks later. Working on the platform and as a clerk, he tried to keep count of the trains.",
+  "He and Alfred Wetzler escaped in April 1944. Their report was the first detailed account of the gas chambers to be widely believed. He then fought with the partisans in Slovakia.",
+  "He became a professor of pharmacology in Vancouver. He said for the rest of his life that the Jews of Hungary should have been told about the report sooner."
+ ],
+ "uncertain": "Historians disagree with Vrba about why the report was not passed on faster. No free portrait was found except a school group photo."
+},
+{
+ "id": "wetzler",
+ "name": "Alfred Wetzler",
+ "sort": "Wetzler, Alfred",
+ "born": "1918-05-10",
+ "bornAt": "Trnava, Austria-Hungary, now Slovakia",
+ "died": "1988-02-08",
+ "diedAt": "Bratislava, Czechoslovakia",
+ "flags": [
+  "czechoslovakia"
+ ],
+ "roles": [
+  "resistance",
+  "writers"
+ ],
+ "role": "Escaped from Auschwitz and reported on it",
+ "names": [
+  "Alfred Wetzler",
+  "Alfréd Wetzler",
+  "Wetzler"
+ ],
+ "wiki": "Alfréd_Wetzler",
+ "sources": [
+  "camp-auschwitz-reports"
+ ],
+ "bio": [
+  "Wetzler was deported from Slovakia to Auschwitz in April 1942 and worked as a clerk in Birkenau. He and Rudolf Vrba escaped in April 1944.",
+  "Each was questioned alone in Žilina, and their accounts were combined in the report that bears their names. He brought out a label from a tin of Zyklon B as proof.",
+  "He wrote a novel about the escape under the name Jozef Lánik. He lived quietly in Bratislava, and was little known outside Slovakia until after his death."
+ ],
+ "uncertain": "This biography rests mainly on Wikipedia. No free portrait was found."
+},
+{
+ "id": "pilecki",
+ "name": "Witold Pilecki",
+ "sort": "Pilecki, Witold",
+ "born": "1901-05-13",
+ "bornAt": "Olonets, Russian Empire",
+ "died": "1948-05-25",
+ "diedAt": "Warsaw, Poland, executed",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance",
+  "military"
+ ],
+ "branch": [
+  "polish-army"
+ ],
+ "photo": {
+  "src": "people/pilecki.jpg",
+  "credit": "unknown photographer, before 1939, Institute of National Remembrance",
+  "url": "https://commons.wikimedia.org/wiki/File:Witold_Pilecki_ppor.jpg"
+ },
+ "role": "Polish officer who reported from inside Auschwitz",
+ "names": [
+  "Witold Pilecki",
+  "Pilecki"
+ ],
+ "wiki": "Witold_Pilecki",
+ "sources": [
+  "camp-auschwitz-reports"
+ ],
+ "bio": [
+  "Pilecki was a cavalry officer and a founder of an underground group in Warsaw. In September 1940 he let himself be caught in a roundup, so that he could be sent to Auschwitz.",
+  "He built a secret organization among the prisoners and sent out reports. He escaped in April 1943, when he saw that no attack on the camp would come, and wrote a longer report.",
+  "He fought in the Warsaw Uprising of 1944. Poland's communist government arrested him in 1947 as a spy for the Polish government in exile, and he was shot after a show trial. A court cleared his name in 1990."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+},
+{
+ "id": "korczak",
+ "name": "Janusz Korczak",
+ "sort": "Korczak, Janusz",
+ "born": "1878-07-22",
+ "bornAt": "Warsaw, Russian Empire, now Poland",
+ "died": "1942-08-07",
+ "diedAt": "Treblinka, murdered",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "writers",
+  "other"
+ ],
+ "photo": {
+  "src": "people/korczak.jpg",
+  "credit": "unknown photographer, about 1930, US Holocaust Memorial Museum 65010",
+  "url": "https://commons.wikimedia.org/wiki/File:Janusz_Korczak.PNG"
+ },
+ "role": "Doctor, writer and head of an orphanage in Warsaw",
+ "names": [
+  "Janusz Korczak",
+  "Korczak"
+ ],
+ "wiki": "Janusz_Korczak",
+ "sources": [
+  "camp-korczak"
+ ],
+ "bio": [
+  "Korczak was born Henryk Goldszmit. He was a doctor, wrote books for children and about them, spoke on the radio, and ran a home for Jewish orphans where the children had their own court and newspaper.",
+  "He moved into the Warsaw ghetto with the children. Friends offered several times to hide him, and he refused to leave them.",
+  "In the first days of August 1942 he walked with nearly 200 children and his staff to the trains. All were murdered at Treblinka."
+ ],
+ "uncertain": "His father did not register the birth in time, so the year may be 1878 or 1879. The deportation is dated 5, 6 or 7 August 1942."
+},
+{
+ "id": "chorazycki",
+ "name": "Julian Chorążycki",
+ "sort": "Chorążycki, Julian",
+ "born": "1885-08-19",
+ "bornAt": "Szawle, Russian Empire, now Lithuania",
+ "died": "1943-04-19",
+ "diedAt": "Treblinka, suicide",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "resistance"
+ ],
+ "photo": {
+  "src": "people/chorazycki.jpg",
+  "credit": "from a questionnaire of September 1940, Central Medical Library, Warsaw",
+  "url": "https://commons.wikimedia.org/wiki/File:Julian_Chor%C4%85%C5%BCycki_-_portrait.jpg"
+ },
+ "role": "Early leader of the underground at Treblinka",
+ "names": [
+  "Julian Chorążycki",
+  "Chorążycki"
+ ],
+ "wiki": "Julian_Chorążycki",
+ "sources": [
+  "camp-treblinka-museum"
+ ],
+ "bio": [
+  "Chorążycki was a throat specialist from Warsaw and had been an army doctor. At Treblinka he had to treat the SS, and he used his room to collect money for buying weapons.",
+  "In April 1943 Kurt Franz found the money on him. He attacked Franz and then took poison, so that he could not be made to talk.",
+  "Others carried on his plan, and the prisoners rose in August."
+ ],
+ "uncertain": "The birthplace and day of death rest on Wikipedia and were not checked elsewhere."
+},
+{
+ "id": "fritz-bauer",
+ "name": "Fritz Bauer",
+ "sort": "Bauer, Fritz",
+ "born": "1903-07-16",
+ "bornAt": "Stuttgart, Germany",
+ "died": "1968-07-01",
+ "diedAt": "Frankfurt, West Germany",
+ "flags": [
+  "west-germany"
+ ],
+ "roles": [
+  "law"
+ ],
+ "role": "Prosecutor who brought Auschwitz staff to trial",
+ "names": [
+  "Fritz Bauer"
+ ],
+ "wiki": "Fritz_Bauer",
+ "sources": [
+  "camp-wiki-frankfurt"
+ ],
+ "bio": [
+  "Bauer was one of Germany's youngest judges when the Nazis put him in a camp in 1933, as a Jew and a Social Democrat. He fled to Denmark and later to Sweden, and came back in 1949.",
+  "As chief prosecutor of the state of Hesse he told Israel where Adolf Eichmann was hiding. He did not trust his own country's officials to act.",
+  "He gathered the cases that became the Frankfurt Auschwitz trial of 1963 to 1965, so that Germans would have to hear what had been done. Many colleagues opposed him."
+ ],
+ "uncertain": "This biography rests on Wikipedia. The photos found online have doubtful rights, so none is shown."
+},
+{
+ "id": "jan-sehn",
+ "name": "Jan Sehn",
+ "sort": "Sehn, Jan",
+ "born": "1909-04-22",
+ "died": "1965-12-12",
+ "diedAt": "Frankfurt, West Germany",
+ "flags": [
+  "poland"
+ ],
+ "roles": [
+  "law"
+ ],
+ "photo": {
+  "src": "people/jan-sehn.jpg",
+  "credit": "unknown photographer, 1945, Institute of National Remembrance",
+  "url": "https://commons.wikimedia.org/wiki/File:Jan_Sehn.png"
+ },
+ "role": "Judge who investigated Auschwitz",
+ "names": [
+  "Jan Sehn",
+  "Sehn"
+ ],
+ "wiki": "Jan_Sehn",
+ "sources": [
+  "camp-wiki-krakow"
+ ],
+ "bio": [
+  "Sehn was an investigating judge in Kraków. From 1945 he collected the documents, plans and testimony from Auschwitz that were used at the trials in Warsaw and Kraków.",
+  "He questioned Rudolf Höss for months and urged him to write his memoirs. He also prepared the case against Amon Göth of the Płaszów camp.",
+  "Later he ran the Institute of Forensic Research in Kraków and helped the Frankfurt court. He died on a visit to that city."
+ ],
+ "uncertain": "The personal dates and parts of this biography rest on Wikipedia."
+}
 ]);

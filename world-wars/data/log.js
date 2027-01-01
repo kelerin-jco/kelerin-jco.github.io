@@ -1275,5 +1275,77 @@ WWH.log([
   title: "The Army High Command flag for 11 German officers",
   note: "The red-bordered flag with the Iron Cross, drawn after a picture Joseph O'Malley sent, now stands in the biographies of officers who served in the Army High Command (OKH) between 1938 and 1942. Each one names the post and the dates.",
   changed: { people: ["fritsch", "beck", "brauchitsch", "halder", "manstein", "paulus", "stauffenberg", "model", "manteuffel", "schwerin", "balck"] }
+},
+{
+ "at": "2027-01-01T16:43-06:00",
+ "from": "2027-01-01T16:26-06:00",
+ "title": "The extermination camps",
+ "note": "A new account of Chelmno, Belzec, Sobibor, Treblinka, Majdanek and Auschwitz-Birkenau: who ran them, how they worked, the uprisings, the numbers and the trials. It comes with a map, ten events and 37 biographies. The liberation of Auschwitz now has sources for its total.",
+ "added": {
+  "stories": [
+   "extermination-camps-account"
+  ],
+  "events": [
+   "auschwitz-first-gassing",
+   "chelmno-begins",
+   "belzec-begins",
+   "treblinka-uprising",
+   "sobibor-uprising",
+   "harvest-festival",
+   "vrba-wetzler",
+   "majdanek-liberated",
+   "sonderkommando-revolt",
+   "auschwitz-trial"
+  ],
+  "people": [
+   "wirth",
+   "stangl",
+   "eberl",
+   "kurt-franz",
+   "herbert-lange",
+   "bothmann",
+   "hering",
+   "reichleitner",
+   "gustav-wagner",
+   "hofle",
+   "niemann",
+   "mengele",
+   "liebehenschel",
+   "baer",
+   "karl-koch",
+   "braunsteiner",
+   "demjanjuk",
+   "greiser",
+   "pechersky",
+   "feldhendler",
+   "wiernik",
+   "willenberg",
+   "reder",
+   "srebrnik",
+   "podchlebnik",
+   "winer",
+   "rajchman",
+   "blatt",
+   "robota",
+   "gradowski",
+   "vrba",
+   "wetzler",
+   "pilecki",
+   "korczak",
+   "chorazycki",
+   "fritz-bauer",
+   "jan-sehn"
+  ]
+ },
+ "changed": {
+  "stories": [
+   "the-holocaust"
+  ],
+  "events": [
+   "auschwitz-liberated",
+   "treblinka-deportations",
+   "hungary-deportations"
+  ]
+ }
 }
 ]);

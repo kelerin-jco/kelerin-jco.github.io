@@ -35,6 +35,7 @@ WWH.gilbert = {
     "fortitude": [37, 38], "dresden": [45, 45], "atomic-spies": [49, 49], "marshall-plan": [52, 52],
     "canaris-protest": [1, 1], "canaris-execution": [46, 47], "hess-flight": [14, 14],
     "heydrich-lidice": [24, 24], "posen-speech": [33, 33], "oradour": [38, 38], "malmedy-massacre": [43, 43], "himmler-suicide": [49, 49],
-    "liberty-ships": [18, 18], "drumbeat": [22, 24], "pq-17": [25, 25]
+    "liberty-ships": [18, 18], "drumbeat": [22, 24], "pq-17": [25, 25],
+    "chelmno-begins": [21, 21], "belzec-begins": [23, 23], "treblinka-uprising": [32, 32], "sobibor-uprising": [33, 33], "harvest-festival": [34, 34], "majdanek-liberated": [39, 39], "sonderkommando-revolt": [43, 43]
   }
 };

@@ -819,7 +819,7 @@ WWH.events([
   summary: "In two months German forces deported about 265,000 Jews from the Warsaw ghetto to the Treblinka killing centre, and killed about 35,000 inside the ghetto.",
   why: "It was part of the plan to murder all the Jews of occupied Poland.",
   result: "Treblinka was one of five killing centres, with Chelmno, Belzec, Sobibor and Auschwitz-Birkenau. About 2.7 million Jews were murdered in them.",
-  sources: ["ushmm-warsaw", "ushmm-intro", { title: "The Second World War: A Complete History, revised edition (1991), chapter 25, pages 343 to 344", publisher: "Martin Gilbert" }], check: "checked", related: ["warsaw-ghetto", "wannsee", "ghetto-uprising"]
+  sources: ["ushmm-warsaw", "ushmm-intro", { title: "The Second World War: A Complete History, revised edition (1991), chapter 25, pages 343 to 344", publisher: "Martin Gilbert" }], check: "checked", related: ["warsaw-ghetto", "wannsee", "belzec-begins", "ghetto-uprising", "treblinka-uprising"]
 },
 {
   id: "guadalcanal", date: "1942-08-07", end: "1943-02",
@@ -1043,7 +1043,7 @@ WWH.events([
   summary: "Hungarian and German authorities deported about 440,000 Jews in less than two months, most of them to Auschwitz.",
   why: "Germany had occupied Hungary in March, and sent Adolf Eichmann to organize the deportations.",
   result: "Most were murdered on arrival. Hungary's regent, Horthy, ordered a halt on 7 July under international pressure. Raoul Wallenberg reached Budapest days later and helped to save thousands.",
-  sources: ["ushmm-dates", "ushmm-1944", { title: "The Second World War: A Complete History, revised edition (1991), chapters 36 and 39, pages 509 and 550", publisher: "Martin Gilbert" }], check: "checked", related: ["wannsee", "auschwitz-liberated"]
+  sources: ["ushmm-dates", "ushmm-1944", { title: "The Second World War: A Complete History, revised edition (1991), chapters 36 and 39, pages 509 and 550", publisher: "Martin Gilbert" }], check: "checked", related: ["wannsee", "vrba-wetzler", "auschwitz-liberated"]
 },
 {
   id: "overlord", date: "1944-06-06", end: "1944-08",
@@ -2090,7 +2090,7 @@ WWH.events([
   summary: "Soviet troops reached Auschwitz and found about 7,000 prisoners alive. Nine days before, the SS had begun marching nearly 60,000 others west.",
   why: "The Red Army's winter offensive was sweeping through Poland, and the SS was trying to hide the evidence.",
   result: "About 1.1 million people had been murdered there, most of them Jews. The date is now International Holocaust Remembrance Day.",
-  sources: ["ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 44, pages 631 and 634", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The dates and the march match the linked page. Martin Gilbert confirms the number of survivors found. The total killed still needs a source.", related: ["wobbelin", "hungary-deportations", "nuremberg-opens"]
+  sources: ["ushmm-dates", "camp-auschwitz", "camp-auschwitz-number", { title: "The Second World War: A Complete History, revised edition (1991), chapter 44, pages 631 and 634", publisher: "Martin Gilbert" }], check: "checked", uncertain: "The total of about 1.1 million is Franciszek Piper's estimate for the Auschwitz museum. The Soviet commission of 1945 gave four million, which was far too high.", related: ["wobbelin", "hungary-deportations", "sonderkommando-revolt", "auschwitz-trial", "nuremberg-opens"]
 },
 {
   id: "yalta", date: "1945-02-04", end: "1945-02-11",
@@ -2932,5 +2932,318 @@ related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
   sources: ["msu-beria-march-1944", "msu-beria-july-1944", "wiki-chechen-deportation"], check: "checked",
   uncertain: "Beria's report of July 1944 gives 496,460 Chechens and Ingush. Estimates of the dead run from about 123,000 to 200,000, and Chechen sources give up to 400,000. The figures of the dead rest on Wikipedia, which cites several historians.",
   related: ["stalingrad", "beria-nkvd", "beria-fall"]
+},
+{
+ "id": "auschwitz-first-gassing",
+ "date": "1941-09-03",
+ "title": "The first mass gassing at Auschwitz",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Genocide and war crimes"
+ ],
+ "who": "The Auschwitz SS, against about 600 Soviet prisoners of war and about 250 sick prisoners.",
+ "summary": "In the cellars of Block 11 the SS used the pesticide Zyklon B to murder about 850 prisoners. It was the first mass gassing at the camp.",
+ "why": "The SS was looking for a faster way to kill. The camp already kept Zyklon B, a cyanide product, to rid clothes and barracks of lice.",
+ "result": "The same method was used on a far larger scale at Birkenau, in two converted farmhouses from 1942 and in four large crematoria from 1943.",
+ "more": [
+  "Mass gassing of Jews at Birkenau began in the first half of 1942. Regular selections of arriving Jews began on 4 July 1942. Those judged fit for labour became prisoners, and the rest were sent to the gas chambers, usually the same day.",
+  "Crematoria II, III, IV and V came into use between March and June 1943. They joined gas chambers and furnaces in the same buildings."
+ ],
+ "sources": [
+  "camp-auschwitz-dates",
+  "camp-auschwitz-gas",
+  "camp-auschwitz"
+ ],
+ "check": "checked",
+ "uncertain": "The day is reported differently, and some accounts place a smaller trial in late August. This page follows the date used by the US Holocaust Memorial Museum.",
+ "related": [
+  "chelmno-begins",
+  "hungary-deportations",
+  "sonderkommando-revolt"
+ ]
+},
+{
+ "id": "chelmno-begins",
+ "date": "1941-12-08",
+ "title": "Murder by gas begins at Chelmno",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Genocide and war crimes"
+ ],
+ "who": "A special SS and police unit under Herbert Lange, against Jews from the towns of the Warthegau.",
+ "summary": "At the village of Chelmno the SS began to murder Jews in sealed vans filled with exhaust gas. It was the first stationary site where gas was used for the mass murder of Jews.",
+ "why": "Arthur Greiser, the Nazi governor of the Warthegau, wanted the region emptied of Jews who could not work for Germany. Lange's men had already used gas vans against hospital patients.",
+ "result": "At least 152,000 Jews and about 4,300 Roma were murdered there by 1945. Only a handful of prisoners escaped.",
+ "more": [
+  "The first transport brought about 700 people from Koło on 7 December 1941. The killing began the next day, six weeks before the Wannsee Conference.",
+  "Most of the later victims came from the Łódź ghetto. The camp closed in the spring of 1943 and opened again for a few weeks in June and July 1944."
+ ],
+ "sources": [
+  "camp-chelmno",
+  "camp-overview",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 21, pages 274 to 275",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The US Holocaust Memorial Museum gives a range of 152,000 to 200,000 victims. Early Polish estimates reached 340,000.",
+ "related": [
+  "wannsee",
+  "belzec-begins",
+  "auschwitz-first-gassing"
+ ]
+},
+{
+ "id": "belzec-begins",
+ "date": "1942-03-17",
+ "end": "1942-12-31",
+ "title": "Belzec and the start of Operation Reinhard",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Genocide and war crimes"
+ ],
+ "who": "Odilo Globocnik's staff in Lublin, with Christian Wirth as the first commandant, against the Jews of southern and eastern Poland.",
+ "summary": "Belzec was the first camp of Operation Reinhard, the plan to murder the Jews of German-occupied central Poland. In less than ten months about 435,000 Jews were murdered there.",
+ "why": "Himmler had given Globocnik the task of killing the Jews of the General Government, the part of Poland that Germany ruled but had not annexed.",
+ "result": "Sobibor and Treblinka followed in the spring and summer of 1942. Operation Reinhard took about 1.7 million lives, about 1.5 million of them in the three camps.",
+ "more": [
+  "The first trains came from Lublin and Lwów. Almost everyone was killed within hours of arriving, with exhaust gas from an engine.",
+  "The killing stopped in December 1942. Prisoners were then made to dig up and burn the bodies. In 1943 the SS razed the camp and put a farm on the site."
+ ],
+ "sources": [
+  "camp-belzec",
+  "camp-reinhard",
+  "camp-hofle",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 23, page 307",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The Höfle telegram gives 434,508 up to the end of 1942. Older estimates ran to 600,000. The last day of killing is known only as December 1942.",
+ "related": [
+  "wannsee",
+  "treblinka-deportations",
+  "heydrich-lidice",
+  "sobibor-uprising"
+ ]
+},
+{
+ "id": "treblinka-uprising",
+ "date": "1943-08-02",
+ "title": "The uprising at Treblinka",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Genocide and war crimes",
+  "Resistance"
+ ],
+ "who": "Several hundred Jewish prisoners, against the SS and the Trawniki-trained guards.",
+ "summary": "Prisoners took weapons from the camp armory, set buildings on fire and rushed the fences. More than 300 got out. Most were hunted down and killed.",
+ "why": "The trains were becoming fewer, and the prisoners knew that the SS would kill them when the work was done. They had been planning for months.",
+ "result": "Fewer than 100 of those who escaped are thought to have lived to see the end of the war. The SS dismantled the camp that autumn and shot the last prisoners.",
+ "more": [
+  "The leaders included Marceli Galewski, the camp elder, and Zelomir Bloch, a Czech officer. Dr Julian Chorążycki, an early leader, had died in April when an SS man found money meant for buying arms.",
+  "The revolt began before the planned hour, because an SS man became suspicious. The gas chambers were built of brick and did not burn.",
+  "Jankiel Wiernik, Samuel Willenberg and Chil Rajchman escaped that day and wrote accounts of the camp."
+ ],
+ "sources": [
+  "camp-treblinka",
+  "camp-treblinka-museum",
+  "camp-treblinka-nwm",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 32, page 450",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The figures differ. The number of prisoners is given as 700 (Gilbert), about 840 (Treblinka Museum) or about 1,000 (National WWII Museum). Estimates of the survivors run from 50 to 100.",
+ "related": [
+  "treblinka-deportations",
+  "ghetto-uprising",
+  "sobibor-uprising"
+ ]
+},
+{
+ "id": "sobibor-uprising",
+ "date": "1943-10-14",
+ "title": "The uprising at Sobibor",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Genocide and war crimes",
+  "Resistance"
+ ],
+ "who": "About 600 Jewish prisoners, led by Leon Feldhendler and the Soviet officer Alexander Pechersky, against the SS and their guards.",
+ "summary": "The prisoners quietly killed SS men one by one in the workshops, then broke for the fence and the mined ground beyond it. About 300 got out of the camp.",
+ "why": "The prisoners had learned what happened at Belzec, where the last workers were murdered when the camp closed. Jewish soldiers of the Red Army arrived in September and brought military training.",
+ "result": "Eleven SS men were killed, among them Johann Niemann, the deputy commandant. About 50 of those who escaped survived the war. The Germans closed the camp and planted trees over it.",
+ "more": [
+  "The plan began at about 4 o'clock in the afternoon. SS men were called to the workshops at set times, to try on a coat or a pair of boots, and were killed there.",
+  "The shooting started before all the prisoners could gather. At least 100 of those who escaped were caught and killed in the manhunt.",
+  "Prisoners who had stayed in the camp were shot. Within weeks Himmler ordered the murder of the remaining Jewish workers of the Lublin district."
+ ],
+ "sources": [
+  "camp-sobibor-uprising",
+  "camp-sobibor",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 33, page 467",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The US Holocaust Memorial Museum counts 11 SS men killed. Other accounts say 12, and Martin Gilbert says nine SS men and two Ukrainian guards.",
+ "related": [
+  "treblinka-uprising",
+  "harvest-festival",
+  "ghetto-uprising"
+ ]
+},
+{
+ "id": "harvest-festival",
+ "date": "1943-11-03",
+ "end": "1943-11-04",
+ "title": "Operation Harvest Festival",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Genocide and war crimes"
+ ],
+ "who": "SS and police units, against the Jews still alive in the Majdanek, Trawniki and Poniatowa camps.",
+ "summary": "In two days SS and police units shot about 42,000 Jews in the Lublin district. About 18,000 of them were shot at Majdanek on 3 November.",
+ "why": "Himmler ordered it after the uprisings in the Warsaw ghetto, Treblinka and Sobibor. He feared that more armed resistance would follow.",
+ "result": "It was the largest German massacre of Jews by shooting in a single operation, and it all but ended Jewish life in the Lublin district.",
+ "more": [
+  "The prisoners had been told to dig long trenches, as if for air defence. At Majdanek music was played over loudspeakers to cover the shooting.",
+  "The code name was Erntefest, the German word for harvest festival."
+ ],
+ "sources": [
+  "camp-majdanek-dates",
+  "camp-reinhard",
+  "wiki-camp-harvest",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 34, page 473",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "The totals are estimates. The US Holocaust Memorial Museum gives about 42,000 and Martin Gilbert 45,000. The comparison with other massacres, and the music, rest on Wikipedia.",
+ "related": [
+  "sobibor-uprising",
+  "majdanek-liberated",
+  "babyn-yar"
+ ]
+},
+{
+ "id": "vrba-wetzler",
+ "date": "1944-04-07",
+ "title": "Vrba and Wetzler escape from Auschwitz",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Resistance"
+ ],
+ "who": "Rudolf Vrba and Alfred Wetzler, two Jewish prisoners from Slovakia.",
+ "summary": "Two prisoners hid for three days under a pile of timber near the edge of Birkenau, then walked to Slovakia. Their report told the world in detail what Auschwitz was.",
+ "why": "They wanted to warn the Jews of Hungary, who were the next to be deported.",
+ "result": "Parts of the report were published in Switzerland in June 1944. The outcry helped push Hungary's regent, Miklós Horthy, to stop the deportations in July. By then about 440,000 Jews had been sent from Hungary.",
+ "more": [
+  "By the end of April the two men had been questioned separately by members of the Jewish Council in Žilina, who wrote down what they said.",
+  "The US War Refugee Board published the report in full in November 1944, with accounts by other prisoners who had escaped."
+ ],
+ "sources": [
+  "camp-auschwitz-reports",
+  "camp-wiki-vrba",
+  "ushmm-1944"
+ ],
+ "check": "partly",
+ "uncertain": "The report's count of the dead, about 1.75 million from April 1942 to April 1944, was far too high. Franciszek Piper's figure for the same months is 450,000. The details of the hiding place rest on Wikipedia.",
+ "related": [
+  "hungary-deportations",
+  "auschwitz-first-gassing",
+  "auschwitz-liberated"
+ ]
+},
+{
+ "id": "majdanek-liberated",
+ "date": "1944-07-23",
+ "title": "Soviet troops reach Majdanek",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Genocide and war crimes"
+ ],
+ "who": "The Red Army, and fewer than 500 prisoners left behind in the camp.",
+ "summary": "Soviet troops entered Lublin and found the Majdanek camp almost intact. It was the first large Nazi camp to be freed.",
+ "why": "The summer offensive had moved so fast that the SS had no time to destroy the evidence.",
+ "result": "Reporters were shown gas chambers, furnaces and thousands of shoes. The first trial of camp staff opened in Lublin in November 1944, while the war was still going on.",
+ "more": [
+  "The SS had sent most of the prisoners west in the spring and summer. It burned the crematorium building, but the gas chambers were left standing.",
+  "Five men were hanged on 3 December 1944, after the trial. A sixth defendant had killed himself."
+ ],
+ "sources": [
+  "camp-majdanek-dates",
+  "camp-majdanek-victims",
+  "camp-wiki-majdanek-trials",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 39, page 559",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "Soviet and Polish figures of up to 1.5 million dead, repeated in older books, were far too high. The camp museum now counts about 78,000. The dates given for the liberation run from 22 to 24 July.",
+ "related": [
+  "harvest-festival",
+  "auschwitz-liberated"
+ ]
+},
+{
+ "id": "sonderkommando-revolt",
+ "date": "1944-10-07",
+ "title": "The Sonderkommando revolt at Auschwitz",
+ "era": "ww2",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "Genocide and war crimes",
+  "Resistance"
+ ],
+ "who": "Jewish prisoners forced to work at the crematoria, helped by women who smuggled gunpowder, against the SS.",
+ "summary": "Prisoners at Crematorium IV attacked the SS with hammers, axes and stones and set the building on fire. Those at Crematorium II rose soon after and broke out.",
+ "why": "The SS was killing the prisoner units in groups, and the men at Crematorium IV learned that they were next.",
+ "result": "About 250 prisoners died in the fighting and about 200 more were shot afterwards. Three SS men were killed. Crematorium IV was never used again.",
+ "more": [
+  "The gunpowder came from the Union works, an arms factory beside the camp. Women prisoners hid tiny amounts in their clothes, and Roza Robota passed them on.",
+  "Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum were hanged in January 1945, about three weeks before the camp was freed.",
+  "Zalman Gradowski, who had buried his notes in the camp, was killed in the revolt. The notes were found after the war."
+ ],
+ "sources": [
+  "camp-auschwitz-revolt",
+  "camp-auschwitz-mutiny",
+  "camp-auschwitz-dates",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 599 to 600",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "check": "checked",
+ "uncertain": "Sources give 5 or 6 January 1945 for the hanging of the four women.",
+ "related": [
+  "treblinka-uprising",
+  "sobibor-uprising",
+  "auschwitz-liberated"
+ ]
 }
 ]);

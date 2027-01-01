@@ -1059,4 +1059,126 @@ WWH.maps([
   ],
   note: "The arrows are approximate, drawn by hand."
 },
+{
+ "id": "extermination-camps",
+ "title": "The extermination camps in occupied Poland",
+ "era": "ww2",
+ "story": "extermination-camps-account",
+ "box": [
+  17.2,
+  49.3,
+  25.2,
+  53.6
+ ],
+ "rivers": 10,
+ "intro": "Six camps where people were murdered with gas, and the cities from which many of the victims came.",
+ "places": [
+  {
+   "name": "Chelmno",
+   "at": [18.72, 52.15],
+   "side": "l",
+   "date": "From 8 December 1941",
+   "text": "Gas vans. At least 152,000 Jews were murdered here.",
+   "events": [
+    "chelmno-begins"
+   ]
+  },
+  {
+   "name": "Belzec",
+   "at": [23.457, 50.372],
+   "side": "b",
+   "date": "From 17 March 1942",
+   "text": "The first camp of Operation Reinhard. About 435,000 Jews were murdered here.",
+   "events": [
+    "belzec-begins"
+   ]
+  },
+  {
+   "name": "Sobibor",
+   "at": [23.594, 51.447],
+   "side": "r",
+   "date": "From spring 1942",
+   "text": "At least 167,000 Jews were murdered here. The prisoners rose on 14 October 1943.",
+   "events": [
+    "sobibor-uprising"
+   ]
+  },
+  {
+   "name": "Treblinka",
+   "at": [22.053, 52.631],
+   "side": "r",
+   "date": "From 23 July 1942",
+   "text": "About 925,000 Jews were murdered here. The prisoners rose on 2 August 1943.",
+   "events": [
+    "treblinka-deportations",
+    "treblinka-uprising"
+   ]
+  },
+  {
+   "name": "Majdanek",
+   "at": [22.6, 51.219],
+   "side": "b",
+   "date": "October 1941 to July 1944",
+   "text": "A concentration camp at Lublin with gas chambers. About 78,000 people died here.",
+   "events": [
+    "harvest-festival",
+    "majdanek-liberated"
+   ]
+  },
+  {
+   "name": "Auschwitz-Birkenau",
+   "at": [19.178, 50.036],
+   "side": "b",
+   "date": "1940 to 1945",
+   "text": "The largest camp. About 1.1 million people were murdered here.",
+   "events": [
+    "auschwitz-first-gassing",
+    "vrba-wetzler",
+    "sonderkommando-revolt",
+    "auschwitz-liberated"
+   ]
+  }
+ ],
+ "towns": [
+  [
+   "Warsaw",
+   21.01,
+   52.23,
+   "b"
+  ],
+  [
+   "Łódź",
+   19.455,
+   51.76,
+   "b"
+  ],
+  [
+   "Kraków",
+   19.94,
+   50.06,
+   "r"
+  ],
+  [
+   "Lwów",
+   24.03,
+   49.84,
+   "b"
+  ],
+  [
+   "Białystok",
+   23.16,
+   53.13,
+   "t"
+  ],
+  [
+   "Radom",
+   21.15,
+   51.4,
+   "b"
+  ]
+ ],
+ "seas": [],
+ "lines": [],
+ "note": "Borders are not drawn. Chelmno and Auschwitz lay in parts of Poland that Germany had annexed. The other four were in the General Government."
+}
 ]);

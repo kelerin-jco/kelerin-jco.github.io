@@ -2443,8 +2443,8 @@ WWH.stories([
     "With the invasion of the Soviet Union, mobile units began shooting whole communities. As many as two million Jews were killed by shooting or in gas vans in lands taken from the Soviets.",
     { events: ["barbarossa", "babyn-yar"] },
     { h: "Killing centres, 1941 to 1945" },
-    "Five sites in occupied Poland were built or adapted for murder by gas: Chelmno, Belzec, Sobibor, Treblinka and Auschwitz-Birkenau. About 2.7 million Jews were murdered in them. The Wannsee Conference did not decide on the genocide. It organized one that had already begun.",
-    { events: ["wannsee", "treblinka-deportations", "hungary-deportations"] },
+    "Five sites in occupied Poland were built or adapted for murder by gas: Chelmno, Belzec, Sobibor, Treblinka and Auschwitz-Birkenau. About 2.7 million Jews were murdered in them. The Wannsee Conference did not decide on the genocide. It organized one that had already begun. The camps have their own account: The extermination camps.",
+    { events: ["chelmno-begins", "wannsee", "belzec-begins", "treblinka-deportations", "hungary-deportations"] },
     "The photographs below, and the one at the top of this page, come from the Auschwitz Album. SS men took them in the late spring of 1944, as Jews from Hungary arrived at Auschwitz-Birkenau. The album shows each stage except the killing itself. Lili Jacob, a survivor who had arrived on one of those transports, found the album after she was freed from the Dora camp. She gave it to Yad Vashem in 1980.",
     { gallery: [
     { src: "auschwitz-arrival-1944.jpg", alt: "A long crowd of people with bundles fills the platform beside a freight train, seen from the roof of a wagon",
@@ -2467,6 +2467,288 @@ WWH.stories([
     { events: ["ghetto-uprising", "auschwitz-liberated", "nuremberg-opens"] }
   ],
   sources: ["ushmm-intro", "ushmm-dates", "ushmm-1933", "ushmm-shootings", "ushmm-wannsee", "ushmm-warsaw", "yv-album", "ushmm-album", "ushmm-classification", "ushmm-jacket"]
+},
+{
+ "id": "extermination-camps-account",
+ "title": "The extermination camps",
+ "era": "ww2",
+ "topic": "The extermination camps",
+ "intro": "In occupied Poland, Nazi Germany built places whose purpose was murder. About 2.7 million Jews were killed in five of them, nearly half of all the Jews who died in the Holocaust.",
+ "five": {
+  "who": "Heinrich Himmler's SS and police, with men from the program that had killed patients in Germany, and guards trained at Trawniki. Their victims were above all Jews, and also Roma, Poles and Soviet prisoners of war.",
+  "when": "December 1941 to January 1945. The deadliest months were the summer and autumn of 1942.",
+  "what": "Chelmno, Belzec, Sobibor, Treblinka and Auschwitz-Birkenau were killing centers that used gas. Majdanek was a concentration camp where part of the prisoners were gassed.",
+  "why": "The Nazi leaders had decided to murder every Jew in Europe. They wanted a method that was faster than shooting, hidden from view and easier on the killers.",
+  "after": "The SS tore down most of the camps and burned the bodies to hide the crime. Survivors, captured documents and trials brought it to light. Most of the staff were never punished."
+ },
+ "photo": {
+  "src": "camps-lodz-may-1942.jpg",
+  "alt": "Men and women in coats sit on large bundles on open ground beside a building, with other people and a guard standing nearby",
+  "caption": "Jews from central Europe wait with their luggage to be deported from the Łódź ghetto, May 1942. They were taken to Chelmno.",
+  "credit": "unknown photographer, US Holocaust Memorial Museum pa1118576",
+  "url": "https://commons.wikimedia.org/wiki/File:Central_European_Jews_rounded_up_for_deportation_from_the_%C5%81%C3%B3d%C5%BA_Ghetto.jpg"
+ },
+ "body": [
+  "Nazi Germany ran thousands of camps. Most held prisoners for forced labor, and very many of them died there from hunger, disease and violence. The extermination camps were different. Almost everyone who was brought to them was murdered within hours of arriving. This account tells who built them, how they worked, who resisted, and what became of the men who ran them.",
+  {
+   "h": "Killing centers and concentration camps"
+  },
+  "Historians today usually name five killing centers: Chelmno, Belzec, Sobibor, Treblinka and Auschwitz-Birkenau. All of them stood in occupied Poland, where most of the victims lived and where railways could bring the others.",
+  "Majdanek, beside the city of Lublin, was long counted as the sixth. It had gas chambers, and tens of thousands of Jews were murdered there. Newer research treats it as a concentration camp where part of the killing was done with gas. Auschwitz was both: a concentration camp, a source of slave labor, and the largest killing center.",
+  {
+   "h": "From hospitals to gas vans"
+  },
+  "The first people whom the Nazi state murdered with gas were patients. In a program known as T4, doctors chose disabled people from hospitals and homes, and staff killed them with carbon monoxide at six sites. About 70,000 had been killed by August 1941, when Hitler halted the central program after public protest. Killing in the hospitals went on by other means.",
+  "The program left behind men who were used to the work. Christian Wirth, Franz Stangl, Irmfried Eberl, Kurt Franz and about a hundred others were soon sent to Poland. In the meantime mobile units were shooting Jews by the hundred thousand in the Soviet lands. Himmler and his officers looked for a method that would take fewer men and spare them the sight of it.",
+  {
+   "h": "Chelmno: the first killing center"
+  },
+  "The first camp was in the Warthegau, a part of Poland that Germany had annexed. Its Nazi governor, Arthur Greiser, asked for permission to have about 100,000 Jews killed. The task went to Herbert Lange, whose unit had already murdered hospital patients in sealed vans.",
+  "Lange used an empty manor house in the village of Chelmno. People were told that they were going to work and must first wash. They were then locked in vans, and the exhaust gas was led inside. The killing began on 8 December 1941, six weeks before the Wannsee Conference. Hans Bothmann took over in the spring of 1942.",
+  "At least 152,000 Jews and about 4,300 Roma were murdered at Chelmno, most of them from the Łódź ghetto and the towns around it. Bothmann's men left in April 1943. They came back in June 1944 to kill about 7,000 more people from Łódź. Two of the very few who lived, Michał Podchlebnik and Szymon Srebrnik, told a court about it at the trial of Adolf Eichmann in 1961.",
+  {
+   "events": [
+    "chelmno-begins"
+   ]
+  },
+  {
+   "h": "Operation Reinhard"
+  },
+  "The largest part of the plan was given to Odilo Globocnik, the SS and police leader in Lublin. His orders were to murder the Jews of the General Government, the part of Poland that Germany ruled but had not annexed. Hermann Höfle organized the deportations. Christian Wirth became inspector of the camps. After the death of Reinhard Heydrich in June 1942 the operation was named for him.",
+  "Three camps were built for it: Belzec, Sobibor and Treblinka. Each had only 20 to 30 Germans and about 100 guards. Most of the guards were Soviet prisoners of war or men from occupied lands who had been trained at Trawniki. Each camp was small, lay near a railway, and was hidden behind branches woven into the fences.",
+  "The three camps used carbon monoxide from an engine. Between July and November 1942 the operation reached a speed that is hard to take in. A study of the railway records by Lewi Stone found that about 1.47 million Jews were murdered in 100 days, by shooting and in the camps together.",
+  {
+   "gallery": [
+    {
+     "src": "treblinka-timetable-1942.jpg",
+     "alt": "A typed German railway order dated 3 August 1942, listing stations and times between Warsaw and Treblinka",
+     "caption": "A railway order for a daily special train with \"resettlers\" from Warsaw to Treblinka, from 6 August 1942. The train goes back empty the same evening.",
+     "credit": "Generaldirektion der Ostbahn, Kraków, 1942",
+     "url": "https://commons.wikimedia.org/wiki/File:Ostbahn_Krakau_shuttle_train_Warschau-Treblinka.jpg"
+    },
+    {
+     "src": "hofle-telegram.jpg",
+     "alt": "A typed page of decoded German radio messages, with one entry listing figures beside the letters L, B, S and T",
+     "caption": "The Höfle telegram, as decoded by British codebreakers in January 1943. Items 13 and 15 give the numbers for Lublin, Belzec, Sobibor and Treblinka.",
+     "credit": "The National Archives (UK), HW 16/23",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Hoefle_Telegram.jpg"
+    }
+   ]
+  },
+  "On 11 January 1943 Höfle reported by radio on the results up to the end of 1942. British codebreakers took down the message but did not see what it meant. It lay unnoticed in the archives until 2000. It gives 24,733 for L, 434,508 for B, 101,370 for S and 71,355 for T, with a total of 1,274,166. The sum is right only if the last figure is 713,555, so a digit was lost. The letters are understood as Lublin (Majdanek), Belzec, Sobibor and Treblinka.",
+  {
+   "h": "Belzec"
+  },
+  "Work on Belzec began in November 1941, and the killing on 17 March 1942. Christian Wirth was the first commandant, and Gottlieb Hering followed him that summer. In nine months about 435,000 Jews were murdered there, chiefly from Galicia and the Lublin and Kraków districts.",
+  "Kurt Gerstein, an SS hygiene officer, was sent there in August 1942 and watched a gassing. He told a Swedish diplomat about it, and wrote a report in 1945. Almost no one escaped from Belzec. Rudolf Reder, who did, wrote the only full account by a survivor.",
+  {
+   "events": [
+    "belzec-begins"
+   ]
+  },
+  {
+   "h": "Sobibor"
+  },
+  "Sobibor lay in forest near the River Bug and began killing in the spring of 1942. Franz Stangl was its first commandant. Franz Reichleitner took his place that summer, and Gustav Wagner was the sergeant who ran the prisoners' daily life. At least 167,000 people were murdered there. They came from Poland, the Netherlands, Slovakia, Germany, Austria, France and the Soviet Union.",
+  {
+   "h": "Treblinka"
+  },
+  "Treblinka, northeast of Warsaw, was the deadliest of the three. It opened on 23 July 1942 with trains from the Warsaw ghetto. In two months about 265,000 people were sent there from that city alone. Among them was Janusz Korczak, a doctor and writer, who refused offers of rescue and went with the nearly 200 children of his orphanage.",
+  "The first commandant, Irmfried Eberl, accepted more trains than the camp could take, and it fell into chaos. He was dismissed in August 1942. Franz Stangl replaced him and built larger gas chambers. Kurt Franz, his deputy, was the man the prisoners feared most. About 925,000 Jews were murdered at Treblinka, along with an unknown number of Roma and Poles.",
+  {
+   "events": [
+    "treblinka-deportations"
+   ]
+  },
+  {
+   "h": "Majdanek"
+  },
+  "Himmler ordered a large camp at Lublin in July 1941. Majdanek held Poles, Soviet prisoners of war and Jews, and most who died there were worn down by hunger, disease and cold. Gas chambers were in use from the autumn of 1942. Its first commandant, Karl Otto Koch, had come from Buchenwald. He was later arrested for theft and murder, and the SS shot him in 1945.",
+  "The worst day came on 3 November 1943. After the uprisings in Warsaw, Treblinka and Sobibor, Himmler ordered the murder of the Jews who were still at work in the Lublin district. About 18,000 were shot at Majdanek that day, and about 42,000 in two days in the whole district.",
+  {
+   "events": [
+    "harvest-festival",
+    "majdanek-liberated"
+   ]
+  },
+  {
+   "h": "Auschwitz-Birkenau"
+  },
+  "Auschwitz was opened in 1940 as a prison camp for Poles, under Rudolf Höss. In September 1941 the SS there used Zyklon B, a pesticide based on cyanide, to murder about 600 Soviet prisoners of war and 250 sick prisoners. From 1942 two farmhouses near the new camp at Birkenau were turned into gas chambers. Four large crematoria with gas chambers were finished in 1943.",
+  "Trains came from nearly all of occupied Europe. SS doctors, Josef Mengele among them, stood on the platform and decided who could work. The rest, usually most of the train and nearly all children and old people, were sent to the gas chambers. Prisoners kept for work lived under conditions that killed most of them within months.",
+  "The camp reached its height in 1944. Between May and July more than 400,000 Jews arrived from Hungary, and most were killed at once. On the night of 2 August the SS murdered the more than 4,000 people who were left in the Roma camp. Höss had been brought back to oversee the killing. Arthur Liebehenschel and Richard Baer were the other commandants.",
+  {
+   "events": [
+    "auschwitz-first-gassing",
+    "hungary-deportations",
+    "auschwitz-liberated"
+   ]
+  },
+  {
+   "h": "How the killing was organized"
+  },
+  "The camps depended on many people who never saw them. Officials planned the trains, and the state railway charged fares for the victims. Local police helped to round them up. Firms sold the pesticide and built the furnaces. The SS economic office, under Oswald Pohl, counted the clothes, money and gold that were taken.",
+  "Deception was part of the method. The victims were told that they were being moved to work in the east. At Treblinka a false station building was put up. At Auschwitz the gas chambers were described as showers.",
+  "The SS forced groups of Jewish prisoners to do the work of removing and burning the dead. At Auschwitz they were called the Sonderkommando, or special unit. The men were kept apart, and were themselves killed from time to time and replaced. Much of what is known about the gas chambers comes from the few who lived, and from notes that others buried in the ground.",
+  {
+   "h": "Resistance and uprisings"
+  },
+  "In three of the camps prisoners rose against the SS, with almost no weapons and little hope of living. At Treblinka, on 2 August 1943, they took arms from the store, set the camp on fire and broke out. At Sobibor, on 14 October 1943, Leon Feldhendler and Alexander Pechersky led a revolt that killed 11 SS men. Thomas Blatt, who was 16, was among those who got away. At Birkenau, on 7 October 1944, the Sonderkommando attacked the guards and burned Crematorium IV.",
+  "Roza Robota and three other women, who had smuggled gunpowder to the men at Birkenau, were hanged in January 1945. In the revolt at Treblinka more than 300 people got out, and at Sobibor about 300. Perhaps 50 to 100 from each lived to see the end of the war.",
+  {
+   "gallery": [
+    {
+     "src": "sobibor-survivors-1944.jpg",
+     "alt": "Two rows of young men and women pose for a group photo, with a man in Soviet uniform seated in the middle of the front row",
+     "caption": "Survivors of the Sobibor uprising in Chełm, 1944. Leon Feldhendler stands at the far right of the back row. Photographed from a display at the memorial.",
+     "credit": "Azymut (Rafał M. Socha), crop by Poeticbent",
+     "url": "https://commons.wikimedia.org/wiki/File:Sobib%C3%B3r_extermination_camp_(crop).jpg",
+     "license": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "events": [
+    "treblinka-uprising",
+    "sobibor-uprising",
+    "sonderkommando-revolt"
+   ]
+  },
+  {
+   "h": "Telling the world"
+  },
+  "News of the camps came out early, through people who risked everything to bring it. Szlama Ber Winer fled from Chelmno in January 1942 and told his story to the secret archive in the Warsaw ghetto. He was later murdered at Belzec. Witold Pilecki, a Polish officer, let himself be arrested in 1940 so that he could report from inside Auschwitz. He escaped in April 1943.",
+  "Jankiel Wiernik escaped from Treblinka in the uprising. His account, \"A Year in Treblinka\", was printed in secret in Warsaw in 1944. In April 1944 Rudolf Vrba and Alfred Wetzler got away from Auschwitz, and their report reached the Allies that summer. By then most of the camps had already finished their work.",
+  {
+   "events": [
+    "vrba-wetzler"
+   ]
+  },
+  {
+   "h": "Hiding the evidence"
+  },
+  "From 1942 a special unit under Paul Blobel had prisoners open the mass graves and burn the bodies. The work was called Action 1005. Belzec, Sobibor and Treblinka were then torn down, plowed over and planted. Ukrainian guards were settled at farmhouses on two of the sites, to keep away people who came to dig for valuables.",
+  "At Auschwitz the SS burned papers and blew up the crematoria in the last weeks. The ruins are still there. At Sobibor, archaeologists announced in September 2014 that they had found the foundations of the gas chambers under a road.",
+  {
+   "h": "How many people were murdered"
+  },
+  "No single German document lists every victim, and the SS did not register those it killed on arrival. Historians count from train records, census figures, the Höfle telegram, and lists from the towns the victims came from. The figures below are those of the US Holocaust Memorial Museum and the museums at the sites. Other estimates are beside them.",
+  {
+   "table": [
+    [
+     "Camp",
+     "Jews murdered",
+     "All victims",
+     "Other estimates"
+    ],
+    [
+     "Chelmno",
+     "At least 152,000",
+     "At least 156,300",
+     "180,000 (West German court), about 200,000 (museum at the site)"
+    ],
+    [
+     "Belzec",
+     "About 435,000",
+     "Not known",
+     "515,000 (Arad), 550,000 to 600,000 (older estimates)"
+    ],
+    [
+     "Sobibor",
+     "At least 167,000",
+     "Not known",
+     "126,000 (train list only), 200,000 to 250,000 (older estimates)"
+    ],
+    [
+     "Treblinka",
+     "About 925,000",
+     "Not known",
+     "750,000 to 900,000"
+    ],
+    [
+     "Majdanek",
+     "About 59,000",
+     "About 78,000",
+     "95,000 to 130,000 with its other camps, 360,000 (1948), 1.5 million (1944)"
+    ],
+    [
+     "Auschwitz",
+     "About 1 million",
+     "About 1.1 million",
+     "4 million (Soviet commission, 1945), 2.5 to 3 million (Höss, 1946)"
+    ]
+   ]
+  },
+  "The first figures given after the war were often much too high. A Soviet commission put the dead of Auschwitz at four million. At Nuremberg Rudolf Höss spoke of 2.5 million gassed and half a million dead from hunger and disease, and he later said that this was too much. William Shirer, writing in 1960, set these figures beside a much lower one by Gerald Reitlinger and said that the exact number would never be known.",
+  "In about 1990 Franciszek Piper of the Auschwitz museum worked through the transport records. He found that at least 1.3 million people were sent to the camp, and that about 1.1 million were killed. They were about 1 million Jews, 70,000 to 75,000 Poles, 21,000 Roma, 15,000 Soviet prisoners of war and 10,000 to 15,000 others. A lower count of this kind corrects the record. It does not cast doubt on the crime.",
+  {
+   "h": "Trials and aftermath"
+  },
+  "The first trial took place in Lublin in November 1944, and five men from Majdanek were hanged. Arthur Greiser was hanged in Poznań in 1946. Rudolf Höss was hanged beside his old camp in April 1947. In Kraków that winter forty members of the Auschwitz staff were tried, and 23 were sentenced to death.",
+  {
+   "gallery": [
+    {
+     "src": "majdanek-trial-1944.jpg",
+     "alt": "A man in uniform stands beside a woman interpreter in a courtroom, before a table of Soviet and Polish officers",
+     "caption": "Anton Thernes, an SS officer at Majdanek, stands before the special court in Lublin, late November or early December 1944. It was the first trial of staff from a large Nazi camp.",
+     "credit": "unknown photographer, Majdanek Museum",
+     "url": "https://commons.wikimedia.org/wiki/File:Majdanek_-_Anton_Thernes_(1944).jpg"
+    }
+   ]
+  },
+  "Others never stood before a court. Odilo Globocnik and Irmfried Eberl killed themselves in custody. Partisans had shot Christian Wirth and Franz Reichleitner in 1944. Josef Mengele lived in South America until he drowned in 1979. Gustav Wagner was found in Brazil, which refused to hand him over.",
+  "West German courts took up the cases late. Trials of men from Chelmno, Belzec, Treblinka and Sobibor were held in the 1960s. At Frankfurt the prosecutor Fritz Bauer brought 22 men from Auschwitz to trial in December 1963, and six received life sentences. Franz Stangl, tracked down in Brazil, was sentenced to life in 1970 and died in prison six months later. Hermine Braunsteiner, a guard at Majdanek, had become a housewife in New York. She was sent back to Germany and sentenced to life in 1981.",
+  "The last important case was that of John Demjanjuk, a guard at Sobibor. In 2011 a court in Munich found him guilty as an accessory to murder, because he had been part of the staff of a place that existed only to kill. He died before his appeal was heard.",
+  "Memorials and museums stand today at all six sites. The names of most of the people who were killed there are known only in part, and the museums are still collecting them.",
+  {
+   "events": [
+    "auschwitz-trial"
+   ]
+  }
+ ],
+ "sources": [
+  "camp-overview",
+  "camp-numbers",
+  "camp-chelmno",
+  "camp-reinhard",
+  "camp-belzec",
+  "camp-sobibor",
+  "camp-sobibor-uprising",
+  "camp-treblinka",
+  "camp-treblinka-museum",
+  "camp-treblinka-nwm",
+  "camp-majdanek-dates",
+  "camp-majdanek-admin",
+  "camp-majdanek-victims",
+  "camp-auschwitz",
+  "camp-auschwitz-dates",
+  "camp-auschwitz-gas",
+  "camp-auschwitz-number",
+  "camp-auschwitz-mutiny",
+  "camp-auschwitz-revolt",
+  "camp-auschwitz-reports",
+  "camp-hoss-affidavit",
+  "camp-hofle",
+  "camp-stone",
+  "camp-estimates",
+  "camp-sobibor-dig",
+  "camp-korczak",
+  "ushmm-gerstein",
+  "ushmm-1944",
+  "camp-wiki-chelmno-trials",
+  "camp-wiki-belzec",
+  "camp-wiki-sobibor-trial",
+  "camp-wiki-treblinka-trials",
+  "camp-wiki-majdanek-trials",
+  "camp-wiki-frankfurt",
+  "camp-wiki-krakow",
+  "camp-shirer",
+  {
+   "title": "The Second World War: A Complete History, revised edition (1991), chapters 21, 23, 32 to 34, 39, 43 and 44",
+   "publisher": "Martin Gilbert"
+  }
+ ],
+ "uncertain": "Every total here is an estimate, and the table shows where they differ. The historian Yitzhak Arad's figure for Sobibor counts only the trains he could trace. The accounts also differ on how many people escaped in the uprisings and how many lived. The date when Gottlieb Hering took over Belzec is given as June or August 1942. Most sentences in the later trials, the railway fares, and details such as the false station and the farmhouses rest on Wikipedia or on general histories, and were not checked against court or railway records."
 },
 {
   id: "wannsee-conference-account", title: "The Wannsee Conference: who was there and what became of them", era: "ww2", topic: "The Wannsee Conference",

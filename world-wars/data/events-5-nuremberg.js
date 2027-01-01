@@ -145,5 +145,38 @@ WWH.events([
   sources: ["time-khrushchev-1970", "wilson-beria-letter", "msu-beria-plenum", "time-beria-trial", "time-beria-death", "historytoday-beria", "voa-beria-2000"], check: "checked",
   uncertain: "Those who took part told the arrest differently, each to his own credit. Beria's son believed that his father was killed on 26 June and that a double stood trial. The charge that he was a British spy is not supported by any source found for this page.",
   related: ["stalin-death", "beria-nkvd", "katyn", "soviet-atomic-test"]
+},
+{
+ "id": "auschwitz-trial",
+ "date": "1947-11-24",
+ "end": "1947-12-22",
+ "title": "The Auschwitz trial in Kraków",
+ "era": "trials",
+ "place": "Poland",
+ "topics": [
+  "Holocaust",
+  "War crimes trials"
+ ],
+ "who": "Poland's Supreme National Tribunal, and forty members of the Auschwitz SS staff.",
+ "summary": "Forty members of the camp staff were tried in Kraków, among them the former commandant Arthur Liebehenschel and Maria Mandl, head of the women's camp.",
+ "why": "The Allies had agreed to send war criminals back to the countries where they had committed their crimes.",
+ "result": "Twenty-three were sentenced to death. Two of those sentences were commuted, and the others were hanged on 24 January 1948. One man, the doctor Hans Münch, was acquitted.",
+ "more": [
+  "Rudolf Höss had been tried separately in Warsaw and hanged at Auschwitz on 16 April 1947.",
+  "Jan Sehn, an investigating judge in Kraków, had gathered the evidence at the camp from 1945.",
+  "A second large trial opened in Frankfurt in December 1963, through the work of the prosecutor Fritz Bauer. Most of the camp's staff were never tried."
+ ],
+ "sources": [
+  "camp-wiki-krakow",
+  "camp-wiki-frankfurt",
+  "wiki-mandl"
+ ],
+ "check": "partly",
+ "uncertain": "The sentences rest on Wikipedia, which cites the trial records and the camp museum.",
+ "related": [
+  "auschwitz-liberated",
+  "nuremberg-opens",
+  "majdanek-liberated"
+ ]
 }
 ]);
