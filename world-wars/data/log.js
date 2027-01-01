@@ -1218,5 +1218,11 @@ WWH.log([
   title: "The Red Army star",
   note: "The red star with hammer and sickle, the emblem of the Red Army, on the biographies of its 13 soldiers and commanders. It replaces the general army drawing.",
   changed: { people: ["zhukov", "voroshilov", "govorov", "meretskov", "vlasov", "trotsky", "chuikov", "vasilevsky", "rokossovsky", "zaitsev", "konev", "moskalenko", "batitsky"] }
+},
+{
+  at: "2027-01-01T12:19-06:00", from: "2027-01-01T12:03-06:00",
+  title: "The National WWII Museum in New Orleans",
+  note: "How the National D-Day Museum was founded, became America's National World War II Museum and grew, and what it shows. With biographies of Stephen Ambrose, Nick Mueller, Daniel Inouye and Ted Stevens.",
+  added: { stories: ["national-wwii-museum"], people: ["stephen-ambrose", "nick-mueller", "daniel-inouye", "ted-stevens"] }
 }
 ]);

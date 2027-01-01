@@ -6913,5 +6913,227 @@ WWH.stories([
   "hb-how",
   "hb-wiki"
  ]
+},
+{
+ "id": "national-wwii-museum",
+ "title": "The National WWII Museum: from a D-Day museum to the whole war",
+ "era": "ww2",
+ "topic": "The National WWII Museum",
+ "intro": "Two history professors in New Orleans wanted a small museum about D-Day, in the city where the landing boats were built. It opened in 2000 after ten years of trouble. Congress then made it America's National World War II Museum.",
+ "five": {
+  "who": "The historian Stephen Ambrose and his colleague Nick Mueller, both of the University of New Orleans. Two senators who had fought in the war, Ted Stevens and Daniel Inouye, pushed it to cover more.",
+  "when": "The idea dates from 1990. The National D-Day Museum opened on 6 June 2000, and the last permanent hall of the planned campus opened on 3 November 2023.",
+  "what": "A museum of the American experience of the Second World War. It has seven pavilions in the Warehouse District of New Orleans, with galleries on the home front, Europe, the Pacific and the years after 1945.",
+  "why": "Ambrose had collected hundreds of D-Day veterans' stories and needed a home for them. He also wanted to honor Andrew Higgins, whose New Orleans factories built the landing craft.",
+  "after": "It had received more than 10 million visitors by 2025. The gallery it began with, on the Normandy invasion, closed in February 2026 to be rebuilt and is due to reopen in 2027."
+ },
+ "photo": {
+  "src": "ww2-museum-2007.jpg",
+  "alt": "A large windowless building on a street corner, painted with the words The National WWII Museum over the giant word D-Day, with a service flag banner beside them",
+  "caption": "The museum from Camp Street in November 2007, the year after it took its new name. The old one, D-Day, is still on the wall. Shown here in black and white.",
+  "credit": "Infrogmation of New Orleans",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:DDayMuseumOnCamp30Nov07.jpg"
+ },
+ "body": [
+  {
+   "h": "Why New Orleans?"
+  },
+  "The answer is a boat. Andrew Higgins and his workers built landing craft in New Orleans during the war and tried them out on Lake Pontchartrain. The boats carried troops to beaches from North Africa to Okinawa.",
+  "Stephen Ambrose liked to tell how he learned of this. In 1964 he was helping to edit the papers of Dwight Eisenhower. The former president asked him whether he had ever met Higgins, and called him \"the man who won the war for us\".",
+  {
+   "events": [
+    "higgins-ramp-test",
+    "d-day"
+   ]
+  },
+  {
+   "h": "A talk in a backyard"
+  },
+  "Ambrose taught at the University of New Orleans, where he had founded the Eisenhower Center. For a book on D-Day he and his helpers recorded hundreds of veterans. Many of them also gave him helmets, guns and letters.",
+  "In 1990 the university asked Nick Mueller to plan a research park beside the lake, near the place where Higgins had tested his boats. Ambrose proposed a D-Day museum there. \"It's the best idea you've ever had,\" Mueller answered. \"Let's go do it.\" Ambrose thought it would cost $1 million. Mueller said four.",
+  {
+   "h": "Ten hard years"
+  },
+  "It took about $30 million and ten years. The opening was planned for 1994, then 1998, then 2000. Some advisers doubted that visitors would go out to the lake, so the project moved downtown, to an old brewery warehouse in the Warehouse District. By Mueller's account it ran out of money twice, and most of the board left. He then took over as chairman.",
+  "Help came from several sides. Congress gave money for design and building, and Louisiana added $3.5 million for the entrance hall, the Louisiana Memorial Pavilion. Tom Brokaw, Steven Spielberg and Tom Hanks spoke up for it. Spielberg's Saving Private Ryan, on which Ambrose advised, had come out in 1998.",
+  "The National D-Day Museum opened on 6 June 2000, 56 years after the landings. Thousands of veterans came, and there was a parade.",
+  {
+   "h": "From D-Day to the whole war"
+  },
+  "Shortly before the opening Senator Ted Stevens of Alaska walked through the galleries. He liked what he saw, but asked where the Pacific was, and where the war in Italy was in which his friend Daniel Inouye had fought. Both men were veterans, and both sat on the Senate committee that paid for defense. They offered support if the museum would tell the whole American story.",
+  "A gallery on the D-Day landings of the Pacific opened in December 2001. Ambrose died in October 2002. In 2003 David Vitter, a congressman from Louisiana, put forward a bill to give the museum a national name. Its text went into the defense spending act, Public Law 108-87, which was signed on 30 September 2003. Section 8134 names it \"America's National World War II Museum\".",
+  "The title is an honor and not a takeover. The museum is run by a private nonprofit foundation. The research service of Congress says that such titles generally bring no federal money with them, though Congress did pay for some of this museum's growth in separate grants.",
+  {
+   "h": "Katrina and the new campus"
+  },
+  "In August 2005 Hurricane Katrina flooded most of New Orleans. The museum's building escaped the flood, but it stayed shut for about three months and laid off half its staff or more. In the following year only 67,603 people came. It took the name The National WWII Museum officially in 2006.",
+  "The board kept its plan for a much larger campus, with fewer buildings and a later finish. The pavilions then opened one after another.",
+  {
+   "table": [
+    [
+     "Opened",
+     "Building or exhibit",
+     "What it shows"
+    ],
+    [
+     "June 2000",
+     "Louisiana Memorial Pavilion and the Normandy galleries",
+     "The original museum. Its hall holds a Higgins boat, tanks and aircraft"
+    ],
+    [
+     "December 2001",
+     "D-Day Invasions in the Pacific",
+     "The island landings"
+    ],
+    [
+     "2009",
+     "Solomon Victory Theater",
+     "Beyond All Boundaries, a film with stage effects, narrated by Tom Hanks"
+    ],
+    [
+     "2011, again in August 2024",
+     "John E. Kushner Restoration Pavilion",
+     "Repair of large objects, and now the torpedo boat PT-305"
+    ],
+    [
+     "January 2013",
+     "US Freedom Pavilion: The Boeing Center",
+     "Aircraft, vehicles, the Medal of Honor and the submarine Tang"
+    ],
+    [
+     "December 2014",
+     "Campaigns of Courage: Road to Berlin",
+     "The war against Germany and its allies"
+    ],
+    [
+     "December 2015",
+     "Campaigns of Courage: Road to Tokyo",
+     "The war in the Pacific, China, Burma and India"
+    ],
+    [
+     "June 2017",
+     "The Arsenal of Democracy",
+     "The road to war and the home front"
+    ],
+    [
+     "2019",
+     "Hall of Democracy",
+     "Research, teaching and special exhibits"
+    ],
+    [
+     "November 2023",
+     "Liberation Pavilion",
+     "The Holocaust, the cost of the war and the world after it"
+    ]
+   ]
+  },
+  "The campaign to pay for it raised $400 million. The Liberation Pavilion was the last permanent hall in the plan.",
+  {
+   "h": "What you can see"
+  },
+  {
+   "list": [
+    "The Higgins boat. The LCVP in the first hall is not a wartime boat. Volunteers built it from the original plans, and some of them had worked for Higgins. A newer exhibit near it, Bayou to Battlefield, tells the story of his company.",
+    "The Normandy galleries. This was the museum's first exhibit, with the planning, the Atlantic Wall, the beaches and the hedgerows. It is closed now. The new version will have four galleries where there were two, and will go on to the liberation of Paris.",
+    "Road to Berlin. Visitors walk through built settings, among them a briefing room, the air war and the hedgerows of Normandy, up to the breaking of the German frontier.",
+    "Road to Tokyo. Ten galleries lead from Pearl Harbor by way of Guadalcanal, the islands, Burma and the Philippines to Iwo Jima, Okinawa and the atomic bomb. A restored P-40 fighter with a shark's mouth is on show.",
+    "The aircraft. In the Boeing Center they include the B-17E My Gal Sal, which came down on the ice of Greenland in 1942, a B-25, a Dauntless, an Avenger, a Corsair and a Mustang. In the first hall is a C-47 that dropped pathfinders over Normandy.",
+    "The Tang. Visitors take the places of her crew for the last patrol, in October 1944. Her own torpedo sank her. Nine men survived and 78 died.",
+    "PT-305. Higgins built this torpedo boat in New Orleans in 1943, and she fought off Italy and southern France. She was sold for $10 in 1948 and became an oyster boat. Volunteers spent more than 120,000 hours on her. She carried visitors on Lake Pontchartrain from 2017 and came back to the museum in 2022.",
+    "The Liberation Pavilion. Its first floor deals with the Holocaust, Anne Frank, faith in wartime and the men and women who saved stolen art. The second covers the war crimes trials, civil rights and the world since 1945.",
+    "The Merchant Marine Gallery, for the civilian sailors who carried the supplies."
+   ]
+  },
+  {
+   "gallery": [
+    {
+     "src": "ww2-museum-higgins-boat.jpg",
+     "alt": "Seen from above, a gray landing craft marked PIO-21 stands on a trailer at the back of a hall full of people at tables",
+     "caption": "The museum's Higgins boat in the Louisiana Memorial Pavilion during an event, 23 August 2008. Shown here in black and white.",
+     "credit": "TineyHo",
+     "license": "CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:New_Orleans_8-23-08_-_D-Day_Museum.jpg"
+    },
+    {
+     "src": "ww2-museum-aircraft.jpg",
+     "alt": "A torpedo bomber with a white star hangs in a tall hall, with a four-engined bomber above it",
+     "caption": "An Avenger, in front, and the B-17E My Gal Sal, above, in the US Freedom Pavilion, January 2013. Shown here in black and white.",
+     "credit": "Nolabob",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Aircraft_in_the_Freedom_Pavilion_at_the_National_World_War_II_Museum.jpg"
+    },
+    {
+     "src": "ww2-museum-pacific-2012.jpg",
+     "alt": "An old man in a light shirt stands with young Marines in uniform in a dark gallery, under a heading about the atomic bomb",
+     "caption": "Bert Stolier, a Marine Raider of the war and a museum volunteer, with Marines in the Pacific galleries, 21 April 2012. Shown here in black and white.",
+     "credit": "US Marine Corps",
+     "url": "https://commons.wikimedia.org/wiki/File:USMC-120421-M-AF823-004.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "guadalcanal",
+    "iwo-jima",
+    "okinawa",
+    "operation-dragoon"
+   ]
+  },
+  {
+   "h": "How real are the objects?"
+  },
+  "Many are originals, and some are partly or wholly new. The museum has described how it found its aircraft. The Spitfire crashed in an English river in 1944 and was dug out in the 1980s. The Dauntless was raised from Lake Michigan. The Messerschmitt was put together from old and new parts, and the Mustang is largely new. The glider is built around a real frame from a farm in Kansas.",
+  {
+   "h": "The founder's other story"
+  },
+  "Ambrose brought veterans' voices to millions of readers, and the museum would not exist without him. His work has also been questioned. In 2002 reporters found that several of his books contained passages copied from other authors.",
+  "In 2010 Tim Rives of the Eisenhower Library compared Ambrose's claims with the library's records. Ambrose had spoken of hundreds of hours of interviews. The records show three meetings, less than five hours in all, and never the two of them alone. The first was on 14 December 1964 and lasted 35 minutes.",
+  "That matters here, because the famous words about Higgins are known only through Ambrose. Eisenhower may well have said them. No other record of them was found for this page.",
+  {
+   "h": "The museum today"
+  },
+  "Mueller stepped down in 2017, and Stephen Watson has led the museum since. The campus now covers more than 400,000 square feet, with a research library and its own hotel, the Higgins, opened in 2019. Visits came close to 800,000 in 2019.",
+  "Its collection of veterans' recorded memories has grown to thousands. That was the first purpose, and time is short: in 2020 the museum put the number of living American veterans of the war at under 300,000."
+ ],
+ "uncertain": "The museum's own pages do not always agree. The national title is dated 2003 in the law and in the museum's history, but 2004 on several of its pages. The reopening after Katrina is given as late October or December 2005, and as after 93 days. Veterans at the opening are put at about 10,000, and the crowds at more than 200,000. The bill of 2003 dates Ambrose's talk with Eisenhower to 1963, but Ambrose first wrote to him in September 1964. The text of Section 8134 was read in a congressional summary and in the bill it came from, not in the printed act. Opening dates for the Normandy galleries after the renovation are the museum's plans. Most facts about the exhibits come from the museum itself.",
+ "faces": {
+  "Ambrose": "stephen-ambrose",
+  "Mueller": "nick-mueller",
+  "Higgins": "andrew-higgins",
+  "Higgins boat": "",
+  "Stevens": "ted-stevens",
+  "Inouye": "daniel-inouye"
+ },
+ "sources": [
+  "nwm-history",
+  "nwm-ambrose",
+  "nwm-mueller",
+  "nwm-aha",
+  "nwm-unc",
+  "nwm-historynet",
+  "nwm-usni",
+  "nwm-crs",
+  "nwm-bill",
+  "nwm-15",
+  "nwm-20",
+  "nwm-guide",
+  "nwm-louisiana",
+  "nwm-dday",
+  "nwm-dday-news",
+  "nwm-freedom",
+  "nwm-campaigns",
+  "nwm-tokyo",
+  "nwm-aircraft",
+  "nwm-liberation",
+  "nwm-liberation-fact",
+  "nwm-pt305",
+  "nwm-kushner",
+  "nwm-succession",
+  "nwm-tang",
+   "nwm-rives",
+  "nwm-nation",
+  "nwm-wiki"
+ ]
 }
 ]);
