@@ -124,7 +124,7 @@ const WWH = {
      Commons for its people of the Second World War, us-merchant-marine.svg, our drawing
      after a patch Joe sent, us-army-air-forces.svg, our drawing after the aircraft star and bars he sent (the white edge keeps it
      visible on the dark page), us-third-army.svg, our drawing after the Third Army shoulder patch he sent,
-     us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), red-army.svg, our drawing after the red star with hammer and sickle he sent, german-army-cross.svg, our drawing after the black cross he sent, for "german-army" (Hitler's Wehrmacht, 1935 to 1945; "german-army-weimar" keeps the old drawing), and marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), red-army.svg, our drawing after the red star with hammer and sickle he sent, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   /* "japan-emperor" is a state symbol, not a service emblem (Joe's choice, for Hirohito only). A "file" with a dot in it is used as written, without ".svg".
      Its "credit" line must stay: the drawing is CC BY-SA 3.0. */
@@ -165,8 +165,7 @@ const WWH = {
     "schutztruppe": { name: "German colonial force in East Africa", file: "army" },
     "imperial-german-navy": { name: "Imperial German Navy", file: "navy" },
     "reichswehr": { name: "German army, 1919", file: "army" },
-    "german-army": { name: "German Army", file: "german-army-cross", shape: "patch", alt: "Emblem: a straight black cross with white edges", note: "The straight black cross with white edges was painted on German army vehicles in the Second World War, and on the aircraft of the Luftwaffe. It marks service in the army here. This drawing is not an official badge." },
-    "german-army-weimar": { name: "German Army", file: "army" },
+    "german-army": { name: "German Army", file: "army" },
     "german-navy": { name: "German Navy", file: "navy" },
     "luftwaffe": { name: "Luftwaffe, German air force", file: "air" },
     "abwehr": { name: "Abwehr, German military intelligence", file: "intelligence" },
