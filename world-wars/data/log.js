@@ -1269,5 +1269,11 @@ WWH.log([
   title: "The Imperial Seal of Japan for Hirohito",
   note: "The chrysanthemum emblem sent by Joseph O'Malley now stands beside the flag in Emperor Hirohito's biography, with a note on his role as head of state and supreme commander.",
   changed: { people: ["hirohito"] }
+},
+{
+  at: "2027-01-01T16:33-06:00", from: "2027-01-01T16:32-06:00",
+  title: "The black cross for German army soldiers",
+  note: "The black cross with white edges, drawn after a picture Joseph O'Malley sent, now stands beside the flags of 43 soldiers and officers of the German army under Hitler, in place of the general army drawing. SS and SA men, sailors and airmen do not have it.",
+  changed: { people: ["fritsch", "stauffenberg", "brauchitsch", "bock", "rundstedt", "manstein", "blaskowitz", "keitel", "jodl", "leeb", "kuchler", "halder", "blomberg", "oster", "lahousen", "hansen", "beck", "karl-sack", "gehre", "rommel", "paulus", "hoth", "arnim", "kluge", "bayerlein", "schlieben", "reichenau", "wiese", "aulock", "heinz-ziegler", "bulowius", "broich", "zangen", "model", "daser", "manteuffel", "balck", "wilck", "schwerin", "stuttgen", "lengfeld", "scheller", "rudolf-hubner"] }
 }
 ]);
