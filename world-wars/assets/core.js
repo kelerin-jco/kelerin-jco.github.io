@@ -124,7 +124,7 @@ const WWH = {
      Commons for its people of the Second World War, us-merchant-marine.svg, our drawing
      after a patch Joe sent, us-army-air-forces.svg, our drawing after the aircraft star and bars he sent (the white edge keeps it
      visible on the dark page), us-third-army.svg, our drawing after the Third Army shoulder patch he sent,
-     us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), red-army.svg, our drawing after the red star with hammer and sickle he sent, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), okh-army-command.svg, our drawing after the flag he sent (crwflags.com/FOTW/flags/de^933rk.html has its dates), red-army.svg, our drawing after the red star with hammer and sickle he sent, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   /* "japan-emperor" is a state symbol, not a service emblem (Joe's choice, for Hirohito only). A "file" with a dot in it is used as written, without ".svg".
      Its "credit" line must stay: the drawing is CC BY-SA 3.0. */
@@ -166,6 +166,7 @@ const WWH = {
     "imperial-german-navy": { name: "Imperial German Navy", file: "navy" },
     "reichswehr": { name: "German army, 1919", file: "army" },
     "german-army": { name: "German Army", file: "army" },
+    "de-okh-1938-1942": { name: "Army High Command (OKH)", file: "okh-army-command", shape: "patch", alt: "Emblem: a square flag with a red border, a white field and a black Iron Cross", note: "The red-bordered flag with the Iron Cross was the command flag of the commander in chief of the German army from 1935 to 1941. It stands here for officers who served in the Army High Command (OKH) at any time from 1938 to 1942. It was not a badge that they wore. This site's own drawing, shown for history only." },
     "german-navy": { name: "German Navy", file: "navy" },
     "luftwaffe": { name: "Luftwaffe, German air force", file: "air" },
     "abwehr": { name: "Abwehr, German military intelligence", file: "intelligence" },

@@ -1269,5 +1269,11 @@ WWH.log([
   title: "The Imperial Seal of Japan for Hirohito",
   note: "The chrysanthemum emblem sent by Joseph O'Malley now stands beside the flag in Emperor Hirohito's biography, with a note on his role as head of state and supreme commander.",
   changed: { people: ["hirohito"] }
+},
+{
+  at: "2027-01-01T16:39-06:00", from: "2027-01-01T16:35-06:00",
+  title: "The Army High Command flag for 11 German officers",
+  note: "The red-bordered flag with the Iron Cross, drawn after a picture Joseph O'Malley sent, now stands in the biographies of officers who served in the Army High Command (OKH) between 1938 and 1942. Each one names the post and the dates.",
+  changed: { people: ["fritsch", "beck", "brauchitsch", "halder", "manstein", "paulus", "stauffenberg", "model", "manteuffel", "schwerin", "balck"] }
 }
 ]);
