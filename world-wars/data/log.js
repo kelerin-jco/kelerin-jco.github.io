@@ -1127,5 +1127,11 @@ WWH.log([
   note: "The loss of HMS Hood, the chase across the Atlantic, the Swordfish attack, the last battle and the men left in the water, with a map, two events and sixteen biographies. The figures on the page of the ship were corrected.",
   added: { stories: ["sinking-of-the-bismarck"], events: ["denmark-strait", "bismarck-sunk"], people: ["tovey","somerville","dalrymple-hamilton","wake-walker","esmonde","moffat","pattisson","vian","martin-benjamin","plawski","suckling","leonard-smith","jane-fawcett","ted-briggs","wohlfarth","mullenheim-rechberg"] },
   changed: { events: ["battle-of-the-atlantic"] }
+},
+{
+  at: "2027-01-01T11:18-06:00", from: "2027-01-01T11:18-06:00",
+  title: "The Bismarck documentary named in the sources",
+  note: "The program behind the account is now named and linked.",
+  changed: { stories: ["sinking-of-the-bismarck"], events: ["bismarck-sunk"] }
 }
 ]);
