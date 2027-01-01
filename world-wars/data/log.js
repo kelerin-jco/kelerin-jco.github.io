@@ -1161,5 +1161,11 @@ WWH.log([
   title: "Descriptions for the pictures in the biographies",
   note: "Every portrait, silhouette, flag and service emblem in the biographies now has a text description (alt text) for people who use a screen reader.",
   changed: { people: ["albrecht-haushofer", "elisabeth-schleicher", "rhodes", "conger", "john-j-kelly", "frederick-the-great", "nathan-rothschild", "victor-rothschild", "freisler", "cunningham", "woodfill", "zaitsev", "millin", "chuikov", "lacey", "ley"] }
+},
+{
+  at: "2027-01-01T11:36-06:00", from: "2027-01-01T11:33-06:00",
+  title: "Third Army emblem in the biographies",
+  note: "The men who served in Patton's Third Army in the Second World War now show its shoulder patch, the white A in a red ring.",
+  changed: { people: ["patton", "john-s-wood", "gaffey", "abrams", "boggess", "bruce-clarke", "leach", "irzyk", "james-fields", "charles-carpenter", "middleton", "walter-robertson", "rudder", "cota", "leroy-irwin"] }
 }
 ]);
