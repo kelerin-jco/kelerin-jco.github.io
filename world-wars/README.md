@@ -117,6 +117,10 @@ The box in the menu searches events, backstories, biographies, weapons, ships an
 
 Run `node tools/build-sitemap.js` in every update. It rewrites `sitemap.xml` and reports a page that misses a data file, a person without `roles` and a map without coasts. Titles and descriptions of event, backstory and biography pages come from the data, in `describe` in `assets/app.js`. The other pages have theirs in their HTML.
 
+## Without JavaScript
+
+Visitors with JavaScript turned off see a plain home page: the introduction, the sections, and lists of every backstory, event and biography. `tools/build-plain.js` writes those lists into `index.html`, and `tools/build-sitemap.js` runs it, so it needs no extra step. The other pages show only a notice.
+
 ## Revised date
 
 Every page shows a "Revised Date" under the menu. It is `REVISED` in `assets/app.js`. It holds the date, the time and the offset from UTC, and is shown in US Central time. Change it each time you update the site, and raise the `app.js?v=` number in every HTML page.

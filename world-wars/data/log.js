@@ -1091,5 +1091,10 @@ WWH.log([
   title: "Star and bars for the Army Air Corps",
   note: "American army airmen of the Second World War now show the white star and bars of their aircraft in place of the wings drawing.",
   changed: { people: ["doolittle", "muri", "tinker", "george-welch", "kenneth-taylor", "rasmussen"] }
+},
+{
+  at: "2027-01-01T10:45-06:00", from: "2027-01-01T10:42-06:00",
+  title: "A plain home page for browsers without JavaScript",
+  note: "Visitors with JavaScript turned off now see the introduction, the sections, and lists of every backstory, event and biography. Before, they saw only a notice."
 }
 ]);

@@ -36,4 +36,5 @@ const urls = [["", newest], ...["timeline", "events", "backstories", "biographie
   ...WWH.st.map(s => ["backstory.html?id=" + s.id, last["stories" + s.id]]), ...WWH.ev.map(e => ["event.html?id=" + e.id, last["events" + e.id]]), ...WWH.pe.map(p => ["person.html?id=" + p.id, last["people" + p.id]]), ...WWH.we.map(w => ["weapon.html?id=" + w.id, last["weapons" + w.id]]), ...WWH.sh.map(s => ["ship.html?id=" + s.id, last["ships" + s.id]])];
 fs.writeFileSync(path.join(root, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d.slice(0, 10)}</lastmod>` : ""}</url>`).join("\n")}\n</urlset>\n`);
 console.log(`sitemap.xml: ${urls.length} pages`);
+problems.push(...require("./build-plain.js")(WWH, root));
 if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
