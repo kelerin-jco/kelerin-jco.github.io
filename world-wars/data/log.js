@@ -1133,5 +1133,10 @@ WWH.log([
   title: "The Bismarck documentary named in the sources",
   note: "The program behind the account is now named and linked.",
   changed: { stories: ["sinking-of-the-bismarck"], events: ["bismarck-sunk"] }
+},
+{
+  at: "2027-01-01T11:22-06:00", from: "2027-01-01T11:21-06:00",
+  title: "Emblem names centered",
+  note: "On each biography, the names of the flags and service emblems now sit centered under their pictures."
 }
 ]);
