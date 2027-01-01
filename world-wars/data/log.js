@@ -1218,5 +1218,18 @@ WWH.log([
   title: "The Red Army star",
   note: "The red star with hammer and sickle, the emblem of the Red Army, on the biographies of its 13 soldiers and commanders. It replaces the general army drawing.",
   changed: { people: ["zhukov", "voroshilov", "govorov", "meretskov", "vlasov", "trotsky", "chuikov", "vasilevsky", "rokossovsky", "zaitsev", "konev", "moskalenko", "batitsky"] }
+},
+{
+  at: "2027-01-01T12:19-06:00", from: "2027-01-01T12:03-06:00",
+  title: "The National WWII Museum in New Orleans",
+  note: "How the National D-Day Museum was founded, became America's National World War II Museum and grew, and what it shows. With biographies of Stephen Ambrose, Nick Mueller, Daniel Inouye and Ted Stevens.",
+  added: { stories: ["national-wwii-museum"], people: ["stephen-ambrose", "nick-mueller", "daniel-inouye", "ted-stevens"] }
+},
+{
+  at: "2027-01-01T12:23-06:00", from: "2027-01-01T12:00-06:00",
+  title: "Aachen and the Hürtgen Forest, autumn 1944",
+  note: "The first German city to fall and the long battle in the forest behind it: the ring around Aachen, the fight from house to house, the murder of the mayor, Schmidt and the Kall gorge, the truces of the doctors, Hill 400 and the dams on the Roer, with a map, six events, nineteen biographies and the forest today.",
+  added: { stories: ["aachen-hurtgen-account"], events: ["battle-of-aachen", "hurtgen-forest", "schmidt-kall-gorge", "hurtgen-village-hill-400", "roer-dams", "oppenhoff-murder"], people: ["hodges", "huebner", "hobbs", "gerow", "bobbie-brown", "derrill-daniel", "wilck", "schwerin", "oppenhoff", "max-fuchs", "louis-craig", "turney-leonard", "stuttgen", "barton", "lanham", "mabry", "lengfeld", "salinger", "slovik"] },
+  changed: { events: ["market-garden", "antwerp-port-opens", "bulge"] }
 }
 ]);

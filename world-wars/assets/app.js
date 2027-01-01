@@ -47,8 +47,8 @@ const norm = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "
 /* People. The first mention of a person on a page links to their biography. */
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const byName = Object.fromEntries(WWH.pe.flatMap(p => p.names.map(n => [n, p])));
-/* Near Ley, and Ley and Moncourt: the village in Lorraine, not Robert Ley. */
-const nameRe = new RegExp("(?<![\\p{L}\\p{N}-]|Graf |[Nn]ear (?=Ley\\b))(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:naval dockyard|Line|Offensive|Plan|Telegram|Islands|Sea|and Marshall|and Moncourt)\\b)", "gu");
+/* Near Ley, and Ley and Moncourt: the village in Lorraine, not Robert Ley. Anne Frank is not Hans Frank. */
+const nameRe = new RegExp("(?<![\\p{L}\\p{N}-]|Graf |Anne (?=Frank\\b)|[Nn]ear (?=Ley\\b))(" + Object.keys(byName).sort((a, b) => b.length - a.length).map(reEsc).join("|") + ")(?![\\p{L}\\p{N}-]| (?:naval dockyard|Line|Offensive|Plan|Telegram|Islands|Sea|and Marshall|and Moncourt)\\b)", "gu");
 const linked = new Set();
 /* On the ship pages these names mean ships (Bismarck, Hindenburg, Armando Diaz) or another man (the U-boat captain Helmut Patzig), so they are not linked to the person. */
 if (["ship", "fleet", "subs"].includes(page)) for (const i of ["bismarck", "hindenburg", "george-v", "makarov", "wilhelm-ii", "diaz", "patzig", "frank", "schiff"]) linked.add(i);
@@ -102,7 +102,7 @@ const withFaces = (t, extra, first) => {
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["weapons.html", "Weapons", "weapons"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2027-01-01T12:14-06:00";
+const REVISED = "2027-01-01T12:23-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -125,7 +125,7 @@ const photoImg = (p, alt) => `<img${p.color || p.small ? ` class="${p.color ? "c
 /* Stands in where a person has no portrait. The two drawings are this site's own and show nobody in particular. */
 const silhouette = (kind, alt = "") => `<img src="assets/silhouette-${kind || "man"}.svg" alt="${esc(alt)}" loading="lazy">`;
 const portraitAlt = p => p.photo ? p.photo.alt || "Portrait of " + p.name : "Silhouette in place of a photo of " + p.name;
-const LICENSES = { "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/", "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY-SA 3.0 NL": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en", "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/", "OGL 3.0": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" };
+const LICENSES = { "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/", "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY-SA 3.0 NL": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en", "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/", "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/", "OGL 3.0": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" };
 const rights = p => !p.url ? esc(p.rights) : p.license ? `<a href="${esc(p.url)}" rel="noopener">Source</a>, license <a href="${esc(LICENSES[p.license])}" rel="noopener">${esc(p.license)}</a>` : `<a href="${esc(p.url)}" rel="noopener">${p.rights ? "Source" : "Public domain"}</a>${p.rights ? ". " + esc(p.rights) : ""}`;
 /* A photo with "zoom" opens the full picture when it is selected. "byline" is a credit line in the photographer's own words. */
 const photoFig = p => `<figure>${p.zoom ? `<a href="assets/photos/${esc(p.src)}">${photoImg(p, p.alt)}</a>` : photoImg(p, p.alt)}<figcaption class="ui">${p.caption ? esc(p.caption) + " " : ""}<span>${p.byline ? esc(p.byline) : `${esc(p.label || "Photo")}: ${esc(p.credit)}. ${rights(p)}`}</span></figcaption></figure>`;

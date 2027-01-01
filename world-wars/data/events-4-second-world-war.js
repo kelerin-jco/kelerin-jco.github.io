@@ -1507,7 +1507,7 @@ WWH.events([
   ],
   sources: ["mkg-mac6", "mkg-mac7", "mkg-mac8", "mkg-iwm", "mkg-raf", { title: "The Second World War: A Complete History, revised edition (1991), chapter 42, page 593", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Why the operation failed is still argued. The distance of the landing places from the bridge, the single road, the weather, the radios and the speed of the Germans all played a part. No American record confirms the story of the captured orders. It rests on Student's own account.",
-  related: ["hells-highway", "nijmegen-bridge", "arnhem-bridge", "oosterbeek", "antwerp-liberated", "battle-of-the-scheldt", "dutch-hunger-winter", "airborne-normandy"]
+  related: ["battle-of-aachen", "hells-highway", "nijmegen-bridge", "arnhem-bridge", "oosterbeek", "antwerp-liberated", "battle-of-the-scheldt", "dutch-hunger-winter", "airborne-normandy"]
 },
 {
   id: "hells-highway", date: "1944-09-17", end: "1944-09-26",
@@ -1708,7 +1708,126 @@ WWH.events([
   ],
   sources: ["ant-victory16", "ant-uk-walcheren", "ant-siegfried9", "ant-cdnenc", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, page 614", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Martin Gilbert gives 26 November, the day the first coasters arrived. Tonnage a day is given as 22,000 or 25,000 at its height.",
-  related: ["battle-of-the-scheldt", "antwerp-v-weapons", "antwerp-liberated", "bulge"]
+  related: ["battle-of-aachen", "battle-of-the-scheldt", "antwerp-v-weapons", "antwerp-liberated", "bulge"]
+},
+{
+  id: "battle-of-aachen", date: "1944-10-02", end: "1944-10-21",
+  title: "The battle of Aachen",
+  era: "ww2", place: "Germany", topics: ["Battle", "Turning point"],
+  who: "The American 1st Division under Clarence Huebner and the 30th under Leland Hobbs, against German troops led at the end by Gerhard Wilck.",
+  summary: "After nearly three weeks of fighting Aachen surrendered. It was the first German city taken by the Allies.",
+  why: "Aachen lay on the way to Cologne and the Rhine. For both sides it also stood for more than that, as the old city of Charlemagne and the first on German soil to be attacked.",
+  result: "The city fell on 21 October 1944, more than four fifths of it in ruins. The two American divisions took more than 11,000 prisoners in and around it. Since the first American tanks came near, more than five weeks had gone by.",
+  more: [
+    { h: "The letter" },
+    "On 12 September Gerhard von Schwerin, who then commanded in the city, expected the Americans at any hour. He left a letter asking them to treat the people well. They did not come, and he lost his command.",
+    { h: "Crucifix Hill" },
+    "On 8 October Captain Bobbie Brown of the 18th Infantry blew up three pillboxes on this hill with charges he carried himself. He was wounded three times and received the Medal of Honor. On 16 October the two divisions met and the city was cut off.",
+    { h: "Two battalions" },
+    "From 13 October two battalions of the 26th Infantry, one of them led by Derrill Daniel, fought through the city street by street. They lost 75 killed and 414 wounded, and nine missing.",
+    { h: "The surrender" },
+    "Wilck gave up in his bunker shortly after noon on 21 October, against Hitler's orders."
+  ],
+  sources: ["hrt-mac12", "hrt-mac13", "hrt-westpoint", "hrt-wiki-aachen", "hrt-wilck", { title: "The Second World War: A Complete History, revised edition (1991), chapter 42, page 602, and chapter 43, page 604", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Martin Gilbert gives 20 October as the day of the surrender. The American official history gives 21 October, five minutes past noon. Wikipedia gives more than 7,000 American casualties for the whole battle.",
+  related: ["oppenhoff-murder", "hurtgen-forest", "market-garden", "bulge"]
+},
+{
+  id: "hurtgen-forest", date: "1944-09-19", end: "1945-02-10",
+  title: "The battle of the Hürtgen Forest",
+  era: "ww2", place: "Germany", topics: ["Battle"],
+  who: "The US First Army under Courtney Hodges, with the corps of Lawton Collins and Leonard Gerow, against the German 7th Army and Walter Model's army group.",
+  summary: "American divisions were sent one after another into a dense German forest full of mines and bunkers. It became one of the longest and costliest battles the US Army fought in Europe.",
+  why: "The generals feared that the Germans might strike from the forest into the side of the American advance on Cologne. The dams behind it, which mattered more, were not at first a goal.",
+  result: "About 33,000 Americans were killed, wounded, captured, or fell sick from cold and exhaustion. The forest was mostly taken by December, but the dams were not. The battle ended when the Germans attacked in the Ardennes, and was finished in February 1945.",
+  more: [
+    { map: "aachen-hurtgen-1944" },
+    { table: [["When", "Who", "What happened"], ["19 September", "9th Division", "First attacks into the forest"], ["6 to 16 October", "9th Division", "3,000 yards won for about 4,500 men"], ["2 to 9 November", "28th Division", "Schmidt taken and lost, 6,184 casualties"], ["16 November to December", "4th, 1st and 8th Divisions", "Attack along the whole front"], ["Early December", "2nd Ranger Battalion", "Hill 400 stormed"], ["13 to 16 December", "2nd and 78th Divisions", "Attack toward the dams, stopped by the battle of the Bulge"], ["5 to 10 February 1945", "78th and 9th Divisions", "Schmidt and the dams taken"]] },
+    { h: "Trees as weapons" },
+    "Shells burst in the treetops and threw steel and wood down on the men. Tanks could not leave the few tracks. Planes could not see the ground. It rained almost without end, and then it snowed.",
+    { h: "People in the forest" },
+    "Ernest Hemingway wrote about it from Charles Lanham's regiment. J. D. Salinger served in the same division. George Mabry received the Medal of Honor for 20 November. On 12 November the German lieutenant Friedrich Lengfeld died trying to save a wounded American."
+  ],
+  sources: ["hrt-mac14", "hrt-mac20", "hrt-mac26", "hrt-ushmm", "hrt-wiki-hurtgen", "hrt-prefer", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, page 613", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Estimates of American losses run from 33,000 to 55,000. The German losses, perhaps 28,000, are not well known. Histories also differ on when the battle begins and ends.",
+  related: ["battle-of-aachen", "schmidt-kall-gorge", "hurtgen-village-hill-400", "roer-dams", "bulge"]
+},
+{
+  id: "schmidt-kall-gorge", date: "1944-11-02", end: "1944-11-09",
+  title: "Schmidt and the Kall gorge",
+  era: "ww2", place: "Germany", topics: ["Battle"],
+  who: "The American 28th Infantry Division under Norman Cota, in Leonard Gerow's corps, against German infantry and the tanks of the 116th Panzer Division.",
+  summary: "An American division took the village of Schmidt, lost it the next day and was almost destroyed trying to hold the gorge behind it.",
+  why: "Schmidt lay on a ridge above the dams and the roads behind the forest. Courtney Hodges ordered the attack for 2 November whatever the weather, although no other troops were attacking at the time.",
+  result: "The division lost 6,184 men and was sent to a quiet front to rest. That front was in the Ardennes, where the German attack struck it five weeks later.",
+  more: [
+    { h: "One cart track" },
+    "Everything for Schmidt had to go down and up a narrow track through the gorge. Tanks slid off it or broke down and blocked it. On 4 November German tanks retook the village. In the village of Vossenack a battalion that had been shelled for days broke and ran on 6 November. Engineers picked up rifles and took the village back.",
+    { h: "Turney Leonard" },
+    "At Kommerscheidt Lieutenant Turney Leonard directed his tank destroyers on foot, under fire, from 4 to 6 November. They destroyed six German tanks. He was badly wounded and did not come back. He received the Medal of Honor.",
+    { h: "The truce" },
+    "Günter Stüttgen, a German army doctor, arranged several short truces at the bridge over the Kall, so that the wounded of both sides could be treated. More than 2,200 Americans had crossed the gorge. Little more than 300 came back together in the withdrawal of 8 November, though others made their way in small groups."
+  ],
+  sources: ["hrt-mac15", "hrt-kall", "hrt-prefer", "hrt-wiki-hurtgen"], check: "checked",
+  uncertain: "The dates of the truces differ. The official history describes one on 11 November, other accounts several between 7 and 12 November.",
+  related: ["hurtgen-forest", "roer-dams", "hurtgen-village-hill-400", "bulge"]
+},
+{
+  id: "hurtgen-village-hill-400", date: "1944-11-16", end: "1944-12-08",
+  title: "The villages of the forest and Hill 400",
+  era: "ww2", place: "Germany", topics: ["Battle"],
+  who: "The American 4th Division under Raymond Barton, the 8th Division, tanks of the 5th Armored Division and the 2nd Ranger Battalion.",
+  summary: "In three weeks the Americans fought through the middle of the forest, took Hürtgen and Kleinhau, and stormed the hill that looks out over the river Roer.",
+  why: "The First Army wanted to break out of the forest and reach the river, as part of a great attack toward Cologne.",
+  result: "The troops came to the edge of the trees, but the army did not cross the Roer. The 4th Division alone lost about 6,000 men to battle, cold and exhaustion.",
+  more: [
+    { h: "Three miles" },
+    "The 4th Division attacked on 16 November and stopped in the first days of December, a little over three miles farther on. Some companies had fewer than 50 men left.",
+    { h: "Hürtgen" },
+    "The 121st Infantry of the 8th Division attacked the village of Hürtgen from 21 November and had it on the evening of the 28th. The next day tanks took Kleinhau. The nine days cost about 1,250 men.",
+    { h: "Hill 400" },
+    "The Rangers ran up the steep hill at Bergstein in the early morning. James Earl Rudder, who had led them at Pointe du Hoc, had just been given a regiment in another division, and George Williams was in command. They held the top against five counterattacks. 19 were killed, 107 wounded and four missing."
+  ],
+  sources: ["hrt-mac19", "hrt-mac20", "hrt-rangers", "hrt-prefer"], check: "checked",
+  uncertain: "Accounts give 7 or 8 December for the attack on Hill 400.",
+  related: ["hurtgen-forest", "schmidt-kall-gorge", "pointe-du-hoc", "roer-dams"]
+},
+{
+  id: "roer-dams", date: "1944-12-04", end: "1945-02-10",
+  title: "The dams on the Roer",
+  era: "ww2", place: "Germany", topics: ["Battle", "Turning point"],
+  who: "The US First Army, with the 78th Division and Louis Craig's 9th Division, British bombers, and German engineers.",
+  summary: "The Allies found out late that the Germans could flood the river Roer whenever they liked. They took the dams only in February 1945, hours after the valves had been destroyed.",
+  why: "An army that crossed the Roer could be cut off by a flood. So no one dared to cross while the Germans held the dams.",
+  result: "The flood kept the American Ninth Army waiting for two weeks. It crossed the Roer on 23 February 1945.",
+  more: [
+    { h: "Bombs" },
+    "British bombers attacked the dams on 4, 8 and 11 December 1944. They hit the top of one dam, but no wall broke.",
+    { h: "The first attack" },
+    "On 13 December infantry set out for the dams. Gerow's corps lost about 2,500 men from 8 to 15 December, almost half of them to cold, wet and exhaustion. Then the German attack in the Ardennes put an end to it.",
+    { h: "The tunnel" },
+    "On 7 February 1945 the 78th Division was in Schmidt. Late on the 9th its men reached the dam at Schwammenauel. Engineers went through its tunnel in the dark, looking for charges. They found none. The Germans had blown the valves and wrecked the power station, and the water ran out in a steady stream."
+  ],
+  sources: ["hrt-mac26", "hrt-last4", "hrt-ushmm"], check: "checked",
+  related: ["hurtgen-forest", "schmidt-kall-gorge", "bulge"]
+},
+{
+  id: "oppenhoff-murder", date: "1945-03-25",
+  title: "The mayor of Aachen is murdered",
+  era: "ww2", place: "Germany", topics: ["Resistance", "Genocide and war crimes"],
+  who: "Franz Oppenhoff, the first German mayor in office under the Americans, and a team sent by the SS on the orders of Heinrich Himmler.",
+  summary: "A small group jumped from a captured American bomber, made its way to Aachen and shot the mayor on his doorstep.",
+  why: "The Nazi leaders wanted to frighten any German who worked with the Allies.",
+  result: "The Americans at first suspected an official whom Oppenhoff had dismissed. They learned the truth about six months later. In 1949 two of the group were sentenced to between one and four years. In the end they did not have to serve them.",
+  more: [
+    { h: "A secret mayor" },
+    "Oppenhoff, a Catholic lawyer who had defended the bishop and Jewish firms, was sworn in on 31 October 1944. His name was not given to the press.",
+    { h: "Operation Carnival" },
+    "On 20 March 1945 the team landed by parachute near the border and killed a Dutch border guard, Jozef Saive. On the evening of the 25th they found Oppenhoff at home and said they were German pilots. Their leader, Herbert Wenzel, hesitated. Josef Leitgeb fired. Leitgeb was killed by a mine on the way back."
+  ],
+  sources: ["hrt-oppenhoff", "hrt-wiki-aachen"], check: "checked",
+  uncertain: "The details of the murder come from the trial of 1949, in which the men who gave evidence were also on trial.",
+  related: ["battle-of-aachen"]
 },
 {
   id: "bagration", date: "1944-06-22", end: "1944-08",
@@ -1776,7 +1895,7 @@ WWH.events([
     "On 26 December Creighton Abrams sent his last 20 medium tanks at the village of Assenois. Shortly before five in the afternoon Charles P. Boggess, in the leading tank, met engineers of the 101st outside the town. The 4th Armored lost about 1,000 men killed and wounded on the way.",
     { gallery: [{"src": "events/cobra-king-1944.jpg", "alt": "Five soldiers sit and stand on a Sherman tank in the snow. Chalked on its side is First in Bastogne", "caption": "The crew of Cobra King near Bastogne, December 1944: Charles P. Boggess, Milton Dickerman, James G. Murphy, Hubert S. Smith and Harold Hafner.", "credit": "US Army", "url": "https://commons.wikimedia.org/wiki/File:1944_Cobra_King_first_in_Bastogne.jpg"}] }
   ],
-  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["bastogne-siege", "cheneux", "arracourt", "paris-liberated", "market-garden", "antwerp-port-opens", "battle-of-the-scheldt", "berlin", "malmedy-massacre", "spring-awakening"]
+  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["hurtgen-forest", "bastogne-siege", "cheneux", "arracourt", "paris-liberated", "market-garden", "antwerp-port-opens", "battle-of-the-scheldt", "berlin", "malmedy-massacre", "spring-awakening"]
 },
 {
   "era": "ww2",

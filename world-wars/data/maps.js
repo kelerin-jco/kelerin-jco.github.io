@@ -1008,5 +1008,30 @@ WWH.maps([
     {"kind":"other","label":"British forces","points":[[-11.5,45.3],[-14,46.9],[-16,47.9]]}
   ],
   note: "The routes are approximate, drawn by hand from the accounts. The blue arrows show Hood and Prince of Wales, the Home Fleet, and Force H coming up from Gibraltar."
-}
+},
+{
+  id: "aachen-hurtgen-1944", title: "Aachen and the Hürtgen Forest, September 1944 to February 1945", era: "ww2", story: "aachen-hurtgen-account",
+  box: [5.95, 50.55, 6.62, 50.89], rivers: 10,
+  intro: "From the first German city to the dams on the Roer is only about 20 miles. It took the Americans five months.",
+  places: [
+    { name: "Aachen", at: [6.084, 50.775], side: "l", date: "2 to 21 October 1944", text: "The first German city to fall to the Allies.", events: ["battle-of-aachen", "oppenhoff-murder"] },
+    { name: "Crucifix Hill", at: [6.158, 50.802], side: "r", date: "8 October", text: "Bobbie Brown blew up three pillboxes here with charges he carried himself.", events: ["battle-of-aachen"] },
+    { name: "Würselen", at: [6.134, 50.83], side: "r", date: "16 October", text: "Near here the 30th and the 1st Division closed the ring around Aachen.", events: ["battle-of-aachen"] },
+    { name: "Hürtgen", at: [6.37, 50.713], side: "l", date: "28 November", text: "The village that gave the forest its name, taken house by house.", events: ["hurtgen-village-hill-400", "hurtgen-forest"] },
+    { name: "Vossenack", at: [6.372, 50.682], side: "r", date: "2 to 7 November", text: "The 28th Division's base on the near side of the Kall gorge.", events: ["schmidt-kall-gorge"] },
+    { name: "Schmidt", at: [6.415, 50.656], side: "r", date: "3 and 4 November, and February 1945", text: "Taken by the 28th Division, lost the next day, and taken again three months later.", events: ["schmidt-kall-gorge", "roer-dams"] },
+    { name: "Hill 400", at: [6.455, 50.701], side: "t", date: "Early December", text: "The Rangers stormed this hill above Bergstein and held it against five counterattacks.", events: ["hurtgen-village-hill-400"] },
+    { name: "Schwammenauel dam", at: [6.44, 50.634], side: "r", date: "9 February 1945", text: "The great dam on the Roer. The Germans had destroyed the valves, and the river was in flood for two weeks.", events: ["roer-dams"] }
+  ],
+  towns: [["Düren", 6.483, 50.804, "r"], ["Monschau", 6.242, 50.555, "r"], ["Eupen", 6.036, 50.63, "r"], ["Stolberg", 6.226, 50.77, "r"]],
+  seas: [],
+  lines: [
+    { kind: "attack", label: "30th Division", points: [[6.07, 50.885], [6.1, 50.86], [6.125, 50.838]] },
+    { kind: "attack", label: "1st Division", points: [[6.18, 50.755], [6.18, 50.775], [6.166, 50.793]] },
+    { kind: "attack", label: "Attacks in the forest", points: [[6.27, 50.685], [6.31, 50.69], [6.355, 50.683]] },
+    { kind: "attack", label: "February 1945", points: [[6.3, 50.6], [6.35, 50.625], [6.405, 50.65]] },
+    { kind: "front", label: "The river Roer", points: [[6.242, 50.555], [6.29, 50.585], [6.36, 50.608], [6.44, 50.634], [6.475, 50.655], [6.485, 50.7], [6.475, 50.75], [6.475, 50.8], [6.43, 50.85], [6.39, 50.885]] }
+  ],
+  note: "The arrows and the river are approximate, drawn by hand. The forest itself is not shown. It covers most of the land between Aachen, Düren and Monschau."
+},
 ]);
