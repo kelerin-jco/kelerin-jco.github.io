@@ -2461,9 +2461,12 @@ WWH.stories([
     caption: "Jews forced out of hiding during the Warsaw ghetto uprising, spring 1943. The SS took this photograph for its own report.",
     credit: "From the Stroop Report, photographer unknown", url: "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg" }] },
     "Jews resisted in many ghettos and camps, against impossible odds. As the Allies closed in, the SS drove prisoners west on death marches. What the soldiers found in the camps became central evidence at Nuremberg.",
+    { gallery: [{ src: "prisoner-jacket-caen-omalley-2008.jpg", alt: "A striped jacket with a collar and buttons lies in a display case. A cloth triangle pointing down is sewn on the chest, above a white cloth strip with the number 84054.",
+      caption: "The jacket of a concentration camp prisoner, displayed at the Mémorial de Caen in Normandy in 2008. Prisoners were given an identification number, worn on the chest and often paired with a coloured triangle that showed why the SS had imprisoned them. We have not found out who wore this jacket, or in which camp.",
+      credit: "Joseph O'Malley", rights: "© 2008 Joseph O'Malley. All rights reserved.", byline: "Photo by Joseph O'Malley. © 2008 Joseph O'Malley. All rights reserved." }] },
     { events: ["ghetto-uprising", "auschwitz-liberated", "nuremberg-opens"] }
   ],
-  sources: ["ushmm-intro", "ushmm-dates", "ushmm-1933", "ushmm-shootings", "ushmm-wannsee", "ushmm-warsaw", "yv-album", "ushmm-album"]
+  sources: ["ushmm-intro", "ushmm-dates", "ushmm-1933", "ushmm-shootings", "ushmm-wannsee", "ushmm-warsaw", "yv-album", "ushmm-album", "ushmm-classification", "ushmm-jacket"]
 },
 {
   id: "wannsee-conference-account", title: "The Wannsee Conference: who was there and what became of them", era: "ww2", topic: "The Wannsee Conference",

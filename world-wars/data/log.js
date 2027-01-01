@@ -1245,5 +1245,11 @@ WWH.log([
   note: "How the Allies crossed the last great river in the west: the bridge that did not fall, the officers shot for it, Patton's night crossing at Oppenheim, the failed raid on Hammelburg, Montgomery's crossing at Wesel and Rees, the airborne landing and Churchill on the far bank, with a map, six events, sixteen biographies and Remagen today.",
   added: { stories: ["rhine-crossing-account"], events: ["remagen-bridge", "rimbach-court-martial", "oppenheim-crossing", "operation-plunder", "operation-varsity", "hammelburg-raid"], people: ["karl-timmermann", "drabik", "hoge", "john-leonard", "millikin", "van-fleet", "scheller", "rudolf-hubner", "baum", "rennie", "topham", "miley", "eric-bols", "stryker", "george-peters", "schlemm"] },
   changed: { events: ["roer-dams", "berlin", "ve-day"] }
+},
+{
+  at: "2027-01-01T15:47-06:00", from: "2027-01-01T15:46-06:00",
+  title: "A prisoner's jacket in the Holocaust backstory",
+  note: "Joseph O'Malley's 2008 photo of a concentration camp prisoner's striped jacket at the Mémorial de Caen, in the part on resistance and liberation.",
+  changed: { stories: ["the-holocaust"] }
 }
 ]);

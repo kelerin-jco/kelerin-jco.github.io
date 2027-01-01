@@ -215,6 +215,8 @@ WWH.sources({
   "ushmm-wannsee": { title: "Wannsee Conference and the \"Final Solution\"", publisher: "Holocaust Encyclopedia, USHMM", url: "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution" },
   "yv-album": { title: "The Auschwitz Album", publisher: "Yad Vashem", url: "https://www.yadvashem.org/yv/en/exhibitions/album_auschwitz/index.asp" },
   "ushmm-album": { title: "The Auschwitz Album (the Lili Jacob Album)", publisher: "Holocaust Encyclopedia, USHMM", url: "https://encyclopedia.ushmm.org/content/en/article/the-auschwitz-album-the-lili-jacob-album" },
+  "ushmm-classification": { title: "Classification System in Nazi Concentration Camps", publisher: "Holocaust Encyclopedia, USHMM", url: "https://encyclopedia.ushmm.org/content/en/article/classification-system-in-nazi-concentration-camps" },
+  "ushmm-jacket": { title: "Concentration camp inmate uniform jacket with number patch and red triangle", publisher: "United States Holocaust Memorial Museum", url: "https://collections.ushmm.org/search/catalog/irn12196" },
   "yv-wannsee-minutes": { title: "Minutes of the Wannsee Conference, in English", publisher: "Yad Vashem", url: "https://www.yadvashem.org/docs/wannsee-conference-protocol" },
   "ushmm-intro": { title: "Introduction to the Holocaust", publisher: "Holocaust Encyclopedia, USHMM", url: "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust" },
   "iwm-singapore": { title: "Why did Singapore fall?", publisher: "Imperial War Museums", url: "https://www.iwm.org.uk/history/second-world-war/war-against-japan/why-did-singapore-fall" },
