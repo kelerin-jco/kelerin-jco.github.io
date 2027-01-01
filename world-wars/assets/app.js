@@ -102,7 +102,7 @@ const withFaces = (t, extra, first) => {
 const nav = [["timeline.html", "Timeline", "timeline"], ["events.html", "Index", "events"], ["backstories.html", "Backstories", "stories"], ["biographies.html", "Biographies", "people"], ["weapons.html", "Weapons", "weapons"], ["maps.html", "Maps", "maps"], ["about.html", "About", "about"]];
 // The date and time shown under the menu on every page. Change it whenever the site is updated.
 // -06:00 is US Central time in winter; use -05:00 in summer.
-const REVISED = "2027-01-01T15:58-06:00";
+const REVISED = "2027-01-01T16:00-06:00";
 const central = (at, o) => new Date(at).toLocaleString("en-US", { timeZone: "America/Chicago", ...o });
 const dayOf = at => `${central(at, { day: "numeric" })} ${central(at, { month: "long" })} ${central(at, { year: "numeric" })}`;
 const timeOf = at => central(at, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
@@ -296,7 +296,7 @@ const flagsOf = p => (p.flags || []).map(k => WWH.flags[k]).filter(Boolean);
 const shipFlags = s => { const f = WWH.shipFlags[s.navy]; return (s.flags || (typeof f === "string" ? [f] : (s.war || []).map(w => f?.[w]))).map(k => WWH.flags[k]).filter(Boolean); };
 const flagImg = (f, alt) => `<img src="assets/flags/${f.file}.svg" alt="${esc(alt)}" title="${esc(f.name)}">`;
 const branchesOf = p => (p.branch || []).map(k => WWH.branches[k]).filter(Boolean);
-const emblemImg = (b, alt) => `<img class="emblem${b.shape ? " " + b.shape : ""}" src="assets/emblems/${b.file}.svg" alt="${esc(alt)}" title="${esc(b.name)}">`;
+const emblemImg = (b, alt) => `<img class="emblem${b.shape ? " " + b.shape : ""}" src="assets/emblems/${b.file}${b.file.includes(".") ? "" : ".svg"}" alt="${esc(alt)}" title="${esc(b.name)}">`;
 
 const country = f => f.country || f.name;
 
@@ -336,7 +336,7 @@ if (page === "person") {
     main.innerHTML = `<div class="band field"><div class="wrap hero face"><div><p class="ui"><a href="biographies.html">Biographies</a></p><h1>${esc(p.name)}</h1><p class="lead">${esc(p.role)}</p></div>${p.photo ? photoFig({ ...p.photo, alt: portraitAlt(p) }) : `<figure>${silhouette(p.silhouette, portraitAlt(p))}<figcaption class="ui">No photo that is free to use has been found. This silhouette is a general drawing, not a likeness.</figcaption></figure>`}</div></div>
     <div class="band"><div class="wrap art"><div>
       <dl class="life"><div><dt>Born</dt><dd>${life(p.born, p.bornAt)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${life(p.died, p.diedAt)}</dd></div>` : ""}</dl>
-      ${flagsOf(p).length || branchesOf(p).length ? `<ul class="flagrow ui">${flagsOf(p).map(f => `<li>${flagImg(f, "Flag: " + f.name)}<span>${esc(f.name)}</span></li>`).join("")}${branchesOf(p).map(b => `<li>${emblemImg(b, "Service emblem: " + b.name)}<span>${esc(b.name)}</span></li>`).join("")}</ul>` : ""}${branchesOf(p).filter(b => b.note).map(b => `<p class="meta">${esc(b.note)}</p>`).join("")}${p.flagNote ? `<p class="meta">${esc(p.flagNote)}</p>` : ""}${p.branchNote ? `<p class="meta">${esc(p.branchNote)}</p>` : ""}
+      ${flagsOf(p).length || branchesOf(p).length ? `<ul class="flagrow ui">${flagsOf(p).map(f => `<li>${flagImg(f, "Flag: " + f.name)}<span>${esc(f.name)}</span></li>`).join("")}${branchesOf(p).map(b => `<li>${emblemImg(b, b.alt || "Service emblem: " + b.name)}<span>${esc(b.name)}</span></li>`).join("")}</ul>` : ""}${branchesOf(p).filter(b => b.note).map(b => `<p class="meta">${esc(b.note)}${b.credit ? ` Drawing: <a href="${esc(b.credit.url)}" rel="noopener">${esc(b.credit.by)}</a>, <a href="${esc(b.credit.licenseUrl)}" rel="license noopener">${esc(b.credit.license)}</a>.` : ""}</p>`).join("")}${p.flagNote ? `<p class="meta">${esc(p.flagNote)}</p>` : ""}${p.branchNote ? `<p class="meta">${esc(p.branchNote)}</p>` : ""}
       ${p.bio.map(x => `<p>${rich(x)}</p>`).join("")}${p.photos ? gallery(p.photos) : ""}
       ${p.uncertain ? `<section class="doubt"><h2>Uncertain or disputed</h2><p>${rich(p.uncertain)}</p></section>` : ""}
       ${evs.length ? `<section><h2 style="margin-top:28px">Events that mention this person</h2>${evList(evs.map(e => e.id))}</section>` : ""}</div>

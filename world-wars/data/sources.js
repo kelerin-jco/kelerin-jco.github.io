@@ -1659,5 +1659,7 @@ WWH.sources({
   "sa-litvyak-hn": {"title": "This Daring Woman Became History's First Female Fighter Ace", "publisher": "David T. Zabecki, HistoryNet", "url": "https://www.historynet.com/first-female-ace-lydia-litvyak.htm"},
   "sa-litvyak-enc": {"title": "Litvyak, Lidiya (1921–1943)", "publisher": "Reina Pennington, Women in World History, Encyclopedia.com", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/litvyak-lidiya-1921-1943"},
   "sa-pennington": {"title": "Article on the Soviet women's air regiments, October 2014", "publisher": "Reina Pennington, Air Force Magazine", "url": "https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2014/October%202014/1014Witches.pdf"},
-  "sa-nightwitches": {"title": "Night Witches: The Soviet Women Pilots Who Terrified Nazi Soldiers", "publisher": "The National WWII Museum", "url": "https://www.nationalww2museum.org/war/articles/night-witches-soviet-women-pilots-who-terrified-nazi-soldiers"}
+  "sa-nightwitches": {"title": "Night Witches: The Soviet Women Pilots Who Terrified Nazi Soldiers", "publisher": "The National WWII Museum", "url": "https://www.nationalww2museum.org/war/articles/night-witches-soviet-women-pilots-who-terrified-nazi-soldiers"},
+  "japan-constitution-1889": { title: "The Constitution of the Empire of Japan, 1889 (articles 4 and 11)", publisher: "National Diet Library, Japan", url: "https://www.ndl.go.jp/constitution/e/etc/c02.html" },
+  "golden-fleece-knights": { title: "List of knights of the Golden Fleece", publisher: "Wikipedia", url: "https://en.wikipedia.org/wiki/List_of_knights_of_the_Golden_Fleece" }
 });

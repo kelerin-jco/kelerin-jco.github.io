@@ -126,7 +126,10 @@ const WWH = {
      visible on the dark page), us-third-army.svg, our drawing after the Third Army shoulder patch he sent,
      us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), red-army.svg, our drawing after the red star with hammer and sickle he sent, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
+  /* "japan-emperor" is a state symbol, not a service emblem (Joe's choice, for Hirohito only). A "file" with a dot in it is used as written, without ".svg".
+     Its "credit" line must stay: the drawing is CC BY-SA 3.0. */
   branches: {
+    "japan-emperor": { name: "Imperial Seal of Japan", file: "japan-emperor.png", shape: "patch", alt: "Emblem: the sixteen-petal gold chrysanthemum of the Imperial Seal of Japan, inside the collar of the Order of the Golden Fleece", note: "The sixteen-petal gold chrysanthemum is the Imperial Seal of Japan, the emblem of the emperor and a state symbol, not the badge of a service. The ring around it, with a golden ram hanging from it, is the collar of Spain's Order of the Golden Fleece.", credit: { by: "Heralder, with elements by Philip Nilsson, Wikimedia Commons (reduced in size)", url: "https://commons.wikimedia.org/wiki/File:Emblem_of_Japanese_Emperor_(Golden_Fleece_Variant).svg", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/" } },
     "us-navy": { name: "US Navy", file: "navy" },
     "us-navy-ww2": { name: "US Navy", file: "us-navy-ww2", note: "The eagle, anchor and shield is the official emblem of the US Navy. The Navy and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-naval-air": { name: "US Navy, naval aviation", file: "naval-air" },

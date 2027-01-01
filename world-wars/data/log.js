@@ -1263,5 +1263,11 @@ WWH.log([
   title: "The Rising Sun flag for Japan's sailors and soldiers",
   note: "The navy's Rising Sun ensign, drawn after a picture Joseph O'Malley sent, now stands beside the national flag of 25 Japanese sailors and naval airmen of the Second World War. Two generals got the army's war flag, which others already had.",
   changed: { people: ["yamamoto", "ugaki", "nagumo", "yamaguchi", "kusaka", "genda", "fuchida", "tomonaga", "kaku", "yanagimoto", "okada-jisaku", "egusa", "murata", "fujita", "kondo", "kurita", "tanaka-raizo", "tanabe", "yoshikawa", "sakamaki", "kaizuka", "kishi", "jo-eiichiro", "abe-toshio", "kinashi", "hyakutake", "horii"] }
+},
+{
+  at: "2027-01-01T16:00-06:00", from: "2027-01-01T15:57-06:00",
+  title: "The Imperial Seal of Japan for Hirohito",
+  note: "The chrysanthemum emblem sent by Joseph O'Malley now stands beside the flag in Emperor Hirohito's biography, with a note on his role as head of state and supreme commander.",
+  changed: { people: ["hirohito"] }
 }
 ]);
