@@ -460,6 +460,37 @@ WWH.maps([
   note: "The arrows and the front are approximate, drawn by hand. Juno and Sword were two beaches side by side, and share one number here."
 },
 {
+  "id": "airborne-normandy-1944",
+  "title": "Where the American paratroopers fought in Normandy, June 1944",
+  "era": "ww2",
+  "story": "airborne-divisions-account",
+  "box": [-1.62,49.2,-1.03,49.56],
+  "rivers": 10,
+  "intro": "The 101st came down nearest the beach, the 82nd around the Merderet behind it. Many men landed far from both.",
+  "places": [
+    {"name":"Utah Beach","at":[-1.175,49.415],"side":"r","date":"6 June 1944","text":"The 101st had to open the roads that led inland from here over flooded fields.","events":["d-day","airborne-normandy"]},
+    {"name":"Sainte-Mère-Église","at":[-1.317,49.408],"side":"t","date":"6 June","text":"The 505th Regiment had the town soon after four in the morning.","events":["airborne-normandy"]},
+    {"name":"La Fière","at":[-1.364,49.401],"side":"l","date":"6 to 9 June","text":"The bridge and causeway over the Merderet, won on the fourth day.","events":["la-fiere"]},
+    {"name":"Hill 30","at":[-1.375,49.377],"side":"l","date":"6 to 10 June","text":"Thomas Shanley's men held out here, cut off west of the river.","events":["la-fiere"]},
+    {"name":"Brécourt","at":[-1.226,49.39],"side":"t","date":"6 June","text":"Richard Winters and about a dozen men destroyed four German guns.","events":["airborne-normandy"]},
+    {"name":"Hiesville","at":[-1.262,49.372],"side":"b","date":"6 June","text":"Headquarters of the 101st. Don Pratt was killed when his glider crashed near here.","events":["airborne-normandy"]},
+    {"name":"Carentan","at":[-1.243,49.304],"side":"r","date":"10 to 13 June","text":"Robert Cole charged with bayonets on the causeway north of the town.","events":["carentan"]},
+    {"name":"Graignes","at":[-1.206,49.243],"side":"r","date":"6 to 12 June","text":"About 180 lost men of the 82nd held the village. SS troops killed wounded prisoners and villagers.","events":["airborne-normandy"]},
+    {"name":"Hémévez","at":[-1.436,49.503],"side":"l","date":"6 June","text":"Seven captured men of the 507th Regiment were shot.","events":["airborne-normandy"]}
+  ],
+  "towns": [
+    ["Montebourg",-1.379,49.487,"r"],
+    ["Saint-Sauveur-le-Vicomte",-1.53,49.387,"b"]
+  ],
+  "seas": [
+    ["Bay of the Seine",-1.12,49.49]
+  ],
+  "lines": [
+    {"kind":"attack","label":"The fight for Carentan","points":[[-1.273,49.342],[-1.255,49.322],[-1.245,49.308]]}
+  ],
+  "note": "The arrows are approximate, drawn by hand. The positions of Hill 30 and Brécourt are close but not exact. In 1944 the valleys of the Merderet and the Douve were flooded."
+},
+{
   id: "normandy-today", title: "Normandy today: what there is to see", era: "ww2", story: "battle-of-normandy-account",
   box: [-1.52, 49.0, 0.1, 49.54], rivers: 9,
   intro: "Bunkers, harbors, cemeteries and memorials along the landing coast.",

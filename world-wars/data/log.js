@@ -1143,5 +1143,12 @@ WWH.log([
   at: "2027-01-01T11:23-06:00", from: "2027-01-01T11:23-06:00",
   title: "Why I started it, at greater length",
   note: "The section on the About page now tells of the book that began Joseph O'Malley's interest, his photographs of Normandy, and what he wanted the index to be."
+},
+{
+  at: "2027-01-01T11:26-06:00", from: "2027-01-01T11:03-06:00",
+  title: "The 82nd and 101st Airborne divisions, Sicily to 1945",
+  note: "Both American airborne divisions from their first drop to the end of the war: the landings that went wrong, the losses by campaign, the heroism and what could have gone better. With a map, six events and fifteen biographies.",
+  added: { stories: ["airborne-divisions-account"], events: ["sicily-airborne","la-fiere","carentan","bastogne-siege","cheneux","wobbelin"], people: ["william-c-lee","mcauliffe","gerald-higgins","don-pratt","robert-sink","howard-johnson","julian-ewell","richard-winters","robert-cole","deglopper","towle","leonard-funk","reuben-tucker","gorham","roy-lindquist"] },
+  changed: { events: ["italy-surrenders", "airborne-normandy", "bulge", "hells-highway", "auschwitz-liberated"] }
 }
 ]);

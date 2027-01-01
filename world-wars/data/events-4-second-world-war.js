@@ -880,7 +880,33 @@ WWH.events([
   summary: "The Allies landed in Sicily on the night of 9 to 10 July. Mussolini was removed on 25 July, and Italy's surrender was announced on 8 September.",
   why: "Italy was the weakest Axis power, and its people were tired of war.",
   result: "Germany occupied most of Italy and rescued Mussolini to lead a puppet state. Italy declared war on Germany in October, and hard fighting went on until 1945.",
-  sources: ["wwii-italy", { title: "The Second World War: A Complete History, revised edition (1991), chapters 32 and 33, pages 442, 446 and 467", publisher: "Martin Gilbert" }], check: "checked", related: ["el-alamein", "fall-of-mussolini", "gran-sasso-raid", "d-day"]
+  sources: ["wwii-italy", { title: "The Second World War: A Complete History, revised edition (1991), chapters 32 and 33, pages 442, 446 and 467", publisher: "Martin Gilbert" }], check: "checked", related: ["sicily-airborne", "el-alamein", "fall-of-mussolini", "gran-sasso-raid", "d-day"]
+},
+{
+  "era": "ww2",
+  "check": "checked",
+  "id": "sicily-airborne",
+  "date": "1943-07-09",
+  "end": "1943-07-14",
+  "title": "The airborne drop on Sicily, and planes shot down by their own side",
+  "place": "Italy",
+  "topics": ["Battle","Air war"],
+  "who": "The American 82nd Airborne Division under Matthew Ridgway, with James Gavin's 505th Regiment first and Reuben Tucker's 504th two nights later, against German and Italian troops near Gela.",
+  "summary": "The 82nd Airborne Division made its first combat jumps to shield the American landing in Sicily. Wind and darkness scattered the first drop over some 50 miles. Two nights later Allied guns on ships and on shore fired on the planes of the second, and 23 of 144 were lost.",
+  "why": "The troops landing at Gela needed a screen against a counterattack, above all by the Hermann Göring Division. The second drop was to bring quick reinforcements.",
+  "result": "The scattered men still held up German and Italian columns, and the beaches held. The second drop cost the 504th Regiment 229 men and the transport crews 90. The Allies set up boards to find out why, and the use of large airborne forces was put in doubt for a time.",
+  "more": [
+    {"h":"The first night"},
+    "Gavin's regiment flew from Tunisia on the evening of 9 July in strong wind. Most crews had never flown in combat. Some men came down near Avola and Pachino, far to the east. Arthur Gorham gathered about a hundred men of his battalion near the road junction that the whole regiment was to have taken, and blocked the way to the beach with them. He was killed on 12 July, attacking a tank with a bazooka.",
+    {"h":"Biazza Ridge"},
+    "On 11 July Gavin found part of the Hermann Göring Division on a ridge beside the road from Vittoria to Gela. He attacked with 200 to 300 men and held the ridge all day against tanks. 43 Americans were killed there and 100 wounded.",
+    {"h":"The night of 11 July"},
+    "Ridgway had asked for word to go to every gun crew. Some units said later that it never reached them. German aircraft had bombed the fleet that evening. The first planes passed safely. Then one gun opened fire and others followed. Six planes were shot down before the men in them could jump. Eight turned back with their loads.",
+    {"table":[["The second drop, 11 July 1943","Number"],["Transport planes sent","144"],["Lost","23"],["Badly damaged","37"],["504th Regiment, dead","81"],["504th Regiment, wounded","132"],["504th Regiment, missing","16"],["Aircrew, dead","7"],["Aircrew, wounded","30"],["Aircrew, missing","53"]]}
+  ],
+  "sources": ["air-sicily9","air-med","air-82-italy"],
+  "uncertain": "No single cause was ever established. Senior officers blamed the gunners, the route and the planning in turn. The Army history counts 229 casualties in the regiment. An Air Force study speaks of more than 400 in that flight. Sources differ on the day of Gorham's death, between 11 and 14 July. A man who was with him remembered the 12th.",
+  "related": ["italy-surrenders","airborne-normandy"]
 },
 {
   id: "fall-of-mussolini", date: "1943-07-24", end: "1943-07-25",
@@ -999,7 +1025,70 @@ WWH.events([
   ],
   sources: ["nor-wwii-air", "nor-wwii-dday", "nor-paradata-merville", "nor-merville", "nor-cdm-pegasus", "nor-abmc-utah", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, page 534", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Figures for the airborne force differ. The National WWII Museum gives 23,400 men, the Imperial War Museums and Martin Gilbert about 18,000 parachutists. The minutes at Pegasus Bridge come from later accounts.",
-  related: ["d-day", "overlord", "pointe-du-hoc"]
+  related: ["la-fiere", "carentan", "sicily-airborne", "d-day", "overlord", "pointe-du-hoc"]
+},
+{
+  "era": "ww2",
+  "check": "checked",
+  "id": "la-fiere",
+  "date": "1944-06-06",
+  "end": "1944-06-09",
+  "title": "The bridge and causeway at La Fière",
+  "place": "Western Europe",
+  "topics": ["Battle"],
+  "who": "The American 82nd Airborne Division under Matthew Ridgway and James Gavin, against the German 91st Division.",
+  "summary": "Paratroopers took a small bridge over the flooded Merderet west of Sainte-Mère-Église on D-Day, lost the far bank and fought four days to win it back. On 9 June glider infantry crossed the narrow causeway on foot, in daylight, into machine gun fire.",
+  "why": "The road from Utah Beach to the west of the peninsula ran over the bridge. Whoever held it could stop a German attack on the beach, or the American way out.",
+  "result": "The Americans held a bridgehead on the west bank by the evening of 9 June and linked up with men who had been cut off there since D-Day. The push to cut off Cherbourg went over the Merderet.",
+  "more": [
+    {"h":"Held and lost"},
+    "On 6 June paratroopers of several regiments took the manor at the bridge. A small group was on the western bank for a while. German infantry with old French tanks drove it off, came over the causeway and was stopped at the bridge.",
+    {"h":"The isolated men"},
+    "Groups of the 507th and 508th Regiments were cut off west of the river. Thomas Shanley's men held out on Hill 30 without supplies or doctors. They were not fully relieved until 10 June.",
+    {"h":"Charles DeGlopper"},
+    "In the night of 8 June a battalion of the 325th Glider Infantry crossed farther north and attacked toward the causeway. At dawn Charles DeGlopper's platoon was cut off. He stood up in the open with his automatic rifle and fired so that the others could get away. He was hit, went on firing, was hit again, and died there. He received the Medal of Honor.",
+    {"h":"Across the causeway"},
+    "Gavin ordered a direct attack. At 10:45 on 9 June, after fifteen minutes of shelling, the 3rd Battalion of the 325th ran out on to the 500 yards of open road. Only a few men under Captain John Sauls got over in the first rush. Others lay down along the banks, and a tank on a mine blocked the way. More companies followed and a company of the 507th broke the deadlock."
+  ],
+  "sources": [
+    "air-utah2",
+    "air-utah7",
+    "air-82-normandy",
+    "air-fiere",
+    "air-moh82",
+    {"title":"Charles N. DeGlopper","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Charles_N._DeGlopper"}
+  ],
+  "uncertain": "HistoryNet gives the American loss at La Fière as 60 killed and 529 wounded, captured or missing. The Army's history of the campaign gives no total.",
+  "related": ["airborne-normandy","carentan","cherbourg-1944","d-day"]
+},
+{
+  "era": "ww2",
+  "check": "checked",
+  "id": "carentan",
+  "date": "1944-06-10",
+  "end": "1944-06-13",
+  "title": "Robert Cole's charge and the battle of Carentan",
+  "place": "Western Europe",
+  "topics": ["Battle"],
+  "who": "The American 101st Airborne Division under Maxwell Taylor, against the German 6th Parachute Regiment and then the 17th SS Panzergrenadier Division.",
+  "summary": "The 101st fought its way down a bare causeway to the town of Carentan. On 11 June Robert Cole led a charge with fixed bayonets to break the last German line in front of it. The town fell the next day.",
+  "why": "Carentan lay between Utah and Omaha beaches. Until it was taken, the two American landings could not join.",
+  "result": "The 506th Regiment and glider infantry met in the town on the morning of 12 June. An SS counterattack got within 500 yards on the 13th, until tanks of the American 2nd Armored Division drove it back. The two beachheads became one.",
+  "more": [
+    {"h":"The causeway"},
+    "The road from the north ran over four bridges, with marsh and water on both sides. Engineers could not repair a gap in time, so Cole and three men laid a footbridge over it themselves. One company that started with about 80 men had 23 left by the night of 10 June, after shells, machine guns and an air attack.",
+    {"h":"The bayonets"},
+    "At 6:15 on 11 June Cole blew a whistle and ran at the hedgerows behind a smoke screen. In the noise few had understood the order. About 20 men followed at first, and about 50 more came on with Major John Stopka. They took the farm and the hedges behind it.",
+    "Around noon Anthony McAuliffe asked the Germans for a truce to bring in the wounded. It was refused, and their heaviest fire of the day began. By eight in the evening the Germans had drawn back. The battalion was worn out, and another regiment had to take the town.",
+    "Cole received the Medal of Honor. He did not live to wear it. A German rifleman killed him at Best in the Netherlands on 18 September 1944."
+  ],
+  "sources": [
+    "air-utah5",
+    "air-101-normandy",
+    {"title":"Robert G. Cole","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Robert_G._Cole"}
+  ],
+  "uncertain": "Wikipedia says that 130 of Cole's 265 men were lost in the charge. The Army's history gives no total for it.",
+  "related": ["airborne-normandy","la-fiere","d-day","hells-highway"]
 },
 {
   id: "pointe-du-hoc", date: "1944-06-06", end: "1944-06-08",
@@ -1368,7 +1457,7 @@ WWH.events([
   ],
   sources: ["mkg-mac7", "mkg-mac8", "mkg-eindhoven", "mkg-mann"], check: "checked",
   uncertain: "The American official history says that more than 1,000 people were killed or wounded in the bombing of Eindhoven. The number of 227 dead comes from the Liberation Route.",
-  related: ["market-garden", "nijmegen-bridge", "airborne-normandy", "bulge"]
+  related: ["bastogne-siege", "market-garden", "nijmegen-bridge", "airborne-normandy", "bulge"]
 },
 {
   id: "nijmegen-bridge", date: "1944-09-20",
@@ -1616,7 +1705,74 @@ WWH.events([
     "On 26 December Creighton Abrams sent his last 20 medium tanks at the village of Assenois. Shortly before five in the afternoon Charles P. Boggess, in the leading tank, met engineers of the 101st outside the town. The 4th Armored lost about 1,000 men killed and wounded on the way.",
     { gallery: [{"src": "events/cobra-king-1944.jpg", "alt": "Five soldiers sit and stand on a Sherman tank in the snow. Chalked on its side is First in Bastogne", "caption": "The crew of Cobra King near Bastogne, December 1944: Charles P. Boggess, Milton Dickerman, James G. Murphy, Hubert S. Smith and Harold Hafner.", "credit": "US Army", "url": "https://commons.wikimedia.org/wiki/File:1944_Cobra_King_first_in_Bastogne.jpg"}] }
   ],
-  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["arracourt", "paris-liberated", "market-garden", "antwerp-port-opens", "battle-of-the-scheldt", "berlin", "malmedy-massacre", "spring-awakening"]
+  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["bastogne-siege", "cheneux", "arracourt", "paris-liberated", "market-garden", "antwerp-port-opens", "battle-of-the-scheldt", "berlin", "malmedy-massacre", "spring-awakening"]
+},
+{
+  "era": "ww2",
+  "check": "checked",
+  "id": "bastogne-siege",
+  "date": "1944-12-18",
+  "end": "1944-12-27",
+  "title": "The siege of Bastogne",
+  "place": "Western Europe",
+  "topics": ["Battle"],
+  "who": "The American 101st Airborne Division under Anthony McAuliffe, with Combat Command B of the 10th Armored Division, the 705th Tank Destroyer Battalion and heavy artillery, against the XLVII Panzer Corps.",
+  "summary": "American troops held the Belgian town of Bastogne, where seven roads met, against several German divisions. They were surrounded for about five days. Asked to surrender, McAuliffe answered with one word: \"Nuts!\"",
+  "why": "The Germans needed the roads through the town for their drive to the Meuse. The Allies needed time to close the gap in their front.",
+  "result": "The 4th Armored Division broke through from the south on the afternoon of 26 December. The town never fell. The whole 101st Airborne Division received the Distinguished Unit Citation.",
+  "more": [
+    {"h":"The race to the town"},
+    "The 101st was resting in France when the Germans attacked. It had 805 officers and 11,035 men, and many lacked winter clothing. Maxwell Taylor was in the United States and Gerald Higgins in England, so the command fell to McAuliffe, who led the artillery. The men drove through the night in open trucks. Julian Ewell's 501st Regiment marched out to meet the Germans on the morning of 19 December.",
+    {"h":"Surrounded"},
+    "On the night of 19 December the Germans overran the division's medical station and took most of its doctors. Then they closed the ring. Cloud kept the planes away. By 24 December some batteries were down to ten shells a gun.",
+    {"h":"Nuts"},
+    "On 22 December four Germans came in under a white flag with a demand for surrender. McAuliffe muttered \"nuts\", and his staff thought that this said it best. Joseph Harper of the glider infantry carried the typed answer to the German officers, who did not understand it. He told them that it meant the same as \"go to hell\".",
+    {"h":"From the air"},
+    "The sky cleared on 23 December. Pathfinders jumped in with radar sets to guide the planes.",
+    {"table":[["Day","Supply planes that reached the town"],["23 December","241"],["24 December","160"],["26 December","289, and 11 gliders with doctors and fuel"]]},
+    "On Christmas morning German tanks and infantry broke into the lines west of the town. They were destroyed there. The next afternoon Charles P. Boggess reached the ring from the south."
+  ],
+  "sources": [
+    "air-ard19",
+    "air-mitchell",
+    "army-cobra-king",
+    {"title":"Anthony McAuliffe","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Anthony_McAuliffe"}
+  ],
+  "uncertain": "The losses depend on the days and units counted. The Army's history gives 1,641 for the 101st and 503 for the tank command. An Army study of 1986 gives the 101st 2,048 for 18 to 27 December. The division was not alone, though it is often remembered so.",
+  "related": ["bulge","cheneux","malmedy-massacre","hells-highway"]
+},
+{
+  "era": "ww2",
+  "check": "checked",
+  "id": "cheneux",
+  "date": "1944-12-18",
+  "end": "1945-01-29",
+  "title": "The 82nd Airborne in the Ardennes: Cheneux, the Salm and Holzheim",
+  "place": "Western Europe",
+  "topics": ["Battle"],
+  "who": "The American 82nd Airborne Division under James Gavin, against Joachim Peiper's SS column and other SS Panzer divisions.",
+  "summary": "While the 101st held Bastogne, the 82nd held the northern side of the German breakthrough. At Cheneux one battalion crossed open fields against 20 mm guns and took the village from Peiper's men.",
+  "why": "Peiper was racing for the bridges over the Meuse. The division had to stop him from getting out to the west and keep a way open for the American troops around St. Vith.",
+  "result": "Peiper lost his last bridge over the Amblève and was cut off at La Gleize. The troops from St. Vith came out through the 82nd's lines. In January the division attacked back through deep snow.",
+  "more": [
+    {"h":"Cheneux, 20 and 21 December"},
+    "The 1st Battalion of the 504th, under Willard Harrison, had almost no artillery behind it. It crossed fields strung with barbed wire in front of the guns. 225 men were killed or wounded. Company B had 18 men left and no officer, Company C 38 men and three officers.",
+    {"h":"The crossroads"},
+    "At Baraque de Fraiture a glider company of 116 men was sent to help hold a crossroads. When the SS took it on 23 December, 44 of them came back.",
+    {"h":"Christmas Eve"},
+    "Bernard Montgomery ordered a shorter line. The division drew back in the night of 24 December. The men disliked it, for they had never given up ground. Thomas Shanley commanded the troops who stayed to cover them, and got them out.",
+    {"h":"Leonard Funk at Holzheim"},
+    "On 29 January 1945 Leonard Funk, a former clerk, walked round a house corner and found that about 80 prisoners had been freed and were armed again. A German officer pushed a gun into his body. Funk slowly took his submachine gun from his shoulder, as if to hand it over, and opened fire. His men picked up weapons, and the Germans were killed or captured again. He received the Medal of Honor."
+  ],
+  "sources": [
+    "air-ard15",
+    "air-ard23",
+    "air-82-italy",
+    "air-moh82",
+    {"title":"Leonard A. Funk Jr.","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Leonard_A._Funk_Jr."}
+  ],
+  "uncertain": "The division's own tables do not give its losses in the Ardennes apart from those in the Rhineland. Together they come to 670 dead and 2,073 wounded.",
+  "related": ["bulge","bastogne-siege","malmedy-massacre"]
 },
 {
   id: "auschwitz-liberated", date: "1945-01-27",
@@ -1626,7 +1782,7 @@ WWH.events([
   summary: "Soviet troops reached Auschwitz and found about 7,000 prisoners alive. Nine days before, the SS had begun marching nearly 60,000 others west.",
   why: "The Red Army's winter offensive was sweeping through Poland, and the SS was trying to hide the evidence.",
   result: "About 1.1 million people had been murdered there, most of them Jews. The date is now International Holocaust Remembrance Day.",
-  sources: ["ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 44, pages 631 and 634", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The dates and the march match the linked page. Martin Gilbert confirms the number of survivors found. The total killed still needs a source.", related: ["hungary-deportations", "nuremberg-opens"]
+  sources: ["ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 44, pages 631 and 634", publisher: "Martin Gilbert" }], check: "partly", uncertain: "The dates and the march match the linked page. Martin Gilbert confirms the number of survivors found. The total killed still needs a source.", related: ["wobbelin", "hungary-deportations", "nuremberg-opens"]
 },
 {
   id: "yalta", date: "1945-02-04", end: "1945-02-11",
@@ -2429,5 +2585,28 @@ related: ["coral-sea", "guadalcanal", "naval-battle-guadalcanal"]
   "blitz",
   "sea-lion"
  ]
+},
+{
+  "era": "ww2",
+  "check": "checked",
+  "id": "wobbelin",
+  "date": "1945-04-28",
+  "end": "1945-05-07",
+  "title": "American paratroopers reach the camps at Wöbbelin and Kaufering",
+  "place": "Germany",
+  "topics": ["Holocaust","Genocide and war crimes"],
+  "who": "Prisoners from many countries, most of them in Kaufering Jews. The 82nd Airborne Division under James Gavin and the 8th Infantry Division at Wöbbelin, the 101st under Maxwell Taylor at Kaufering.",
+  "summary": "In the last days of the war the two American airborne divisions came upon camps full of the dead and the starving. At Wöbbelin, near Ludwigslust, about 1,000 prisoners lay dead on 2 May 1945.",
+  "why": "The SS had moved prisoners away from the advancing armies into camps with little food or water, and had let them die there.",
+  "result": "The Americans made the people of Ludwigslust walk through the camp and bury the dead. At the burial of 200 victims on 7 May the townspeople and captured German officers had to be present.",
+  "more": [
+    {"h":"Kaufering, 28 April"},
+    "The 101st reached a camp near Landsberg in Bavaria, one of the Kaufering camps of Dachau. Soldiers of the 12th Armored Division had been there a day before. The SS had set fire to the barracks. About 500 people were dead.",
+    {"h":"Wöbbelin, 2 May"},
+    "The camp had existed for only about three months. On the same day the German 21st Army under Kurt von Tippelskirch surrendered to Gavin's division at Ludwigslust."
+  ],
+  "sources": ["air-wobbelin","air-ushmm82","air-ushmm101","air-germany"],
+  "uncertain": "The numbers of dead are estimates by the soldiers and the Holocaust Memorial Museum.",
+  "related": ["auschwitz-liberated","berlin"]
 }
 ]);
