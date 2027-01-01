@@ -1096,5 +1096,12 @@ WWH.log([
   at: "2027-01-01T10:45-06:00", from: "2027-01-01T10:42-06:00",
   title: "A plain home page for browsers without JavaScript",
   note: "Visitors with JavaScript turned off now see the introduction, the sections, and lists of every backstory, event and biography. Before, they saw only a notice."
+},
+{
+  at: "2027-01-01T10:53-06:00", from: "2027-01-01T10:33-06:00",
+  title: "Operation Market Garden and Arnhem, September 1944",
+  note: "The airborne landings in the Netherlands and the bridges to Arnhem: the plan and the warnings, Hell's Highway, the crossing of the Waal, the stand at the bridge, Oosterbeek, the night escape and the Hunger Winter, with a map, six events, nineteen biographies and Arnhem today.",
+  added: { stories: ["market-garden-account"], events: ["market-garden", "hells-highway", "nijmegen-bridge", "arnhem-bridge", "oosterbeek", "dutch-hunger-winter"], people: ["frederick-browning", "brereton", "gavin", "vandervoort", "julian-cook", "joe-mann", "jan-van-hoof", "roy-urquhart", "john-frost", "grayburn", "queripel", "david-lord", "baskeyfield", "robert-cain", "hackett", "sosabowski", "bittrich", "kate-ter-horst", "brian-urquhart"] },
+  changed: { events: ["antwerp-liberated", "battle-of-the-scheldt", "bulge"] }
 }
 ]);

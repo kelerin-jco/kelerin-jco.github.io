@@ -1270,7 +1270,133 @@ WWH.events([
   ],
   sources: ["ant-colson", "ant-boom", "ant-blunder", "ant-uk-antwerp", "ant-siegfried9", { title: "The Second World War: A Complete History, revised edition (1991), chapter 41, page 585", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "How much the resistance alone saved, and how much was due to the speed of the tanks, is told differently in Belgian and British accounts.",
-  related: ["battle-of-the-scheldt", "antwerp-port-opens", "paris-liberated", "ultra"]
+  related: ["battle-of-the-scheldt", "antwerp-port-opens", "market-garden", "paris-liberated", "ultra"]
+},
+{
+  id: "market-garden", date: "1944-09-17", end: "1944-09-26",
+  title: "Operation Market Garden",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Turning point"],
+  who: "The First Allied Airborne Army under Lewis Brereton, with American, British and Polish troops, and the British XXX Corps under Brian Horrocks. The plan was Bernard Montgomery's. Walter Model led the Germans.",
+  summary: "Three airborne divisions landed in the Netherlands to seize the bridges on the road to Arnhem. Tanks were to follow and cross the Rhine. They got to within about ten miles of the last bridge.",
+  why: "Montgomery wanted to go round the German border defenses, reach the Ruhr and end the war in 1944.",
+  result: "The Allies won a strip of land 65 miles deep and the crossings of the Maas and the Waal. They did not get over the Rhine. The airborne forces and their crews lost 11,850 killed, wounded and missing.",
+  more: [
+    { map: "market-garden-1944" },
+    { h: "The first day" },
+    "On 17 September 1,545 transport planes and 478 gliders took off from 24 airfields in England with more than 1,100 fighters to guard them. About 20,000 men came down in daylight. 68 aircraft of all kinds were lost, far fewer than feared.",
+    { h: "One road" },
+    "XXX Corps had one road of 64 miles to Arnhem, much of it on a dyke between wet fields. A single broken vehicle could hold up thousands. The Germans cut the road on 22 and 24 September.",
+    { h: "The Germans recover" },
+    "Model had his headquarters in Oosterbeek and saw the landings himself. The 9th and 10th SS Panzer Divisions of Wilhelm Bittrich were close by. Kurt Student soon had a copy of the Allied orders, found in a crashed glider.",
+    { table: [["Force", "Killed, wounded and missing, to 25 September"], ["British 1st Airborne Division and attached troops", "7,212"], ["101st Airborne Division", "2,110"], ["82nd Airborne Division", "1,432"], ["Transport crews", "596"], ["Polish parachute brigade", "378"], ["American glider pilots", "122"]] }
+  ],
+  sources: ["mkg-mac6", "mkg-mac7", "mkg-mac8", "mkg-iwm", "mkg-raf", { title: "The Second World War: A Complete History, revised edition (1991), chapter 42, page 593", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Why the operation failed is still argued. The distance of the landing places from the bridge, the single road, the weather, the radios and the speed of the Germans all played a part. No American record confirms the story of the captured orders. It rests on Student's own account.",
+  related: ["hells-highway", "nijmegen-bridge", "arnhem-bridge", "oosterbeek", "antwerp-liberated", "battle-of-the-scheldt", "dutch-hunger-winter", "airborne-normandy"]
+},
+{
+  id: "hells-highway", date: "1944-09-17", end: "1944-09-26",
+  title: "Eindhoven is freed, and the fight for Hell's Highway",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Civilian bombing"],
+  who: "The American 101st Airborne Division under Maxwell Taylor and the tanks of Brian Horrocks, against the First Parachute Army of Kurt Student.",
+  summary: "American paratroopers opened the southern part of the road to Arnhem and freed Eindhoven. Then they fought for nine days to keep the road open.",
+  why: "Everything the army at Nijmegen and Arnhem needed had to come along this one road.",
+  result: "The road was cut twice and opened again each time, the last time on 26 September. The division had 2,110 casualties in those nine days.",
+  more: [
+    { h: "The bridge at Zon" },
+    "The Germans blew up the canal bridge at Zon just as the Americans reached it. Engineers put up a Bailey bridge, and the first tanks crossed at 6:45 in the morning of 19 September.",
+    { h: "Eindhoven" },
+    "The city was free on 18 September. On the evening of the 19th German planes bombed it. Trucks with fuel and shells blew up in the streets. 227 people were killed, 41 of them in one shelter.",
+    { h: "Joe Mann" },
+    "Near Best, Joe Mann lay down on a grenade to save the men beside him. He could not throw it away, because both his arms were bandaged. He received the Medal of Honor after his death.",
+    { gallery: [{ src: "joe-mann-memorial-best.jpg", alt: "A gray stone monument shaped like a flower, with an inscription in Dutch.", caption: "The memorial to Joe Mann at Best, in 2008.", credit: "Wammes Waggel", license: "CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Joe-Mann-memorial.jpg" }] }
+  ],
+  sources: ["mkg-mac7", "mkg-mac8", "mkg-eindhoven", "mkg-mann"], check: "checked",
+  uncertain: "The American official history says that more than 1,000 people were killed or wounded in the bombing of Eindhoven. The number of 227 dead comes from the Liberation Route.",
+  related: ["market-garden", "nijmegen-bridge", "airborne-normandy", "bulge"]
+},
+{
+  id: "nijmegen-bridge", date: "1944-09-20",
+  title: "The crossing of the Waal and the bridge at Nijmegen",
+  era: "ww2", place: "Western Europe", topics: ["Battle", "Resistance"],
+  who: "The American 82nd Airborne Division under James Gavin, with the battalions of Julian Cook and Benjamin Vandervoort, and the British Guards Armoured Division.",
+  summary: "American paratroopers crossed a wide river in canvas boats in full daylight, and a bridge that had held up the whole operation for three days was taken from both ends.",
+  why: "The bridge at Nijmegen was the last one before Arnhem. Attacks through the town had failed.",
+  result: "The bridge was taken whole at about seven in the evening. It was too late for the men at Arnhem. Nijmegen stayed at the front until February 1945.",
+  more: [
+    { h: "The hills first" },
+    "Frederick Browning and Gavin had agreed that the high ground at Groesbeek must be held before the bridge. They feared an attack out of Germany. The first tries for the bridge on 17 and 18 September were too weak.",
+    { h: "Twenty-six boats" },
+    "At about three in the afternoon Cook's battalion of the 504th Regiment pushed 26 canvas boats into the river. About half of them got to the far bank. The battalion lost 28 dead, one missing and 78 wounded.",
+    { h: "The southern end" },
+    "Vandervoort's men and British guardsmen stormed Hunner Park by the bridge. Around 7:10 in the evening the first tanks drove over. The charges on the bridge did not go off. Many in Nijmegen give the credit to Jan van Hoof, a scout of 22 in the resistance."
+  ],
+  sources: ["mkg-mac8", "mkg-wiki-nijmegen", "mkg-oversteek", "mkg-cook", "mkg-hoof"], check: "checked",
+  uncertain: "The memorial in Nijmegen counts 48 Americans who died in the crossing and the fighting after it. Whether Jan van Hoof really cut the wires has never been proved. Who got to the bridge first, Americans or British, is also disputed.",
+  related: ["market-garden", "hells-highway", "arnhem-bridge", "airborne-normandy"]
+},
+{
+  id: "arnhem-bridge", date: "1944-09-17", end: "1944-09-21",
+  title: "The stand at Arnhem bridge",
+  era: "ww2", place: "Western Europe", topics: ["Battle"],
+  who: "About 740 British soldiers under John Frost, most of them from his 2nd Parachute Battalion, against SS troops of Wilhelm Bittrich's corps.",
+  summary: "A few hundred British paratroopers held the northern end of the last bridge for more than three days against tanks and guns. They had been asked to hold for two.",
+  why: "The bridge over the Lower Rhine was the goal of the whole operation. A whole division was to take it. One battalion got through.",
+  result: "The last shots fell in the early morning of 21 September. Most of the men were dead, wounded or prisoners. The Allies did not cross the Rhine in strength until March 1945.",
+  more: [
+    { h: "Monday morning" },
+    "On 18 September an SS reconnaissance unit under Viktor Gräbner tried to drive over the bridge from the south with 22 armored vehicles. In two hours 12 of them were destroyed. Gräbner and some 70 of his men were killed.",
+    { h: "House by house" },
+    "The Germans brought up tanks and guns and set the houses on fire. Jack Grayburn led his platoon until he was killed on 20 September. He received the Victoria Cross. Frost was wounded that day, and Freddie Gough took over. In the evening both sides stopped so that the wounded could be carried out of a burning house.",
+    { h: "The name of the bridge" },
+    "American bombers destroyed the bridge on 7 October 1944 to hinder the Germans. It was built again by 1948. In 1977 the city named it after John Frost."
+  ],
+  sources: ["mkg-wiki-arnhem", "mkg-mac7", "mkg-iwm", "mkg-vc", "mkg-bridge"], check: "checked",
+  uncertain: "Counts of the men at the bridge run from about 500 to 800, depending on who is included and on which day.",
+  related: ["market-garden", "oosterbeek", "nijmegen-bridge"]
+},
+{
+  id: "oosterbeek", date: "1944-09-19", end: "1944-09-26",
+  title: "Oosterbeek and the escape over the Rhine",
+  era: "ww2", place: "Western Europe", topics: ["Battle"],
+  who: "What was left of the British 1st Airborne Division under Roy Urquhart, the Polish brigade of Stanisław Sosabowski, and the people of Oosterbeek, among them Kate ter Horst.",
+  summary: "About 3,600 men, cut off from the bridge, held a small pocket around a hotel for a week. Then those who could still walk were brought back over the river in one night.",
+  why: "The division had failed to reach the bridge. It hoped to keep a foothold on the northern bank until the tanks arrived.",
+  result: "2,398 men came back. Most of the others were prisoners, and more than 1,000 were dead. Five men received the Victoria Cross for Arnhem, four of them after their deaths.",
+  more: [
+    { table: [["The Victoria Cross at Arnhem", "For"], ["Lionel Queripel", "Staying behind alone on 19 September so that his men could get away"], ["David Lord", "Flying a burning Dakota a second time over the drop zone, 19 September"], ["John Baskeyfield", "Firing an anti-tank gun alone after his crew had fallen, 20 September"], ["Jack Grayburn", "Three days of fighting at the bridge, until 20 September"], ["Robert Cain", "Fighting off tanks day after day. He alone lived to receive the cross"]] },
+    { h: "The wounded" },
+    "Kate ter Horst took more than 250 wounded men into her house. On 24 September Wilhelm Bittrich agreed to a truce of some hours, and the wounded were taken out of the pocket.",
+    { h: "The Polish brigade" },
+    "Fog had kept the Poles in England. About 1,000 of them jumped at Driel, across the river, on 21 September. Without boats only some 200 could join the British.",
+    { h: "The night of 25 September" },
+    "In rain and darkness, with rags around their boots, the men went down to the river. Canadian and British engineers took them across until daylight. About 300 were left behind."
+  ],
+  sources: ["mkg-wiki-arnhem", "mkg-mac8", "mkg-vc", "mkg-museum", "mkg-cwgc", "mkg-horst", "mkg-hackett", "mkg-sosabowski", "mkg-berlin", { title: "The Second World War: A Complete History, revised edition (1991), chapter 42, pages 594 and 597", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "The number of men who came back is given between about 2,160 and 2,400, depending on which units are counted.",
+  related: ["market-garden", "arnhem-bridge", "dutch-hunger-winter"]
+},
+{
+  id: "dutch-hunger-winter", date: "1944-09-17", end: "1945-05-08",
+  title: "The railway strike and the Hunger Winter",
+  era: "ww2", place: "Western Europe", topics: ["Home front and society", "Resistance"],
+  who: "The people of the occupied Netherlands, 30,000 railway workers, and the German occupation under Arthur Seyss-Inquart.",
+  summary: "Dutch railway workers went on strike to help the landings at Arnhem. The Germans stopped the food trains. In the winter that followed about 20,000 people died of hunger.",
+  why: "The Dutch government in London called for the strike on the day of the landings. After Market Garden failed, the north and west of the country stayed under German rule.",
+  result: "In the cities of the west rations fell as low as 400 calories a day. Help came from the air in the last days of the war.",
+  more: [
+    { h: "The strike" },
+    "The call came on the radio on 17 September 1944. About 30,000 men and women of the railways stopped work and many went into hiding. The strike lasted until the end of the war. The Germans were soon running their own trains.",
+    { h: "Arnhem emptied" },
+    "On 23 September the Germans ordered everyone out of Arnhem. Some 100,000 people from the city and the villages around it had to leave. Their houses were plundered. Many could not go home until the summer of 1945.",
+    { h: "Hunger" },
+    "The Germans stopped food transports at the end of September and lifted the ban in November, but by then the canals were soon to freeze and fuel was gone. People walked for days to farms to trade what they had for food. They ate sugar beets and tulip bulbs.",
+    { h: "Food from the sky" },
+    "From 29 April to 8 May 1945 British, American and other Allied bombers dropped about 7,800 tons of food. The Germans had agreed not to shoot."
+  ],
+  sources: ["mkg-rail", "mkg-famine", "mkg-evac"], check: "checked",
+  uncertain: "Estimates of the deaths run from about 18,000 to 22,000, and one study counts 35,000 more deaths than in normal times. The strike was not the only cause of the hunger. Winter, lack of fuel and the fighting all added to it.",
+  related: ["market-garden", "oosterbeek", "battle-of-the-scheldt"]
 },
 {
   id: "battle-of-the-scheldt", date: "1944-10-02", end: "1944-11-08",
@@ -1291,7 +1417,7 @@ WWH.events([
   ],
   sources: ["ant-victory16", "ant-cdnenc", "ant-cwgc", "ant-siegfried9", "ant-breskens", "ant-wiki-scheldt"], check: "checked",
   uncertain: "Some pages give 20,873 Allied casualties. The figure in the Canadian official history is 12,873. The number of German dead is not known.",
-  related: ["antwerp-liberated", "walcheren-dykes", "walcheren-landings", "antwerp-port-opens", "bulge"]
+  related: ["market-garden", "antwerp-liberated", "walcheren-dykes", "walcheren-landings", "antwerp-port-opens", "bulge"]
 },
 {
   id: "walcheren-dykes", date: "1944-10-03",
@@ -1433,7 +1559,7 @@ WWH.events([
     "On 26 December Creighton Abrams sent his last 20 medium tanks at the village of Assenois. Shortly before five in the afternoon Charles P. Boggess, in the leading tank, met engineers of the 101st outside the town. The 4th Armored lost about 1,000 men killed and wounded on the way.",
     { gallery: [{"src": "events/cobra-king-1944.jpg", "alt": "Five soldiers sit and stand on a Sherman tank in the snow. Chalked on its side is First in Bastogne", "caption": "The crew of Cobra King near Bastogne, December 1944: Charles P. Boggess, Milton Dickerman, James G. Murphy, Hubert S. Smith and Harold Hafner.", "credit": "US Army", "url": "https://commons.wikimedia.org/wiki/File:1944_Cobra_King_first_in_Bastogne.jpg"}] }
   ],
-  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "antwerp-port-opens", "battle-of-the-scheldt", "berlin", "malmedy-massacre", "spring-awakening"]
+  sources: ["wwii-bulge", "army-cobra-king", "dvids-bastogne", "whn-abrams", { title: "The Second World War: A Complete History, revised edition (1991), chapter 43, pages 618 and 620", publisher: "Martin Gilbert" }], check: "checked", related: ["paris-liberated", "market-garden", "antwerp-port-opens", "battle-of-the-scheldt", "berlin", "malmedy-massacre", "spring-awakening"]
 },
 {
   id: "auschwitz-liberated", date: "1945-01-27",

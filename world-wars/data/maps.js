@@ -900,4 +900,29 @@ WWH.maps([
   ],
   note: "The arrows are approximate, drawn by hand. The coast has changed since 1944: dams now join several of the islands."
 },
+{
+  id: "market-garden-1944", title: "The road to Arnhem, 17 to 26 September 1944", era: "ww2", story: "market-garden-account",
+  box: [4.95, 51.2, 6.3, 52.1], rivers: 10,
+  intro: "One road of 64 miles, over canals and three great rivers. The airborne troops held the bridges, and the tanks came up from the south.",
+  places: [
+    { name: "Arnhem", at: [5.91, 51.975], side: "r", date: "17 to 21 September", text: "The last bridge. John Frost's men held its northern end for more than three days.", events: ["arnhem-bridge"] },
+    { name: "Oosterbeek", at: [5.835, 51.985], side: "t", date: "19 to 26 September", text: "The pocket around the Hotel Hartenstein, from which 2,398 men escaped over the river.", events: ["oosterbeek"] },
+    { name: "Landing zones", at: [5.73, 51.99], side: "l", date: "17 and 18 September", text: "The British landed six to eight miles west of the bridge.", events: ["market-garden"] },
+    { name: "Driel", at: [5.815, 51.957], side: "l", date: "21 September", text: "The Polish brigade jumped here, across the river from the British.", events: ["oosterbeek"] },
+    { name: "Nijmegen", at: [5.858, 51.853], side: "r", date: "20 September", text: "American paratroopers crossed the Waal in canvas boats, and the bridge was taken whole.", events: ["nijmegen-bridge"] },
+    { name: "Groesbeek", at: [5.935, 51.777], side: "r", date: "17 September", text: "The heights by the German border, which the 82nd Airborne Division took first.", events: ["nijmegen-bridge"] },
+    { name: "Grave", at: [5.74, 51.765], side: "l", date: "17 September", text: "The long bridge over the Maas, taken within hours.", events: ["market-garden"] },
+    { name: "Veghel", at: [5.548, 51.616], side: "l", date: "17 to 26 September", text: "The bridges here were taken at once. North and south of the town the Germans cut the road twice.", events: ["hells-highway"] },
+    { name: "Best", at: [5.395, 51.51], side: "l", date: "17 to 19 September", text: "Joe Mann gave his life here for his comrades.", events: ["hells-highway"] },
+    { name: "Zon", at: [5.5, 51.511], side: "r", date: "17 to 19 September", text: "The canal bridge was blown up. British engineers built a new one.", events: ["hells-highway"] },
+    { name: "Eindhoven", at: [5.478, 51.44], side: "r", date: "18 and 19 September", text: "The first large Dutch city to be freed, and bombed the next evening.", events: ["hells-highway"] }
+  ],
+  towns: [["Ede", 5.66, 52.045, "l"], ["Valkenswaard", 5.46, 51.351, "r"], ["Den Bosch", 5.304, 51.69, "l"], ["Kleve", 6.14, 51.789, "r"]],
+  seas: [],
+  lines: [
+    { kind: "attack", label: "XXX Corps", points: [[5.41, 51.24], [5.46, 51.351], [5.478, 51.44], [5.5, 51.511]] },
+    { kind: "attack", label: "XXX Corps", points: [[5.5, 51.511], [5.548, 51.616], [5.6, 51.66], [5.74, 51.765], [5.845, 51.835]] }
+  ],
+  note: "The arrows and the landing zones are approximate, drawn by hand. The borders and rivers are those of today."
+},
 ]);
