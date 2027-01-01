@@ -1192,5 +1192,12 @@ WWH.log([
   title: "Patches of the 82nd and 101st Airborne Divisions",
   note: "The All American and Screaming Eagles shoulder patches on the biographies of 21 men of the two divisions. Maxwell Taylor has both.",
   changed: { people: ["ridgway", "maxwell-taylor", "gavin", "vandervoort", "julian-cook", "joe-mann", "william-c-lee", "mcauliffe", "gerald-higgins", "don-pratt", "robert-sink", "howard-johnson", "julian-ewell", "richard-winters", "robert-cole", "deglopper", "towle", "leonard-funk", "reuben-tucker", "gorham", "roy-lindquist"] }
+},
+{
+  at: "2027-01-01T12:09-06:00", from: "2027-01-01T11:55-06:00",
+  title: "More photos of George Patton, and his orderly",
+  note: "Eleven public domain photos of Patton from 1912 to his funeral in 1945, more on his life, and a biography of William George Meeks, the orderly shown in the film Patton.",
+  added: { people: ["meeks"] },
+  changed: { people: ["patton"] }
 }
 ]);

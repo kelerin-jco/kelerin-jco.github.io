@@ -1545,5 +1545,13 @@ WWH.sources({
   "air-wobbelin": {"title":"Wöbbelin","publisher":"United States Holocaust Memorial Museum","url":"https://encyclopedia.ushmm.org/content/en/article/woebbelin"},
   "air-ushmm82": {"title":"The 82nd Airborne Division","publisher":"United States Holocaust Memorial Museum","url":"https://encyclopedia.ushmm.org/content/en/article/the-82nd-airborne-division"},
   "air-ushmm101": {"title":"The 101st Airborne Division","publisher":"United States Holocaust Memorial Museum","url":"https://encyclopedia.ushmm.org/content/en/article/the-101st-airborne-division"},
-  "air-germany": {"title":"The 82nd Airborne Division in Germany, 1945","publisher":"ww2-airborne.us","url":"https://ww2-airborne.us/division/campaigns/germany.html"}
+  "air-germany": {"title":"The 82nd Airborne Division in Germany, 1945","publisher":"ww2-airborne.us","url":"https://ww2-airborne.us/division/campaigns/germany.html"},
+  "patton-papers": {"title": "The Patton Papers, 1940-1945 (Patton's diary and letters)", "publisher": "Martin Blumenson, Houghton Mifflin, 1974", "url": "https://archive.org/details/the-patton-papers-1940-1945-martin-blumenson_202209"},
+  "patton-war-knew": {"title": "War As I Knew It", "publisher": "George S. Patton, Houghton Mifflin, 1947", "url": "https://archive.org/details/warasiknewit0000patt"},
+  "loc-patton-1945": {"title": "George S. Patton Papers: Diaries, annotated transcripts, 22 March to 26 September 1945", "publisher": "Library of Congress", "url": "https://www.loc.gov/resource/mss35634.00312/?sp=1&st=slideshow"},
+  "na-patton-funeral": {"title": "The Funeral of General George S. Patton, Jr.", "publisher": "U.S. National Archives, The Text Message blog, 2015", "url": "https://text-message.blogs.archives.gov/2015/12/21/the-funeral-of-general-george-s-patton-jr"},
+  "farago-patton": {"title": "Patton: Ordeal and Triumph", "publisher": "Ladislas Farago, 1963", "url": "https://archive.org/details/patton-ordeal-and-triumph-ladislas-farago"},
+  "whn-patton-death": {"title": "The Real Story of General George Patton, Jr's Death and Final Days", "publisher": "Warfare History Network", "url": "https://warfarehistorynetwork.com/article/real-story-general-george-patton-jr-death-final-days/"},
+  "wiki-patton-film": {"title": "Patton (film)", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Patton_(film)"},
+  "zombie-meeks": {"title": "William George Meeks", "publisher": "Laststandonzombieisland, a military history blog", "url": "https://laststandonzombieisland.com/tag/william-george-meeks/"}
 });
