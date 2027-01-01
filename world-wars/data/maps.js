@@ -925,4 +925,27 @@ WWH.maps([
   ],
   note: "The arrows and the landing zones are approximate, drawn by hand. The borders and rivers are those of today."
 },
+{
+  id: "lorraine-1944", title: "Patton's tank battles in Lorraine, September 1944", era: "ww2", story: "patton-tank-battles-account",
+  box: [5.75, 48.08, 7.25, 49.0], rivers: 12,
+  intro: "Where three German tank brigades attacked the front and the side of Patton's army, and were broken up.",
+  places: [
+    { name: "Dompaire", at: [6.223, 48.223], side: "l", date: "12 to 14 September 1944", text: "French tanks and American aircraft destroyed most of the 112th Panzer Brigade.", events: ["dompaire"] },
+    { name: "Dieulouard", at: [6.071, 48.841], side: "l", date: "13 September", text: "Combat Command A of the 4th Armored Division crossed the Moselle here and broke out to the east.", events: ["arracourt"] },
+    { name: "Lunéville", at: [6.502, 48.589], side: "b", date: "18 September", text: "The 111th Panzer Brigade attacked the town and was held.", events: ["arracourt"] },
+    { name: "Arracourt", at: [6.534, 48.724], side: "l", date: "14 to 29 September", text: "Headquarters of Combat Command A. Panthers came within sight of it in the fog of 19 September.", events: ["arracourt"] },
+    { name: "Moncourt", at: [6.639, 48.719], side: "r", date: "20 September", text: "Creighton Abrams took the village in an attack after dark.", events: ["arracourt"] },
+    { name: "Juvelize", at: [6.65, 48.775], side: "r", date: "22 September", text: "The 111th Panzer Brigade was reduced to seven tanks.", events: ["arracourt"] },
+    { name: "Château-Salins", at: [6.509, 48.822], side: "r", date: "24 September", text: "Fighter-bombers broke up an attack on Combat Command B.", events: ["arracourt"] }
+  ],
+  towns: [["Nancy", 6.185, 48.694, "l"], ["Épinal", 6.451, 48.174, "r"], ["Sarrebourg", 7.05, 48.735, "b"]],
+  seas: [["Lorraine", 6.95, 48.45]],
+  lines: [
+    { kind: "attack", label: "German attacks", points: [[6.43, 48.185], [6.33, 48.2], [6.26, 48.215]] },
+    { kind: "attack", label: "German attacks", points: [[6.82, 48.53], [6.68, 48.56], [6.55, 48.585]] },
+    { kind: "attack", label: "German attacks", points: [[6.92, 48.755], [6.8, 48.745], [6.7, 48.735]] },
+    { kind: "other", label: "Advance of Combat Command A, 13 to 14 September", points: [[6.1, 48.845], [6.25, 48.86], [6.4, 48.83], [6.47, 48.77], [6.52, 48.74]] }
+  ],
+  note: "The arrows are approximate, drawn by hand from the written accounts."
+}
 ]);

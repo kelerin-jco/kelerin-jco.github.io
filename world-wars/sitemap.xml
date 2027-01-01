@@ -36,6 +36,7 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=southern-france-brest-account</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=antwerp-scheldt-account</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=market-garden-account</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=patton-tank-battles-account</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=the-holocaust</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=wannsee-conference-account</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=mussolini-downfall-account</loc><lastmod>2026-12-28</lastmod></url>
@@ -333,6 +334,8 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=july-20-plot</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=warsaw-uprising</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=paris-liberated</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=dompaire</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=arracourt</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=leyte</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=bulge</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=auschwitz-liberated</loc><lastmod>2026-12-29</lastmod></url>
@@ -629,7 +632,7 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=conner</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=drum</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=marshall</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=patton</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=patton</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=newton-baker</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=daniels</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=lansing</loc><lastmod>2026-12-26</lastmod></url>
@@ -1077,9 +1080,9 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=ludin</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=schepmann</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=juttner</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=john-s-wood</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=john-s-wood</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=gaffey</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=abrams</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=abrams</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=boggess</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=elisabeth-schleicher</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=bredow</loc><lastmod>2026-12-30</lastmod></url>
@@ -1222,6 +1225,14 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=bittrich</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=kate-ter-horst</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=brian-urquhart</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=bruce-clarke</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=leach</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=irzyk</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=james-fields</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=charles-carpenter</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=manteuffel</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=balck</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=langlade</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=be2</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=fokker-eindecker</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=zeppelin</loc><lastmod>2026-12-29</lastmod></url>
@@ -1301,7 +1312,7 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=type-97-chi-ha</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=panzer-38t</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=panzer-iii</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=panzer-iv</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=panzer-iv</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=matilda-ii</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=kv-1</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=t-34</loc><lastmod>2026-12-29</lastmod></url>
@@ -1313,10 +1324,11 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=churchill</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=m3-stuart</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=m3-lee</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=m4-sherman</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=m4-sherman</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=m10</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=m18-hellcat</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=tiger-i</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=panther</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=panther</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=tiger-ii</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=cromwell</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=is-2</loc><lastmod>2026-12-29</lastmod></url>
