@@ -1231,5 +1231,12 @@ WWH.log([
   note: "The first German city to fall and the long battle in the forest behind it: the ring around Aachen, the fight from house to house, the murder of the mayor, Schmidt and the Kall gorge, the truces of the doctors, Hill 400 and the dams on the Roer, with a map, six events, nineteen biographies and the forest today.",
   added: { stories: ["aachen-hurtgen-account"], events: ["battle-of-aachen", "hurtgen-forest", "schmidt-kall-gorge", "hurtgen-village-hill-400", "roer-dams", "oppenhoff-murder"], people: ["hodges", "huebner", "hobbs", "gerow", "bobbie-brown", "derrill-daniel", "wilck", "schwerin", "oppenhoff", "max-fuchs", "louis-craig", "turney-leonard", "stuttgen", "barton", "lanham", "mabry", "lengfeld", "salinger", "slovik"] },
   changed: { events: ["market-garden", "antwerp-port-opens", "bulge"] }
+},
+{
+  at: "2027-01-01T12:26-06:00", from: "2027-01-01T12:16-06:00",
+  title: "Soviet airmen and the red star of the Soviet Air Force",
+  note: "Biographies of the fighter aces Alexander Pokryshkin, Ivan Kozhedub and Lydia Litvyak and of Marina Raskova, who founded the women's air regiments. They carry the red star of the Soviet Air Force as their service emblem.",
+  added: { people: ["pokryshkin", "kozhedub", "litvyak", "raskova"] },
+  changed: { events: ["stalingrad", "kursk"] }
 }
 ]);

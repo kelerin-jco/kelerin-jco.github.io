@@ -867,10 +867,10 @@ WWH.events([
   title: "The Battle of Stalingrad",
   era: "ww2", place: "Eastern Front", topics: ["Battle", "Turning point"],
   who: "The German 6th Army, against the Red Army.",
-  summary: "German troops fought house by house for the city on the Volga. On 19 November the Red Army attacked the weak flanks and surrounded the German 6th Army, whose survivors surrendered by 2 February.",
+  summary: "German troops fought house by house for the city on the Volga. On 19 November the Red Army attacked the weak flanks and surrounded the German 6th Army, whose survivors surrendered by 2 February. Lydia Litvyak, a woman fighter pilot, won her first air combats over the city. Marina Raskova, who had formed the women's air regiments, died in a crash on her way to this front.",
   why: "Germany was driving toward the oil of the Caucasus, and the city named after Stalin became a test of will.",
   result: "Germany never recovered the advantage in the east.",
-  sources: ["ushmm-eastern", "wwii-eastern", { title: "The Second World War: A Complete History, revised edition (1991), chapters 28 and 29, pages 381 and 398", publisher: "Martin Gilbert" }], check: "checked",
+  sources: ["sa-litvyak-enc", "sa-pennington", "ushmm-eastern", "wwii-eastern", { title: "The Second World War: A Complete History, revised edition (1991), chapters 28 and 29, pages 381 and 398", publisher: "Martin Gilbert" }], check: "checked",
   uncertain: "Casualty figures are not comparable between sources. The National WWII Museum gives 850,000 Axis and 750,000 Soviet casualties. Many Russian sources give over a million Soviet casualties. Martin Gilbert says that 284,000 German soldiers were caught in the pocket, 160,000 were killed there and about 90,000 were taken prisoner.",
   related: ["guadalcanal", "kharkov-1943", "moscow-1941", "kursk"]
 },
@@ -899,10 +899,10 @@ WWH.events([
   title: "The Battle of Kursk",
   era: "ww2", place: "Eastern Front", topics: ["Battle"],
   who: "The German army, against the Red Army.",
-  summary: "In one of the largest tank battles in history, Germany attacked a bulge in the Soviet line. The Red Army was waiting behind deep defences, then counter-attacked.",
+  summary: "In one of the largest tank battles in history, Germany attacked a bulge in the Soviet line. The Red Army was waiting behind deep defences, then counter-attacked. Ivan Kozhedub, who became the highest-scoring Allied fighter pilot, won his first air victory here on 6 July.",
   why: "Hitler wanted to regain the initiative after Stalingrad. Soviet intelligence knew that the attack was coming.",
   result: "It was Germany's last big offensive in the east. Soviet forces reached Kyiv on 6 November.",
-  sources: ["msu-kursk", "ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapters 32 and 34, pages 441 to 442 and 473", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Tank numbers and losses vary a great deal between sources. Martin Gilbert gives six thousand tanks in all.", related: ["kharkov-1943", "stalingrad", "bagration"]
+  sources: ["sa-kozhedub", "msu-kursk", "ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapters 32 and 34, pages 441 to 442 and 473", publisher: "Martin Gilbert" }], check: "checked", uncertain: "Tank numbers and losses vary a great deal between sources. Martin Gilbert gives six thousand tanks in all.", related: ["kharkov-1943", "stalingrad", "bagration"]
 },
 {
   id: "italy-surrenders", date: "1943-07-10", end: "1943-10-13",

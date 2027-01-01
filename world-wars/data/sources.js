@@ -1637,5 +1637,11 @@ WWH.sources({
   "nwm-nation": {"title": "Lies about Ike: Stephen Ambrose, another historian in trouble", "publisher": "Jon Wiener, The Nation, April 2010", "url": "https://www.thenation.com/article/archive/lies-about-ike-stephen-ambrose-another-historian-trouble"},
   "nwm-wiki": {"title": "The National WWII Museum", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/National_WWII_Museum"},
   "nwm-inouye": {"title": "Medal of Honor recipient Daniel Inouye", "publisher": "Tyler Bamford, The National WWII Museum", "url": "https://www.nationalww2museum.org/war/articles/medal-of-honor-recipient-daniel-inouye"},
-  "nwm-nps-inouye": {"title": "Daniel Inouye: a Japanese American soldier's valor in World War II", "publisher": "National Park Service", "url": "https://www.nps.gov/articles/inouyeww2.htm"}
+  "nwm-nps-inouye": {"title": "Daniel Inouye: a Japanese American soldier's valor in World War II", "publisher": "National Park Service", "url": "https://www.nps.gov/articles/inouyeww2.htm"},
+  "sa-acepilots": {"title": "Russian Planes and Pilots", "publisher": "Acepilots.com", "url": "https://acepilots.com/planes/soviet_p39_airacobra.html"},
+  "sa-kozhedub": {"title": "Interview: Ivan Kozhedub, World War II Soviet Ace", "publisher": "Jon Guttman, HistoryNet", "url": "https://historynet.com/aviation-history-interview-with-world-war-ii-soviet-ace-ivan-kozhedub/"},
+  "sa-litvyak-hn": {"title": "This Daring Woman Became History's First Female Fighter Ace", "publisher": "David T. Zabecki, HistoryNet", "url": "https://www.historynet.com/first-female-ace-lydia-litvyak.htm"},
+  "sa-litvyak-enc": {"title": "Litvyak, Lidiya (1921–1943)", "publisher": "Reina Pennington, Women in World History, Encyclopedia.com", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/litvyak-lidiya-1921-1943"},
+  "sa-pennington": {"title": "Article on the Soviet women's air regiments, October 2014", "publisher": "Reina Pennington, Air Force Magazine", "url": "https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2014/October%202014/1014Witches.pdf"},
+  "sa-nightwitches": {"title": "Night Witches: The Soviet Women Pilots Who Terrified Nazi Soldiers", "publisher": "The National WWII Museum", "url": "https://www.nationalww2museum.org/war/articles/night-witches-soviet-women-pilots-who-terrified-nazi-soldiers"}
 });
