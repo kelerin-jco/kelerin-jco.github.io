@@ -124,7 +124,7 @@ const WWH = {
      Commons for its people of the Second World War, us-merchant-marine.svg, our drawing
      after a patch Joe sent, us-war-correspondent.svg, our drawing after the patch he sent (for civilians; the light edge keeps it visible on the dark page), us-army-air-forces.svg, our drawing after the aircraft star and bars he sent (the white edge keeps it
      visible on the dark page), us-third-army.svg, our drawing after the Third Army shoulder patch he sent,
-     us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), okh-army-command.svg, our drawing after the flag he sent (crwflags.com/FOTW/flags/de^933rk.html has its dates), red-army.svg, our drawing after the red star with hammer and sickle he sent, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), okh-army-command.svg, our drawing after the flag he sent (crwflags.com/FOTW/flags/de^933rk.html has its dates), red-army.svg, our drawing after the red star with hammer and sickle he sent, raf-roundel.svg, our drawing after the roundel he sent (the thin white edge keeps it visible on the dark page), and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   /* "japan-emperor" is a state symbol, not a service emblem (Joe's choice, for Hirohito only). A "file" with a dot in it is used as written, without ".svg".
      Its "credit" line must stay: the drawing is CC BY-SA 3.0. */
@@ -152,7 +152,7 @@ const WWH = {
     "uk-army": { name: "British Army", file: "army" },
     "uk-navy": { name: "Royal Navy", file: "navy" },
     "uk-naval-air": { name: "Royal Navy, Fleet Air Arm", file: "naval-air" },
-    "raf": { name: "Royal Air Force", file: "air" },
+    "raf": { name: "Royal Air Force", file: "raf-roundel", alt: "Emblem: the roundel of the Royal Air Force, a dark blue ring, a white ring and a red center", note: "The roundel is the marking on Royal Air Force aircraft. This form dates from 1947. In the Second World War the rings had other proportions, and many aircraft also carried a yellow outer ring. The Royal Air Force and the Ministry of Defence have not approved, endorsed or authorized this site." },
     "waaf": { name: "Women's Auxiliary Air Force (British)", file: "air" },
     "polish-air-force": { name: "Polish Air Force", file: "air" },
     "uk-navy-intelligence": { name: "British naval intelligence", file: "intelligence" },

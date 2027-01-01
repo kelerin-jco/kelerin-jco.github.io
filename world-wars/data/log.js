@@ -1353,5 +1353,11 @@ WWH.log([
  "title": "The US War Correspondent patch",
  "note": "American war correspondents who worked with the US forces now show the green and gold patch: Edward R. Murrow, Martha Gellhorn and Floyd Gibbons.",
  "changed": { "people": ["murrow", "gellhorn", "floyd-gibbons"] }
+},
+{
+ "at": "2027-01-01T17:10-06:00",
+ "title": "The Royal Air Force roundel",
+ "note": "The 29 people who served in the Royal Air Force now show its roundel, a red center in white and dark blue rings.",
+ "changed": { "people": ["dowding", "harris", "tedder", "leigh-mallory", "stagg", "hamilton", "park", "nicolson", "bader", "malan", "lacey", "lock", "brian-lane", "doe", "tuck", "townsend", "hemingway", "ray-holmes", "geoffrey-page", "hillary", "frantisek", "urbanowicz", "paszkiewicz", "fiske", "pat-hughes", "deere", "john-hannah", "david-lord", "suckling"] }
 }
 ]);
