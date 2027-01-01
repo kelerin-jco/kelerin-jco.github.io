@@ -1034,4 +1034,29 @@ WWH.maps([
   ],
   note: "The arrows and the river are approximate, drawn by hand. The forest itself is not shown. It covers most of the land between Aachen, Düren and Monschau."
 },
+{
+  id: "rhine-crossings-1945", title: "Crossing the Rhine, March 1945", era: "ww2", story: "rhine-crossing-account",
+  box: [5.7, 49.45, 10.2, 51.95], rivers: 10,
+  intro: "In three weeks the Allies crossed the Rhine from the Dutch border to Worms.",
+  places: [
+    { name: "Remagen", at: [7.244, 50.579], side: "b", date: "7 March 1945", text: "The railway bridge that did not fall. The first Allied troops crossed here.", events: ["remagen-bridge"] },
+    { name: "Rimbach", at: [7.6, 50.74], side: "r", date: "11 to 14 March", text: "Hitler's traveling court condemned five officers for the loss of the bridge.", events: ["rimbach-court-martial"] },
+    { name: "Oppenheim", at: [8.36, 49.856], side: "r", date: "22 March", text: "Patton's infantry crossed at night in boats, with no bombardment.", events: ["oppenheim-crossing"] },
+    { name: "Rees", at: [6.397, 51.758], side: "l", date: "23 March", text: "The Scots of the 51st Division went first in Montgomery's crossing.", events: ["operation-plunder"] },
+    { name: "Wesel", at: [6.62, 51.658], side: "r", date: "23 and 24 March", text: "Commandos took the ruined town, and two airborne divisions landed behind it.", events: ["operation-plunder", "operation-varsity"] },
+    { name: "St. Goar", at: [7.71, 50.153], side: "l", date: "26 March", text: "The 89th Division crossed under heavy fire in the narrow valley.", events: ["oppenheim-crossing"] },
+    { name: "Hammelburg", at: [9.89, 50.117], side: "b", date: "26 and 27 March", text: "Abraham Baum's column reached the prison camp and was destroyed on the way back.", events: ["hammelburg-raid"] },
+    { name: "Worms", at: [8.37, 49.633], side: "l", date: "26 March", text: "The Seventh Army crossed here.", events: ["oppenheim-crossing"] }
+  ],
+  towns: [["Cologne", 6.96, 50.938, "l"], ["Essen", 7.01, 51.456, "r"], ["Frankfurt", 8.68, 50.11, "t"], ["Aachen", 6.084, 50.775, "r"], ["Lippstadt", 8.35, 51.674, "r"], ["Aschaffenburg", 9.15, 49.975, "b"], ["Koblenz", 7.6, 50.36, "r"]],
+  seas: [],
+  lines: [
+    { kind: "attack", label: "First Army, 7 March", points: [[6.75, 50.64], [7.0, 50.62], [7.18, 50.59]] },
+    { kind: "attack", label: "Third Army, 22 March", points: [[7.85, 49.8], [8.1, 49.83], [8.3, 49.85]] },
+    { kind: "attack", label: "Montgomery, 23 March", points: [[6.15, 51.55], [6.4, 51.62], [6.56, 51.65]] },
+    { kind: "attack", label: "Hammelburg raid", points: [[9.15, 50.0], [9.5, 50.07], [9.82, 50.115]] },
+    { kind: "attack", label: "Toward Lippstadt, 1 April", points: [[7.3, 50.6], [8.3, 50.75], [8.75, 51.2], [8.42, 51.62]] }
+  ],
+  note: "The arrows are approximate, drawn by hand."
+},
 ]);

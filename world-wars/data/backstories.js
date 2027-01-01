@@ -2345,6 +2345,81 @@ WWH.stories([
   uncertain: "Estimates of the American losses in the forest run from about 33,000 to 55,000, depending on which weeks and which places are counted. The German war graves association speaks of 55,000 American dead. That cannot be right, and probably counts all losses. The German losses are an estimate. The prayer service of 29 October is placed by one source among the tank barriers outside Aachen and by another near the ruined synagogue. It is not known who the American was whom Friedrich Lengfeld tried to save, or what became of him."
 },
 {
+  id: "rhine-crossing-account", title: "Remagen and the crossing of the Rhine, March 1945", era: "ww2", topic: "Crossing the Rhine, 1945",
+  intro: "No enemy army had crossed the Rhine into Germany since Napoleon in 1805. In March 1945 the Allies did it in three ways within three weeks: over a bridge the Germans had failed to blow up, in small boats at night without a sound, and with the greatest show of guns and airplanes they could put together.",
+  five: {
+    who: "Courtney Hodges's First Army at Remagen, George Patton's Third Army at Oppenheim, and Bernard Montgomery's British, American and Canadian troops at Wesel and Rees. Albert Kesselring and Walter Model commanded the Germans.",
+    when: "The bridge at Remagen was taken on 7 March 1945. Patton crossed on the night of 22 March, Montgomery on the night of 23 March. By the end of the month the Allies were over the river along most of its length in Germany.",
+    what: "The crossing of the last great natural barrier in the west, on a captured railway bridge, by boat and by parachute.",
+    why: "Behind the Rhine lay the Ruhr, where Germany made its coal and steel. West of the river the Germans had already lost the armies with which they might have held it.",
+    after: "The Ruhr was surrounded on 1 April with more than 300,000 German soldiers inside. The war in Europe ended five weeks later." },
+  photo: { src: "rhine-crossing-1945.jpg", alt: "American soldiers with helmets and rifles crouch close together in a small boat on a river.", caption: "American infantry crosses the Rhine under fire at St. Goar, March 1945.", credit: "US Army", url: "https://commons.wikimedia.org/wiki/File:Crossingtherhine.jpg" },
+  faces: {},
+  body: [
+    "This account follows the one about Aachen and the Hürtgen Forest. In February 1945 the Allied armies fought their way through the Rhineland. Hitler had forbidden his generals to withdraw behind the river in time, and it cost him a large part of his army in the west. One by one the bridges were blown up as the last Germans came back over them.",
+    { map: "rhine-crossings-1945" },
+    { h: "The bridge" },
+    "The railway bridge at Remagen was built in the First World War, partly by Russian prisoners, to carry troops to the western front. It was named for Erich Ludendorff. On the far side the rails ran straight into a tunnel in a steep dark cliff.",
+    "On 7 March 1945 Captain Willi Bratge was in command in the town, and Captain Karl Friesenhahn had charge of the explosives. About 11 in the morning a stranger, Major Hans Scheller, arrived and said that he was in command now. The bridge was to stay open as long as possible, because German guns and men were still on their way back. Friesenhahn had asked for 600 kilograms of army explosive. He had been sent 300, of a weaker kind made for mining.",
+    { h: "Ten minutes before four" },
+    "Shortly before one in the afternoon the first Americans came out of the woods above the town. They belonged to the 9th Armored Division. Below them lay the Rhine with a bridge across it, and Germans still walking over. When William Hoge heard of it he gave the order to take it at once. It was a great risk. The bridge could go up with his men on it.",
+    "The company that was sent forward was led by Karl Timmermann, who had only just taken it over from a wounded officer. He was 22 and had been born in Frankfurt, not far up the river. His father had been an American soldier in Germany after the First World War, and his mother was German.",
+    "As the Americans came up, a first charge tore a hole in the ramp. Then Friesenhahn turned the key for the main charge. Nothing happened. A sergeant ran out under fire and lit the fuse by hand. There was a roar, and the whole bridge lifted. When the smoke cleared it was still there.",
+    "Timmermann's men ran. Engineers ran with them and cut every wire they could find. Alexander Drabik, a butcher from Ohio, was the first to reach the other side. He had lost his helmet on the way. The Germans in the tunnel gave up.",
+    { gallery: [
+      { src: "remagen-damage-1945.jpg", alt: "Two soldiers stand on broken planks between the twisted girders of a bridge.", caption: "What the German charge did to the bridge, 7 March 1945.", credit: "US Army Signal Corps", url: "https://commons.wikimedia.org/wiki/File:Ludendorff_bridge_damage.jpg" },
+      { src: "remagen-dry-feet-1945.jpg", alt: "Eight American soldiers stand around a large sign in front of a tent. It reads: Cross the Rhine with dry feet, courtesy of 9th Armd Div.", caption: "Men of Timmermann's battalion with the sign that stood at the bridge, September 1945.", credit: "W. Spangle, US Army Signal Corps", url: "https://commons.wikimedia.org/wiki/File:CROSS_THE_RHINE_WITH_DRY_FEET_COURTESY_OF_9TH_ARM'D_DIV.jpg" }
+    ] },
+    { events: ["remagen-bridge"] },
+    { h: "What to do with a bridge" },
+    "Omar Bradley was delighted. An officer from Dwight Eisenhower's staff who was with him was not. Remagen led only into hills, he said, and did not fit the plan. Eisenhower settled it on the telephone. He told Bradley to put at least five divisions across. In the first 24 hours almost 8,000 men went over.",
+    "The Germans tried everything to get rid of the bridge: guns, hundreds of airplanes, among them the first jet bombers, swimmers with explosives, and eleven V-2 rockets, which had been built to hit cities far away. None of it brought the bridge down.",
+    "On 17 March, at three in the afternoon, it fell all the same, worn out by the explosion, the shelling and the traffic. Engineers were at work on it. 28 of them died. By then other bridges had been built beside it, and the army hardly noticed.",
+    { gallery: [
+      { src: "remagen-before-collapse-1945.jpg", alt: "View along a steel railway bridge with men working on the planks of the roadway.", caption: "The bridge four hours before it fell, 17 March 1945.", credit: "US Army, National Archives", url: "https://commons.wikimedia.org/wiki/File:WWII,_Europe,_Germany,_%22U.S._First_Army_at_Remagen_Bridge_before_four_hours_before_it_collapsed_into_the_Rhine%22_-_NARA_-_195341.jpg" },
+      { src: "remagen-collapsed-1945.jpg", alt: "Soldiers look at the girders of a bridge that lies in a river.", caption: "The bridge after it fell.", credit: "US Army, National Archives", url: "https://commons.wikimedia.org/wiki/File:WWII,_Europe,_Germany,_%22U.S._First_Army_at_Remagen_Bridge%22_-_NARA_-_195343.jpg" }
+    ] },
+    { h: "Hitler looks for the guilty" },
+    "Hitler dismissed Gerd von Rundstedt and brought Albert Kesselring from Italy. He also set up a court that traveled from place to place and obeyed no ordinary rules. Its head was Rudolf Hübner, a general who had never studied law. In a village in the Westerwald it tried five officers within a few days, without a lawyer to speak for them. All were sentenced to death. Scheller and three others were shot. Bratge was the fifth. He lived, because the Americans had captured him. Friesenhahn was a prisoner too, and was acquitted.",
+    { events: ["rimbach-court-martial"] },
+    "On the American side a head fell as well. Hodges removed the corps commander at the bridgehead, John Millikin, on the day the bridge collapsed, and gave his corps to James Van Fleet.",
+    { h: "Patton's quiet night" },
+    "Farther south George Patton was racing to the river. He wanted to be across before Montgomery. At ten in the evening of 22 March the first boats of the 5th Division pushed off at Nierstein and Oppenheim, south of Mainz. There was no bombardment and no smoke. Seven Germans on the far bank surrendered and paddled themselves back over the river without a guard. The assault cost the regiment about 20 men.",
+    "In the morning Patton telephoned Bradley and asked him to tell no one that he was across. Late that evening he called again. Now he wanted the whole world to know before Montgomery started.",
+    { events: ["oppenheim-crossing"] },
+    { h: "A raid that failed" },
+    "Four days later Patton made what he called the one mistake of his campaign. He sent Captain Abraham Baum with about 300 men some 50 miles behind the German lines, to free the prisoners in the camp at Hammelburg. His son-in-law, John Waters, was among them. Baum reached the camp, but there were far more prisoners than he could carry. On the way back his column was surrounded and destroyed. Waters was shot and badly hurt.",
+    { events: ["hammelburg-raid"] },
+    { h: "Montgomery's great crossing" },
+    "In the north nothing was left to chance. More than a million men stood ready under Montgomery. For a week a wall of smoke hid what was going on behind the river. Then, on the evening of 23 March, thousands of guns opened fire.",
+    "The Highlanders of the 51st Division went first, at Rees. Their commander, Tom Rennie, was killed the next morning. British commandos entered Wesel right after 200 bombers had turned it into a heap of rubble. South of them William Simpson's Ninth Army sent over two American divisions in the night. They lost only 31 men in the crossing itself.",
+    { gallery: [
+      { src: "wesel-commandos-1945.jpg", alt: "British soldiers lie behind a machine gun on torn-up ground.", caption: "British commandos at the edge of Wesel, March 1945.", credit: "Sergeant Norris, Army Film and Photographic Unit", url: "https://commons.wikimedia.org/wiki/File:British_commandos_in_the_shattered_outskirts_of_Wesel.jpg" },
+      { src: "churchill-wesel-bridge-1945.jpg", alt: "Three men in uniform stand among the girders of a broken bridge and look across the river.", caption: "Winston Churchill, Bernard Montgomery and William Simpson on the blown bridge at Wesel, 25 March 1945.", credit: "Sergeant Morris, Army Film and Photographic Unit", url: "https://commons.wikimedia.org/wiki/File:The_British_Army_in_North-west_Europe_1944-45-_the_Prime_Minister_Crosses_the_Rhine_BU2258.jpg" }
+    ] },
+    { events: ["operation-plunder"] },
+    { h: "Parachutes in daylight" },
+    "At ten in the morning of 24 March the sky filled with airplanes. Two airborne divisions, the British 6th under Eric Bols and the American 17th under William Miley, came down on the far side of the Rhine within a few hours. After Arnhem no one wanted to drop them far ahead again. They landed in daylight, close to the river, in the middle of the German guns.",
+    "They took all they had been sent for before the day was out, and paid a high price. Some 2,500 men were killed, wounded or missing. Frederick Topham, a Canadian medic, was shot through the nose and went on carrying the wounded for two hours. George Peters and Stuart Stryker ran alone toward German guns to save their comrades, and died. Many historians doubt that the landing was needed at all. By then the infantry was already across.",
+    { events: ["operation-varsity"] },
+    { h: "Churchill goes over" },
+    "Winston Churchill would not stay away. He watched the parachutes from a hill. The next day, 25 March, he saw an American landing craft by the bank, got in with Montgomery and Simpson and crossed the Rhine. Afterward he climbed about on the broken railway bridge at Wesel while German shells fell into the water.",
+    { gallery: [
+      { src: "churchill-crosses-rhine-1945.jpg", alt: "Churchill in a military cap sits among soldiers in an open landing craft on a wide river.", caption: "Churchill crosses the Rhine in an American landing craft, 25 March 1945.", credit: "Sergeant Morris, Army Film and Photographic Unit", url: "https://commons.wikimedia.org/wiki/File:Prime_Minister_Winston_Churchill_Crosses_the_River_Rhine,_Germany_1945_BU2248.jpg" }
+    ] },
+    { h: "Over the river everywhere" },
+    { table: [["1945", "Where", "Who"], ["7 March", "Remagen", "US First Army, over the captured bridge"], ["22 March", "Nierstein and Oppenheim", "US Third Army, in boats"], ["23 and 24 March", "Rees, Wesel and the Lippe", "British Second Army and US Ninth Army"], ["24 March", "East of Wesel", "British and American airborne divisions"], ["25 and 26 March", "Boppard, St. Goar and Oberwesel", "US Third Army"], ["26 March", "Worms", "US Seventh Army"], ["28 March", "Mainz", "US Third Army"], ["31 March", "Speyer and Germersheim", "French First Army"]] },
+    "On 1 April the First and Ninth Armies met at Lippstadt and the Ruhr was surrounded. Walter Model's army group was inside. He sent his soldiers home and shot himself on 21 April.",
+    { h: "Remagen today" },
+    "The bridge was never rebuilt. Its black towers still stand on both banks. When the piers were taken out of the river in 1976, the mayor of Remagen, Hans Peter Kürten, had pieces of the stone cast in resin and sold them. With the money he opened a peace museum in the western towers on 7 March 1980. More than 800,000 people have been there.",
+    { gallery: [
+      { src: "remagen-towers-today.jpg", alt: "Two dark stone towers with flags among green trees, with a steep hill behind them.", caption: "The bridge towers at Remagen, 2006.", credit: "KnightLago", license: "CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Bridge_at_Remagen_2006.jpg" }
+    ] }
+  ],
+  sources: ["rhn-last11", "rhn-last12", "rhn-last13", "rhn-last14", "rhn-wiki-remagen", "rhn-wiki-bridge", "rhn-scheller", "rhn-rimbach", "rhn-wiki-plunder", "rhn-wiki-varsity", "rhn-baum", "rhn-museum", { title: "The Second World War: A Complete History, revised edition (1991), chapter 46, pages 646 to 655", publisher: "Martin Gilbert" }],
+  uncertain: "Why the main charge failed is not known. Perhaps a shell had cut the cable. The number of men who died when the bridge fell is given as 25, 28 or 33. Here the American official history is followed. The swimmers sent against the bridge are counted as six or seven. Losses in Operation Varsity also differ from book to book."
+},
+{
   id: "the-holocaust", title: "How persecution became genocide", era: "ww2", topic: "The Holocaust",
   intro: "The murder of six million Jews was reached by stages, and thousands of people had to take part in each one.",
   five: {

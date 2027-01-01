@@ -1809,7 +1809,7 @@ WWH.events([
     "On 7 February 1945 the 78th Division was in Schmidt. Late on the 9th its men reached the dam at Schwammenauel. Engineers went through its tunnel in the dark, looking for charges. They found none. The Germans had blown the valves and wrecked the power station, and the water ran out in a steady stream."
   ],
   sources: ["hrt-mac26", "hrt-last4", "hrt-ushmm"], check: "checked",
-  related: ["hurtgen-forest", "schmidt-kall-gorge", "bulge"]
+  related: ["remagen-bridge", "hurtgen-forest", "schmidt-kall-gorge", "bulge"]
 },
 {
   id: "oppenhoff-murder", date: "1945-03-25",
@@ -1828,6 +1828,124 @@ WWH.events([
   sources: ["hrt-oppenhoff", "hrt-wiki-aachen"], check: "checked",
   uncertain: "The details of the murder come from the trial of 1949, in which the men who gave evidence were also on trial.",
   related: ["battle-of-aachen"]
+},
+{
+  id: "remagen-bridge", date: "1945-03-07", end: "1945-03-24",
+  title: "The bridge at Remagen",
+  era: "ww2", place: "Germany", topics: ["Battle", "Turning point"],
+  who: "The American 9th Armored Division under John Leonard, with William Hoge, Karl Timmermann and Alexander Drabik. On the German side Hans Scheller, Willi Bratge and Karl Friesenhahn.",
+  summary: "American soldiers found a railway bridge over the Rhine still standing and ran across it while the Germans were trying to blow it up.",
+  why: "The Germans kept the bridge open to the last minute for their own retreating troops. When they set off the charges, the explosive was too little and too weak.",
+  result: "The Allies were across the Rhine two weeks earlier than they had planned. Almost 8,000 men crossed in the first day. The fighting for the bridgehead cost the Americans more than 7,000 men by 24 March, and the Germans more than 11,700 prisoners.",
+  more: [
+    { h: "The afternoon of 7 March" },
+    "The bridge was sighted shortly before one o'clock. Hoge ordered it taken. The main charge did not go off when the key was turned. A sergeant lit it by hand. The bridge rose and settled again. Drabik was first across, and Timmermann was the first officer.",
+    { h: "Ten days of attacks" },
+    "From 7 to 17 March the Americans counted 367 German planes sent against the bridge. Eleven V-2 rockets were fired from the Netherlands. One fell some 300 yards away and killed three soldiers. Swimmers sent by Otto Skorzeny were caught in searchlights.",
+    { h: "The fall" },
+    "The bridge collapsed at three in the afternoon of 17 March. 28 American engineers died. By 21 March several other military bridges stood nearby.",
+    { h: "Changes at the top" },
+    "Hitler replaced Gerd von Rundstedt with Albert Kesselring. Courtney Hodges replaced John Millikin with James Van Fleet."
+  ],
+  sources: ["rhn-last11", "rhn-wiki-remagen", "rhn-wiki-bridge", { title: "The Second World War: A Complete History, revised edition (1991), chapter 46, pages 646 to 650", publisher: "Martin Gilbert" }], check: "checked",
+  uncertain: "Gilbert gives 25 dead in the collapse, the American official history 28, and Wikipedia's article on the battle 33.",
+  related: ["rimbach-court-martial", "oppenheim-crossing", "operation-plunder", "roer-dams"]
+},
+{
+  id: "rimbach-court-martial", date: "1945-03-11", end: "1945-03-14",
+  title: "The court martial after Remagen",
+  era: "ww2", place: "Germany", topics: ["Genocide and war crimes"],
+  who: "Rudolf Hübner and his traveling court, against Hans Scheller, August Kraft, Herbert Strobel, Karl Heinz Peters and Willi Bratge.",
+  summary: "Hitler had five officers condemned to death for the loss of the bridge at Remagen. Four of them were shot.",
+  why: "Hitler wanted culprits, and he wanted every officer in the west to be afraid of giving up ground.",
+  result: "Scheller, Kraft, Strobel and Peters were shot near the villages of Rimbach and Oberirsen. Bratge was an American prisoner and survived the war. At the end of April Hübner was given command in Munich, where some 200 people were hanged or shot in the last days of the war.",
+  more: [
+    { h: "The trial" },
+    "The court had three members. None of the accused had a lawyer. They had a few minutes to speak. Karl Friesenhahn, who had set off the charges and was also in American hands, was acquitted.",
+    { h: "After the war" },
+    "A West German court in Koblenz sentenced Hübner to ten years in prison for these deaths. Scheller's family had lost his pension. It was given back to them. Stones at Rimbach and Oberirsen recall the men."
+  ],
+  sources: ["rhn-rimbach", "rhn-scheller", "rhn-hubner", "rhn-last11"], check: "checked",
+  uncertain: "The dates of the shootings are given as 13 or 14 March. The stone on Scheller's grave says 13 March. One reader's comment on a local history page says that Hübner served only four years.",
+  related: ["remagen-bridge"]
+},
+{
+  id: "oppenheim-crossing", date: "1945-03-22", end: "1945-03-28",
+  title: "Patton crosses the Rhine at Oppenheim",
+  era: "ww2", place: "Germany", topics: ["Battle"],
+  who: "George Patton's Third Army, first of all the 5th Infantry Division under LeRoy Irwin.",
+  summary: "Patton's infantry crossed the Rhine in boats at night, without a bombardment, a day ahead of Montgomery.",
+  why: "Patton wanted to cross before the beaten German armies could settle behind the river. He also wanted to be there first.",
+  result: "The assault cost about 20 men. Within days the Third Army was across the Rhine at several places and had reached Frankfurt.",
+  more: [
+    { h: "Ten in the evening" },
+    "On 22 March the 11th Infantry Regiment crossed at Nierstein and Oppenheim. Lieutenant Irven Jacobs was in the first boat. Seven Germans surrendered and rowed themselves over to the American side. By the next afternoon the whole division was across.",
+    { h: "Two telephone calls" },
+    "Patton first asked Omar Bradley to keep it quiet. In the evening he asked him to announce it. Bradley told the press that the Third Army had crossed without bombing, smoke, artillery or parachutes. Everyone knew whom he meant.",
+    { h: "The other crossings" },
+    "On 25 and 26 March more of Patton's men crossed in the narrow valley below the castles, at Boppard, St. Goar and Oberwesel. At St. Goar they met heavy fire. On 26 March the Seventh Army crossed at Worms, and on the 28th Patton's troops crossed at Mainz."
+  ],
+  sources: ["rhn-last13", "rhn-last12", { title: "The Second World War: A Complete History, revised edition (1991), chapter 46, page 651", publisher: "Martin Gilbert" }], check: "checked",
+  related: ["remagen-bridge", "hammelburg-raid", "operation-plunder"]
+},
+{
+  id: "operation-plunder", date: "1945-03-23", end: "1945-03-27",
+  title: "Operation Plunder, the crossing at Wesel and Rees",
+  era: "ww2", place: "Germany", topics: ["Battle"],
+  who: "Bernard Montgomery's army group, with Miles Dempsey's British Second Army and William Simpson's American Ninth Army, and Canadian troops.",
+  summary: "In the largest of the Rhine crossings, British, American and Canadian troops went over the river between Rees and the Ruhr.",
+  why: "This was the main attack that the Allies had planned all along. It opened the way around the northern side of the Ruhr and into the north German plain.",
+  result: "The bridgehead was won in a few days at a cost of about 6,800 men, and 16,000 Germans were captured. On 1 April the Ruhr was surrounded.",
+  more: [
+    { h: "Guns and smoke" },
+    "Smoke had covered the western bank since 16 March. On the evening of 23 March the artillery began. The Ninth Army alone had more than 2,000 guns and fired 65,000 shells in the first hour.",
+    { h: "Rees and Wesel" },
+    "The Scots of the 51st Division crossed near Rees at nine in the evening. German paratroopers fought hard there. Tom Rennie, who led the division, was killed by a mortar on 24 March, and a Canadian brigade came to help. At Wesel the bombers of the Royal Air Force dropped more than 1,000 tons in 15 minutes. Then the commandos went in.",
+    { h: "The Americans" },
+    "The 30th and the 79th Division crossed south of the Lippe before dawn and lost 31 men on the water. Leland Hobbs led the 30th, as he had done at Aachen.",
+    { h: "Churchill" },
+    "Winston Churchill watched, and on 25 March crossed to the eastern bank himself."
+  ],
+  sources: ["rhn-last14", "rhn-wiki-plunder", { title: "The Second World War: A Complete History, revised edition (1991), chapter 46, pages 651 and 652", publisher: "Martin Gilbert" }], check: "checked",
+  related: ["operation-varsity", "remagen-bridge", "oppenheim-crossing", "market-garden"]
+},
+{
+  id: "operation-varsity", date: "1945-03-24",
+  title: "Operation Varsity, the airborne landing at Wesel",
+  era: "ww2", place: "Germany", topics: ["Battle", "Air war"],
+  who: "The British 6th Airborne Division under Eric Bols and the American 17th under William Miley, in Matthew Ridgway's corps.",
+  summary: "Nearly 17,000 men landed by parachute and glider behind the Rhine in a single morning. No airborne operation of the war put more men down in one place in one day.",
+  why: "They were to take the woods, villages and small bridges behind Wesel, and the guns that could fire on the crossing.",
+  result: "All goals were reached on the first day and about 3,500 Germans were captured. Some 2,500 Allied soldiers were killed, wounded or missing. The need for it has been disputed ever since.",
+  more: [
+    { h: "In daylight" },
+    "The planes came in at ten in the morning, after the infantry had crossed. Smoke from the river hid the landing zones, and the German guns were ready. 44 transport planes and more than 50 gliders were destroyed.",
+    { h: "Three medals" },
+    "George Peters and Stuart Stryker of the 17th Airborne received the Medal of Honor after their deaths that day. Frederick Topham of the Canadian parachute battalion received the Victoria Cross.",
+    { h: "Was it needed?" },
+    "The American official history says that the infantry could have taken the same ground with fewer losses."
+  ],
+  sources: ["rhn-last14", "rhn-wiki-varsity"], check: "checked",
+  uncertain: "The number of men and the losses differ. The American official history speaks of 21,680 paratroopers and glider soldiers. Wikipedia gives about 16,900. About 600 of the 840 Americans missing on the first day later came back.",
+  related: ["operation-plunder", "market-garden"]
+},
+{
+  id: "hammelburg-raid", date: "1945-03-26", end: "1945-03-27",
+  title: "The Hammelburg raid",
+  era: "ww2", place: "Germany", topics: ["Battle"],
+  who: "Captain Abraham Baum with about 300 men of the 4th Armored Division, on the orders of George Patton.",
+  summary: "A small American column drove 50 miles behind the German lines to free a prison camp. It reached the camp and was then destroyed.",
+  why: "Patton said he feared that the prisoners would be murdered. His son-in-law, John Waters, was in the camp, and a letter to his wife shows that he thought of him.",
+  result: "All 57 vehicles were lost. Some 32 men were killed and most of the others were captured. Waters was badly wounded. American tanks freed the camp in early April.",
+  more: [
+    { h: "Too small a force" },
+    "Creighton Abrams had asked to go with his whole combat command. He was told to send one company of tanks and one of infantry. Baum had 15 maps for 57 vehicles and did not know exactly where the camp was.",
+    { h: "In the camp" },
+    "On the afternoon of 27 March the tanks broke through the fence. Waters had gone out with a German officer to stop the shooting and was shot by a guard. There were some 1,400 American officers in the camp, and room for only a few on the tanks. In the night the Germans closed in on the column."
+  ],
+  sources: ["rhn-last13", "rhn-wiki-baum", "rhn-baum"], check: "checked",
+  uncertain: "Patton said that he had not known that Waters was there. His letter to his wife, written just after the column had left, speaks against it. The figures for the force run from 293 to 314 men.",
+  related: ["oppenheim-crossing"]
 },
 {
   id: "bagration", date: "1944-06-22", end: "1944-08",
@@ -2013,7 +2131,7 @@ WWH.events([
   summary: "The Red Army surrounded Berlin and fought its way in. Hitler killed himself in his bunker on 30 April, and the city surrendered on 2 May.",
   why: "Stalin wanted to reach Berlin before the Western Allies. American and Soviet troops had met at Torgau on 25 April.",
   result: "Goebbels and Himmler also killed themselves, so the most senior Nazi left to stand trial was Hermann Göring.",
-  sources: ["ushmm-eastern", "ushmm-dates", "ushmm-imt", { title: "The Second World War: A Complete History, revised edition (1991), chapters 47, 48 and 49, pages 673, 681 to 683 and 695", publisher: "Martin Gilbert" }], check: "checked", related: ["bulge", "mussolini-killed", "ve-day", "nuremberg-opens", "himmler-suicide"]
+  sources: ["ushmm-eastern", "ushmm-dates", "ushmm-imt", { title: "The Second World War: A Complete History, revised edition (1991), chapters 47, 48 and 49, pages 673, 681 to 683 and 695", publisher: "Martin Gilbert" }], check: "checked", related: ["remagen-bridge", "bulge", "mussolini-killed", "ve-day", "nuremberg-opens", "himmler-suicide"]
 },
 {
   id: "mussolini-killed", date: "1945-04-27", end: "1945-04-29",
@@ -2035,7 +2153,7 @@ WWH.events([
   summary: "Germany signed an unconditional surrender at Reims on 7 May, to take effect late on 8 May. A second document was signed in Berlin at Stalin's insistence.",
   why: "Germany had been overrun, and its new leader, Admiral Dönitz, had nothing left to bargain with.",
   result: "The war in Europe was over, and the Allies took control of Germany. Russia marks Victory Day on 9 May because it was already past midnight in Moscow.",
-  sources: ["ushmm-dates", "surrender-text", { title: "The Second World War: A Complete History, revised edition (1991), chapter 48, pages 689 to 690", publisher: "Martin Gilbert" }], check: "checked", related: ["berlin", "potsdam", "london-charter"]
+  sources: ["ushmm-dates", "surrender-text", { title: "The Second World War: A Complete History, revised edition (1991), chapter 48, pages 689 to 690", publisher: "Martin Gilbert" }], check: "checked", related: ["remagen-bridge", "berlin", "potsdam", "london-charter"]
 },
 {
   id: "potsdam", date: "1945-07-17", end: "1945-08-02",
