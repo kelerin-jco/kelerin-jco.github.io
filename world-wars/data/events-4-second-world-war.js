@@ -2188,6 +2188,10 @@ WWH.events([
 {
   id: "japan-surrenders", date: "1945-08-15", end: "1945-09-02",
   title: "Japan surrenders and the war ends",
+  gallery: [
+    {"src": "events/japan-surrenders.jpg", "alt": "General Douglas MacArthur signs Japan's surrender aboard USS Missouri, September 1945.", "caption": "General Douglas MacArthur signs Japan's surrender aboard USS Missouri, September 1945.", "credit": "US National Archives 204835927", "url": "https://catalog.archives.gov/id/204835927"},
+    {"src": "events/nimitz-signs-surrender-1945.jpg", "alt": "An admiral in khaki sits at a cloth-covered table on a ship's deck and signs a document. Three officers stand behind him beside a microphone, and rows of officers look on.", "caption": "Fleet Admiral Chester Nimitz signs the Instrument of Surrender for the United States aboard USS Missouri in Tokyo Bay, 2 September 1945. Standing behind him, from left: Douglas MacArthur, William Halsey and Forrest Sherman.", "credit": "US Navy, 80-G-701293, US National Archives 175540038", "url": "https://catalog.archives.gov/id/175540038"}
+  ],
   era: "ww2", place: "Japan", topics: ["Turning point", "Diplomacy"],
   who: "Emperor Hirohito's Japan and the Allies.",
   summary: "Hirohito announced the surrender by radio on 15 August. The formal papers were signed aboard USS Missouri in Tokyo Bay on 2 September.",

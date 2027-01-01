@@ -1251,5 +1251,11 @@ WWH.log([
   title: "A prisoner's jacket in the Holocaust backstory",
   note: "Joseph O'Malley's 2008 photo of a concentration camp prisoner's striped jacket at the Mémorial de Caen, in the part on resistance and liberation.",
   changed: { stories: ["the-holocaust"] }
+},
+{
+  at: "2027-01-01T15:50-06:00", from: "2027-01-01T15:49-06:00",
+  title: "Nimitz signs the Japanese surrender",
+  note: "A US Navy photo of Chester Nimitz signing for the United States aboard USS Missouri, sent by Joseph O'Malley, beside the photo of Douglas MacArthur.",
+  changed: { events: ["japan-surrenders"] }
 }
 ]);
