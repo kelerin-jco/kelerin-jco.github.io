@@ -67,6 +67,7 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=sepp-dietrich-account</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=merchant-marine-ww2</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=battle-of-britain-account</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/backstory.html?id=higgins-boats</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=triple-alliance</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=fashoda</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=young-turks</loc><lastmod>2026-12-28</lastmod></url>
@@ -284,6 +285,7 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=balkans-1941</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=denmark-strait</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=bismarck-sunk</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=higgins-ramp-test</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=barbarossa</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=atlantic-charter</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=leningrad</loc><lastmod>2026-12-29</lastmod></url>
@@ -296,7 +298,7 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=bataan</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=midway</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=treblinka-deportations</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=guadalcanal</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=guadalcanal</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=stephen-hopkins</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=el-alamein</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=stalingrad</loc><lastmod>2026-12-29</lastmod></url>
@@ -308,11 +310,12 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=fall-of-mussolini</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=gran-sasso-raid</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=moscow-declaration</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=tarawa</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=tehran</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=verona-trial</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=hungary-deportations</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=overlord</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=d-day</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=d-day</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=airborne-normandy</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=la-fiere</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/event.html?id=carentan</loc><lastmod>2027-01-01</lastmod></url>
@@ -1306,6 +1309,11 @@
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=batitsky</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=kurchatov</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=meeks</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=andrew-higgins</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=victor-krulak</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=holland-smith</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=david-shoup</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kelerin-jco.github.io/world-wars/person.html?id=douglas-munro</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=be2</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=fokker-eindecker</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://kelerin-jco.github.io/world-wars/weapon.html?id=zeppelin</loc><lastmod>2026-12-29</lastmod></url>

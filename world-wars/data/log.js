@@ -1205,5 +1205,12 @@ WWH.log([
   title: "A clearer photo of Robert Ley",
   note: "A 1933 portrait from the German Federal Archives replaces the dark photo of his arrest. It now also appears in the Nuremberg account.",
   changed: { stories: ["making-of-nuremberg"], people: ["ley"] }
+},
+{
+  at: "2027-01-01T12:12-06:00", from: "2027-01-01T12:03-06:00",
+  title: "The Higgins boats",
+  note: "How Andrew Higgins of New Orleans developed the landing craft of the Second World War, where they were used, why they worked and where they failed. With events on the ramp test of 1941 and the Battle of Tarawa, and five biographies.",
+  added: { stories: ["higgins-boats"], events: ["higgins-ramp-test", "tarawa"], people: ["andrew-higgins", "victor-krulak", "holland-smith", "david-shoup", "douglas-munro"] },
+  changed: { events: ["guadalcanal", "d-day"] }
 }
 ]);

@@ -6690,5 +6690,228 @@ WWH.stories([
   "bob-wiki-adlertag",
   "bob-wiki-rules"
  ]
+},
+{
+ "id": "higgins-boats",
+ "title": "The Higgins boats: the landing craft from New Orleans",
+ "era": "ww2",
+ "topic": "The Higgins boats",
+ "intro": "A boat made for the swamps of Louisiana put American assault troops ashore in the Pacific and in Europe. It was fast to build and brilliant on a beach. It was also made of plywood.",
+ "five": {
+  "who": "Andrew Jackson Higgins, a New Orleans boatbuilder, and his workers. The US Marine Corps backed him against the Navy's own design office. Navy and Coast Guard crews ran the boats.",
+  "when": "Higgins designed the first boat in 1926. The Navy adopted it in September 1940, the ramp was tested in May 1941, and the best-known model, the LCVP, was ordered in November 1942.",
+  "what": "A 36-foot wooden boat that could run up on an open beach, drop a ramp, land 36 men or a jeep, and back off for the next load.",
+  "why": "Attacking from the sea usually meant capturing a port first. The Marines expected to land on defended islands, and needed a boat that worked on any beach.",
+  "after": "More than 20,000 were built and used in landings from Sicily to Okinawa and on the Rhine. Reefs, rough seas and gunfire showed their limits. Higgins Industries shrank quickly after the war, and very few boats survive."
+ },
+ "photo": {
+  "src": "higgins-omaha.jpg",
+  "alt": "Soldiers in netted helmets crouch in an open boat, seen from behind, facing a raised steel ramp and a smoky shore",
+  "caption": "American soldiers in an LCVP near Omaha Beach on 6 June 1944. The raised ramp is all that stands between them and the shore.",
+  "credit": "US Army, SC 320901",
+  "url": "https://commons.wikimedia.org/wiki/File:Approaching_Omaha.jpg"
+ },
+ "body": [
+  {
+   "h": "A boat for the bayous"
+  },
+  "Andrew Higgins sold lumber in New Orleans and built boats on the side. In 1926 he designed the Eureka for trappers and oil drillers who worked in shallow, weedy water. Its propeller turned in a tunnel in the hull, safe from logs and mud. Its broad bow, shaped like a spoon, slid up on a bank and came off again.",
+  "In those same years the US Marine Corps was working out how to attack islands. Ships' boats were useless for it. They stuck on the beach or turned over in the surf. Higgins called on the Marines at Quantico in 1934. They liked his boat and had no money to buy it.",
+  {
+   "h": "The fight with the Navy"
+  },
+  "Boats for the Marines were the Navy's business, and the Navy's Bureau of Construction and Repair, later part of the Bureau of Ships, had designs of its own. In 1937 it offered Higgins $5,200 for one trial boat, no longer than 30 feet. He told Holland Smith that it cost him $12,500 to build.",
+  "In the fleet exercise of early 1939 a Marine battalion commander reported: \"The Higgins boat gave the best performance under all conditions.\" The Bureau's man, R. B. Daggett, found it too heavy and too slow. After the next exercise, in 1940, the Navy split its first orders evenly between the two designs.",
+  "Higgins wanted a longer boat. He was told that the cranes on the ships were made for 30 feet. \"To hell with designing a boat to fit the davits!\" he answered, by Smith's account. He built a 36-foot boat at his own expense and sent it to Norfolk. In September 1940 the Navy made it the standard.",
+  {
+   "h": "The ramp"
+  },
+  "This boat, later called the LCP(L), had one great fault. Men had to climb over its sides and drop into the water under fire, and it could not land a vehicle.",
+  "Japan had solved the problem already. In August 1937 a Marine lieutenant, Victor Krulak, had watched Japanese troops land near Shanghai from boats with a bow that dropped to make a ramp. His report went to Washington and was filed. In April 1941 Major Ernest Linsert showed Higgins a picture of such a boat.",
+  "Higgins built one at once, again with his own money. On 21 May 1941 it was tried on Lake Pontchartrain, and a light truck drove off it. A board under Brigadier General Emile Moses passed it in the first week of June.",
+  {
+   "events": [
+    "higgins-ramp-test"
+   ]
+  },
+  {
+   "h": "A tank boat in 61 hours"
+  },
+  "At the end of May 1941 the Navy also asked for a craft to carry a tank. Higgins had an unfinished steel river boat in his yard, meant for the Amazon. His men cut it up, gave it a ramp and had it in the water in 61 hours.",
+  "Even so, in April 1942 the Bureau of Ships ordered 1,100 tank lighters of its own design. A Senate committee under Harry Truman was already looking into the matter. In the spring of 1942 the two types were tested side by side near Norfolk with 30-ton tanks aboard. The Bureau's boat nearly sank. \"There was no comparison,\" wrote an Army observer. The orders were changed to the Higgins design, which became the LCM(3).",
+  "The committee's report said that the Bureau had \"stubbornly persisted for over five years in clinging to an unseaworthy tank lighter design\". It put the waste at more than $7,000,000.",
+  {
+   "h": "The family"
+  },
+  {
+   "table": [
+    [
+     "Craft",
+     "What it was",
+     "Ramp",
+     "First big use"
+    ],
+    [
+     "LCP(L)",
+     "36-foot personnel boat, from the Eureka",
+     "No",
+     "Guadalcanal and North Africa, 1942"
+    ],
+    [
+     "LCP(R)",
+     "The same boat with a ramp",
+     "Yes",
+     "Guadalcanal and North Africa, 1942"
+    ],
+    [
+     "LCVP",
+     "The Higgins boat proper: 36 men, or a vehicle of 6,000 pounds, or 8,100 pounds of cargo",
+     "Yes, full width",
+     "Sicily, July 1943"
+    ],
+    [
+     "LCM(3)",
+     "50-foot steel lighter: one 30-ton tank or 60,000 pounds of cargo",
+     "Yes",
+     "North Africa, November 1942"
+    ]
+   ]
+  },
+  "The LCVP was 36 feet 3 inches long and under 11 feet wide. Its oak, pine and mahogany hull carried a steel ramp, some armor plate and two machine guns. A diesel engine of 225 horsepower gave it up to 12 knots, or about 9 with a full load. It floated in about 3 feet of water at the stern and less at the bow. The Navy's manual gives it a crew of four: coxswain, engineer and two deck hands.",
+  {
+   "h": "The factories"
+  },
+  "In 1938 Higgins had one yard and fewer than 75 workers. By late 1943 he had seven plants and more than 20,000. New Orleans was a segregated city, and his was its first racially integrated work force. Women, Black workers, older people and people with disabilities were paid by the job they did.",
+  "His plants turned out about 700 boats a month at their peak. They built some 12,500 of the LCVPs, and other yards built the rest to his design. In September 1943 the Navy owned 14,072 vessels, and 12,964 of them, or 92 percent, were Higgins designs. That count includes every small boat.",
+  {
+   "gallery": [
+    {
+     "src": "higgins-shipyard.jpg",
+     "alt": "Rows of open wooden boats side by side in a yard, with men at work under canvas awnings",
+     "caption": "Ramp boats under construction at the Higgins yard in New Orleans, June 1943.",
+     "credit": "John Vachon, Office of War Information, Library of Congress",
+     "url": "https://commons.wikimedia.org/wiki/File:Higgins1943Vachonconstruction.jpg"
+    },
+    {
+     "src": "higgins-roosevelt.jpg",
+     "alt": "A man in a suit leans forward in an open car to show something to Franklin Roosevelt, with a naval officer behind",
+     "caption": "Andrew Higgins, center, explains a detail to President Roosevelt at his plant in 1942.",
+     "credit": "US Navy, NH 46879",
+     "url": "https://commons.wikimedia.org/wiki/File:Andrew_J_Higgins_and_Franklin_D_Roosevelt_in_New_Orleans,_1942.jpg"
+    }
+   ]
+  },
+  {
+   "h": "In use"
+  },
+  "The early boats landed Marines on Guadalcanal in August 1942. In September a Coast Guard signalman, Douglas Munro, used them to bring off nearly 500 trapped Marines. He shielded the last of them with his own boat and was killed.",
+  "The LCVP came into use in 1943. It took part in the landings in Sicily and Italy, at Tarawa, in Normandy and southern France, and at Leyte, Iwo Jima and Okinawa. Transports carried the boats on deck. Men climbed down nets into them, the boats circled until all were loaded, and then they ran for the beach in line.",
+  "For Normandy the American beaches had 1,089 of them. In March 1945 the Navy took 24 by road to the Rhine. At Remagen they helped carry over 14,000 men across in about ten days, and around Oppenheim 15,000 more in four.",
+  {
+   "gallery": [
+    {
+     "src": "events/d-day.jpg",
+     "alt": "Seen from inside a boat, its ramp down, soldiers wade through deep water toward a beach under smoke",
+     "caption": "Omaha Beach, 6 June 1944: men of the 1st Infantry Division leave an LCVP from the transport Samuel Chase.",
+     "credit": "Robert F. Sargent, US Coast Guard",
+     "url": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"
+    },
+    {
+     "src": "higgins-rhine.jpg",
+     "alt": "A boat with a square bow full of helmeted soldiers on a wide river",
+     "caption": "American troops cross the Rhine near Nierstein in an LCVP, 23 March 1945.",
+     "credit": "US Army Signal Corps",
+     "url": "https://commons.wikimedia.org/wiki/File:LCVP_crossing_the_Rhine.jpg"
+    }
+   ]
+  },
+  {
+   "events": [
+    "guadalcanal",
+    "operation-torch",
+    "tarawa",
+    "d-day",
+    "operation-dragoon",
+    "iwo-jima",
+    "okinawa"
+   ]
+  },
+  {
+   "h": "Why it worked"
+  },
+  {
+   "list": [
+    "It made every open beach a possible landing place. Planners no longer had to start with a defended port.",
+    "It was quick. It could unload and back off in minutes, turn in little space and go back for more.",
+    "It was small enough to hang on a ship and light enough to be taken by road to the Rhine.",
+    "It was simple. Most of it was wood, which spared steel, and yards outside New Orleans built it too."
+   ]
+  },
+  "Holland Smith wrote that the Higgins boat did more to help win the war in the Pacific than any other single piece of equipment. Dwight Eisenhower told the historian Stephen Ambrose in 1964 that Higgins was the man who won the war for us.",
+  {
+   "h": "Its weaknesses"
+  },
+  {
+   "list": [
+    "Thin protection. The ramp was steel and the sides had armor about a fifth of an inch thick, over plywood. That could stop some small-arms fire, but not heavy machine guns, shells or mines.",
+    "The ramp. Once it dropped, the men inside faced the enemy's guns with nothing in front of them, and they all had to leave by the same opening.",
+    "The open hull. In rough water the boats took in spray and waves. Men arrived soaked and seasick.",
+    "Water depth. Loaded, it needed three to four feet of water. It could not cross a shallow reef, and a sandbar could stop it far from dry land.",
+    "The crew stood in the open. At the request of the Marines Higgins added a shield for the coxswain."
+   ]
+  },
+  "Surf was the first enemy. Off Fedala in Morocco, in November 1942, a single transport lost 21 boats on the rocks in the first landing and eight more in the surf that day.",
+  "At Tarawa, a year later, the tide did not rise. The boats stopped at the reef and the Marines had to wade 500 yards and more under fire. \"Marvelous as they were, the Higgins boats couldn't run over dry coral,\" Smith wrote. Only tracked landing vehicles got over it.",
+  "At Omaha Beach the run-in was about ten miles, through waves of three to four feet and more. Some men bailed with their helmets. Of the 180 to 200 craft that carried the two assault regiments, ten carrying infantry are known to have swamped. Most of the rest grounded on sandbars 50 to 100 yards out, and men stepped off into water that could be neck deep.",
+  {
+   "gallery": [
+    {
+     "src": "higgins-fire.jpg",
+     "alt": "A boat trailing thick white smoke heads for a shore lined with obstacles, watched by a man in a helmet",
+     "caption": "A bullet has hit a hand grenade in this LCVP on its way to Omaha Beach. The crew landed the troops, put out the fire and returned to the ship.",
+     "credit": "Robert F. Sargent, US Coast Guard, 26-G-2342",
+     "url": "https://commons.wikimedia.org/wiki/File:Smoking_LCVP_off_Omaha_Beach_6_June_1944.jpg"
+    }
+   ]
+  },
+  "The Navy's report of 17 June 1944 lists 81 LCVPs lost in Normandy, 55 at Omaha and 26 at Utah. Not every boat there was a Higgins boat. The company that suffered most in the first minutes at Omaha, Company A of the 116th Infantry, came in British assault craft, the LCA.",
+  {
+   "h": "After the war"
+  },
+  "The contracts ended with the war. Higgins had already lost an order for 200 Liberty ships in July 1942, when the government said that there was not enough steel. In 1945 he fell out with the unions, and that autumn he closed his plants. He said that he would reopen under a new company, and died in 1952. The company closed in 1959.",
+  "The LCVP went on without him. It landed troops at Inchon in 1950 and in Lebanon in 1958, and the French used armed versions on the rivers of Vietnam. Wooden boats do not last, and only a small number of wartime ones survive. The National WWII Museum in New Orleans shows one built new from the original plans by volunteers. Several of them had worked for Higgins during the war."
+ ],
+ "uncertain": "Totals differ. For LCVPs the figures are 22,492, about 23,350 and 23,397, and the museum in New Orleans counts 12,500 from Higgins' own plants and more than 20,000 boats of all kinds. For D-Day the usual figure is 1,089 LCVPs on the American beaches, while the museum writes of about 1,500 Higgins boats, perhaps with other types. The Marine Corps history dates the lighter test near Norfolk to 25 April 1942, but the National Park Service and the War Production Board put it in May. Several men are credited with the ramp: Linsert, Moses, Krulak and Higgins himself. The crew is three in some sources and four in the Navy's manual. Smith's stories about Higgins come from his memoir and take his side. Eisenhower's words are known through Ambrose. Hitler is said to have called Higgins a new Noah, but no original source was found.",
+ "faces": {
+  "Higgins boat": "",
+  "Higgins boats": "",
+  "Higgins": "andrew-higgins"
+ },
+ "sources": [
+  "hb-usmc",
+  "hb-coral",
+  "hb-surf",
+  "hb-nmusn",
+  "hb-neptune",
+  "hb-omaha",
+  "hb-wpb",
+  "hb-truman",
+  "hb-uscg-torch",
+  "hb-plunder",
+  "hb-tarawa-navy",
+  "hb-tarawa-reef",
+  "hb-munro",
+  "hb-krulak",
+  "hb-uspto",
+  "hb-museum-starter",
+  "hb-museum-fact",
+  "hb-museum-lcm",
+  "hb-64",
+  "hb-brinkley",
+  "hb-smithsonian",
+  "hb-time",
+  "hb-how",
+  "hb-wiki"
+ ]
 }
 ]);

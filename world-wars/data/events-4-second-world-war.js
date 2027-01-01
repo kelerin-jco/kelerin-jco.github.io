@@ -436,6 +436,38 @@ WWH.events([
   related: ["denmark-strait","battle-of-the-atlantic","ultra","lend-lease"]
 },
 {
+ "id": "higgins-ramp-test",
+ "date": "1941-05-21",
+ "title": "Andrew Higgins tests a landing boat with a ramp",
+ "era": "ww2",
+ "place": "New Orleans",
+ "topics": [
+  "Naval",
+  "Technology"
+ ],
+ "who": "Boatbuilder Andrew Higgins, with Major Ernest Linsert and Brigadier General Emile Moses of the US Marine Corps.",
+ "summary": "On Lake Pontchartrain Higgins ran a 36-foot boat onto the shore, dropped a ramp in its bow, put a light truck ashore and backed off again. He had built it at his own expense.",
+ "why": "His earlier boat could run up on a beach, but men had to jump over its sides and it could not land a vehicle. In April Linsert had shown him a picture of a Japanese landing craft with a ramp in the bow.",
+ "result": "A Marine and Navy board passed the boat in the first week of June. It led to the LCVP, the Higgins boat, which carried troops ashore from 1943 until the end of the war.",
+ "more": [
+  "A week after the first test the Navy also asked Higgins for a boat that could land a tank. He cut up a half-finished river boat meant for the Amazon and had the new craft in the water 61 hours later."
+ ],
+ "sources": [
+  "hb-usmc",
+  "hb-coral",
+  "hb-museum-lcm",
+  "hb-wiki"
+ ],
+ "check": "checked",
+ "uncertain": "Several men are credited with the idea of the ramp. The Marine Corps history names Linsert, Holland Smith names Moses, and Victor Krulak had reported on the Japanese boats from Shanghai in 1937.",
+ "related": [
+  "guadalcanal",
+  "operation-torch",
+  "tarawa",
+  "d-day"
+ ]
+},
+{
   id: "barbarossa", date: "1941-06-22",
   title: "Germany invades the Soviet Union",
   era: "ww2", place: "Eastern Front", topics: ["Battle", "Turning point", "Genocide and war crimes"],
@@ -797,8 +829,8 @@ WWH.events([
   summary: "U.S. Marines landed to capture a Japanese airfield and held it through six months of fighting on land, at sea and in the air.",
   why: "The airfield threatened the sea route between America and Australia.",
   result: "Japan withdrew after losing about 31,000 men. The Allies lost about 7,100. It was the first major Allied land offensive against Japan.",
-  more: ["The largest Japanese attack on the airfield began on the night of 24 October 1942. John Basilone, a machine gunner of the 7th Marines, earned the Medal of Honor in that fighting."],
-  sources: [{"title": "The Legend of Suicide Charley (Marine Corps History, Summer 2017)", "publisher": "Marine Corps University Press", "url": "https://www.usmcu.edu/Outreach/Marine-Corps-University-Press/MCH/Marine-Corps-History-Summer-2017/The-Legend-of-Suicide-Charley/"}, "wwii-guadalcanal", { title: "The Second World War: A Complete History, revised edition (1991), chapters 26 and 29, pages 350 and 391", publisher: "Martin Gilbert" }], check: "checked", related: ["new-guinea-1942", "naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
+  more: ["The largest Japanese attack on the airfield began on the night of 24 October 1942. John Basilone, a machine gunner of the 7th Marines, earned the Medal of Honor in that fighting.", "On 27 September 1942 Coast Guard signalman Douglas Munro led a group of Higgins boats in to rescue nearly 500 Marines who were cut off at Point Cruz. He put his own boat between them and the Japanese guns and was killed as the last men got away."],
+  sources: [{"title": "The Legend of Suicide Charley (Marine Corps History, Summer 2017)", "publisher": "Marine Corps University Press", "url": "https://www.usmcu.edu/Outreach/Marine-Corps-University-Press/MCH/Marine-Corps-History-Summer-2017/The-Legend-of-Suicide-Charley/"}, "hb-munro", "wwii-guadalcanal", { title: "The Second World War: A Complete History, revised edition (1991), chapters 26 and 29, pages 350 and 391", publisher: "Martin Gilbert" }], check: "checked", related: ["new-guinea-1942", "higgins-ramp-test", "tarawa", "naval-battle-guadalcanal", "stalingrad", "midway", "leyte"]
 },
 {
   id: "stephen-hopkins", date: "1942-09-27",
@@ -943,6 +975,45 @@ WWH.events([
   sources: ["moscow-text"], check: "open", related: ["london-charter"]
 },
 {
+ "id": "tarawa",
+ "date": "1943-11-20",
+ "end": "1943-11-23",
+ "title": "The Battle of Tarawa",
+ "era": "ww2",
+ "place": "Pacific",
+ "topics": [
+  "Battle",
+  "Naval"
+ ],
+ "who": "The US 2nd Marine Division under Julian Smith, with David Shoup in command ashore and Holland Smith over the whole landing force, against the Japanese garrison of Keiji Shibazaki.",
+ "summary": "Marines landed on the small island of Betio in Tarawa Atoll. The tide stayed low and the Higgins boats could not cross the reef. Most men of the later waves waded hundreds of yards to the beach under fire. They took the island in about 76 hours.",
+ "why": "The Gilbert Islands were the first step of the American advance across the central Pacific. An airfield there would support the next landings, in the Marshall Islands.",
+ "result": "The Navy counts 1,009 Marines killed and 2,101 wounded. Of the garrison 4,690 died, and only 17 soldiers and 129 laborers were captured. The losses shocked the American public. Later landings had longer bombardments and more tracked, armored landing vehicles.",
+ "more": [
+  {
+   "h": "The reef"
+  },
+  "A loaded Higgins boat needed about four feet of water. Major F. Holland, a New Zealander who had spent 15 years in those waters, warned that there would not be three. Shoup told his men that they had an even chance of having to wade.",
+  "The first three waves rode in 87 tracked landing vehicles, which could climb over the coral. Behind them the boats ran aground on the reef. One company that had to wade lost 35 percent of its men. Of about 5,000 Marines who landed on the first day, some 1,500 were dead, wounded or missing by night.",
+  "Shoup, wounded as he came ashore, led the fight from the beach and received the Medal of Honor."
+ ],
+ "sources": [
+  "hb-tarawa-navy",
+  "hb-tarawa-reef",
+  "hb-tarawa-usni",
+  "hb-coral",
+  "hb-tarawa-wiki"
+ ],
+ "check": "checked",
+ "uncertain": "Counts of the American dead differ slightly. One breakdown gives 894 killed in action and 84 who died of wounds later. The size of the garrison is given as anything from 4,500 to about 5,000, with the Korean laborers counted in different ways.",
+ "related": [
+  "higgins-ramp-test",
+  "guadalcanal",
+  "iwo-jima",
+  "d-day"
+ ]
+},
+{
   id: "tehran", date: "1943-11",
   title: "The Tehran Conference",
   era: "ww2", place: "Middle East", topics: ["Diplomacy"],
@@ -1005,7 +1076,7 @@ WWH.events([
   summary: "More than 150,000 Allied troops landed on five beaches and by parachute in the largest seaborne invasion ever.",
   why: "Defeating Germany meant liberating Western Europe. Elaborate deception made the Germans expect the main attack at Calais.",
   result: "Germany now had to fight major campaigns in France, Italy and the east at once. Paris was free by late August.",
-  sources: ["iwm-dday", "ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, page 534", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "airborne-normandy", "pointe-du-hoc", "ardenne-abbey", "tehran", "paris-liberated", "bagration"]
+  sources: ["iwm-dday", "ushmm-dates", { title: "The Second World War: A Complete History, revised edition (1991), chapter 38, page 534", publisher: "Martin Gilbert" }], check: "checked", related: ["overlord", "higgins-ramp-test", "airborne-normandy", "pointe-du-hoc", "ardenne-abbey", "tehran", "paris-liberated", "bagration"]
 },
 {
   id: "airborne-normandy", date: "1944-06-06",

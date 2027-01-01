@@ -130,6 +130,7 @@ const WWH = {
     "us-navy-ww2": { name: "US Navy", file: "us-navy-ww2", note: "The eagle, anchor and shield is the official emblem of the US Navy. The Navy and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-naval-air": { name: "US Navy, naval aviation", file: "naval-air" },
     "us-marines": { name: "US Marine Corps", file: "marines", note: "The eagle, globe and anchor is the modern emblem of the US Marine Corps. The Marine Corps and the Department of Defense have not approved, endorsed or authorized this site." },
+    "us-coast-guard": { name: "US Coast Guard", file: "navy" },
     "us-merchant-marine": { name: "US Merchant Marine", file: "us-merchant-marine" },
     "us-army": { name: "US Army", file: "us-army-ww2", note: "The white star in a broken ring was painted on American army vehicles in the Second World War, above all from 1943 and 1944. The Army and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-army-postwar": { name: "US Army", file: "army" },
