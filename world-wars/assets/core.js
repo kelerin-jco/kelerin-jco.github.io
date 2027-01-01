@@ -175,6 +175,7 @@ const WWH = {
     "soviet-navy": { name: "Soviet Navy", file: "navy" },
     "white-army": { name: "White forces, Russian Civil War", file: "army" },
     "red-army": { name: "Red Army", file: "red-army", shape: "patch", note: "The red star was the emblem of the Red Army. It carried a hammer and plough from 1918 and the hammer and sickle from 1922. The Red Army was renamed the Soviet Army in February 1946." },
+    "soviet-air-force": { name: "Soviet Air Force", file: "soviet-air-force", shape: "patch", note: "The red star was the marking on Soviet military aircraft. This drawing is not an official badge." },
     "nkvd": { name: "NKVD, Soviet secret police", file: "intelligence" },
     "gru": { name: "Soviet military intelligence", file: "intelligence" },
     "french-army": { name: "French Army", file: "army" },
