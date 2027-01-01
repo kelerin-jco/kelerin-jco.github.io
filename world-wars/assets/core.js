@@ -118,7 +118,8 @@ const WWH = {
   /* Service branches for the biographies. "file" is a drawing in assets/emblems/, one for each kind of service.
      They are this site's own drawings, not official insignia, except us-army-ww1.svg, air-service.svg and us-29th-division.svg,
      drawn after the real collar disc, aircraft star and shoulder patch (Joe's choice), us-4th-armored.svg, the shoulder patch
-     from Wikimedia Commons ("shape" keeps a patch from being cut to a circle), us-navy-ww2.svg, the Navy's emblem from Wikimedia
+     from Wikimedia Commons ("shape" keeps a patch from being cut to a circle), us-82nd-airborne.svg and us-101st-airborne.svg, the
+     shoulder patches from Wikimedia Commons (File:82nd Airborne Division CSIB.svg, File:US 101st Airborne Division patch.svg, both public domain; the 101st was redrawn with a light edge that keeps it visible on the dark page), us-navy-ww2.svg, the Navy's emblem from Wikimedia
      Commons for its people of the Second World War, us-merchant-marine.svg, our drawing
      after a patch Joe sent, us-army-air-forces.svg, our drawing after the aircraft star and bars he sent (the white edge keeps it
      visible on the dark page), us-third-army.svg, our drawing after the Third Army shoulder patch he sent,
@@ -135,6 +136,8 @@ const WWH = {
     "us-third-army": { name: "Third Army", file: "us-third-army", note: "The white A in a red ring on blue is the shoulder patch of the US Third Army. The Army and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-4th-armored": { name: "4th Armored Division", file: "us-4th-armored", shape: "patch" },
     "us-29th-division": { name: "29th Infantry Division", file: "us-29th-division" },
+    "us-82nd-airborne": { name: "82nd Airborne Division", file: "us-82nd-airborne", shape: "patch", note: "The two letters A on the shoulder patch of the 82nd Airborne Division stand for its name, All American. The Army and the Department of Defense have not approved, endorsed or authorized this site." },
+    "us-101st-airborne": { name: "101st Airborne Division", file: "us-101st-airborne", shape: "patch", note: "The eagle on the shoulder patch of the 101st Airborne Division recalls Old Abe, the mascot of a Wisconsin regiment in the Civil War. The Army and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-army-ww1": { name: "US Army, First World War", file: "us-army-ww1" },
     "us-signal-corps": { name: "US Army Signal Corps", file: "us-army-ww1" },
     "us-air-service": { name: "US Army Air Service", file: "air-service" },

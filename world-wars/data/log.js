@@ -1186,5 +1186,11 @@ WWH.log([
   note: "His rise in Georgia, his predecessor Nikolai Yezhov and the Great Purge, Katyn, the deportations, the atomic bomb, and his arrest and execution in 1953. With six events and 17 biographies. The last period now runs to 1953.",
   added: { stories: ["beria-account"], events: ["great-purge", "beria-nkvd", "chechen-deportation", "soviet-atomic-test", "stalin-death", "beria-fall"], people: ["beria", "yezhov", "yagoda", "khrushchev", "malenkov", "molotov", "lakoba", "merkulov", "kobulov", "dekanozov", "goglidze", "meshyk", "vlodzimirsky", "konev", "moskalenko", "batitsky", "kurchatov"] },
   changed: { events: ["katyn"], people: ["rudenko"] }
+},
+{
+  at: "2027-01-01T12:01-06:00",
+  title: "Patches of the 82nd and 101st Airborne Divisions",
+  note: "The All American and Screaming Eagles shoulder patches on the biographies of 21 men of the two divisions. Maxwell Taylor has both.",
+  changed: { people: ["ridgway", "maxwell-taylor", "gavin", "vandervoort", "julian-cook", "joe-mann", "william-c-lee", "mcauliffe", "gerald-higgins", "don-pratt", "robert-sink", "howard-johnson", "julian-ewell", "richard-winters", "robert-cole", "deglopper", "towle", "leonard-funk", "reuben-tucker", "gorham", "roy-lindquist"] }
 }
 ]);
