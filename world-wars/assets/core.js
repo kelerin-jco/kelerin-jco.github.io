@@ -120,7 +120,8 @@ const WWH = {
      drawn after the real collar disc, aircraft star and shoulder patch (Joe's choice), us-4th-armored.svg, the shoulder patch
      from Wikimedia Commons ("shape" keeps a patch from being cut to a circle), us-navy-ww2.svg, the Navy's emblem from Wikimedia
      Commons for its people of the Second World War, us-merchant-marine.svg, our drawing
-     after a patch Joe sent, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
+     after a patch Joe sent, us-army-air-forces.svg, our drawing after the aircraft star and bars he sent (the white edge keeps it
+     visible on the dark page), and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
   branches: {
     "us-navy": { name: "US Navy", file: "navy" },
@@ -134,7 +135,7 @@ const WWH = {
     "us-army-ww1": { name: "US Army, First World War", file: "us-army-ww1" },
     "us-signal-corps": { name: "US Army Signal Corps", file: "us-army-ww1" },
     "us-air-service": { name: "US Army Air Service", file: "air-service" },
-    "us-army-air-forces": { name: "US Army Air Forces (Air Corps)", file: "air" },
+    "us-army-air-forces": { name: "US Army Air Forces (Air Corps)", file: "us-army-air-forces", shape: "patch", note: "The star and bars was the marking on American military aircraft from August 1943 to January 1947. Before that the aircraft carried the star without the bars. The Department of Defense has not approved, endorsed or authorized this site." },
     "us-navy-intelligence": { name: "US Navy intelligence", file: "intelligence" },
     "uk-army": { name: "British Army", file: "army" },
     "uk-navy": { name: "Royal Navy", file: "navy" },

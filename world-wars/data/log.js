@@ -1085,5 +1085,11 @@ WWH.log([
   note: "How the Allies won a great port and could not use it: the mistake of September 1944, the Canadian battle for the river, the flooding of Walcheren, the first convoy and the rockets on Antwerp, with a map, six events and eleven biographies.",
   added: { stories: ["antwerp-scheldt-account"], events: ["antwerp-liberated", "battle-of-the-scheldt", "walcheren-dykes", "walcheren-landings", "antwerp-v-weapons", "antwerp-port-opens"], people: ["horrocks", "pip-roberts", "colson", "foulkes", "spry", "denis-whitaker", "hakewill-smith", "clare-armstrong", "zangen", "model", "daser"] },
   changed: { events: ["paris-liberated", "bulge", "vercors"], people: ["terry-allen"] }
+},
+{
+  at: "2027-01-01T10:34-06:00", from: "2027-01-01T10:32-06:00",
+  title: "Star and bars for the Army Air Corps",
+  note: "American army airmen of the Second World War now show the white star and bars of their aircraft in place of the wings drawing.",
+  changed: { people: ["doolittle", "muri", "tinker", "george-welch", "kenneth-taylor", "rasmussen"] }
 }
 ]);
