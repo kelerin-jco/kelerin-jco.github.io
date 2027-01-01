@@ -122,7 +122,7 @@ const WWH = {
      from Wikimedia Commons ("shape" keeps a patch from being cut to a circle), us-82nd-airborne.svg and us-101st-airborne.svg, the
      shoulder patches from Wikimedia Commons (File:82nd Airborne Division CSIB.svg, File:US 101st Airborne Division patch.svg, both public domain; the 101st was redrawn with a light edge that keeps it visible on the dark page), us-navy-ww2.svg, the Navy's emblem from Wikimedia
      Commons for its people of the Second World War, us-merchant-marine.svg, our drawing
-     after a patch Joe sent, us-army-air-forces.svg, our drawing after the aircraft star and bars he sent (the white edge keeps it
+     after a patch Joe sent, us-war-correspondent.svg, our drawing after the patch he sent (for civilians; the light edge keeps it visible on the dark page), us-army-air-forces.svg, our drawing after the aircraft star and bars he sent (the white edge keeps it
      visible on the dark page), us-third-army.svg, our drawing after the Third Army shoulder patch he sent,
      us-army-ww2.svg, our drawing after the army vehicle star he sent, for "us-army" (the Second World War), okh-army-command.svg, our drawing after the flag he sent (crwflags.com/FOTW/flags/de^933rk.html has its dates), red-army.svg, our drawing after the red star with hammer and sickle he sent, and marines.svg: the eagle, globe and anchor from the Marine Corps flag
      on Wikimedia Commons (Joe's choice). "note" is shown under the emblem on a biography; the Marine Corps rules ask for that disclaimer. */
@@ -136,6 +136,7 @@ const WWH = {
     "us-marines": { name: "US Marine Corps", file: "marines", note: "The eagle, globe and anchor is the modern emblem of the US Marine Corps. The Marine Corps and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-coast-guard": { name: "US Coast Guard", file: "navy" },
     "us-merchant-marine": { name: "US Merchant Marine", file: "us-merchant-marine" },
+    "us-war-correspondent": { name: "US War Correspondent", file: "us-war-correspondent", alt: "Emblem: a round dark green patch with U.S. in gold in the center and the words War Correspondent around it", note: "The green and gold patch was worn in the Second World War by war correspondents accredited to the US forces. They were civilians, in officers' uniform without badges of rank. The Department of Defense has not approved, endorsed or authorized this site." },
     "us-army": { name: "US Army", file: "us-army-ww2", note: "The white star in a broken ring was painted on American army vehicles in the Second World War, above all from 1943 and 1944. The Army and the Department of Defense have not approved, endorsed or authorized this site." },
     "us-army-postwar": { name: "US Army", file: "army" },
     "us-third-army": { name: "Third Army", file: "us-third-army", note: "The white A in a red ring on blue is the shoulder patch of the US Third Army. The Army and the Department of Defense have not approved, endorsed or authorized this site." },

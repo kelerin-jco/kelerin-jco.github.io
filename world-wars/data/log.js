@@ -1347,5 +1347,11 @@ WWH.log([
    "hungary-deportations"
   ]
  }
+},
+{
+ "at": "2027-01-01T16:50-06:00",
+ "title": "The US War Correspondent patch",
+ "note": "American war correspondents who worked with the US forces now show the green and gold patch: Edward R. Murrow, Martha Gellhorn and Floyd Gibbons.",
+ "changed": { "people": ["murrow", "gellhorn", "floyd-gibbons"] }
 }
 ]);
